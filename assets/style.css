@@ -12,7 +12,8 @@ main{max-width:860px;margin:0 auto;padding:12px 12px 220px}
 #player{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #14532d;padding:10px 14px;box-shadow:0 -4px 16px rgba(0,0,0,.12);display:none;z-index:10}
 #player .inner{max-width:860px;margin:0 auto}
 #ptitle{font-weight:700;font-size:15px}
-#sub{min-height:64px;background:#111827;color:#fff;border-radius:10px;padding:10px 12px;margin:8px 0;font-size:16px;line-height:1.5}
+/* fixed 3-line subtitle box: buttons below never move; long text scrolls inside */
+#sub{height:calc(3*1.5em + 20px);min-height:calc(3*1.5em + 20px);max-height:calc(3*1.5em + 20px);overflow-y:auto;scrollbar-gutter:stable;overscroll-behavior:contain;background:#111827;color:#fff;border-radius:10px;padding:10px 12px;margin:8px 0;font-size:16px;line-height:1.5}
 #sub .ans{color:#fde68a}#sub .wait{color:#93c5fd}
 .controls{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .controls button{border:1px solid #ccc;background:#fff;border-radius:8px;padding:7px 11px;cursor:pointer;font-size:14px}
