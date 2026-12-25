@@ -74,7 +74,7 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   },{passive:true});
   syncCross();syncToggles();
 }
-function syncCross(){$('#cross').textContent=T('跨类别 ','Cross-category ')+(cross?T('开','On'):T('关','Off'));$('#cross').classList.toggle('on',cross)}
+function syncCross(){$('#cross').textContent=T('跨类别','Cross-category');$('#cross').classList.toggle('on',cross);$('#cross').setAttribute('aria-pressed',cross)}
 const SEARCH_PLACEHOLDERS={
   all:'搜索标题、部门、标签，如 糖尿病、asyl、polis',
   universal:'搜索通用，如 保密、第一人称、问候',
@@ -418,9 +418,9 @@ function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已练 
 function seekTo(t){clearExtend();sentencePausedAt=-1;skipArmedFor=-1;audio.currentTime=Math.max(0,Math.min(t,(audio.duration||1e9)-0.1));tick(true)}
 function setWait(f){waitFactor=Math.min(4,Math.max(0.4,Math.round(f*100)/100));store.set('wait',waitFactor);syncToggles();tick(true)}
 function syncToggles(){
-  $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过等待 ','Auto-skip wait ')+(autoSkip?T('开','On'):T('关','Off'));
-  $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式 ','Sentence mode ')+(sentenceMode?T('开','On'):T('关','Off'));
-  $('#subbtn').textContent=T('字幕：','Subtitles: ')+[T('关','Off'),CFG.sub1,CFG.sub2][subMode];
+  $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过等待','Auto-skip wait');$('#autoskip').setAttribute('aria-pressed',autoSkip);
+  $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式','Sentence mode');$('#sentence').setAttribute('aria-pressed',sentenceMode);
+  $('#subbtn').classList.toggle('on',subMode>0);$('#subbtn').textContent=subMode?T('字幕：','Subtitles: ')+[CFG.sub1,CFG.sub2][subMode-1]:T('字幕','Subtitles');$('#subbtn').setAttribute('aria-pressed',subMode>0);
   $('#waitlabel').textContent=T('等待 ×','Wait ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写约4倍）',' (dictation ~4x)'):'' );
 }
 function inWait(){const i=turnAt(audio.currentTime);return i>=0&&audio.currentTime>=origEnd(tl[i])&&audio.currentTime<tl[i].answer_start}
