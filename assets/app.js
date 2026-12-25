@@ -15,7 +15,8 @@ const speed=()=>parseFloat($('#speed').value)||1;
 async function init(){
   try{const d=await(await fetch(CFG.catalog)).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
   catch(e){$('#list').textContent='目录加载失败，请刷新。';return}
-  EPS.forEach(e=>{e._search=norm([e.title,e.title_sv,e.group,e.domain_zh,(e.tags||[]).join(' ')].join(' '))});
+  const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
+  EPS.forEach(e=>{e._search=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')].join(' '))});
   buildToolbar();bindPlayer();renderAll();
   const last=store.get('last',null);
   if(last&&EPS.some(e=>e.id===last)){$('#continue').style.display='';$('#continue').onclick=()=>openEp(EPS.find(e=>e.id===last),true)}
