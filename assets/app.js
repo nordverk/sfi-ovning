@@ -323,7 +323,7 @@ function render(){
     if(!byKey.has(label)){const g={key:label,eps:[]};byKey.set(label,g);groups.push(g)}
     byKey.get(label).eps.push(e);
   }
-  if(!groups.some(g=>g.key===expandedGroup))expandedGroup=groups.length?groups[0].key:null;
+  if(expandedGroup!==null&&!groups.some(g=>g.key===expandedGroup))expandedGroup=null;
   $('#list').innerHTML=groups.map(g=>{
     const open=g.key===expandedGroup,d=doneIn(g.eps);
     const shown=Math.min(shownByGroup[g.key]||PAGE,g.eps.length);
@@ -338,7 +338,9 @@ function render(){
     </div>`:''}</section>`;
   }).join('')||`<p>${T('没有符合的集，换个关键词试试。','No matching episodes. Try another keyword.')}</p>`;
   document.querySelectorAll('[data-groupkey]').forEach(b=>b.onclick=()=>{
-    expandedGroup=expandedGroup===b.dataset.groupkey?null:b.dataset.groupkey;render();
+    const opening=expandedGroup!==b.dataset.groupkey;
+    expandedGroup=opening?b.dataset.groupkey:null;render();
+    if(opening)requestAnimationFrame(()=>{const el=document.querySelector(`[data-groupkey="${CSS.escape(b.dataset.groupkey)}"]`);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
   });
   document.querySelectorAll('[data-more]').forEach(b=>b.onclick=()=>{
     shownByGroup[b.dataset.more]=(shownByGroup[b.dataset.more]||PAGE)+PAGE;render();
