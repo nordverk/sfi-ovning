@@ -57,6 +57,19 @@ async function init(){
   syncCross();syncToggles();
 }
 function syncCross(){$('#cross').textContent='跨类别 '+(cross?'开':'关');$('#cross').classList.toggle('on',cross)}
+const SEARCH_PLACEHOLDERS={
+  all:'搜索标题、部门、标签，如 糖尿病、asyl、polis',
+  universal:'搜索通用，如 保密、第一人称、问候',
+  social:'搜索社会服务，如 Arbetsförmedlingen、försörjningsstöd、经济援助',
+  medical:'搜索医疗，如 mödravård、糖尿病、急诊',
+  migration:'搜索移民，如 asyl、uppehållstillstånd、庇护',
+  legal:'搜索法律，如 polis、domstol、警察'
+};
+function syncSearchPlaceholder(){
+  if(CFG.kind!=='tolk')return;
+  const key=(view==='home'||!SEARCH_PLACEHOLDERS[domain])?'all':domain;
+  $('#search').placeholder=SEARCH_PLACEHOLDERS[key];
+}
 function domains(){return [...new Map(EPS.map(e=>[e.domain,e.domain_zh])).entries()]}
 function inDomain(e){
   if(domain==='all')return true;
@@ -156,6 +169,7 @@ function renderHome(){
   return true;
 }
 function render(){
+  syncSearchPlaceholder();
   const home=$('#home'),back=$('#backbtn');
   if(view==='home'&&!query&&!deptTag&&renderHome()){
     if(back)back.style.display='none';
