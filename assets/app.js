@@ -546,25 +546,40 @@ function renderRW(){
 function renderReading(list,x){
   list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · SFI ${levelLetter()} · 约 ${x.estimated_minutes} 分钟</p>
   <p>${esc(x.instruction_zh)}</p><div class="rwtext">${esc(x.text_sv).replace(/\n/g,'<br>')}</div>
-  <p>${x.glossary.map(g=>`<span class="tag">${esc(g.sv)} = ${esc(g.zh)}</span>`).join(' ')}</p>
+  <p>${x.glossary.map((g,i)=>`<button class="tag" data-gloss="${i}" title="点加入生词本" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(g.sv)} = ${esc(g.zh)} ＋</button>`).join(' ')}</p>
   ${x.questions.map((q,i)=>`<fieldset class="rwq"><legend>${i+1}. ${esc(q.question_sv)}<br><small>${esc(q.question_zh)}</small></legend>
     ${q.options_sv?q.options_sv.map((o,j)=>`<label class="rwopt"><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')
       :`<input class="rwinput" id="q${i}" placeholder="用瑞典语短语回答">`}
     <div class="rwfb" id="fb${i}"></div></fieldset>`).join('')}
   <button class="loadmore" id="rwgrade">交卷判分</button><p id="rwscore" class="skillhead"></p></article>`;
   bindRWLevel(list);
+  list.querySelectorAll('[data-gloss]').forEach(b=>b.onclick=()=>{
+    const g=x.glossary[+b.dataset.gloss];
+    const v=JSON.parse(localStorage.getItem('vocab')||'[]');
+    if(!v.find(y=>y.w.toLowerCase()===g.sv.toLowerCase())){v.push({w:g.sv,m:g.zh,t:Date.now()});localStorage.setItem('vocab',JSON.stringify(v))}
+    b.textContent=g.sv+' = '+g.zh+' ✓ 已加入';if(typeof updVocabBtn==='function')updVocabBtn();
+  });
   list.querySelector('#rwgrade').onclick=()=>{
-    let score=0;
-    x.questions.forEach((q,i)=>{
-      let ok=false;
-      if(q.options_sv){const sel=list.querySelector(`input[name=q${i}]:checked`);ok=!!sel&&+sel.value===q.answer_index}
-      else{const v=norm(list.querySelector('#q'+i).value).replace(/[.!?]+$/,'');ok=(q.accepted_answers_sv||[]).some(a=>norm(a).replace(/[.!?]+$/,'')===v)}
-      if(ok)score++;
-      list.querySelector('#fb'+i).innerHTML=(ok?'✓ 对':'✗ 不对')+' · '+esc(q.explanation_zh)+'<br>原文依据：<i>'+esc(q.evidence_quote_sv)+'</i>';
-      list.querySelector('#fb'+i).className='rwfb '+(ok?'ok':'bad');
+    const results=x.questions.map((q,i)=>{
+      if(q.options_sv){const sel=list.querySelector(`input[name=q${i}]:checked`);return !!sel&&+sel.value===q.answer_index}
+      const v=norm(list.querySelector('#q'+i).value).replace(/[.!?]+$/,'');
+      return (q.accepted_answers_sv||[]).some(a=>norm(a).replace(/[.!?]+$/,'')===v);
     });
-    list.querySelector('#rwscore').textContent=`得分 ${score}/${x.questions.length}`;
-    const prev=store.get('rwbest:'+x.id,0);if(score>prev)store.set('rwbest:'+x.id,score);
+    const show=()=>{
+      const score=results.filter(Boolean).length;
+      list.querySelector('#rwscore').textContent=`得分 ${score}/${x.questions.length}`;
+      const prev=store.get('rwbest:'+x.id,0);if(score>prev)store.set('rwbest:'+x.id,score);
+    };
+    x.questions.forEach((q,i)=>{
+      const fb=list.querySelector('#fb'+i),ok=results[i];
+      fb.innerHTML=(ok?'✓ 对':'✗ 不对')+' · '+esc(q.explanation_zh)+'<br>原文依据：<i>'+esc(q.evidence_quote_sv)+'</i>'
+        +(!q.options_sv?'<br>可接受答案：'+esc((q.accepted_answers_sv||[]).join(' / ')):'')
+        +(!q.options_sv&&!ok?' <button data-override="'+i+'" style="min-height:36px;border:1px solid #14532d;background:#f0fdf4;color:#14532d;border-radius:8px;cursor:pointer;font-weight:600">我答对了（自评改判）</button>':'');
+      fb.className='rwfb '+(ok?'ok':'bad');
+      const ob=fb.querySelector('[data-override]');
+      if(ob)ob.onclick=()=>{results[i]=true;fb.className='rwfb ok';fb.innerHTML='✓ 对（自评） · '+esc(q.explanation_zh)+'<br>原文依据：<i>'+esc(q.evidence_quote_sv)+'</i>';show()};
+    });
+    show();
   };
 }
 function renderWriting(list,x){
@@ -572,29 +587,56 @@ function renderWriting(list,x){
   list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · SFI ${levelLetter()} · ${x.kind==='formal'?'正式信':'非正式信'} · ${x.word_target.min}–${x.word_target.max} 词</p>
   <p>${esc(x.instruction_zh)}</p><div class="rwtext">${esc(x.prompt_sv)}</div>
   <ol>${x.bullet_points_sv.map((b,i)=>`<li>${esc(b)}<br><small>${esc(x.bullet_points_zh[i]||'')}</small></li>`).join('')}</ol>
-  <p>${x.useful_phrases_sv.map(p=>`<span class="tag">${esc(p)}</span>`).join(' ')}</p>
+  <p>${x.useful_phrases_sv.map((p,i)=>`<button class="tag" data-phrase="${i}" title="点插入到作文" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(p)} ⤵</button>`).join(' ')}</p>
   <textarea id="rwdraft" class="rwtextarea" rows="12" placeholder="在这里写…（自动保存）">${esc(draft)}</textarea>
   <p class="meta" id="rwwords"></p>
   <button class="loadmore" id="rwmodelbtn">看范文对照</button>
   <div id="rwmodel" style="display:none"><div class="rwtext">${esc(x.model_answer_sv).replace(/\n/g,'<br>')}</div><p>${esc(x.model_answer_notes_zh)}</p></div>
   <h3>自查清单</h3>${x.self_check_zh.map((c,i)=>`<label class="rwopt"><input type="checkbox" data-check="${i}"> ${esc(c)}</label>`).join('')}
+  ${RW.writing_rubric_zh?`<details style="margin-top:12px"><summary style="cursor:pointer;font-weight:700;min-height:40px">评分标准（自评 1–3 分/项）</summary>${Object.entries(RW.writing_rubric_zh).map(([k,v])=>`<p><b>${esc(k)}</b>：${esc(v)}</p>`).join('')}</details>`:''}
   </article>`;
   bindRWLevel(list);
   const ta=list.querySelector('#rwdraft'),wc=list.querySelector('#rwwords');
   const upd=()=>{const n=(ta.value.trim().match(/\S+/g)||[]).length;wc.textContent=`${n} 词（目标 ${x.word_target.min}–${x.word_target.max}）`;store.set('rwdraft:'+x.id,ta.value)};
   ta.oninput=upd;upd();
-  list.querySelector('#rwmodelbtn').onclick=()=>{const m=list.querySelector('#rwmodel');m.style.display=m.style.display==='none'?'block':'none'};
+  list.querySelectorAll('[data-phrase]').forEach(b=>b.onclick=()=>{
+    const ph=x.useful_phrases_sv[+b.dataset.phrase];
+    const at=ta.selectionStart??ta.value.length;
+    ta.value=ta.value.slice(0,at)+(at&&!/\s/.test(ta.value[at-1])?' ':'')+ph+' '+ta.value.slice(at);
+    ta.focus();upd();
+  });
+  const checks=store.get('rwcheck:'+x.id,[]);
+  list.querySelectorAll('[data-check]').forEach(c=>{
+    c.checked=!!checks[+c.dataset.check];
+    c.onchange=()=>{const arr=store.get('rwcheck:'+x.id,[]);arr[+c.dataset.check]=c.checked;store.set('rwcheck:'+x.id,arr)};
+  });
+  list.querySelector('#rwmodelbtn').onclick=e=>{const m=list.querySelector('#rwmodel');const open=m.style.display==='none';m.style.display=open?'block':'none';e.target.textContent=open?'收起范文':'看范文对照'};
 }
 function renderDictInput(list,x){
   list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>SFI ${levelLetter()} 听写输入</h2>
   <p>点播放听句子，把听到的瑞典语打出来，再检查。</p>
-  <p><button class="loadmore" id="diktplay" style="width:auto;padding:11px 22px">▶ 播放</button></p>
-  <input class="rwinput" id="diktin" placeholder="在这里输入听到的句子" autocomplete="off">
-  <p><button class="loadmore" id="diktcheck">检查</button></p>
+  <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="loadmore" id="diktplay" style="width:auto;min-width:120px;padding:11px 22px">▶ 播放</button>
+  <button class="loadmore" id="diktslow" style="width:auto;min-width:120px;padding:11px 22px">慢速重播</button></p>
+  <input class="rwinput" id="diktin" placeholder="在这里输入听到的句子" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="loadmore" id="diktcheck" style="width:auto;min-width:120px">检查</button>
+  <button class="loadmore" id="diktshow" style="width:auto;min-width:120px">看答案</button>
+  <button class="loadmore" id="diktnext" style="width:auto;min-width:120px">下一句 ▶</button></p>
   <div id="diktfb"></div><p class="meta">提示：${esc(x.hint_zh||'')}</p></article>`;
   bindRWLevel(list);
-  const au=new Audio((CFG.dikt||'dictation/')+x.id+'.mp3');
-  list.querySelector('#diktplay').onclick=()=>{au.currentTime=0;au.play().catch(()=>{list.querySelector('#diktfb').textContent='音频播放失败，请检查网络。'})};
+  const au=new Audio();au.preload='auto';
+  const playDikt=rate=>{
+    /* R2 pre-generated mp3 primary (speechSynthesis is silent on many
+       devices), same-origin dictation/ fallback. */
+    const local=(CFG.dikt||'dictation/')+x.id+'.mp3';
+    au.onerror=()=>{if(au.src.includes('r2.dev')){au.src=local;au.playbackRate=rate;au.play().catch(()=>{list.querySelector('#diktfb').textContent='音频播放失败，请检查网络。'})}};
+    au.src='https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/dictation/'+x.id+'.mp3';
+    au.playbackRate=rate;au.currentTime=0;
+    au.play().catch(()=>{list.querySelector('#diktfb').textContent='音频播放失败，请再点一次。'});
+  };
+  list.querySelector('#diktplay').onclick=()=>playDikt(1);
+  list.querySelector('#diktslow').onclick=()=>playDikt(0.75);
+  list.querySelector('#diktshow').onclick=()=>{list.querySelector('#diktfb').innerHTML='<p><b>'+esc(x.text_sv)+'</b></p>'};
+  list.querySelector('#diktnext').onclick=()=>{const items=rwItems();const i=items.findIndex(y=>y.id===x.id);rwItem=items[(i+1)%items.length];render();window.scrollTo({top:0})};
   list.querySelector('#diktcheck').onclick=()=>{
     const clean=t=>t.toLowerCase().replace(/[.,!?;:"]/g,'').trim().split(/\s+/).filter(Boolean);
     const target=clean(x.text_sv),got=clean(list.querySelector('#diktin').value);
