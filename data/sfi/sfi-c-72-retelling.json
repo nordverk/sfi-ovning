@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-72-retelling",
+ "episode": 72,
+ "mode": "retelling",
+ "title_zh": "复述：我的一周爱好和运动",
+ "title_sv": "Min vecka med intressen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-72-retelling.mp3",
+ "duration": 219.59,
+ "turns": [
+  {
+   "prompt_sv": "Sara tycker om att träna. Hon springer i parken på måndagar.",
+   "model_sv": "Sara springer i parken på måndagar.",
+   "zh": "Sara喜欢锻炼，周一在公园跑步。"
+  },
+  {
+   "prompt_sv": "På tisdagar simmar hon i simhallen efter skolan.",
+   "model_sv": "På tisdagar simmar hon efter skolan.",
+   "zh": "周二她放学后在游泳馆游泳。"
+  },
+  {
+   "prompt_sv": "På onsdagar läser hon en svensk bok från biblioteket.",
+   "model_sv": "På onsdagar läser hon en svensk bok.",
+   "zh": "周三她读一本图书馆的瑞典语书。"
+  },
+  {
+   "prompt_sv": "På torsdagar går hon på gym med sin vän Anna.",
+   "model_sv": "På torsdagar går hon på gym med Anna.",
+   "zh": "周四她和朋友Anna去健身房。"
+  },
+  {
+   "prompt_sv": "På fredagar lagar hon god mat hemma och lyssnar på musik.",
+   "model_sv": "På fredagar lagar hon mat och lyssnar på musik.",
+   "zh": "周五她在家做好吃的，听音乐。"
+  },
+  {
+   "prompt_sv": "På lördagar cyklar hon till sjön med sin familj.",
+   "model_sv": "På lördagar cyklar hon till sjön med familjen.",
+   "zh": "周六她和家人骑车去湖边。"
+  },
+  {
+   "prompt_sv": "På söndagar spelar hon fotboll eller promenerar i skogen.",
+   "model_sv": "På söndagar spelar hon fotboll eller promenerar.",
+   "zh": "周日她踢足球或在森林散步。"
+  },
+  {
+   "prompt_sv": "Sara sparar pengar varje månad. Hon vill köpa en ny cykel.",
+   "model_sv": "Hon sparar pengar till en ny cykel.",
+   "zh": "Sara每月存钱，想买新自行车。"
+  },
+  {
+   "prompt_sv": "Cykeln kostar två tusen kronor. Den är inte billig.",
+   "model_sv": "Cykeln kostar två tusen kronor.",
+   "zh": "自行车2000克朗，不便宜。"
+  },
+  {
+   "prompt_sv": "Sara är glad. Hon har roliga intressen och mår bra.",
+   "model_sv": "Sara är glad och mår bra.",
+   "zh": "Sara很开心，有有趣的爱好，身体也好。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sara tycker om att träna. Hon springer i parken på måndagar.",
+   "answer_start": 20.23,
+   "answer_lang": "sv",
+   "answer_text": "Sara springer i parken på måndagar.",
+   "zh": "Sara喜欢锻炼，周一在公园跑步。",
+   "end": 23.93
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.43,
+   "orig_lang": "sv",
+   "orig_text": "På tisdagar simmar hon i simhallen efter skolan.",
+   "answer_start": 39.62,
+   "answer_lang": "sv",
+   "answer_text": "På tisdagar simmar hon efter skolan.",
+   "zh": "周二她放学后在游泳馆游泳。",
+   "end": 43.37
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.87,
+   "orig_lang": "sv",
+   "orig_text": "På onsdagar läser hon en svensk bok från biblioteket.",
+   "answer_start": 60.61,
+   "answer_lang": "sv",
+   "answer_text": "På onsdagar läser hon en svensk bok.",
+   "zh": "周三她读一本图书馆的瑞典语书。",
+   "end": 64.57
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.07,
+   "orig_lang": "sv",
+   "orig_text": "På torsdagar går hon på gym med sin vän Anna.",
+   "answer_start": 78.63,
+   "answer_lang": "sv",
+   "answer_text": "På torsdagar går hon på gym med Anna.",
+   "zh": "周四她和朋友Anna去健身房。",
+   "end": 81.92
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.42,
+   "orig_lang": "sv",
+   "orig_text": "På fredagar lagar hon god mat hemma och lyssnar på musik.",
+   "answer_start": 99.33,
+   "answer_lang": "sv",
+   "answer_text": "På fredagar lagar hon mat och lyssnar på musik.",
+   "zh": "周五她在家做好吃的，听音乐。",
+   "end": 103.77
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 105.27,
+   "orig_lang": "sv",
+   "orig_text": "På lördagar cyklar hon till sjön med sin familj.",
+   "answer_start": 118.24,
+   "answer_lang": "sv",
+   "answer_text": "På lördagar cyklar hon till sjön med familjen.",
+   "zh": "周六她和家人骑车去湖边。",
+   "end": 122.15
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.65,
+   "orig_lang": "sv",
+   "orig_text": "På söndagar spelar hon fotboll eller promenerar i skogen.",
+   "answer_start": 139.48,
+   "answer_lang": "sv",
+   "answer_text": "På söndagar spelar hon fotboll eller promenerar.",
+   "zh": "周日她踢足球或在森林散步。",
+   "end": 143.9
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 145.4,
+   "orig_lang": "sv",
+   "orig_text": "Sara sparar pengar varje månad. Hon vill köpa en ny cykel.",
+   "answer_start": 165.79,
+   "answer_lang": "sv",
+   "answer_text": "Hon sparar pengar till en ny cykel.",
+   "zh": "Sara每月存钱，想买新自行车。",
+   "end": 169.32
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 170.82,
+   "orig_lang": "sv",
+   "orig_text": "Cykeln kostar två tusen kronor. Den är inte billig.",
+   "answer_start": 190.89,
+   "answer_lang": "sv",
+   "answer_text": "Cykeln kostar två tusen kronor.",
+   "zh": "自行车2000克朗，不便宜。",
+   "end": 194.49
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 195.99,
+   "orig_lang": "sv",
+   "orig_text": "Sara är glad. Hon har roliga intressen och mår bra.",
+   "answer_start": 214.51,
+   "answer_lang": "sv",
+   "answer_text": "Sara är glad och mår bra.",
+   "zh": "Sara很开心，有有趣的爱好，身体也好。",
+   "end": 217.63
+  }
+ ]
+}

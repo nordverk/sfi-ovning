@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-41-dialogue",
+ "episode": 41,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在幼儿园",
+ "title_sv": "På förskolan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-41-dialogue.mp3",
+ "duration": 176.73,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Jag ska lämna min dotter. Hon heter Mei.",
+   "model_sv": "Hej! Välkommen, Mei. Hur gammal är hon?",
+   "zh": "你好！我送女儿来。她叫梅。—你好！欢迎，梅。她几岁？"
+  },
+  {
+   "prompt_sv": "Hon är fyra år. Det är hennes första dag här.",
+   "model_sv": "Vad roligt! Hon kan hänga jackan här.",
+   "zh": "她四岁。今天是她第一天来。—真好！她可以把外套挂这里。"
+  },
+  {
+   "prompt_sv": "Vad gör barnen på förskolan?",
+   "model_sv": "De leker, sjunger, ritar och är ute på gården.",
+   "zh": "孩子在幼儿园做什么？—他们玩、唱歌、画画、在院子里。"
+  },
+  {
+   "prompt_sv": "Äter barnen lunch här?",
+   "model_sv": "Ja, lunch är klockan elva och frukt på eftermiddagen.",
+   "zh": "孩子在这里吃午饭吗？—是的，11点午饭，下午吃水果。"
+  },
+  {
+   "prompt_sv": "Sover barnen på dagen?",
+   "model_sv": "De små barnen sover efter lunch.",
+   "zh": "孩子白天睡觉吗？—小孩子午饭后睡觉。"
+  },
+  {
+   "prompt_sv": "När ska jag hämta henne?",
+   "model_sv": "Du kan hämta henne klockan sexton i dag.",
+   "zh": "我什么时候接她？—今天16点可以接她。"
+  },
+  {
+   "prompt_sv": "Vad ska hon ha med sig i morgon?",
+   "model_sv": "Ta med extra kläder och regnkläder.",
+   "zh": "明天她要带什么？—带备用衣服和雨衣。"
+  },
+  {
+   "prompt_sv": "Hon äter inte nötter. Hon är allergisk.",
+   "model_sv": "Tack, det skriver jag upp. Vi ger henne inga nötter.",
+   "zh": "她不吃坚果，她过敏。—谢谢，我记下来。我们不给她坚果。"
+  },
+  {
+   "prompt_sv": "Om hon blir sjuk, ringer ni mig?",
+   "model_sv": "Ja, vi ringer dig direkt. Har vi rätt telefonnummer?",
+   "zh": "如果她生病，你们打给我吗？—是的，马上打。我们有对的电话号码吗？"
+  },
+  {
+   "prompt_sv": "Ja, det har ni. Tack så mycket! Hej då, Mei!",
+   "model_sv": "Hej då! Vi ses klockan fyra.",
+   "zh": "有。非常感谢！再见，梅！—再见！四点见。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Jag ska lämna min dotter. Hon heter Mei.",
+   "answer_start": 17.45,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Välkommen, Mei. Hur gammal är hon?",
+   "zh": "你好！我送女儿来。她叫梅。—你好！欢迎，梅。她几岁？",
+   "end": 24.09
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.59,
+   "orig_lang": "sv",
+   "orig_text": "Hon är fyra år. Det är hennes första dag här.",
+   "answer_start": 39.48,
+   "answer_lang": "sv",
+   "answer_text": "Vad roligt! Hon kan hänga jackan här.",
+   "zh": "她四岁。今天是她第一天来。—真好！她可以把外套挂这里。",
+   "end": 44.56
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.06,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör barnen på förskolan?",
+   "answer_start": 54.37,
+   "answer_lang": "sv",
+   "answer_text": "De leker, sjunger, ritar och är ute på gården.",
+   "zh": "孩子在幼儿园做什么？—他们玩、唱歌、画画、在院子里。",
+   "end": 59.82
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.32,
+   "orig_lang": "sv",
+   "orig_text": "Äter barnen lunch här?",
+   "answer_start": 68.85,
+   "answer_lang": "sv",
+   "answer_text": "Ja, lunch är klockan elva och frukt på eftermiddagen.",
+   "zh": "孩子在这里吃午饭吗？—是的，11点午饭，下午吃水果。",
+   "end": 73.89
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.39,
+   "orig_lang": "sv",
+   "orig_text": "Sover barnen på dagen?",
+   "answer_start": 82.86,
+   "answer_lang": "sv",
+   "answer_text": "De små barnen sover efter lunch.",
+   "zh": "孩子白天睡觉吗？—小孩子午饭后睡觉。",
+   "end": 86.49
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.99,
+   "orig_lang": "sv",
+   "orig_text": "När ska jag hämta henne?",
+   "answer_start": 94.74,
+   "answer_lang": "sv",
+   "answer_text": "Du kan hämta henne klockan sexton i dag.",
+   "zh": "我什么时候接她？—今天16点可以接她。",
+   "end": 98.15
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.65,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska hon ha med sig i morgon?",
+   "answer_start": 108.28,
+   "answer_lang": "sv",
+   "answer_text": "Ta med extra kläder och regnkläder.",
+   "zh": "明天她要带什么？—带备用衣服和雨衣。",
+   "end": 112.12
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 113.62,
+   "orig_lang": "sv",
+   "orig_text": "Hon äter inte nötter. Hon är allergisk.",
+   "answer_start": 128.28,
+   "answer_lang": "sv",
+   "answer_text": "Tack, det skriver jag upp. Vi ger henne inga nötter.",
+   "zh": "她不吃坚果，她过敏。—谢谢，我记下来。我们不给她坚果。",
+   "end": 134.02
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.52,
+   "orig_lang": "sv",
+   "orig_text": "Om hon blir sjuk, ringer ni mig?",
+   "answer_start": 144.28,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi ringer dig direkt. Har vi rätt telefonnummer?",
+   "zh": "如果她生病，你们打给我吗？—是的，马上打。我们有对的电话号码吗？",
+   "end": 150.21
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 151.71,
+   "orig_lang": "sv",
+   "orig_text": "Ja, det har ni. Tack så mycket! Hej då, Mei!",
+   "answer_start": 170.06,
+   "answer_lang": "sv",
+   "answer_text": "Hej då! Vi ses klockan fyra.",
+   "zh": "有。非常感谢！再见，梅！—再见！四点见。",
+   "end": 174.77
+  }
+ ]
+}

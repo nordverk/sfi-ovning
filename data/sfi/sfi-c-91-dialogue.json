@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-91-dialogue",
+ "episode": 91,
+ "mode": "dialogue",
+ "title_zh": "综合复习：家庭与 fritid",
+ "title_sv": "Repetition: familj och fritid",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-91-dialogue.mp3",
+ "duration": 144.42,
+ "turns": [
+  {
+   "prompt_sv": "Hur många är ni i familjen?",
+   "model_sv": "Vi är fyra: jag, min man och två barn.",
+   "zh": "你们家几口人？—四口，我、丈夫和两个孩子。"
+  },
+  {
+   "prompt_sv": "Vad gör barnen på fritiden?",
+   "model_sv": "Dottern spelar fotboll och sonen ritar och läser.",
+   "zh": "孩子业余做什么？—女儿踢足球，儿子画画读书。"
+  },
+  {
+   "prompt_sv": "Träffar du vänner ofta?",
+   "model_sv": "Ja, vi träffas på helgen och dricker kaffe tillsammans.",
+   "zh": "你常和朋友见面吗？—周末见面一起喝咖啡。"
+  },
+  {
+   "prompt_sv": "Vad tycker du om att göra på fritiden?",
+   "model_sv": "Jag tycker om att promenera, laga mat och lyssna på musik.",
+   "zh": "你业余喜欢做什么？—散步、做饭、听音乐。"
+  },
+  {
+   "prompt_sv": "Var bor dina föräldrar?",
+   "model_sv": "Mina föräldrar bor i mitt hemland. Vi pratar på telefon varje vecka.",
+   "zh": "你父母住哪里？—在祖国，每周通电话。"
+  },
+  {
+   "prompt_sv": "Ska ni fira födelsedag?",
+   "model_sv": "Ja, min dotter fyller tio år på lördag. Vi ska ha tårta.",
+   "zh": "你们庆祝生日吗？—女儿周六10岁，吃蛋糕。"
+  },
+  {
+   "prompt_sv": "Går barnen på förskola?",
+   "model_sv": "Ja, sonen går på förskola nära hemmet.",
+   "zh": "孩子上幼儿园吗？—儿子上家附近幼儿园。"
+  },
+  {
+   "prompt_sv": "Vad gör ni tillsammans på söndagar?",
+   "model_sv": "Vi äter frukost länge och går till parken.",
+   "zh": "周日一起做什么？—慢慢吃早餐去公园。"
+  },
+  {
+   "prompt_sv": "Har du något husdjur?",
+   "model_sv": "Nej, men barnen vill ha en katt.",
+   "zh": "你有宠物吗？—没有，但孩子想要猫。"
+  },
+  {
+   "prompt_sv": "När ringer du din familj?",
+   "model_sv": "Jag ringer dem på söndag kväll varje vecka.",
+   "zh": "你何时给家人打电话？—每周日晚上。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur många är ni i familjen?",
+   "answer_start": 8.31,
+   "answer_lang": "sv",
+   "answer_text": "Vi är fyra: jag, min man och två barn.",
+   "zh": "你们家几口人？—四口，我、丈夫和两个孩子。",
+   "end": 12.73
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.23,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör barnen på fritiden?",
+   "answer_start": 22.54,
+   "answer_lang": "sv",
+   "answer_text": "Dottern spelar fotboll och sonen ritar och läser.",
+   "zh": "孩子业余做什么？—女儿踢足球，儿子画画读书。",
+   "end": 27.29
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.79,
+   "orig_lang": "sv",
+   "orig_text": "Träffar du vänner ofta?",
+   "answer_start": 36.19,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi träffas på helgen och dricker kaffe tillsammans.",
+   "zh": "你常和朋友见面吗？—周末见面一起喝咖啡。",
+   "end": 40.99
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.49,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om att göra på fritiden?",
+   "answer_start": 51.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om att promenera, laga mat och lyssna på musik.",
+   "zh": "你业余喜欢做什么？—散步、做饭、听音乐。",
+   "end": 56.65
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.15,
+   "orig_lang": "sv",
+   "orig_text": "Var bor dina föräldrar?",
+   "answer_start": 65.81,
+   "answer_lang": "sv",
+   "answer_text": "Mina föräldrar bor i mitt hemland. Vi pratar på telefon varje vecka.",
+   "zh": "你父母住哪里？—在祖国，每周通电话。",
+   "end": 72.89
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.39,
+   "orig_lang": "sv",
+   "orig_text": "Ska ni fira födelsedag?",
+   "answer_start": 82.83,
+   "answer_lang": "sv",
+   "answer_text": "Ja, min dotter fyller tio år på lördag. Vi ska ha tårta.",
+   "zh": "你们庆祝生日吗？—女儿周六10岁，吃蛋糕。",
+   "end": 89.02
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.52,
+   "orig_lang": "sv",
+   "orig_text": "Går barnen på förskola?",
+   "answer_start": 98.12,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sonen går på förskola nära hemmet.",
+   "zh": "孩子上幼儿园吗？—儿子上家附近幼儿园。",
+   "end": 102.27
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.77,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör ni tillsammans på söndagar?",
+   "answer_start": 112.8,
+   "answer_lang": "sv",
+   "answer_text": "Vi äter frukost länge och går till parken.",
+   "zh": "周日一起做什么？—慢慢吃早餐去公园。",
+   "end": 116.88
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 118.38,
+   "orig_lang": "sv",
+   "orig_text": "Har du något husdjur?",
+   "answer_start": 126.04,
+   "answer_lang": "sv",
+   "answer_text": "Nej, men barnen vill ha en katt.",
+   "zh": "你有宠物吗？—没有，但孩子想要猫。",
+   "end": 129.61
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 131.11,
+   "orig_lang": "sv",
+   "orig_text": "När ringer du din familj?",
+   "answer_start": 138.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag ringer dem på söndag kväll varje vecka.",
+   "zh": "你何时给家人打电话？—每周日晚上。",
+   "end": 142.46
+  }
+ ]
+}

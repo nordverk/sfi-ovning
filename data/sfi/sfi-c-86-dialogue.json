@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-86-dialogue",
+ "episode": 86,
+ "mode": "dialogue",
+ "title_zh": "综合复习：健康 hälsa",
+ "title_sv": "Repetition: hälsa",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-86-dialogue.mp3",
+ "duration": 142.2,
+ "turns": [
+  {
+   "prompt_sv": "Hur mår du i dag?",
+   "model_sv": "Jag mår bra, tack. Jag sov gott i natt.",
+   "zh": "你今天感觉如何？—很好，昨晚睡得好。"
+  },
+  {
+   "prompt_sv": "Vad gör du om du har feber?",
+   "model_sv": "Jag stannar hemma, dricker vatten och vilar.",
+   "zh": "发烧时你做什么？—在家喝水休息。"
+  },
+  {
+   "prompt_sv": "När ska du till vårdcentralen?",
+   "model_sv": "Jag har en tid på onsdag klockan tio.",
+   "zh": "你何时去诊所？—周三10点有预约。"
+  },
+  {
+   "prompt_sv": "Har du ont någonstans?",
+   "model_sv": "Ja, jag har ont i ryggen. Jag sitter mycket på jobbet.",
+   "zh": "你哪里疼吗？—背疼，工作久坐。"
+  },
+  {
+   "prompt_sv": "Hur ofta tränar du?",
+   "model_sv": "Jag promenerar varje dag och simmar en gång i veckan.",
+   "zh": "你多久锻炼一次？—每天散步，每周游泳一次。"
+  },
+  {
+   "prompt_sv": "Vad är bra mat för hälsan?",
+   "model_sv": "Grönsaker, fisk och frukt är bra. Man ska inte äta för mycket socker.",
+   "zh": "什么食物健康？—蔬菜鱼水果好，少吃糖。"
+  },
+  {
+   "prompt_sv": "Var köper du medicin?",
+   "model_sv": "Jag köper medicin på apoteket. Ibland behöver jag recept.",
+   "zh": "你在哪里买药？—药房，有时需处方。"
+  },
+  {
+   "prompt_sv": "Sover du bra?",
+   "model_sv": "Oftast sover jag bra, men ibland vaknar jag tidigt.",
+   "zh": "你睡得好吗？—通常好，有时早醒。"
+  },
+  {
+   "prompt_sv": "Vad säger läkaren?",
+   "model_sv": "Läkaren säger att jag ska vila och dricka mycket vatten.",
+   "zh": "医生说什么？—让我休息多喝水。"
+  },
+  {
+   "prompt_sv": "Är du allergisk mot något?",
+   "model_sv": "Ja, jag är allergisk mot pollen på våren.",
+   "zh": "你对什么过敏吗？—春天对花粉过敏。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur mår du i dag?",
+   "answer_start": 6.95,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår bra, tack. Jag sov gott i natt.",
+   "zh": "你今天感觉如何？—很好，昨晚睡得好。",
+   "end": 12.28
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.78,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du om du har feber?",
+   "answer_start": 21.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag stannar hemma, dricker vatten och vilar.",
+   "zh": "发烧时你做什么？—在家喝水休息。",
+   "end": 25.95
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 27.45,
+   "orig_lang": "sv",
+   "orig_text": "När ska du till vårdcentralen?",
+   "answer_start": 35.82,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en tid på onsdag klockan tio.",
+   "zh": "你何时去诊所？—周三10点有预约。",
+   "end": 39.49
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.99,
+   "orig_lang": "sv",
+   "orig_text": "Har du ont någonstans?",
+   "answer_start": 48.72,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag har ont i ryggen. Jag sitter mycket på jobbet.",
+   "zh": "你哪里疼吗？—背疼，工作久坐。",
+   "end": 54.39
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 55.89,
+   "orig_lang": "sv",
+   "orig_text": "Hur ofta tränar du?",
+   "answer_start": 63.03,
+   "answer_lang": "sv",
+   "answer_text": "Jag promenerar varje dag och simmar en gång i veckan.",
+   "zh": "你多久锻炼一次？—每天散步，每周游泳一次。",
+   "end": 67.61
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 69.11,
+   "orig_lang": "sv",
+   "orig_text": "Vad är bra mat för hälsan?",
+   "answer_start": 77.55,
+   "answer_lang": "sv",
+   "answer_text": "Grönsaker, fisk och frukt är bra. Man ska inte äta för mycket socker.",
+   "zh": "什么食物健康？—蔬菜鱼水果好，少吃糖。",
+   "end": 84.8
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.3,
+   "orig_lang": "sv",
+   "orig_text": "Var köper du medicin?",
+   "answer_start": 93.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag köper medicin på apoteket. Ibland behöver jag recept.",
+   "zh": "你在哪里买药？—药房，有时需处方。",
+   "end": 100.35
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.85,
+   "orig_lang": "sv",
+   "orig_text": "Sover du bra?",
+   "answer_start": 107.96,
+   "answer_lang": "sv",
+   "answer_text": "Oftast sover jag bra, men ibland vaknar jag tidigt.",
+   "zh": "你睡得好吗？—通常好，有时早醒。",
+   "end": 112.95
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.45,
+   "orig_lang": "sv",
+   "orig_text": "Vad säger läkaren?",
+   "answer_start": 121.72,
+   "answer_lang": "sv",
+   "answer_text": "Läkaren säger att jag ska vila och dricka mycket vatten.",
+   "zh": "医生说什么？—让我休息多喝水。",
+   "end": 126.14
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 127.64,
+   "orig_lang": "sv",
+   "orig_text": "Är du allergisk mot något?",
+   "answer_start": 136.27,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag är allergisk mot pollen på våren.",
+   "zh": "你对什么过敏吗？—春天对花粉过敏。",
+   "end": 140.23
+  }
+ ]
+}

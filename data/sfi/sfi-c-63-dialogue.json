@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-63-dialogue",
+ "episode": 63,
+ "mode": "dialogue",
+ "title_zh": "情景问答：运动和锻炼",
+ "title_sv": "Sport och träning",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-63-dialogue.mp3",
+ "duration": 138.24,
+ "turns": [
+  {
+   "prompt_sv": "Tränar du ofta?",
+   "model_sv": "Ja, jag tränar tre gånger i veckan.",
+   "zh": "你经常锻炼吗？—经常，我一周锻炼三次。"
+  },
+  {
+   "prompt_sv": "Vad gör du för sport?",
+   "model_sv": "Jag springer och simmar.",
+   "zh": "你做什么运动？—我跑步和游泳。"
+  },
+  {
+   "prompt_sv": "Var springer du?",
+   "model_sv": "Jag springer i parken nära mitt hus.",
+   "zh": "你在哪里跑步？—在我家附近的公园跑。"
+  },
+  {
+   "prompt_sv": "Tycker du om fotboll?",
+   "model_sv": "Ja, jag spelar fotboll med vänner på söndagar.",
+   "zh": "你喜欢足球吗？—喜欢，我周日和朋友踢足球。"
+  },
+  {
+   "prompt_sv": "Går du på gym?",
+   "model_sv": "Ja, jag går på gym på måndagar och onsdagar.",
+   "zh": "你去健身房吗？—去，我周一和周三去健身房。"
+  },
+  {
+   "prompt_sv": "Är det dyrt att gå på gym?",
+   "model_sv": "Det kostar tvåhundra kronor i månaden.",
+   "zh": "去健身房贵吗？—每月200克朗。"
+  },
+  {
+   "prompt_sv": "Jag vill börja simma. Var finns simhallen?",
+   "model_sv": "Simhallen ligger bredvid skolan.",
+   "zh": "我想开始游泳，游泳馆在哪里？—游泳馆在学校旁边。"
+  },
+  {
+   "prompt_sv": "Ska vi cykla tillsammans i helgen?",
+   "model_sv": "Ja gärna! Vi cyklar till sjön på lördag.",
+   "zh": "周末我们一起骑车吗？—好啊！周六我们骑车去湖边。"
+  },
+  {
+   "prompt_sv": "Jag är trött efter träningen, men glad.",
+   "model_sv": "Jag också. Träning är bra för kroppen.",
+   "zh": "锻炼后我累但开心。—我也是，锻炼对身体好。"
+  },
+  {
+   "prompt_sv": "Vi ses på gymmet i morgon!",
+   "model_sv": "Ja, klockan sex. Hej då!",
+   "zh": "明天健身房见！—好，6点，再见！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tränar du ofta?",
+   "answer_start": 6.62,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tränar tre gånger i veckan.",
+   "zh": "你经常锻炼吗？—经常，我一周锻炼三次。",
+   "end": 10.2
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 11.7,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du för sport?",
+   "answer_start": 18.71,
+   "answer_lang": "sv",
+   "answer_text": "Jag springer och simmar.",
+   "zh": "你做什么运动？—我跑步和游泳。",
+   "end": 21.62
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.12,
+   "orig_lang": "sv",
+   "orig_text": "Var springer du?",
+   "answer_start": 29.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag springer i parken nära mitt hus.",
+   "zh": "你在哪里跑步？—在我家附近的公园跑。",
+   "end": 33.26
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 34.76,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du om fotboll?",
+   "answer_start": 41.84,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag spelar fotboll med vänner på söndagar.",
+   "zh": "你喜欢足球吗？—喜欢，我周日和朋友踢足球。",
+   "end": 46.16
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 47.66,
+   "orig_lang": "sv",
+   "orig_text": "Går du på gym?",
+   "answer_start": 54.09,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag går på gym på måndagar och onsdagar.",
+   "zh": "你去健身房吗？—去，我周一和周三去健身房。",
+   "end": 58.27
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.77,
+   "orig_lang": "sv",
+   "orig_text": "Är det dyrt att gå på gym?",
+   "answer_start": 67.04,
+   "answer_lang": "sv",
+   "answer_text": "Det kostar tvåhundra kronor i månaden.",
+   "zh": "去健身房贵吗？—每月200克朗。",
+   "end": 70.88
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.38,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill börja simma. Var finns simhallen?",
+   "answer_start": 86.13,
+   "answer_lang": "sv",
+   "answer_text": "Simhallen ligger bredvid skolan.",
+   "zh": "我想开始游泳，游泳馆在哪里？—游泳馆在学校旁边。",
+   "end": 89.61
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.11,
+   "orig_lang": "sv",
+   "orig_text": "Ska vi cykla tillsammans i helgen?",
+   "answer_start": 99.94,
+   "answer_lang": "sv",
+   "answer_text": "Ja gärna! Vi cyklar till sjön på lördag.",
+   "zh": "周末我们一起骑车吗？—好啊！周六我们骑车去湖边。",
+   "end": 105.05
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.55,
+   "orig_lang": "sv",
+   "orig_text": "Jag är trött efter träningen, men glad.",
+   "answer_start": 116.68,
+   "answer_lang": "sv",
+   "answer_text": "Jag också. Träning är bra för kroppen.",
+   "zh": "锻炼后我累但开心。—我也是，锻炼对身体好。",
+   "end": 121.86
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.36,
+   "orig_lang": "sv",
+   "orig_text": "Vi ses på gymmet i morgon!",
+   "answer_start": 131.67,
+   "answer_lang": "sv",
+   "answer_text": "Ja, klockan sex. Hej då!",
+   "zh": "明天健身房见！—好，6点，再见！",
+   "end": 136.28
+  }
+ ]
+}

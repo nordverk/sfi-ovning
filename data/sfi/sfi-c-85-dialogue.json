@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-85-dialogue",
+ "episode": 85,
+ "mode": "dialogue",
+ "title_zh": "综合复习：工作 arbete",
+ "title_sv": "Repetition: arbete",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-85-dialogue.mp3",
+ "duration": 141.57,
+ "turns": [
+  {
+   "prompt_sv": "Vad arbetar du med?",
+   "model_sv": "Jag arbetar på ett lager. Jag packar varor och kör truck ibland.",
+   "zh": "你做什么工作？—在仓库打包货物，有时开叉车。"
+  },
+  {
+   "prompt_sv": "När börjar du jobbet?",
+   "model_sv": "Jag börjar klockan sju på morgonen och slutar klockan fyra.",
+   "zh": "你何时上班？—早上7点到下午4点。"
+  },
+  {
+   "prompt_sv": "Vad gör du på rasten?",
+   "model_sv": "Jag äter lunch och pratar med mina kollegor.",
+   "zh": "休息时做什么？—吃午餐和同事聊天。"
+  },
+  {
+   "prompt_sv": "Är ditt jobb stressigt?",
+   "model_sv": "Ibland är det stressigt, men chefen hjälper oss.",
+   "zh": "你的工作有压力吗？—有时有，但老板帮我们。"
+  },
+  {
+   "prompt_sv": "Hur tar du dig till jobbet?",
+   "model_sv": "Jag cyklar när det är fint väder, annars tar jag bussen.",
+   "zh": "你如何去上班？—天气好骑车，否则乘公交。"
+  },
+  {
+   "prompt_sv": "Vad vill du arbeta med i framtiden?",
+   "model_sv": "Jag vill arbeta inom vården. Jag tycker om att hjälpa människor.",
+   "zh": "你将来想做什么？—想从事医疗，喜欢帮助人。"
+  },
+  {
+   "prompt_sv": "Har du haft praktik?",
+   "model_sv": "Ja, jag hade praktik på en förskola i tre månader.",
+   "zh": "你实习过吗？—在幼儿园实习3个月。"
+  },
+  {
+   "prompt_sv": "Vad säger du om du är sjuk?",
+   "model_sv": "Jag ringer chefen på morgonen och säger att jag är sjuk.",
+   "zh": "生病时你说什么？—早上打电话给老板说我病了。"
+  },
+  {
+   "prompt_sv": "Tycker du om dina kollegor?",
+   "model_sv": "Ja, de är hjälpsamma och vi skrattar mycket tillsammans.",
+   "zh": "你喜欢同事吗？—喜欢，他们乐于助人我们常笑。"
+  },
+  {
+   "prompt_sv": "När har du semester?",
+   "model_sv": "Jag har semester i juli. Då ska jag resa till familjen.",
+   "zh": "你何时休假？—7月，去看家人。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad arbetar du med?",
+   "answer_start": 7.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar på ett lager. Jag packar varor och kör truck ibland.",
+   "zh": "你做什么工作？—在仓库打包货物，有时开叉车。",
+   "end": 13.95
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.45,
+   "orig_lang": "sv",
+   "orig_text": "När börjar du jobbet?",
+   "answer_start": 22.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag börjar klockan sju på morgonen och slutar klockan fyra.",
+   "zh": "你何时上班？—早上7点到下午4点。",
+   "end": 27.62
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.12,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du på rasten?",
+   "answer_start": 36.14,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter lunch och pratar med mina kollegor.",
+   "zh": "休息时做什么？—吃午餐和同事聊天。",
+   "end": 40.0
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.5,
+   "orig_lang": "sv",
+   "orig_text": "Är ditt jobb stressigt?",
+   "answer_start": 48.58,
+   "answer_lang": "sv",
+   "answer_text": "Ibland är det stressigt, men chefen hjälper oss.",
+   "zh": "你的工作有压力吗？—有时有，但老板帮我们。",
+   "end": 53.19
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 54.69,
+   "orig_lang": "sv",
+   "orig_text": "Hur tar du dig till jobbet?",
+   "answer_start": 62.15,
+   "answer_lang": "sv",
+   "answer_text": "Jag cyklar när det är fint väder, annars tar jag bussen.",
+   "zh": "你如何去上班？—天气好骑车，否则乘公交。",
+   "end": 66.79
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.29,
+   "orig_lang": "sv",
+   "orig_text": "Vad vill du arbeta med i framtiden?",
+   "answer_start": 77.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill arbeta inom vården. Jag tycker om att hjälpa människor.",
+   "zh": "你将来想做什么？—想从事医疗，喜欢帮助人。",
+   "end": 83.84
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.34,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft praktik?",
+   "answer_start": 92.55,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag hade praktik på en förskola i tre månader.",
+   "zh": "你实习过吗？—在幼儿园实习3个月。",
+   "end": 97.3
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.8,
+   "orig_lang": "sv",
+   "orig_text": "Vad säger du om du är sjuk?",
+   "answer_start": 106.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag ringer chefen på morgonen och säger att jag är sjuk.",
+   "zh": "生病时你说什么？—早上打电话给老板说我病了。",
+   "end": 110.94
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.44,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du om dina kollegor?",
+   "answer_start": 120.42,
+   "answer_lang": "sv",
+   "answer_text": "Ja, de är hjälpsamma och vi skrattar mycket tillsammans.",
+   "zh": "你喜欢同事吗？—喜欢，他们乐于助人我们常笑。",
+   "end": 125.06
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 126.56,
+   "orig_lang": "sv",
+   "orig_text": "När har du semester?",
+   "answer_start": 133.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag har semester i juli. Då ska jag resa till familjen.",
+   "zh": "你何时休假？—7月，去看家人。",
+   "end": 139.61
+  }
+ ]
+}

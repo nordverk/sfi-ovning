@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-75-dictation",
+ "episode": 75,
+ "mode": "dictation",
+ "title_zh": "听写：社会服务、爱好和运动",
+ "title_sv": "Samhällsservice, intressen och sport",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-75-dictation.mp3",
+ "duration": 140.63,
+ "turns": [
+  {
+   "prompt_sv": "Jag ansöker om förskola hos kommunen.",
+   "model_sv": "Jag ansöker om förskola hos kommunen.",
+   "zh": "我向市政府申请幼儿园。"
+  },
+  {
+   "prompt_sv": "Han söker jobb hos Arbetsförmedlingen.",
+   "model_sv": "Han söker jobb hos Arbetsförmedlingen.",
+   "zh": "他在就业局找工作。"
+  },
+  {
+   "prompt_sv": "Hon ansöker om barnbidrag hos Försäkringskassan.",
+   "model_sv": "Hon ansöker om barnbidrag hos Försäkringskassan.",
+   "zh": "她向社保局申请儿童津贴。"
+  },
+  {
+   "prompt_sv": "Skolan börjar klockan nio på måndag.",
+   "model_sv": "Skolan börjar klockan nio på måndag.",
+   "zh": "学校周一9点开始。"
+  },
+  {
+   "prompt_sv": "Jag lånar böcker på biblioteket.",
+   "model_sv": "Jag lånar böcker på biblioteket.",
+   "zh": "我在图书馆借书。"
+  },
+  {
+   "prompt_sv": "På fritiden läser jag och lyssnar på musik.",
+   "model_sv": "På fritiden läser jag och lyssnar på musik.",
+   "zh": "业余时间我看书、听音乐。"
+  },
+  {
+   "prompt_sv": "Vi spelar fotboll på söndagar.",
+   "model_sv": "Vi spelar fotboll på söndagar.",
+   "zh": "我们周日踢足球。"
+  },
+  {
+   "prompt_sv": "Hon simmar i simhallen två gånger i veckan.",
+   "model_sv": "Hon simmar i simhallen två gånger i veckan.",
+   "zh": "她一周在游泳馆游泳两次。"
+  },
+  {
+   "prompt_sv": "Jag cyklar till skolan varje dag.",
+   "model_sv": "Jag cyklar till skolan varje dag.",
+   "zh": "我每天骑车去学校。"
+  },
+  {
+   "prompt_sv": "Träning och vänner gör mig glad.",
+   "model_sv": "Träning och vänner gör mig glad.",
+   "zh": "锻炼和朋友让我开心。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag ansöker om förskola hos kommunen.",
+   "answer_start": 9.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag ansöker om förskola hos kommunen.",
+   "zh": "我向市政府申请幼儿园。",
+   "end": 13.37
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.87,
+   "orig_lang": "sv",
+   "orig_text": "Han söker jobb hos Arbetsförmedlingen.",
+   "answer_start": 23.45,
+   "answer_lang": "sv",
+   "answer_text": "Han söker jobb hos Arbetsförmedlingen.",
+   "zh": "他在就业局找工作。",
+   "end": 27.24
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.74,
+   "orig_lang": "sv",
+   "orig_text": "Hon ansöker om barnbidrag hos Försäkringskassan.",
+   "answer_start": 39.23,
+   "answer_lang": "sv",
+   "answer_text": "Hon ansöker om barnbidrag hos Försäkringskassan.",
+   "zh": "她向社保局申请儿童津贴。",
+   "end": 43.93
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.43,
+   "orig_lang": "sv",
+   "orig_text": "Skolan börjar klockan nio på måndag.",
+   "answer_start": 53.79,
+   "answer_lang": "sv",
+   "answer_text": "Skolan börjar klockan nio på måndag.",
+   "zh": "学校周一9点开始。",
+   "end": 57.39
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.89,
+   "orig_lang": "sv",
+   "orig_text": "Jag lånar böcker på biblioteket.",
+   "answer_start": 67.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag lånar böcker på biblioteket.",
+   "zh": "我在图书馆借书。",
+   "end": 70.53
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.03,
+   "orig_lang": "sv",
+   "orig_text": "På fritiden läser jag och lyssnar på musik.",
+   "answer_start": 81.36,
+   "answer_lang": "sv",
+   "answer_text": "På fritiden läser jag och lyssnar på musik.",
+   "zh": "业余时间我看书、听音乐。",
+   "end": 85.37
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.87,
+   "orig_lang": "sv",
+   "orig_text": "Vi spelar fotboll på söndagar.",
+   "answer_start": 94.99,
+   "answer_lang": "sv",
+   "answer_text": "Vi spelar fotboll på söndagar.",
+   "zh": "我们周日踢足球。",
+   "end": 98.52
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 100.02,
+   "orig_lang": "sv",
+   "orig_text": "Hon simmar i simhallen två gånger i veckan.",
+   "answer_start": 109.3,
+   "answer_lang": "sv",
+   "answer_text": "Hon simmar i simhallen två gånger i veckan.",
+   "zh": "她一周在游泳馆游泳两次。",
+   "end": 113.11
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.61,
+   "orig_lang": "sv",
+   "orig_text": "Jag cyklar till skolan varje dag.",
+   "answer_start": 122.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag cyklar till skolan varje dag.",
+   "zh": "我每天骑车去学校。",
+   "end": 125.8
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 127.3,
+   "orig_lang": "sv",
+   "orig_text": "Träning och vänner gör mig glad.",
+   "answer_start": 135.19,
+   "answer_lang": "sv",
+   "answer_text": "Träning och vänner gör mig glad.",
+   "zh": "锻炼和朋友让我开心。",
+   "end": 138.67
+  }
+ ]
+}

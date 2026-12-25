@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-68-shadowing",
+ "episode": 68,
+ "mode": "shadowing",
+ "title_zh": "跟读：写一封简单邮件",
+ "title_sv": "Skriva ett enkelt mejl",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-68-shadowing.mp3",
+ "duration": 109.35,
+ "turns": [
+  {
+   "prompt_sv": "Hej Sara!",
+   "model_sv": "Hej Sara!",
+   "zh": "你好，Sara！"
+  },
+  {
+   "prompt_sv": "Tack för ditt mejl.",
+   "model_sv": "Tack för ditt mejl.",
+   "zh": "谢谢你的邮件。"
+  },
+  {
+   "prompt_sv": "Jag skriver för att fråga om mötet.",
+   "model_sv": "Jag skriver för att fråga om mötet.",
+   "zh": "我写信是想问会议的事。"
+  },
+  {
+   "prompt_sv": "Passar tisdag klockan tio för dig?",
+   "model_sv": "Passar tisdag klockan tio för dig?",
+   "zh": "周二10点对你合适吗？"
+  },
+  {
+   "prompt_sv": "Jag kan inte komma på måndag.",
+   "model_sv": "Jag kan inte komma på måndag.",
+   "zh": "我周一来不了。"
+  },
+  {
+   "prompt_sv": "Kan vi träffas på fredag i stället?",
+   "model_sv": "Kan vi träffas på fredag i stället?",
+   "zh": "我们改在周五见面好吗？"
+  },
+  {
+   "prompt_sv": "Skicka gärna adressen till mig.",
+   "model_sv": "Skicka gärna adressen till mig.",
+   "zh": "请把地址发给我。"
+  },
+  {
+   "prompt_sv": "Jag svarar så snart jag kan.",
+   "model_sv": "Jag svarar så snart jag kan.",
+   "zh": "我会尽快回复。"
+  },
+  {
+   "prompt_sv": "Ha en bra dag!",
+   "model_sv": "Ha en bra dag!",
+   "zh": "祝你今天愉快！"
+  },
+  {
+   "prompt_sv": "Med vänliga hälsningar, Anna",
+   "model_sv": "Med vänliga hälsningar, Anna",
+   "zh": "此致敬意，Anna"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej Sara!",
+   "answer_start": 5.4,
+   "answer_lang": "sv",
+   "answer_text": "Hej Sara!",
+   "zh": "你好，Sara！",
+   "end": 7.6
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 9.1,
+   "orig_lang": "sv",
+   "orig_text": "Tack för ditt mejl.",
+   "answer_start": 14.67,
+   "answer_lang": "sv",
+   "answer_text": "Tack för ditt mejl.",
+   "zh": "谢谢你的邮件。",
+   "end": 17.07
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.57,
+   "orig_lang": "sv",
+   "orig_text": "Jag skriver för att fråga om mötet.",
+   "answer_start": 25.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag skriver för att fråga om mötet.",
+   "zh": "我写信是想问会议的事。",
+   "end": 29.31
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.81,
+   "orig_lang": "sv",
+   "orig_text": "Passar tisdag klockan tio för dig?",
+   "answer_start": 37.71,
+   "answer_lang": "sv",
+   "answer_text": "Passar tisdag klockan tio för dig?",
+   "zh": "周二10点对你合适吗？",
+   "end": 41.03
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.53,
+   "orig_lang": "sv",
+   "orig_text": "Jag kan inte komma på måndag.",
+   "answer_start": 48.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan inte komma på måndag.",
+   "zh": "我周一来不了。",
+   "end": 51.21
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.71,
+   "orig_lang": "sv",
+   "orig_text": "Kan vi träffas på fredag i stället?",
+   "answer_start": 59.77,
+   "answer_lang": "sv",
+   "answer_text": "Kan vi träffas på fredag i stället?",
+   "zh": "我们改在周五见面好吗？",
+   "end": 63.37
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.87,
+   "orig_lang": "sv",
+   "orig_text": "Skicka gärna adressen till mig.",
+   "answer_start": 71.32,
+   "answer_lang": "sv",
+   "answer_text": "Skicka gärna adressen till mig.",
+   "zh": "请把地址发给我。",
+   "end": 74.58
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.08,
+   "orig_lang": "sv",
+   "orig_text": "Jag svarar så snart jag kan.",
+   "answer_start": 82.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag svarar så snart jag kan.",
+   "zh": "我会尽快回复。",
+   "end": 85.7
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.2,
+   "orig_lang": "sv",
+   "orig_text": "Ha en bra dag!",
+   "answer_start": 92.88,
+   "answer_lang": "sv",
+   "answer_text": "Ha en bra dag!",
+   "zh": "祝你今天愉快！",
+   "end": 95.33
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 96.83,
+   "orig_lang": "sv",
+   "orig_text": "Med vänliga hälsningar, Anna",
+   "answer_start": 103.78,
+   "answer_lang": "sv",
+   "answer_text": "Med vänliga hälsningar, Anna",
+   "zh": "此致敬意，Anna",
+   "end": 107.38
+  }
+ ]
+}

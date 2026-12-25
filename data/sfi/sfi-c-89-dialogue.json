@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-89-dialogue",
+ "episode": 89,
+ "mode": "dialogue",
+ "title_zh": "综合复习：购物与 mat",
+ "title_sv": "Repetition: handla och mat",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-89-dialogue.mp3",
+ "duration": 137.7,
+ "turns": [
+  {
+   "prompt_sv": "Vad ska du köpa i affären?",
+   "model_sv": "Jag ska köpa mjölk, ägg, bröd och grönsaker.",
+   "zh": "你去商店买什么？—牛奶、鸡蛋、面包和蔬菜。"
+  },
+  {
+   "prompt_sv": "Hur mycket kostar osten?",
+   "model_sv": "Osten kostar sextio kronor. Den är på extrapris i dag.",
+   "zh": "奶酪多少钱？—60克朗，今天特价。"
+  },
+  {
+   "prompt_sv": "Var finns riset?",
+   "model_sv": "Riset finns på hyllan bredvid pastan.",
+   "zh": "米在哪里？—意面旁边的货架上。"
+  },
+  {
+   "prompt_sv": "Betalar du med kort eller kontant?",
+   "model_sv": "Jag betalar med kort. Det går snabbt.",
+   "zh": "你刷卡还是现金？—刷卡，很快。"
+  },
+  {
+   "prompt_sv": "Vad lagar du till middag?",
+   "model_sv": "Jag lagar kyckling med ris och sallad.",
+   "zh": "你晚餐做什么？—鸡肉配米饭沙拉。"
+  },
+  {
+   "prompt_sv": "Äter du frukost varje dag?",
+   "model_sv": "Ja, jag äter yoghurt och en smörgås på morgonen.",
+   "zh": "你每天吃早餐吗？—吃，早上酸奶和三明治。"
+  },
+  {
+   "prompt_sv": "Tycker du om stark mat?",
+   "model_sv": "Ja, lite stark mat är gott, men inte för starkt.",
+   "zh": "你喜欢辣食吗？—喜欢微辣，不要太辣。"
+  },
+  {
+   "prompt_sv": "Var köper du frukt?",
+   "model_sv": "Jag köper frukt på marknaden på lördagar.",
+   "zh": "你在哪里买水果？—周六在集市买。"
+  },
+  {
+   "prompt_sv": "Behöver du en påse?",
+   "model_sv": "Nej tack, jag har en egen väska med mig.",
+   "zh": "你需要袋子吗？—不用，我带了包。"
+  },
+  {
+   "prompt_sv": "Vad dricker barnen till maten?",
+   "model_sv": "De dricker vatten eller mjölk till maten.",
+   "zh": "孩子吃饭喝什么？—水或牛奶。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska du köpa i affären?",
+   "answer_start": 7.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska köpa mjölk, ägg, bröd och grönsaker.",
+   "zh": "你去商店买什么？—牛奶、鸡蛋、面包和蔬菜。",
+   "end": 12.77
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.27,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket kostar osten?",
+   "answer_start": 21.93,
+   "answer_lang": "sv",
+   "answer_text": "Osten kostar sextio kronor. Den är på extrapris i dag.",
+   "zh": "奶酪多少钱？—60克朗，今天特价。",
+   "end": 28.36
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.86,
+   "orig_lang": "sv",
+   "orig_text": "Var finns riset?",
+   "answer_start": 37.14,
+   "answer_lang": "sv",
+   "answer_text": "Riset finns på hyllan bredvid pastan.",
+   "zh": "米在哪里？—意面旁边的货架上。",
+   "end": 40.98
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.48,
+   "orig_lang": "sv",
+   "orig_text": "Betalar du med kort eller kontant?",
+   "answer_start": 51.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag betalar med kort. Det går snabbt.",
+   "zh": "你刷卡还是现金？—刷卡，很快。",
+   "end": 56.46
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.96,
+   "orig_lang": "sv",
+   "orig_text": "Vad lagar du till middag?",
+   "answer_start": 65.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag lagar kyckling med ris och sallad.",
+   "zh": "你晚餐做什么？—鸡肉配米饭沙拉。",
+   "end": 69.08
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.58,
+   "orig_lang": "sv",
+   "orig_text": "Äter du frukost varje dag?",
+   "answer_start": 78.7,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag äter yoghurt och en smörgås på morgonen.",
+   "zh": "你每天吃早餐吗？—吃，早上酸奶和三明治。",
+   "end": 82.94
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.44,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du om stark mat?",
+   "answer_start": 92.04,
+   "answer_lang": "sv",
+   "answer_text": "Ja, lite stark mat är gott, men inte för starkt.",
+   "zh": "你喜欢辣食吗？—喜欢微辣，不要太辣。",
+   "end": 97.27
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.77,
+   "orig_lang": "sv",
+   "orig_text": "Var köper du frukt?",
+   "answer_start": 105.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag köper frukt på marknaden på lördagar.",
+   "zh": "你在哪里买水果？—周六在集市买。",
+   "end": 109.68
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.18,
+   "orig_lang": "sv",
+   "orig_text": "Behöver du en påse?",
+   "answer_start": 118.39,
+   "answer_lang": "sv",
+   "answer_text": "Nej tack, jag har en egen väska med mig.",
+   "zh": "你需要袋子吗？—不用，我带了包。",
+   "end": 122.33
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.83,
+   "orig_lang": "sv",
+   "orig_text": "Vad dricker barnen till maten?",
+   "answer_start": 131.94,
+   "answer_lang": "sv",
+   "answer_text": "De dricker vatten eller mjölk till maten.",
+   "zh": "孩子吃饭喝什么？—水或牛奶。",
+   "end": 135.74
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-93-shadowing",
+ "episode": 93,
+ "mode": "shadowing",
+ "title_zh": "跟读：数字、时间与日期",
+ "title_sv": "Siffror, tider och datum",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-93-shadowing.mp3",
+ "duration": 129.71,
+ "turns": [
+  {
+   "prompt_sv": "Klockan är halv åtta på morgonen.",
+   "model_sv": "Klockan är halv åtta på morgonen.",
+   "zh": "早上7点半。"
+  },
+  {
+   "prompt_sv": "Mötet är på måndag klockan tio.",
+   "model_sv": "Mötet är på måndag klockan tio.",
+   "zh": "会议周一10点。"
+  },
+  {
+   "prompt_sv": "Jag börjar jobbet klockan sju och slutar klockan fyra.",
+   "model_sv": "Jag börjar jobbet klockan sju och slutar klockan fyra.",
+   "zh": "我7点上班4点下班。"
+  },
+  {
+   "prompt_sv": "Kursen börjar den första september.",
+   "model_sv": "Kursen börjar den första september.",
+   "zh": "课程9月1日开始。"
+  },
+  {
+   "prompt_sv": "Biljetten kostar etthundra kronor.",
+   "model_sv": "Biljetten kostar etthundra kronor.",
+   "zh": "票100克朗。"
+  },
+  {
+   "prompt_sv": "Vi ses klockan kvart över fem utanför skolan.",
+   "model_sv": "Vi ses klockan kvart över fem utanför skolan.",
+   "zh": "我们5点15在学校外见。"
+  },
+  {
+   "prompt_sv": "Det är tre kilometer till centrum.",
+   "model_sv": "Det är tre kilometer till centrum.",
+   "zh": "到市中心3公里。"
+  },
+  {
+   "prompt_sv": "Hon fyller trettio år den femte juni.",
+   "model_sv": "Hon fyller trettio år den femte juni.",
+   "zh": "她6月5日满30岁。"
+  },
+  {
+   "prompt_sv": "Affären stänger klockan åtta på kvällen.",
+   "model_sv": "Affären stänger klockan åtta på kvällen.",
+   "zh": "商店晚上8点关门。"
+  },
+  {
+   "prompt_sv": "Provet är nästa vecka på fredag.",
+   "model_sv": "Provet är nästa vecka på fredag.",
+   "zh": "考试下周五。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Klockan är halv åtta på morgonen.",
+   "answer_start": 7.06,
+   "answer_lang": "sv",
+   "answer_text": "Klockan är halv åtta på morgonen.",
+   "zh": "早上7点半。",
+   "end": 10.49
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 11.99,
+   "orig_lang": "sv",
+   "orig_text": "Mötet är på måndag klockan tio.",
+   "answer_start": 19.3,
+   "answer_lang": "sv",
+   "answer_text": "Mötet är på måndag klockan tio.",
+   "zh": "会议周一10点。",
+   "end": 22.83
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.33,
+   "orig_lang": "sv",
+   "orig_text": "Jag börjar jobbet klockan sju och slutar klockan fyra.",
+   "answer_start": 33.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag börjar jobbet klockan sju och slutar klockan fyra.",
+   "zh": "我7点上班4点下班。",
+   "end": 37.91
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.41,
+   "orig_lang": "sv",
+   "orig_text": "Kursen börjar den första september.",
+   "answer_start": 46.37,
+   "answer_lang": "sv",
+   "answer_text": "Kursen börjar den första september.",
+   "zh": "课程9月1日开始。",
+   "end": 49.9
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.4,
+   "orig_lang": "sv",
+   "orig_text": "Biljetten kostar etthundra kronor.",
+   "answer_start": 58.86,
+   "answer_lang": "sv",
+   "answer_text": "Biljetten kostar etthundra kronor.",
+   "zh": "票100克朗。",
+   "end": 62.6
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.1,
+   "orig_lang": "sv",
+   "orig_text": "Vi ses klockan kvart över fem utanför skolan.",
+   "answer_start": 73.17,
+   "answer_lang": "sv",
+   "answer_text": "Vi ses klockan kvart över fem utanför skolan.",
+   "zh": "我们5点15在学校外见。",
+   "end": 77.71
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.21,
+   "orig_lang": "sv",
+   "orig_text": "Det är tre kilometer till centrum.",
+   "answer_start": 86.47,
+   "answer_lang": "sv",
+   "answer_text": "Det är tre kilometer till centrum.",
+   "zh": "到市中心3公里。",
+   "end": 89.88
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.38,
+   "orig_lang": "sv",
+   "orig_text": "Hon fyller trettio år den femte juni.",
+   "answer_start": 99.09,
+   "answer_lang": "sv",
+   "answer_text": "Hon fyller trettio år den femte juni.",
+   "zh": "她6月5日满30岁。",
+   "end": 102.71
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 104.21,
+   "orig_lang": "sv",
+   "orig_text": "Affären stänger klockan åtta på kvällen.",
+   "answer_start": 111.72,
+   "answer_lang": "sv",
+   "answer_text": "Affären stänger klockan åtta på kvällen.",
+   "zh": "商店晚上8点关门。",
+   "end": 115.59
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.09,
+   "orig_lang": "sv",
+   "orig_text": "Provet är nästa vecka på fredag.",
+   "answer_start": 124.24,
+   "answer_lang": "sv",
+   "answer_text": "Provet är nästa vecka på fredag.",
+   "zh": "考试下周五。",
+   "end": 127.75
+  }
+ ]
+}

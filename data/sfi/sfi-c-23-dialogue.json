@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-23-dialogue",
+ "episode": 23,
+ "mode": "dialogue",
+ "title_zh": "情景问答：短消息与邀请",
+ "title_sv": "Kort meddelande",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-23-dialogue.mp3",
+ "duration": 149.1,
+ "turns": [
+  {
+   "prompt_sv": "Hej Sara, kan du komma på lördag?",
+   "model_sv": "Ja, gärna! Vilken tid?",
+   "zh": "你好Sara，周六能来吗？—好啊！几点？"
+  },
+  {
+   "prompt_sv": "Vi äter middag klockan sex hemma hos mig.",
+   "model_sv": "Tack! Ska jag ta med något?",
+   "zh": "我们六点在我家吃晚饭。—谢谢！要带点什么吗？"
+  },
+  {
+   "prompt_sv": "Ta gärna med frukt.",
+   "model_sv": "Okej, jag köper äpplen och bananer.",
+   "zh": "带水果吧。—好，我买苹果和香蕉。"
+  },
+  {
+   "prompt_sv": "Jag är sjuk i dag. Jag kommer inte till skolan.",
+   "model_sv": "Krya på dig! Vila hemma.",
+   "zh": "我今天病了，不来学校。—祝早日康复！在家休息。"
+  },
+  {
+   "prompt_sv": "Kan du skicka läxan till mig?",
+   "model_sv": "Ja, jag skickar en bild på läxan.",
+   "zh": "能把作业发给我吗？—可以，我发作业照片给你。"
+  },
+  {
+   "prompt_sv": "Vi träffas vid stationen klockan tio.",
+   "model_sv": "Bra, jag är där klockan tio.",
+   "zh": "我们十点在车站见。—好，我十点到。"
+  },
+  {
+   "prompt_sv": "Bussen är sen. Jag kommer lite senare.",
+   "model_sv": "Det är okej, jag väntar på dig.",
+   "zh": "公交晚了，我晚点到。—没关系，我等你。"
+  },
+  {
+   "prompt_sv": "Grattis på födelsedagen!",
+   "model_sv": "Tack så mycket!",
+   "zh": "生日快乐！—非常感谢！"
+  },
+  {
+   "prompt_sv": "Vill du dricka kaffe efter skolan?",
+   "model_sv": "Ja, det vill jag gärna.",
+   "zh": "放学后想喝咖啡吗？—想，很乐意。"
+  },
+  {
+   "prompt_sv": "Vi ses i morgon!",
+   "model_sv": "Ja, vi ses i morgon. Hej då!",
+   "zh": "明天见！—好，明天见。再见！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej Sara, kan du komma på lördag?",
+   "answer_start": 9.02,
+   "answer_lang": "sv",
+   "answer_text": "Ja, gärna! Vilken tid?",
+   "zh": "你好Sara，周六能来吗？—好啊！几点？",
+   "end": 13.63
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.13,
+   "orig_lang": "sv",
+   "orig_text": "Vi äter middag klockan sex hemma hos mig.",
+   "answer_start": 24.93,
+   "answer_lang": "sv",
+   "answer_text": "Tack! Ska jag ta med något?",
+   "zh": "我们六点在我家吃晚饭。—谢谢！要带点什么吗？",
+   "end": 28.96
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.46,
+   "orig_lang": "sv",
+   "orig_text": "Ta gärna med frukt.",
+   "answer_start": 37.35,
+   "answer_lang": "sv",
+   "answer_text": "Okej, jag köper äpplen och bananer.",
+   "zh": "带水果吧。—好，我买苹果和香蕉。",
+   "end": 41.5
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag är sjuk i dag. Jag kommer inte till skolan.",
+   "answer_start": 57.01,
+   "answer_lang": "sv",
+   "answer_text": "Krya på dig! Vila hemma.",
+   "zh": "我今天病了，不来学校。—祝早日康复！在家休息。",
+   "end": 61.31
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.81,
+   "orig_lang": "sv",
+   "orig_text": "Kan du skicka läxan till mig?",
+   "answer_start": 70.47,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag skickar en bild på läxan.",
+   "zh": "能把作业发给我吗？—可以，我发作业照片给你。",
+   "end": 73.9
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.4,
+   "orig_lang": "sv",
+   "orig_text": "Vi träffas vid stationen klockan tio.",
+   "answer_start": 85.85,
+   "answer_lang": "sv",
+   "answer_text": "Bra, jag är där klockan tio.",
+   "zh": "我们十点在车站见。—好，我十点到。",
+   "end": 89.16
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.66,
+   "orig_lang": "sv",
+   "orig_text": "Bussen är sen. Jag kommer lite senare.",
+   "answer_start": 104.67,
+   "answer_lang": "sv",
+   "answer_text": "Det är okej, jag väntar på dig.",
+   "zh": "公交晚了，我晚点到。—没关系，我等你。",
+   "end": 107.82
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.32,
+   "orig_lang": "sv",
+   "orig_text": "Grattis på födelsedagen!",
+   "answer_start": 117.63,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket!",
+   "zh": "生日快乐！—非常感谢！",
+   "end": 119.83
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 121.33,
+   "orig_lang": "sv",
+   "orig_text": "Vill du dricka kaffe efter skolan?",
+   "answer_start": 130.88,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det vill jag gärna.",
+   "zh": "放学后想喝咖啡吗？—想，很乐意。",
+   "end": 133.59
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.09,
+   "orig_lang": "sv",
+   "orig_text": "Vi ses i morgon!",
+   "answer_start": 142.36,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi ses i morgon. Hej då!",
+   "zh": "明天见！—好，明天见。再见！",
+   "end": 147.14
+  }
+ ]
+}

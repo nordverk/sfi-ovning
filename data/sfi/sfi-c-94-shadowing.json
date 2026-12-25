@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-94-shadowing",
+ "episode": 94,
+ "mode": "shadowing",
+ "title_zh": "跟读：我 tycker 观点句",
+ "title_sv": "Jag tycker...",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-94-shadowing.mp3",
+ "duration": 121.83,
+ "turns": [
+  {
+   "prompt_sv": "Jag tycker att svenska är viktigt.",
+   "model_sv": "Jag tycker att svenska är viktigt.",
+   "zh": "我觉得瑞典语重要。"
+  },
+  {
+   "prompt_sv": "Jag tycker om att promenera i skogen.",
+   "model_sv": "Jag tycker om att promenera i skogen.",
+   "zh": "我喜欢在森林散步。"
+  },
+  {
+   "prompt_sv": "Jag tycker inte om att vänta länge.",
+   "model_sv": "Jag tycker inte om att vänta länge.",
+   "zh": "我不喜欢久等。"
+  },
+  {
+   "prompt_sv": "Jag tycker att barn ska leka ute varje dag.",
+   "model_sv": "Jag tycker att barn ska leka ute varje dag.",
+   "zh": "我觉得孩子应每天户外玩。"
+  },
+  {
+   "prompt_sv": "Jag tycker att det är bra att cykla.",
+   "model_sv": "Jag tycker att det är bra att cykla.",
+   "zh": "我觉得骑车好。"
+  },
+  {
+   "prompt_sv": "Jag tycker att hyran är för hög.",
+   "model_sv": "Jag tycker att hyran är för hög.",
+   "zh": "我觉得房租太高。"
+  },
+  {
+   "prompt_sv": "Jag tycker om min lärare och min klass.",
+   "model_sv": "Jag tycker om min lärare och min klass.",
+   "zh": "我喜欢我的老师和班级。"
+  },
+  {
+   "prompt_sv": "Jag tycker att man ska äta frukost.",
+   "model_sv": "Jag tycker att man ska äta frukost.",
+   "zh": "我觉得应吃早餐。"
+  },
+  {
+   "prompt_sv": "Jag tycker inte att mobilen ska vara på lektionen.",
+   "model_sv": "Jag tycker inte att mobilen ska vara på lektionen.",
+   "zh": "我觉得课堂不应有手机。"
+  },
+  {
+   "prompt_sv": "Jag tycker att det är roligt att lära sig nya saker.",
+   "model_sv": "Jag tycker att det är roligt att lära sig nya saker.",
+   "zh": "我觉得学新东西有趣。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker att svenska är viktigt.",
+   "answer_start": 6.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att svenska är viktigt.",
+   "zh": "我觉得瑞典语重要。",
+   "end": 10.05
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 11.55,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker om att promenera i skogen.",
+   "answer_start": 18.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om att promenera i skogen.",
+   "zh": "我喜欢在森林散步。",
+   "end": 22.34
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.84,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker inte om att vänta länge.",
+   "answer_start": 30.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker inte om att vänta länge.",
+   "zh": "我不喜欢久等。",
+   "end": 33.69
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.19,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker att barn ska leka ute varje dag.",
+   "answer_start": 42.8,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att barn ska leka ute varje dag.",
+   "zh": "我觉得孩子应每天户外玩。",
+   "end": 46.59
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.09,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker att det är bra att cykla.",
+   "answer_start": 54.7,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är bra att cykla.",
+   "zh": "我觉得骑车好。",
+   "end": 57.58
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.08,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker att hyran är för hög.",
+   "answer_start": 65.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att hyran är för hög.",
+   "zh": "我觉得房租太高。",
+   "end": 68.92
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.42,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker om min lärare och min klass.",
+   "answer_start": 77.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om min lärare och min klass.",
+   "zh": "我喜欢我的老师和班级。",
+   "end": 80.96
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 82.46,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker att man ska äta frukost.",
+   "answer_start": 89.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att man ska äta frukost.",
+   "zh": "我觉得应吃早餐。",
+   "end": 92.88
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 94.38,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker inte att mobilen ska vara på lektionen.",
+   "answer_start": 102.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker inte att mobilen ska vara på lektionen.",
+   "zh": "我觉得课堂不应有手机。",
+   "end": 106.09
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.59,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker att det är roligt att lära sig nya saker.",
+   "answer_start": 116.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är roligt att lära sig nya saker.",
+   "zh": "我觉得学新东西有趣。",
+   "end": 119.87
+  }
+ ]
+}

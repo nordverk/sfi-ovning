@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-18-dialogue",
+ "episode": 18,
+ "mode": "dialogue",
+ "title_zh": "情景问答：公交与火车",
+ "title_sv": "Buss och tåg",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-18-dialogue.mp3",
+ "duration": 136.16,
+ "turns": [
+  {
+   "prompt_sv": "När går nästa buss till centrum?",
+   "model_sv": "Nästa buss går om fem minuter.",
+   "zh": "下一班去市中心的公交几点？—五分钟后。"
+  },
+  {
+   "prompt_sv": "Var köper jag biljett?",
+   "model_sv": "Du kan köpa biljett i appen eller på bussen.",
+   "zh": "我在哪里买票？—可以在app里或公交上买。"
+  },
+  {
+   "prompt_sv": "Hur mycket kostar en biljett?",
+   "model_sv": "En biljett kostar trettio kronor.",
+   "zh": "一张票多少钱？—一张票三十克朗。"
+  },
+  {
+   "prompt_sv": "Stannar tåget i Alvesta?",
+   "model_sv": "Ja, tåget stannar i Alvesta.",
+   "zh": "火车在阿尔韦斯塔停吗？—停。"
+  },
+  {
+   "prompt_sv": "Vilken perrong går tåget från?",
+   "model_sv": "Tåget går från perrong två.",
+   "zh": "火车从几号站台发车？—火车从二号站台发车。"
+  },
+  {
+   "prompt_sv": "Är tåget försenat?",
+   "model_sv": "Ja, tåget är tio minuter sent.",
+   "zh": "火车晚点了吗？—是的，晚十分钟。"
+  },
+  {
+   "prompt_sv": "Jag åkte buss i går. Den var full.",
+   "model_sv": "På morgonen är bussarna ofta fulla.",
+   "zh": "我昨天坐了公交，很满。—早上公交常很满。"
+  },
+  {
+   "prompt_sv": "Kan jag ta cykeln på tåget?",
+   "model_sv": "Nej, cyklar får inte tas med här.",
+   "zh": "我能带自行车上火车吗？—不能，这里不让带自行车。"
+  },
+  {
+   "prompt_sv": "Var går jag av för sjukhuset?",
+   "model_sv": "Gå av vid nästa hållplats.",
+   "zh": "去医院我在哪下车？—在下一站下车。"
+  },
+  {
+   "prompt_sv": "Tack, då väntar jag här.",
+   "model_sv": "Bra, bussen kommer snart.",
+   "zh": "谢谢，那我在这里等。—好，公交很快来。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "När går nästa buss till centrum?",
+   "answer_start": 8.57,
+   "answer_lang": "sv",
+   "answer_text": "Nästa buss går om fem minuter.",
+   "zh": "下一班去市中心的公交几点？—五分钟后。",
+   "end": 12.34
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.84,
+   "orig_lang": "sv",
+   "orig_text": "Var köper jag biljett?",
+   "answer_start": 20.98,
+   "answer_lang": "sv",
+   "answer_text": "Du kan köpa biljett i appen eller på bussen.",
+   "zh": "我在哪里买票？—可以在app里或公交上买。",
+   "end": 24.99
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.49,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket kostar en biljett?",
+   "answer_start": 34.73,
+   "answer_lang": "sv",
+   "answer_text": "En biljett kostar trettio kronor.",
+   "zh": "一张票多少钱？—一张票三十克朗。",
+   "end": 38.36
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.86,
+   "orig_lang": "sv",
+   "orig_text": "Stannar tåget i Alvesta?",
+   "answer_start": 48.17,
+   "answer_lang": "sv",
+   "answer_text": "Ja, tåget stannar i Alvesta.",
+   "zh": "火车在阿尔韦斯塔停吗？—停。",
+   "end": 51.69
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.19,
+   "orig_lang": "sv",
+   "orig_text": "Vilken perrong går tåget från?",
+   "answer_start": 62.09,
+   "answer_lang": "sv",
+   "answer_text": "Tåget går från perrong två.",
+   "zh": "火车从几号站台发车？—火车从二号站台发车。",
+   "end": 65.3
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.8,
+   "orig_lang": "sv",
+   "orig_text": "Är tåget försenat?",
+   "answer_start": 73.75,
+   "answer_lang": "sv",
+   "answer_text": "Ja, tåget är tio minuter sent.",
+   "zh": "火车晚点了吗？—是的，晚十分钟。",
+   "end": 77.76
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.26,
+   "orig_lang": "sv",
+   "orig_text": "Jag åkte buss i går. Den var full.",
+   "answer_start": 91.98,
+   "answer_lang": "sv",
+   "answer_text": "På morgonen är bussarna ofta fulla.",
+   "zh": "我昨天坐了公交，很满。—早上公交常很满。",
+   "end": 95.53
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 97.03,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag ta cykeln på tåget?",
+   "answer_start": 105.08,
+   "answer_lang": "sv",
+   "answer_text": "Nej, cyklar får inte tas med här.",
+   "zh": "我能带自行车上火车吗？—不能，这里不让带自行车。",
+   "end": 108.75
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.25,
+   "orig_lang": "sv",
+   "orig_text": "Var går jag av för sjukhuset?",
+   "answer_start": 118.69,
+   "answer_lang": "sv",
+   "answer_text": "Gå av vid nästa hållplats.",
+   "zh": "去医院我在哪下车？—在下一站下车。",
+   "end": 121.86
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.36,
+   "orig_lang": "sv",
+   "orig_text": "Tack, då väntar jag här.",
+   "answer_start": 130.96,
+   "answer_lang": "sv",
+   "answer_text": "Bra, bussen kommer snart.",
+   "zh": "谢谢，那我在这里等。—好，公交很快来。",
+   "end": 134.2
+  }
+ ]
+}

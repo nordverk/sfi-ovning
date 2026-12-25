@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-21-dialogue",
+ "episode": 21,
+ "mode": "dialogue",
+ "title_zh": "情景问答：昨天做了什么",
+ "title_sv": "I går",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-21-dialogue.mp3",
+ "duration": 126.56,
+ "turns": [
+  {
+   "prompt_sv": "Vad gjorde du i går?",
+   "model_sv": "I går arbetade jag och sedan lagade jag mat.",
+   "zh": "你昨天做了什么？—昨天我工作，然后做饭。"
+  },
+  {
+   "prompt_sv": "Gick du till skolan i går?",
+   "model_sv": "Ja, jag gick till skolan på morgonen.",
+   "zh": "你昨天去学校了吗？—去了，我早上去了学校。"
+  },
+  {
+   "prompt_sv": "Vad åt du till lunch i går?",
+   "model_sv": "Jag åt kyckling och ris till lunch.",
+   "zh": "你昨天午饭吃了什么？—我吃了鸡肉和米饭。"
+  },
+  {
+   "prompt_sv": "Träffade du dina vänner?",
+   "model_sv": "Ja, vi drack kaffe tillsammans.",
+   "zh": "你见朋友了吗？—见了，我们一起喝咖啡。"
+  },
+  {
+   "prompt_sv": "Hur var vädret i går?",
+   "model_sv": "Det regnade hela dagen i går.",
+   "zh": "昨天天气怎么样？—昨天下了一整天雨。"
+  },
+  {
+   "prompt_sv": "Köpte du något i affären?",
+   "model_sv": "Ja, jag köpte en ny tröja.",
+   "zh": "你在商店买东西了吗？—买了，我买了一件新毛衣。"
+  },
+  {
+   "prompt_sv": "Sov du bra i natt?",
+   "model_sv": "Nej, jag sov dåligt i natt.",
+   "zh": "你昨晚睡得好吗？—不好，我昨晚睡得不好。"
+  },
+  {
+   "prompt_sv": "Var du ledig i går?",
+   "model_sv": "Nej, jag var inte ledig, jag arbetade.",
+   "zh": "你昨天休息吗？—不休息，我工作了。"
+  },
+  {
+   "prompt_sv": "Tittade du på tv på kvällen?",
+   "model_sv": "Ja, jag tittade på nyheterna.",
+   "zh": "你晚上看电视了吗？—看了，我看了新闻。"
+  },
+  {
+   "prompt_sv": "Var dagen bra?",
+   "model_sv": "Ja, dagen var bra, men jag var trött.",
+   "zh": "这一天好吗？—好，但我很累。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad gjorde du i går?",
+   "answer_start": 6.88,
+   "answer_lang": "sv",
+   "answer_text": "I går arbetade jag och sedan lagade jag mat.",
+   "zh": "你昨天做了什么？—昨天我工作，然后做饭。",
+   "end": 11.11
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.61,
+   "orig_lang": "sv",
+   "orig_text": "Gick du till skolan i går?",
+   "answer_start": 20.4,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag gick till skolan på morgonen.",
+   "zh": "你昨天去学校了吗？—去了，我早上去了学校。",
+   "end": 23.81
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.31,
+   "orig_lang": "sv",
+   "orig_text": "Vad åt du till lunch i går?",
+   "answer_start": 33.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag åt kyckling och ris till lunch.",
+   "zh": "你昨天午饭吃了什么？—我吃了鸡肉和米饭。",
+   "end": 36.77
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.27,
+   "orig_lang": "sv",
+   "orig_text": "Träffade du dina vänner?",
+   "answer_start": 46.13,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi drack kaffe tillsammans.",
+   "zh": "你见朋友了吗？—见了，我们一起喝咖啡。",
+   "end": 49.61
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.11,
+   "orig_lang": "sv",
+   "orig_text": "Hur var vädret i går?",
+   "answer_start": 58.32,
+   "answer_lang": "sv",
+   "answer_text": "Det regnade hela dagen i går.",
+   "zh": "昨天天气怎么样？—昨天下了一整天雨。",
+   "end": 61.41
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.91,
+   "orig_lang": "sv",
+   "orig_text": "Köpte du något i affären?",
+   "answer_start": 71.16,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag köpte en ny tröja.",
+   "zh": "你在商店买东西了吗？—买了，我买了一件新毛衣。",
+   "end": 74.45
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.95,
+   "orig_lang": "sv",
+   "orig_text": "Sov du bra i natt?",
+   "answer_start": 83.41,
+   "answer_lang": "sv",
+   "answer_text": "Nej, jag sov dåligt i natt.",
+   "zh": "你昨晚睡得好吗？—不好，我昨晚睡得不好。",
+   "end": 86.75
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.25,
+   "orig_lang": "sv",
+   "orig_text": "Var du ledig i går?",
+   "answer_start": 95.65,
+   "answer_lang": "sv",
+   "answer_text": "Nej, jag var inte ledig, jag arbetade.",
+   "zh": "你昨天休息吗？—不休息，我工作了。",
+   "end": 99.64
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.14,
+   "orig_lang": "sv",
+   "orig_text": "Tittade du på tv på kvällen?",
+   "answer_start": 109.51,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tittade på nyheterna.",
+   "zh": "你晚上看电视了吗？—看了，我看了新闻。",
+   "end": 112.77
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.27,
+   "orig_lang": "sv",
+   "orig_text": "Var dagen bra?",
+   "answer_start": 120.7,
+   "answer_lang": "sv",
+   "answer_text": "Ja, dagen var bra, men jag var trött.",
+   "zh": "这一天好吗？—好，但我很累。",
+   "end": 124.59
+  }
+ ]
+}

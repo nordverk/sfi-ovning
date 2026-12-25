@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-100-shadowing",
+ "episode": 100,
+ "mode": "shadowing",
+ "title_zh": "跟读：考试有用句",
+ "title_sv": "Bra meningar till provet",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-100-shadowing.mp3",
+ "duration": 143.04,
+ "turns": [
+  {
+   "prompt_sv": "Ursäkta, kan du säga det en gång till?",
+   "model_sv": "Ursäkta, kan du säga det en gång till?",
+   "zh": "抱歉，能再说一遍吗？"
+  },
+  {
+   "prompt_sv": "Jag förstår inte riktigt. Kan du förklara?",
+   "model_sv": "Jag förstår inte riktigt. Kan du förklara?",
+   "zh": "我不太懂，能解释吗？"
+  },
+  {
+   "prompt_sv": "Jag tycker att det är viktigt för familjen.",
+   "model_sv": "Jag tycker att det är viktigt för familjen.",
+   "zh": "我觉得这对家庭重要。"
+  },
+  {
+   "prompt_sv": "Först äter jag frukost, sedan går jag till skolan.",
+   "model_sv": "Först äter jag frukost, sedan går jag till skolan.",
+   "zh": "先吃早餐，然后去学校。"
+  },
+  {
+   "prompt_sv": "I går arbetade jag, men i dag är jag ledig.",
+   "model_sv": "I går arbetade jag, men i dag är jag ledig.",
+   "zh": "昨天我工作，今天休息。"
+  },
+  {
+   "prompt_sv": "I morgon ska jag träffa en vän.",
+   "model_sv": "I morgon ska jag träffa en vän.",
+   "zh": "明天我要见朋友。"
+  },
+  {
+   "prompt_sv": "Det är bra, eftersom man lär sig nya saker.",
+   "model_sv": "Det är bra, eftersom man lär sig nya saker.",
+   "zh": "这很好，因为能学新东西。"
+  },
+  {
+   "prompt_sv": "Jag vill ha ett jobb och prata bra svenska.",
+   "model_sv": "Jag vill ha ett jobb och prata bra svenska.",
+   "zh": "我想有工作并说好瑞典语。"
+  },
+  {
+   "prompt_sv": "Tack för hjälpen. Vi ses i morgon!",
+   "model_sv": "Tack för hjälpen. Vi ses i morgon!",
+   "zh": "谢谢帮助，明天见！"
+  },
+  {
+   "prompt_sv": "Lycka till på provet! Du klarar det.",
+   "model_sv": "Lycka till på provet! Du klarar det.",
+   "zh": "考试好运！你能做到。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, kan du säga det en gång till?",
+   "answer_start": 7.51,
+   "answer_lang": "sv",
+   "answer_text": "Ursäkta, kan du säga det en gång till?",
+   "zh": "抱歉，能再说一遍吗？",
+   "end": 11.4
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.9,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår inte riktigt. Kan du förklara?",
+   "answer_start": 23.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår inte riktigt. Kan du förklara?",
+   "zh": "我不太懂，能解释吗？",
+   "end": 28.47
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.97,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker att det är viktigt för familjen.",
+   "answer_start": 37.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är viktigt för familjen.",
+   "zh": "我觉得这对家庭重要。",
+   "end": 40.39
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.89,
+   "orig_lang": "sv",
+   "orig_text": "Först äter jag frukost, sedan går jag till skolan.",
+   "answer_start": 50.81,
+   "answer_lang": "sv",
+   "answer_text": "Först äter jag frukost, sedan går jag till skolan.",
+   "zh": "先吃早餐，然后去学校。",
+   "end": 55.35
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 56.85,
+   "orig_lang": "sv",
+   "orig_text": "I går arbetade jag, men i dag är jag ledig.",
+   "answer_start": 65.67,
+   "answer_lang": "sv",
+   "answer_text": "I går arbetade jag, men i dag är jag ledig.",
+   "zh": "昨天我工作，今天休息。",
+   "end": 70.06
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 71.56,
+   "orig_lang": "sv",
+   "orig_text": "I morgon ska jag träffa en vän.",
+   "answer_start": 78.07,
+   "answer_lang": "sv",
+   "answer_text": "I morgon ska jag träffa en vän.",
+   "zh": "明天我要见朋友。",
+   "end": 81.02
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 82.52,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra, eftersom man lär sig nya saker.",
+   "answer_start": 90.83,
+   "answer_lang": "sv",
+   "answer_text": "Det är bra, eftersom man lär sig nya saker.",
+   "zh": "这很好，因为能学新东西。",
+   "end": 94.87
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 96.37,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill ha ett jobb och prata bra svenska.",
+   "answer_start": 104.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill ha ett jobb och prata bra svenska.",
+   "zh": "我想有工作并说好瑞典语。",
+   "end": 107.82
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.32,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen. Vi ses i morgon!",
+   "answer_start": 119.46,
+   "answer_lang": "sv",
+   "answer_text": "Tack för hjälpen. Vi ses i morgon!",
+   "zh": "谢谢帮助，明天见！",
+   "end": 124.4
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 125.9,
+   "orig_lang": "sv",
+   "orig_text": "Lycka till på provet! Du klarar det.",
+   "answer_start": 136.08,
+   "answer_lang": "sv",
+   "answer_text": "Lycka till på provet! Du klarar det.",
+   "zh": "考试好运！你能做到。",
+   "end": 141.07
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-16-shadowing",
+ "episode": 16,
+ "mode": "shadowing",
+ "title_zh": "跟读：我的衣服",
+ "title_sv": "Mina kläder",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-16-shadowing.mp3",
+ "duration": 117.76,
+ "turns": [
+  {
+   "prompt_sv": "I dag har jag en röd tröja på mig.",
+   "model_sv": "I dag har jag en röd tröja på mig.",
+   "zh": "今天我穿一件红毛衣。"
+  },
+  {
+   "prompt_sv": "På vintern har jag en varm jacka.",
+   "model_sv": "På vintern har jag en varm jacka.",
+   "zh": "冬天我穿暖和的外套。"
+  },
+  {
+   "prompt_sv": "Jag har också mössa och vantar.",
+   "model_sv": "Jag har också mössa och vantar.",
+   "zh": "我还戴帽子和手套。"
+  },
+  {
+   "prompt_sv": "Mina skor är svarta och bekväma.",
+   "model_sv": "Mina skor är svarta och bekväma.",
+   "zh": "我的鞋是黑色的，很舒服。"
+  },
+  {
+   "prompt_sv": "I går köpte jag en ny klänning.",
+   "model_sv": "I går köpte jag en ny klänning.",
+   "zh": "昨天我买了一条新裙子。"
+  },
+  {
+   "prompt_sv": "Klänningen är grön och lång.",
+   "model_sv": "Klänningen är grön och lång.",
+   "zh": "裙子是绿色的，长款。"
+  },
+  {
+   "prompt_sv": "Min son har blå byxor i dag.",
+   "model_sv": "Min son har blå byxor i dag.",
+   "zh": "我儿子今天穿蓝裤子。"
+  },
+  {
+   "prompt_sv": "Barnen behöver nya stövlar till vintern.",
+   "model_sv": "Barnen behöver nya stövlar till vintern.",
+   "zh": "孩子冬天需要新靴子。"
+  },
+  {
+   "prompt_sv": "Jag tvättar kläder på söndagar.",
+   "model_sv": "Jag tvättar kläder på söndagar.",
+   "zh": "我周日洗衣服。"
+  },
+  {
+   "prompt_sv": "Rena kläder luktar gott.",
+   "model_sv": "Rena kläder luktar gott.",
+   "zh": "干净衣服闻起来香。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag har jag en röd tröja på mig.",
+   "answer_start": 6.86,
+   "answer_lang": "sv",
+   "answer_text": "I dag har jag en röd tröja på mig.",
+   "zh": "今天我穿一件红毛衣。",
+   "end": 10.12
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 11.62,
+   "orig_lang": "sv",
+   "orig_text": "På vintern har jag en varm jacka.",
+   "answer_start": 18.22,
+   "answer_lang": "sv",
+   "answer_text": "På vintern har jag en varm jacka.",
+   "zh": "冬天我穿暖和的外套。",
+   "end": 21.56
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.06,
+   "orig_lang": "sv",
+   "orig_text": "Jag har också mössa och vantar.",
+   "answer_start": 29.76,
+   "answer_lang": "sv",
+   "answer_text": "Jag har också mössa och vantar.",
+   "zh": "我还戴帽子和手套。",
+   "end": 33.07
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 34.57,
+   "orig_lang": "sv",
+   "orig_text": "Mina skor är svarta och bekväma.",
+   "answer_start": 41.73,
+   "answer_lang": "sv",
+   "answer_text": "Mina skor är svarta och bekväma.",
+   "zh": "我的鞋是黑色的，很舒服。",
+   "end": 45.45
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.95,
+   "orig_lang": "sv",
+   "orig_text": "I går köpte jag en ny klänning.",
+   "answer_start": 53.56,
+   "answer_lang": "sv",
+   "answer_text": "I går köpte jag en ny klänning.",
+   "zh": "昨天我买了一条新裙子。",
+   "end": 56.72
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.22,
+   "orig_lang": "sv",
+   "orig_text": "Klänningen är grön och lång.",
+   "answer_start": 64.73,
+   "answer_lang": "sv",
+   "answer_text": "Klänningen är grön och lång.",
+   "zh": "裙子是绿色的，长款。",
+   "end": 67.99
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 69.49,
+   "orig_lang": "sv",
+   "orig_text": "Min son har blå byxor i dag.",
+   "answer_start": 76.45,
+   "answer_lang": "sv",
+   "answer_text": "Min son har blå byxor i dag.",
+   "zh": "我儿子今天穿蓝裤子。",
+   "end": 79.76
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.26,
+   "orig_lang": "sv",
+   "orig_text": "Barnen behöver nya stövlar till vintern.",
+   "answer_start": 88.97,
+   "answer_lang": "sv",
+   "answer_text": "Barnen behöver nya stövlar till vintern.",
+   "zh": "孩子冬天需要新靴子。",
+   "end": 92.79
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 94.29,
+   "orig_lang": "sv",
+   "orig_text": "Jag tvättar kläder på söndagar.",
+   "answer_start": 101.39,
+   "answer_lang": "sv",
+   "answer_text": "Jag tvättar kläder på söndagar.",
+   "zh": "我周日洗衣服。",
+   "end": 104.85
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.35,
+   "orig_lang": "sv",
+   "orig_text": "Rena kläder luktar gott.",
+   "answer_start": 112.65,
+   "answer_lang": "sv",
+   "answer_text": "Rena kläder luktar gott.",
+   "zh": "干净衣服闻起来香。",
+   "end": 115.79
+  }
+ ]
+}

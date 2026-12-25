@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-96-shadowing",
+ "episode": 96,
+ "mode": "shadowing",
+ "title_zh": "跟读：工作 arbete",
+ "title_sv": "Arbete",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-96-shadowing.mp3",
+ "duration": 126.29,
+ "turns": [
+  {
+   "prompt_sv": "Jag arbetar på ett lager nära stationen.",
+   "model_sv": "Jag arbetar på ett lager nära stationen.",
+   "zh": "我在车站附近仓库工作。"
+  },
+  {
+   "prompt_sv": "Mina kollegor är snälla och hjälpsamma.",
+   "model_sv": "Mina kollegor är snälla och hjälpsamma.",
+   "zh": "我的同事友善乐于助人。"
+  },
+  {
+   "prompt_sv": "Jag börjar klockan sju varje morgon.",
+   "model_sv": "Jag börjar klockan sju varje morgon.",
+   "zh": "我每天早上7点开始。"
+  },
+  {
+   "prompt_sv": "På rasten äter jag lunch med kollegorna.",
+   "model_sv": "På rasten äter jag lunch med kollegorna.",
+   "zh": "休息时我和同事吃午餐。"
+  },
+  {
+   "prompt_sv": "Om jag är sjuk ringer jag chefen.",
+   "model_sv": "Om jag är sjuk ringer jag chefen.",
+   "zh": "如果生病我打电话给老板。"
+  },
+  {
+   "prompt_sv": "Jag vill lära mig ett nytt yrke.",
+   "model_sv": "Jag vill lära mig ett nytt yrke.",
+   "zh": "我想学新职业。"
+  },
+  {
+   "prompt_sv": "Praktik är ett bra sätt att lära sig jobbet.",
+   "model_sv": "Praktik är ett bra sätt att lära sig jobbet.",
+   "zh": "实习是学工作的好方式。"
+  },
+  {
+   "prompt_sv": "Jag söker jobb på nätet varje vecka.",
+   "model_sv": "Jag söker jobb på nätet varje vecka.",
+   "zh": "我每周网上找工作。"
+  },
+  {
+   "prompt_sv": "Det är viktigt att komma i tid till jobbet.",
+   "model_sv": "Det är viktigt att komma i tid till jobbet.",
+   "zh": "准时上班重要。"
+  },
+  {
+   "prompt_sv": "Jag har semester i juli i år.",
+   "model_sv": "Jag har semester i juli i år.",
+   "zh": "我今年7月休假。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag arbetar på ett lager nära stationen.",
+   "answer_start": 8.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar på ett lager nära stationen.",
+   "zh": "我在车站附近仓库工作。",
+   "end": 12.32
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.82,
+   "orig_lang": "sv",
+   "orig_text": "Mina kollegor är snälla och hjälpsamma.",
+   "answer_start": 21.69,
+   "answer_lang": "sv",
+   "answer_text": "Mina kollegor är snälla och hjälpsamma.",
+   "zh": "我的同事友善乐于助人。",
+   "end": 25.58
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 27.08,
+   "orig_lang": "sv",
+   "orig_text": "Jag börjar klockan sju varje morgon.",
+   "answer_start": 34.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag börjar klockan sju varje morgon.",
+   "zh": "我每天早上7点开始。",
+   "end": 37.99
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.49,
+   "orig_lang": "sv",
+   "orig_text": "På rasten äter jag lunch med kollegorna.",
+   "answer_start": 46.9,
+   "answer_lang": "sv",
+   "answer_text": "På rasten äter jag lunch med kollegorna.",
+   "zh": "休息时我和同事吃午餐。",
+   "end": 50.4
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.9,
+   "orig_lang": "sv",
+   "orig_text": "Om jag är sjuk ringer jag chefen.",
+   "answer_start": 58.61,
+   "answer_lang": "sv",
+   "answer_text": "Om jag är sjuk ringer jag chefen.",
+   "zh": "如果生病我打电话给老板。",
+   "end": 61.73
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.23,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill lära mig ett nytt yrke.",
+   "answer_start": 69.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill lära mig ett nytt yrke.",
+   "zh": "我想学新职业。",
+   "end": 72.98
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.48,
+   "orig_lang": "sv",
+   "orig_text": "Praktik är ett bra sätt att lära sig jobbet.",
+   "answer_start": 82.84,
+   "answer_lang": "sv",
+   "answer_text": "Praktik är ett bra sätt att lära sig jobbet.",
+   "zh": "实习是学工作的好方式。",
+   "end": 86.9
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.4,
+   "orig_lang": "sv",
+   "orig_text": "Jag söker jobb på nätet varje vecka.",
+   "answer_start": 96.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker jobb på nätet varje vecka.",
+   "zh": "我每周网上找工作。",
+   "end": 99.42
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 100.92,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att komma i tid till jobbet.",
+   "answer_start": 108.63,
+   "answer_lang": "sv",
+   "answer_text": "Det är viktigt att komma i tid till jobbet.",
+   "zh": "准时上班重要。",
+   "end": 112.09
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 113.59,
+   "orig_lang": "sv",
+   "orig_text": "Jag har semester i juli i år.",
+   "answer_start": 120.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag har semester i juli i år.",
+   "zh": "我今年7月休假。",
+   "end": 124.33
+  }
+ ]
+}

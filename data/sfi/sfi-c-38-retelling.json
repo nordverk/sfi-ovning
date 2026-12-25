@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-38-retelling",
+ "episode": 38,
+ "mode": "retelling",
+ "title_zh": "复述：生病了，又好了",
+ "title_sv": "Sjuk och frisk igen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-38-retelling.mp3",
+ "duration": 317.72,
+ "turns": [
+  {
+   "prompt_sv": "Sara blev sjuk på måndagen. Hon hade feber och ont i halsen. Hon låg hemma och sov mycket.",
+   "model_sv": "Sara blev sjuk på måndagen med feber och ont i halsen. Hon vilade hemma.",
+   "zh": "萨拉周一病了，发烧喉咙疼，在家休息。"
+  },
+  {
+   "prompt_sv": "Ahmed hade ont i tanden. Han ringde tandläkaren och fick en tid samma dag.",
+   "model_sv": "Ahmed hade ont i tanden och fick en tid hos tandläkaren samma dag.",
+   "zh": "艾哈迈德牙疼，当天约到了牙医。"
+  },
+  {
+   "prompt_sv": "Maja ramlade på isen och fick ont i benet. Läkaren sa att benet inte var brutet.",
+   "model_sv": "Maja ramlade och fick ont i benet, men det var inte brutet.",
+   "zh": "玛雅在冰上摔倒腿疼，但没骨折。"
+  },
+  {
+   "prompt_sv": "Barnen var förkylda i en vecka. De stannade hemma från förskolan och drack varm mjölk.",
+   "model_sv": "De förkylda barnen stannade hemma från förskolan i en vecka.",
+   "zh": "感冒的孩子一周没去幼儿园。"
+  },
+  {
+   "prompt_sv": "Jonas var trött och sov dåligt. Han började promenera varje kväll och mådde bättre.",
+   "model_sv": "Jonas sov dåligt, men kvällspromenader hjälpte honom att må bättre.",
+   "zh": "约纳斯睡不好，晚间散步让他好转。"
+  },
+  {
+   "prompt_sv": "Fatima gick till vårdcentralen för ont i magen. Läkaren tog ett prov och gav henne medicin.",
+   "model_sv": "Fatima sökte vård för magont och fick medicin av läkaren.",
+   "zh": "法蒂玛因胃痛就医，医生给了药。"
+  },
+  {
+   "prompt_sv": "Erik hostade länge efter förkylningen. Till slut blev hostan bättre och han gick till jobbet.",
+   "model_sv": "Efter förkylningen hostade Erik länge, men sedan gick han till jobbet igen.",
+   "zh": "埃里克感冒后咳了很久，后来回去上班了。"
+  },
+  {
+   "prompt_sv": "Lena bröt armen på semestern. Hon hade gips i fyra veckor.",
+   "model_sv": "Lena bröt armen på semestern och hade gips i fyra veckor.",
+   "zh": "莉娜假期摔断手臂，打了四周石膏。"
+  },
+  {
+   "prompt_sv": "Familjen tog vaccin på vårdcentralen i oktober. Ingen blev mycket sjuk på vintern.",
+   "model_sv": "Familjen vaccinerade sig i oktober och ingen blev mycket sjuk på vintern.",
+   "zh": "全家十月接种疫苗，冬天没人病得很重。"
+  },
+  {
+   "prompt_sv": "Omar vilade hemma tre dagar. På fredagen mådde han bra och träffade sina vänner.",
+   "model_sv": "Omar vilade tre dagar och mådde bra på fredagen.",
+   "zh": "奥马尔休息三天，周五就好了。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sara blev sjuk på måndagen. Hon hade feber och ont i halsen. Hon låg hemma och sov mycket.",
+   "answer_start": 29.31,
+   "answer_lang": "sv",
+   "answer_text": "Sara blev sjuk på måndagen med feber och ont i halsen. Hon vilade hemma.",
+   "zh": "萨拉周一病了，发烧喉咙疼，在家休息。",
+   "end": 36.53
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.03,
+   "orig_lang": "sv",
+   "orig_text": "Ahmed hade ont i tanden. Han ringde tandläkaren och fick en tid samma dag.",
+   "answer_start": 60.63,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed hade ont i tanden och fick en tid hos tandläkaren samma dag.",
+   "zh": "艾哈迈德牙疼，当天约到了牙医。",
+   "end": 65.6
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.1,
+   "orig_lang": "sv",
+   "orig_text": "Maja ramlade på isen och fick ont i benet. Läkaren sa att benet inte var brutet.",
+   "answer_start": 92.39,
+   "answer_lang": "sv",
+   "answer_text": "Maja ramlade och fick ont i benet, men det var inte brutet.",
+   "zh": "玛雅在冰上摔倒腿疼，但没骨折。",
+   "end": 97.46
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.96,
+   "orig_lang": "sv",
+   "orig_text": "Barnen var förkylda i en vecka. De stannade hemma från förskolan och drack varm mjölk.",
+   "answer_start": 124.0,
+   "answer_lang": "sv",
+   "answer_text": "De förkylda barnen stannade hemma från förskolan i en vecka.",
+   "zh": "感冒的孩子一周没去幼儿园。",
+   "end": 128.85
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 130.35,
+   "orig_lang": "sv",
+   "orig_text": "Jonas var trött och sov dåligt. Han började promenera varje kväll och mådde bättre.",
+   "answer_start": 154.66,
+   "answer_lang": "sv",
+   "answer_text": "Jonas sov dåligt, men kvällspromenader hjälpte honom att må bättre.",
+   "zh": "约纳斯睡不好，晚间散步让他好转。",
+   "end": 160.33
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 161.83,
+   "orig_lang": "sv",
+   "orig_text": "Fatima gick till vårdcentralen för ont i magen. Läkaren tog ett prov och gav henne medicin.",
+   "answer_start": 188.43,
+   "answer_lang": "sv",
+   "answer_text": "Fatima sökte vård för magont och fick medicin av läkaren.",
+   "zh": "法蒂玛因胃痛就医，医生给了药。",
+   "end": 193.71
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 195.21,
+   "orig_lang": "sv",
+   "orig_text": "Erik hostade länge efter förkylningen. Till slut blev hostan bättre och han gick till jobbet.",
+   "answer_start": 220.66,
+   "answer_lang": "sv",
+   "answer_text": "Efter förkylningen hostade Erik länge, men sedan gick han till jobbet igen.",
+   "zh": "埃里克感冒后咳了很久，后来回去上班了。",
+   "end": 226.44
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 227.94,
+   "orig_lang": "sv",
+   "orig_text": "Lena bröt armen på semestern. Hon hade gips i fyra veckor.",
+   "answer_start": 248.42,
+   "answer_lang": "sv",
+   "answer_text": "Lena bröt armen på semestern och hade gips i fyra veckor.",
+   "zh": "莉娜假期摔断手臂，打了四周石膏。",
+   "end": 253.46
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 254.96,
+   "orig_lang": "sv",
+   "orig_text": "Familjen tog vaccin på vårdcentralen i oktober. Ingen blev mycket sjuk på vintern.",
+   "answer_start": 280.17,
+   "answer_lang": "sv",
+   "answer_text": "Familjen vaccinerade sig i oktober och ingen blev mycket sjuk på vintern.",
+   "zh": "全家十月接种疫苗，冬天没人病得很重。",
+   "end": 285.96
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 287.46,
+   "orig_lang": "sv",
+   "orig_text": "Omar vilade hemma tre dagar. På fredagen mådde han bra och träffade sina vänner.",
+   "answer_start": 311.2,
+   "answer_lang": "sv",
+   "answer_text": "Omar vilade tre dagar och mådde bra på fredagen.",
+   "zh": "奥马尔休息三天，周五就好了。",
+   "end": 315.76
+  }
+ ]
+}

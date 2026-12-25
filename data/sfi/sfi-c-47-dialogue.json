@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-47-dialogue",
+ "episode": 47,
+ "mode": "dialogue",
+ "title_zh": "情景问答：上班第一天",
+ "title_sv": "Första dagen på jobbet",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-47-dialogue.mp3",
+ "duration": 179.1,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag heter Chen. Det är min första dag här.",
+   "model_sv": "Hej Chen, välkommen! Jag är din chef, Maria.",
+   "zh": "你好，我叫陈。今天是我第一天来。—你好陈，欢迎！我是你的老板玛丽亚。"
+  },
+  {
+   "prompt_sv": "Tack! Var ska jag hänga min jacka?",
+   "model_sv": "Där borta finns ett skåp till dig. Här är nyckeln.",
+   "zh": "谢谢！外套挂哪里？—那边有你的柜子。这是钥匙。"
+  },
+  {
+   "prompt_sv": "Vad ska jag göra i dag?",
+   "model_sv": "Du ska jobba med Johan. Han visar dig allt.",
+   "zh": "我今天做什么？—你和约翰一起工作。他教你一切。"
+  },
+  {
+   "prompt_sv": "Hej Johan! Jag är ny här.",
+   "model_sv": "Hej! Kom, jag visar dig köket och toaletten först.",
+   "zh": "你好约翰！我是新来的。—你好！来，我先带你看厨房和厕所。"
+  },
+  {
+   "prompt_sv": "När är lunch och rast?",
+   "model_sv": "Lunch är klockan tolv. Vi har rast klockan tio.",
+   "zh": "午饭和休息是什么时候？—12点午饭，10点休息。"
+  },
+  {
+   "prompt_sv": "Ska jag ha särskilda kläder på jobbet?",
+   "model_sv": "Ja, här är arbetskläder. Du byter om i omklädningsrummet.",
+   "zh": "上班要穿特别的衣服吗？—要，这是工作服。在更衣室换。"
+  },
+  {
+   "prompt_sv": "Jag förstår inte allt. Kan du prata långsamt?",
+   "model_sv": "Självklart. Fråga mig om du inte förstår.",
+   "zh": "我不全懂。能慢慢说吗？—当然。不懂就问我。"
+  },
+  {
+   "prompt_sv": "När slutar vi i dag?",
+   "model_sv": "Vi slutar klockan sjutton i dag.",
+   "zh": "我们今天几点下班？—今天17点下班。"
+  },
+  {
+   "prompt_sv": "Tack för i dag! Det var trevligt.",
+   "model_sv": "Tack själv! Vi ses i morgon klockan åtta.",
+   "zh": "谢谢今天！很愉快。—也谢谢你！明天8点见。"
+  },
+  {
+   "prompt_sv": "Hej då! Jag kommer i tid i morgon.",
+   "model_sv": "Bra. Hej då, Chen!",
+   "zh": "再见！我明天准时来。—好。再见，陈！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag heter Chen. Det är min första dag här.",
+   "answer_start": 14.27,
+   "answer_lang": "sv",
+   "answer_text": "Hej Chen, välkommen! Jag är din chef, Maria.",
+   "zh": "你好，我叫陈。今天是我第一天来。—你好陈，欢迎！我是你的老板玛丽亚。",
+   "end": 20.44
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.94,
+   "orig_lang": "sv",
+   "orig_text": "Tack! Var ska jag hänga min jacka?",
+   "answer_start": 33.81,
+   "answer_lang": "sv",
+   "answer_text": "Där borta finns ett skåp till dig. Här är nyckeln.",
+   "zh": "谢谢！外套挂哪里？—那边有你的柜子。这是钥匙。",
+   "end": 39.5
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska jag göra i dag?",
+   "answer_start": 47.89,
+   "answer_lang": "sv",
+   "answer_text": "Du ska jobba med Johan. Han visar dig allt.",
+   "zh": "我今天做什么？—你和约翰一起工作。他教你一切。",
+   "end": 53.21
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 54.71,
+   "orig_lang": "sv",
+   "orig_text": "Hej Johan! Jag är ny här.",
+   "answer_start": 66.78,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Kom, jag visar dig köket och toaletten först.",
+   "zh": "你好约翰！我是新来的。—你好！来，我先带你看厨房和厕所。",
+   "end": 72.49
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.99,
+   "orig_lang": "sv",
+   "orig_text": "När är lunch och rast?",
+   "answer_start": 81.91,
+   "answer_lang": "sv",
+   "answer_text": "Lunch är klockan tolv. Vi har rast klockan tio.",
+   "zh": "午饭和休息是什么时候？—12点午饭，10点休息。",
+   "end": 87.7
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.2,
+   "orig_lang": "sv",
+   "orig_text": "Ska jag ha särskilda kläder på jobbet?",
+   "answer_start": 98.8,
+   "answer_lang": "sv",
+   "answer_text": "Ja, här är arbetskläder. Du byter om i omklädningsrummet.",
+   "zh": "上班要穿特别的衣服吗？—要，这是工作服。在更衣室换。",
+   "end": 105.84
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.34,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår inte allt. Kan du prata långsamt?",
+   "answer_start": 121.74,
+   "answer_lang": "sv",
+   "answer_text": "Självklart. Fråga mig om du inte förstår.",
+   "zh": "我不全懂。能慢慢说吗？—当然。不懂就问我。",
+   "end": 126.99
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.49,
+   "orig_lang": "sv",
+   "orig_text": "När slutar vi i dag?",
+   "answer_start": 136.28,
+   "answer_lang": "sv",
+   "answer_text": "Vi slutar klockan sjutton i dag.",
+   "zh": "我们今天几点下班？—今天17点下班。",
+   "end": 139.62
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 141.12,
+   "orig_lang": "sv",
+   "orig_text": "Tack för i dag! Det var trevligt.",
+   "answer_start": 153.58,
+   "answer_lang": "sv",
+   "answer_text": "Tack själv! Vi ses i morgon klockan åtta.",
+   "zh": "谢谢今天！很愉快。—也谢谢你！明天8点见。",
+   "end": 158.81
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 160.31,
+   "orig_lang": "sv",
+   "orig_text": "Hej då! Jag kommer i tid i morgon.",
+   "answer_start": 173.15,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Hej då, Chen!",
+   "zh": "再见！我明天准时来。—好。再见，陈！",
+   "end": 177.14
+  }
+ ]
+}

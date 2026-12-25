@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-62-dialogue",
+ "episode": 62,
+ "mode": "dialogue",
+ "title_zh": "情景问答：谈兴趣爱好",
+ "title_sv": "Mina intressen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-62-dialogue.mp3",
+ "duration": 143.18,
+ "turns": [
+  {
+   "prompt_sv": "Vad gör du på fritiden?",
+   "model_sv": "På fritiden läser jag böcker och promenerar.",
+   "zh": "你业余时间做什么？—业余时间我看书和散步。"
+  },
+  {
+   "prompt_sv": "Vilken musik tycker du om?",
+   "model_sv": "Jag tycker om lugn musik. Jag lyssnar ofta hemma.",
+   "zh": "你喜欢什么音乐？—我喜欢安静的音乐，经常在家听。"
+  },
+  {
+   "prompt_sv": "Tycker du om att laga mat?",
+   "model_sv": "Ja, jag älskar att laga mat. I går lagade jag soppa.",
+   "zh": "你喜欢做饭吗？—喜欢，我爱做饭，昨天做了汤。"
+  },
+  {
+   "prompt_sv": "Har du någon hobby?",
+   "model_sv": "Ja, jag målar och fotograferar på helgen.",
+   "zh": "你有什么爱好吗？—有，我周末画画和拍照。"
+  },
+  {
+   "prompt_sv": "Vill du gå på bio med mig på lördag?",
+   "model_sv": "Ja gärna! Vilken film ska vi se?",
+   "zh": "周六想和我去看电影吗？—好啊！我们看什么电影？"
+  },
+  {
+   "prompt_sv": "Jag tycker om att vara i naturen.",
+   "model_sv": "Jag också. Vi kan promenera i skogen på söndag.",
+   "zh": "我喜欢在大自然里。—我也是，周日我们可以去森林散步。"
+  },
+  {
+   "prompt_sv": "Spelar du något instrument?",
+   "model_sv": "Ja, jag spelar lite piano hemma.",
+   "zh": "你会乐器吗？—会，我在家弹一点钢琴。"
+  },
+  {
+   "prompt_sv": "Läser du svenska böcker?",
+   "model_sv": "Ja, jag läser enkla svenska böcker från biblioteket.",
+   "zh": "你读瑞典语书吗？—读，我读图书馆的简单瑞典语书。"
+  },
+  {
+   "prompt_sv": "Vad gör du med dina vänner?",
+   "model_sv": "Vi dricker kaffe, pratar och spelar spel.",
+   "zh": "你和朋友做什么？—我们喝咖啡、聊天、玩游戏。"
+  },
+  {
+   "prompt_sv": "Det låter trevligt!",
+   "model_sv": "Ja, det är roligt att träffa vänner.",
+   "zh": "听起来很愉快！—是的，见朋友很开心。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du på fritiden?",
+   "answer_start": 7.73,
+   "answer_lang": "sv",
+   "answer_text": "På fritiden läser jag böcker och promenerar.",
+   "zh": "你业余时间做什么？—业余时间我看书和散步。",
+   "end": 12.02
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.52,
+   "orig_lang": "sv",
+   "orig_text": "Vilken musik tycker du om?",
+   "answer_start": 21.96,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om lugn musik. Jag lyssnar ofta hemma.",
+   "zh": "你喜欢什么音乐？—我喜欢安静的音乐，经常在家听。",
+   "end": 27.67
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.17,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du om att laga mat?",
+   "answer_start": 37.16,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag älskar att laga mat. I går lagade jag soppa.",
+   "zh": "你喜欢做饭吗？—喜欢，我爱做饭，昨天做了汤。",
+   "end": 43.42
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.92,
+   "orig_lang": "sv",
+   "orig_text": "Har du någon hobby?",
+   "answer_start": 52.07,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag målar och fotograferar på helgen.",
+   "zh": "你有什么爱好吗？—有，我周末画画和拍照。",
+   "end": 56.22
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.72,
+   "orig_lang": "sv",
+   "orig_text": "Vill du gå på bio med mig på lördag?",
+   "answer_start": 66.81,
+   "answer_lang": "sv",
+   "answer_text": "Ja gärna! Vilken film ska vi se?",
+   "zh": "周六想和我去看电影吗？—好啊！我们看什么电影？",
+   "end": 71.41
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.91,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker om att vara i naturen.",
+   "answer_start": 81.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag också. Vi kan promenera i skogen på söndag.",
+   "zh": "我喜欢在大自然里。—我也是，周日我们可以去森林散步。",
+   "end": 87.42
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.92,
+   "orig_lang": "sv",
+   "orig_text": "Spelar du något instrument?",
+   "answer_start": 97.69,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag spelar lite piano hemma.",
+   "zh": "你会乐器吗？—会，我在家弹一点钢琴。",
+   "end": 101.12
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.62,
+   "orig_lang": "sv",
+   "orig_text": "Läser du svenska böcker?",
+   "answer_start": 110.28,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag läser enkla svenska böcker från biblioteket.",
+   "zh": "你读瑞典语书吗？—读，我读图书馆的简单瑞典语书。",
+   "end": 115.18
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.68,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du med dina vänner?",
+   "answer_start": 124.73,
+   "answer_lang": "sv",
+   "answer_text": "Vi dricker kaffe, pratar och spelar spel.",
+   "zh": "你和朋友做什么？—我们喝咖啡、聊天、玩游戏。",
+   "end": 128.97
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 130.47,
+   "orig_lang": "sv",
+   "orig_text": "Det låter trevligt!",
+   "answer_start": 137.88,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är roligt att träffa vänner.",
+   "zh": "听起来很愉快！—是的，见朋友很开心。",
+   "end": 141.21
+  }
+ ]
+}

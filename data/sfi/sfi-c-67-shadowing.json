@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-67-shadowing",
+ "episode": 67,
+ "mode": "shadowing",
+ "title_zh": "跟读：在学校常用句",
+ "title_sv": "Meningar i skolan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-67-shadowing.mp3",
+ "duration": 118.98,
+ "turns": [
+  {
+   "prompt_sv": "Jag förstår inte. Kan du förklara igen?",
+   "model_sv": "Jag förstår inte. Kan du förklara igen?",
+   "zh": "我不懂，你能再解释吗？"
+  },
+  {
+   "prompt_sv": "Hur säger man det på svenska?",
+   "model_sv": "Hur säger man det på svenska?",
+   "zh": "这个用瑞典语怎么说？"
+  },
+  {
+   "prompt_sv": "Kan du tala långsamt, tack?",
+   "model_sv": "Kan du tala långsamt, tack?",
+   "zh": "你能说慢点吗，谢谢？"
+  },
+  {
+   "prompt_sv": "Vi har läxa till i morgon.",
+   "model_sv": "Vi har läxa till i morgon.",
+   "zh": "我们明天有作业。"
+  },
+  {
+   "prompt_sv": "Lektionen börjar klockan nio.",
+   "model_sv": "Lektionen börjar klockan nio.",
+   "zh": "课9点开始。"
+  },
+  {
+   "prompt_sv": "Jag är sjuk och stannar hemma i dag.",
+   "model_sv": "Jag är sjuk och stannar hemma i dag.",
+   "zh": "我生病了，今天待在家里。"
+  },
+  {
+   "prompt_sv": "Jag övar svenska varje dag.",
+   "model_sv": "Jag övar svenska varje dag.",
+   "zh": "我每天练习瑞典语。"
+  },
+  {
+   "prompt_sv": "Läraren hjälper oss i klassrummet.",
+   "model_sv": "Läraren hjälper oss i klassrummet.",
+   "zh": "老师在教室里帮我们。"
+  },
+  {
+   "prompt_sv": "Jag vill fråga en sak.",
+   "model_sv": "Jag vill fråga en sak.",
+   "zh": "我想问一件事。"
+  },
+  {
+   "prompt_sv": "Tack för lektionen i dag!",
+   "model_sv": "Tack för lektionen i dag!",
+   "zh": "谢谢今天的课！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår inte. Kan du förklara igen?",
+   "answer_start": 10.69,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår inte. Kan du förklara igen?",
+   "zh": "我不懂，你能再解释吗？",
+   "end": 15.77
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 17.27,
+   "orig_lang": "sv",
+   "orig_text": "Hur säger man det på svenska?",
+   "answer_start": 23.52,
+   "answer_lang": "sv",
+   "answer_text": "Hur säger man det på svenska?",
+   "zh": "这个用瑞典语怎么说？",
+   "end": 26.62
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.12,
+   "orig_lang": "sv",
+   "orig_text": "Kan du tala långsamt, tack?",
+   "answer_start": 34.98,
+   "answer_lang": "sv",
+   "answer_text": "Kan du tala långsamt, tack?",
+   "zh": "你能说慢点吗，谢谢？",
+   "end": 38.38
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.88,
+   "orig_lang": "sv",
+   "orig_text": "Vi har läxa till i morgon.",
+   "answer_start": 46.23,
+   "answer_lang": "sv",
+   "answer_text": "Vi har läxa till i morgon.",
+   "zh": "我们明天有作业。",
+   "end": 48.97
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 50.47,
+   "orig_lang": "sv",
+   "orig_text": "Lektionen börjar klockan nio.",
+   "answer_start": 57.23,
+   "answer_lang": "sv",
+   "answer_text": "Lektionen börjar klockan nio.",
+   "zh": "课9点开始。",
+   "end": 60.54
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.04,
+   "orig_lang": "sv",
+   "orig_text": "Jag är sjuk och stannar hemma i dag.",
+   "answer_start": 68.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag är sjuk och stannar hemma i dag.",
+   "zh": "我生病了，今天待在家里。",
+   "end": 72.06
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.56,
+   "orig_lang": "sv",
+   "orig_text": "Jag övar svenska varje dag.",
+   "answer_start": 80.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag övar svenska varje dag.",
+   "zh": "我每天练习瑞典语。",
+   "end": 83.28
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.78,
+   "orig_lang": "sv",
+   "orig_text": "Läraren hjälper oss i klassrummet.",
+   "answer_start": 91.84,
+   "answer_lang": "sv",
+   "answer_text": "Läraren hjälper oss i klassrummet.",
+   "zh": "老师在教室里帮我们。",
+   "end": 95.46
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 96.96,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill fråga en sak.",
+   "answer_start": 103.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill fråga en sak.",
+   "zh": "我想问一件事。",
+   "end": 106.16
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.66,
+   "orig_lang": "sv",
+   "orig_text": "Tack för lektionen i dag!",
+   "answer_start": 114.02,
+   "answer_lang": "sv",
+   "answer_text": "Tack för lektionen i dag!",
+   "zh": "谢谢今天的课！",
+   "end": 117.02
+  }
+ ]
+}

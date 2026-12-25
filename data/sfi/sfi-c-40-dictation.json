@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-40-dictation",
+ "episode": 40,
+ "mode": "dictation",
+ "title_zh": "听写：健康，时间和药",
+ "title_sv": "Hälsa – tider och medicin",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-40-dictation.mp3",
+ "duration": 148.46,
+ "turns": [
+  {
+   "prompt_sv": "Din tid hos läkaren är på torsdag klockan nio.",
+   "model_sv": "Din tid hos läkaren är på torsdag klockan nio.",
+   "zh": "你的医生预约是周四九点。"
+  },
+  {
+   "prompt_sv": "Ta en tablett på morgonen och en på kvällen.",
+   "model_sv": "Ta en tablett på morgonen och en på kvällen.",
+   "zh": "早上吃一片，晚上吃一片。"
+  },
+  {
+   "prompt_sv": "Jag har ont i huvudet och i ryggen.",
+   "model_sv": "Jag har ont i huvudet och i ryggen.",
+   "zh": "我头疼背也疼。"
+  },
+  {
+   "prompt_sv": "Barnet har trettionio graders feber.",
+   "model_sv": "Barnet har trettionio graders feber.",
+   "zh": "孩子烧到39度。"
+  },
+  {
+   "prompt_sv": "Apoteket har öppet till klockan tjugo i dag.",
+   "model_sv": "Apoteket har öppet till klockan tjugo i dag.",
+   "zh": "药房今天开到20点。"
+  },
+  {
+   "prompt_sv": "Ring 1177 om du mår mycket dåligt.",
+   "model_sv": "Ring 1177 om du mår mycket dåligt.",
+   "zh": "如果你很不舒服，打1177。"
+  },
+  {
+   "prompt_sv": "Besöket på vårdcentralen kostade tre hundra kronor.",
+   "model_sv": "Besöket på vårdcentralen kostade tre hundra kronor.",
+   "zh": "诊所看病花了300克朗。"
+  },
+  {
+   "prompt_sv": "Du ska vila hemma i tre dagar.",
+   "model_sv": "Du ska vila hemma i tre dagar.",
+   "zh": "你要在家休息三天。"
+  },
+  {
+   "prompt_sv": "Hostmedicinen kostar nittio kronor.",
+   "model_sv": "Hostmedicinen kostar nittio kronor.",
+   "zh": "止咳药90克朗。"
+  },
+  {
+   "prompt_sv": "Vid akut sjukdom ringer man 112.",
+   "model_sv": "Vid akut sjukdom ringer man 112.",
+   "zh": "急性疾病打112。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Din tid hos läkaren är på torsdag klockan nio.",
+   "answer_start": 9.91,
+   "answer_lang": "sv",
+   "answer_text": "Din tid hos läkaren är på torsdag klockan nio.",
+   "zh": "你的医生预约是周四九点。",
+   "end": 14.3
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.8,
+   "orig_lang": "sv",
+   "orig_text": "Ta en tablett på morgonen och en på kvällen.",
+   "answer_start": 24.79,
+   "answer_lang": "sv",
+   "answer_text": "Ta en tablett på morgonen och en på kvällen.",
+   "zh": "早上吃一片，晚上吃一片。",
+   "end": 28.6
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.1,
+   "orig_lang": "sv",
+   "orig_text": "Jag har ont i huvudet och i ryggen.",
+   "answer_start": 38.17,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ont i huvudet och i ryggen.",
+   "zh": "我头疼背也疼。",
+   "end": 41.62
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.12,
+   "orig_lang": "sv",
+   "orig_text": "Barnet har trettionio graders feber.",
+   "answer_start": 51.88,
+   "answer_lang": "sv",
+   "answer_text": "Barnet har trettionio graders feber.",
+   "zh": "孩子烧到39度。",
+   "end": 55.62
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.12,
+   "orig_lang": "sv",
+   "orig_text": "Apoteket har öppet till klockan tjugo i dag.",
+   "answer_start": 66.92,
+   "answer_lang": "sv",
+   "answer_text": "Apoteket har öppet till klockan tjugo i dag.",
+   "zh": "药房今天开到20点。",
+   "end": 71.12
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.62,
+   "orig_lang": "sv",
+   "orig_text": "Ring 1177 om du mår mycket dåligt.",
+   "answer_start": 82.81,
+   "answer_lang": "sv",
+   "answer_text": "Ring 1177 om du mår mycket dåligt.",
+   "zh": "如果你很不舒服，打1177。",
+   "end": 87.23
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.73,
+   "orig_lang": "sv",
+   "orig_text": "Besöket på vårdcentralen kostade tre hundra kronor.",
+   "answer_start": 99.73,
+   "answer_lang": "sv",
+   "answer_text": "Besöket på vårdcentralen kostade tre hundra kronor.",
+   "zh": "诊所看病花了300克朗。",
+   "end": 104.55
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.05,
+   "orig_lang": "sv",
+   "orig_text": "Du ska vila hemma i tre dagar.",
+   "answer_start": 113.77,
+   "answer_lang": "sv",
+   "answer_text": "Du ska vila hemma i tre dagar.",
+   "zh": "你要在家休息三天。",
+   "end": 117.21
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 118.71,
+   "orig_lang": "sv",
+   "orig_text": "Hostmedicinen kostar nittio kronor.",
+   "answer_start": 127.58,
+   "answer_lang": "sv",
+   "answer_text": "Hostmedicinen kostar nittio kronor.",
+   "zh": "止咳药90克朗。",
+   "end": 131.37
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.87,
+   "orig_lang": "sv",
+   "orig_text": "Vid akut sjukdom ringer man 112.",
+   "answer_start": 142.49,
+   "answer_lang": "sv",
+   "answer_text": "Vid akut sjukdom ringer man 112.",
+   "zh": "急性疾病打112。",
+   "end": 146.5
+  }
+ ]
+}

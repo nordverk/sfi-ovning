@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-65-dialogue",
+ "episode": 65,
+ "mode": "dialogue",
+ "title_zh": "情景问答：孩子的学校",
+ "title_sv": "Barnets skola",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-65-dialogue.mp3",
+ "duration": 146.83,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Min son börjar skolan i augusti.",
+   "model_sv": "Hej och välkommen! Vad heter din son?",
+   "zh": "你好！我儿子8月开始上学。—欢迎！你儿子叫什么？"
+  },
+  {
+   "prompt_sv": "Han heter Omar och är sex år.",
+   "model_sv": "Bra. Omar ska gå i förskoleklass.",
+   "zh": "他叫Omar，6岁。—好，Omar要上学前班。"
+  },
+  {
+   "prompt_sv": "När börjar skolan på morgonen?",
+   "model_sv": "Skolan börjar klockan åtta.",
+   "zh": "学校早上几点开始？—学校8点开始。"
+  },
+  {
+   "prompt_sv": "Får barnen lunch i skolan?",
+   "model_sv": "Ja, barnen får lunch gratis i skolan.",
+   "zh": "孩子在学校有午餐吗？—有，孩子在学校免费吃午餐。"
+  },
+  {
+   "prompt_sv": "Vad ska Omar ta med sig?",
+   "model_sv": "Han ska ta med en väska och inneskor.",
+   "zh": "Omar要带什么？—他要带书包和室内鞋。"
+  },
+  {
+   "prompt_sv": "När är föräldramötet?",
+   "model_sv": "Föräldramötet är nästa vecka på tisdag kväll.",
+   "zh": "家长会什么时候？—下周二晚上。"
+  },
+  {
+   "prompt_sv": "Min son är sjuk i dag.",
+   "model_sv": "Tack för att du ringer. Anmäl frånvaro i appen också.",
+   "zh": "我儿子今天生病。—谢谢你打电话，也在应用里请假。"
+  },
+  {
+   "prompt_sv": "Kan Omar få hjälp med svenska?",
+   "model_sv": "Ja, skolan har lärare som hjälper honom.",
+   "zh": "Omar能得到瑞典语帮助吗？—能，学校有老师帮他。"
+  },
+  {
+   "prompt_sv": "Var kan jag läsa information från skolan?",
+   "model_sv": "Informationen finns i skolans app och på webbplatsen.",
+   "zh": "我在哪里看学校的信息？—信息在学校应用和网站上。"
+  },
+  {
+   "prompt_sv": "Tack så mycket!",
+   "model_sv": "Varsågod. Vi ses på föräldramötet!",
+   "zh": "非常感谢！—不客气，家长会见！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Min son börjar skolan i augusti.",
+   "answer_start": 13.1,
+   "answer_lang": "sv",
+   "answer_text": "Hej och välkommen! Vad heter din son?",
+   "zh": "你好！我儿子8月开始上学。—欢迎！你儿子叫什么？",
+   "end": 18.24
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.74,
+   "orig_lang": "sv",
+   "orig_text": "Han heter Omar och är sex år.",
+   "answer_start": 28.63,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Omar ska gå i förskoleklass.",
+   "zh": "他叫Omar，6岁。—好，Omar要上学前班。",
+   "end": 33.17
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 34.67,
+   "orig_lang": "sv",
+   "orig_text": "När börjar skolan på morgonen?",
+   "answer_start": 43.17,
+   "answer_lang": "sv",
+   "answer_text": "Skolan börjar klockan åtta.",
+   "zh": "学校早上几点开始？—学校8点开始。",
+   "end": 46.41
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 47.91,
+   "orig_lang": "sv",
+   "orig_text": "Får barnen lunch i skolan?",
+   "answer_start": 56.22,
+   "answer_lang": "sv",
+   "answer_text": "Ja, barnen får lunch gratis i skolan.",
+   "zh": "孩子在学校有午餐吗？—有，孩子在学校免费吃午餐。",
+   "end": 60.33
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.83,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska Omar ta med sig?",
+   "answer_start": 68.97,
+   "answer_lang": "sv",
+   "answer_text": "Han ska ta med en väska och inneskor.",
+   "zh": "Omar要带什么？—他要带书包和室内鞋。",
+   "end": 72.52
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.02,
+   "orig_lang": "sv",
+   "orig_text": "När är föräldramötet?",
+   "answer_start": 82.4,
+   "answer_lang": "sv",
+   "answer_text": "Föräldramötet är nästa vecka på tisdag kväll.",
+   "zh": "家长会什么时候？—下周二晚上。",
+   "end": 86.69
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.19,
+   "orig_lang": "sv",
+   "orig_text": "Min son är sjuk i dag.",
+   "answer_start": 95.92,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du ringer. Anmäl frånvaro i appen också.",
+   "zh": "我儿子今天生病。—谢谢你打电话，也在应用里请假。",
+   "end": 101.78
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.28,
+   "orig_lang": "sv",
+   "orig_text": "Kan Omar få hjälp med svenska?",
+   "answer_start": 111.52,
+   "answer_lang": "sv",
+   "answer_text": "Ja, skolan har lärare som hjälper honom.",
+   "zh": "Omar能得到瑞典语帮助吗？—能，学校有老师帮他。",
+   "end": 115.5
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.0,
+   "orig_lang": "sv",
+   "orig_text": "Var kan jag läsa information från skolan?",
+   "answer_start": 127.26,
+   "answer_lang": "sv",
+   "answer_text": "Informationen finns i skolans app och på webbplatsen.",
+   "zh": "我在哪里看学校的信息？—信息在学校应用和网站上。",
+   "end": 131.84
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.34,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket!",
+   "answer_start": 139.51,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod. Vi ses på föräldramötet!",
+   "zh": "非常感谢！—不客气，家长会见！",
+   "end": 144.87
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-14-dictation",
+ "episode": 14,
+ "mode": "dictation",
+ "title_zh": "听写：购物清单",
+ "title_sv": "Handla mat",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-14-dictation.mp3",
+ "duration": 122.88,
+ "turns": [
+  {
+   "prompt_sv": "Jag ska handla mat i dag.",
+   "model_sv": "Jag ska handla mat i dag.",
+   "zh": "我今天要买食物。"
+  },
+  {
+   "prompt_sv": "Jag behöver mjölk, ägg och bröd.",
+   "model_sv": "Jag behöver mjölk, ägg och bröd.",
+   "zh": "我需要牛奶、鸡蛋和面包。"
+  },
+  {
+   "prompt_sv": "Köp två kilo potatis, tack.",
+   "model_sv": "Köp två kilo potatis, tack.",
+   "zh": "请买两公斤土豆。"
+  },
+  {
+   "prompt_sv": "Glöm inte tomater och gurka.",
+   "model_sv": "Glöm inte tomater och gurka.",
+   "zh": "别忘了西红柿和黄瓜。"
+  },
+  {
+   "prompt_sv": "Kycklingen kostar sextio kronor.",
+   "model_sv": "Kycklingen kostar sextio kronor.",
+   "zh": "鸡肉六十克朗。"
+  },
+  {
+   "prompt_sv": "Vi har inget kaffe hemma.",
+   "model_sv": "Vi har inget kaffe hemma.",
+   "zh": "我们家没有咖啡了。"
+  },
+  {
+   "prompt_sv": "Affären öppnar klockan åtta.",
+   "model_sv": "Affären öppnar klockan åtta.",
+   "zh": "商店八点开门。"
+  },
+  {
+   "prompt_sv": "Jag betalade med kort i går.",
+   "model_sv": "Jag betalade med kort i går.",
+   "zh": "我昨天刷卡付的钱。"
+  },
+  {
+   "prompt_sv": "Ta en kasse vid dörren.",
+   "model_sv": "Ta en kasse vid dörren.",
+   "zh": "在门口拿一个袋子。"
+  },
+  {
+   "prompt_sv": "Maten räcker till på söndag.",
+   "model_sv": "Maten räcker till på söndag.",
+   "zh": "食物够吃到周日。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska handla mat i dag.",
+   "answer_start": 6.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska handla mat i dag.",
+   "zh": "我今天要买食物。",
+   "end": 9.35
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 10.85,
+   "orig_lang": "sv",
+   "orig_text": "Jag behöver mjölk, ägg och bröd.",
+   "answer_start": 19.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver mjölk, ägg och bröd.",
+   "zh": "我需要牛奶、鸡蛋和面包。",
+   "end": 23.02
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.52,
+   "orig_lang": "sv",
+   "orig_text": "Köp två kilo potatis, tack.",
+   "answer_start": 33.17,
+   "answer_lang": "sv",
+   "answer_text": "Köp två kilo potatis, tack.",
+   "zh": "请买两公斤土豆。",
+   "end": 36.91
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.41,
+   "orig_lang": "sv",
+   "orig_text": "Glöm inte tomater och gurka.",
+   "answer_start": 46.47,
+   "answer_lang": "sv",
+   "answer_text": "Glöm inte tomater och gurka.",
+   "zh": "别忘了西红柿和黄瓜。",
+   "end": 49.91
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.41,
+   "orig_lang": "sv",
+   "orig_text": "Kycklingen kostar sextio kronor.",
+   "answer_start": 59.53,
+   "answer_lang": "sv",
+   "answer_text": "Kycklingen kostar sextio kronor.",
+   "zh": "鸡肉六十克朗。",
+   "end": 62.94
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.44,
+   "orig_lang": "sv",
+   "orig_text": "Vi har inget kaffe hemma.",
+   "answer_start": 71.12,
+   "answer_lang": "sv",
+   "answer_text": "Vi har inget kaffe hemma.",
+   "zh": "我们家没有咖啡了。",
+   "end": 73.78
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.28,
+   "orig_lang": "sv",
+   "orig_text": "Affären öppnar klockan åtta.",
+   "answer_start": 83.0,
+   "answer_lang": "sv",
+   "answer_text": "Affären öppnar klockan åtta.",
+   "zh": "商店八点开门。",
+   "end": 86.34
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.84,
+   "orig_lang": "sv",
+   "orig_text": "Jag betalade med kort i går.",
+   "answer_start": 94.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag betalade med kort i går.",
+   "zh": "我昨天刷卡付的钱。",
+   "end": 97.96
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.46,
+   "orig_lang": "sv",
+   "orig_text": "Ta en kasse vid dörren.",
+   "answer_start": 106.31,
+   "answer_lang": "sv",
+   "answer_text": "Ta en kasse vid dörren.",
+   "zh": "在门口拿一个袋子。",
+   "end": 108.98
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.48,
+   "orig_lang": "sv",
+   "orig_text": "Maten räcker till på söndag.",
+   "answer_start": 117.79,
+   "answer_lang": "sv",
+   "answer_text": "Maten räcker till på söndag.",
+   "zh": "食物够吃到周日。",
+   "end": 120.91
+  }
+ ]
+}

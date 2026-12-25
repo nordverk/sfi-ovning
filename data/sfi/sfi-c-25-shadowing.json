@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-25-shadowing",
+ "episode": 25,
+ "mode": "shadowing",
+ "title_zh": "跟读：我住的城市",
+ "title_sv": "Min stad",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-25-shadowing.mp3",
+ "duration": 119.99,
+ "turns": [
+  {
+   "prompt_sv": "Jag bor i en liten stad i Sverige.",
+   "model_sv": "Jag bor i en liten stad i Sverige.",
+   "zh": "我住在瑞典一座小城市。"
+  },
+  {
+   "prompt_sv": "Staden har en station och ett torg.",
+   "model_sv": "Staden har en station och ett torg.",
+   "zh": "这座城市有车站和广场。"
+  },
+  {
+   "prompt_sv": "Det finns affärer och ett bibliotek i centrum.",
+   "model_sv": "Det finns affärer och ett bibliotek i centrum.",
+   "zh": "市中心有商店和图书馆。"
+  },
+  {
+   "prompt_sv": "Jag åker buss till skolan varje dag.",
+   "model_sv": "Jag åker buss till skolan varje dag.",
+   "zh": "我每天坐公交去学校。"
+  },
+  {
+   "prompt_sv": "Bussen går var tjugonde minut.",
+   "model_sv": "Bussen går var tjugonde minut.",
+   "zh": "公交每二十分钟一班。"
+  },
+  {
+   "prompt_sv": "Nära mitt hem finns en park.",
+   "model_sv": "Nära mitt hem finns en park.",
+   "zh": "我家附近有公园。"
+  },
+  {
+   "prompt_sv": "Barnen leker i parken på helgen.",
+   "model_sv": "Barnen leker i parken på helgen.",
+   "zh": "孩子周末在公园玩。"
+  },
+  {
+   "prompt_sv": "I går promenerade jag runt sjön.",
+   "model_sv": "I går promenerade jag runt sjön.",
+   "zh": "昨天我绕湖散步。"
+  },
+  {
+   "prompt_sv": "Det var lugnt och vackert där.",
+   "model_sv": "Det var lugnt och vackert där.",
+   "zh": "那里安静美丽。"
+  },
+  {
+   "prompt_sv": "Jag tycker om min stad.",
+   "model_sv": "Jag tycker om min stad.",
+   "zh": "我喜欢我的城市。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag bor i en liten stad i Sverige.",
+   "answer_start": 7.36,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor i en liten stad i Sverige.",
+   "zh": "我住在瑞典一座小城市。",
+   "end": 11.01
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.51,
+   "orig_lang": "sv",
+   "orig_text": "Staden har en station och ett torg.",
+   "answer_start": 19.82,
+   "answer_lang": "sv",
+   "answer_text": "Staden har en station och ett torg.",
+   "zh": "这座城市有车站和广场。",
+   "end": 23.51
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.01,
+   "orig_lang": "sv",
+   "orig_text": "Det finns affärer och ett bibliotek i centrum.",
+   "answer_start": 33.53,
+   "answer_lang": "sv",
+   "answer_text": "Det finns affärer och ett bibliotek i centrum.",
+   "zh": "市中心有商店和图书馆。",
+   "end": 37.68
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.18,
+   "orig_lang": "sv",
+   "orig_text": "Jag åker buss till skolan varje dag.",
+   "answer_start": 46.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag åker buss till skolan varje dag.",
+   "zh": "我每天坐公交去学校。",
+   "end": 49.92
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.42,
+   "orig_lang": "sv",
+   "orig_text": "Bussen går var tjugonde minut.",
+   "answer_start": 58.53,
+   "answer_lang": "sv",
+   "answer_text": "Bussen går var tjugonde minut.",
+   "zh": "公交每二十分钟一班。",
+   "end": 61.96
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.46,
+   "orig_lang": "sv",
+   "orig_text": "Nära mitt hem finns en park.",
+   "answer_start": 70.06,
+   "answer_lang": "sv",
+   "answer_text": "Nära mitt hem finns en park.",
+   "zh": "我家附近有公园。",
+   "end": 73.33
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.83,
+   "orig_lang": "sv",
+   "orig_text": "Barnen leker i parken på helgen.",
+   "answer_start": 81.93,
+   "answer_lang": "sv",
+   "answer_text": "Barnen leker i parken på helgen.",
+   "zh": "孩子周末在公园玩。",
+   "end": 85.41
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.91,
+   "orig_lang": "sv",
+   "orig_text": "I går promenerade jag runt sjön.",
+   "answer_start": 93.87,
+   "answer_lang": "sv",
+   "answer_text": "I går promenerade jag runt sjön.",
+   "zh": "昨天我绕湖散步。",
+   "end": 97.47
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.97,
+   "orig_lang": "sv",
+   "orig_text": "Det var lugnt och vackert där.",
+   "answer_start": 105.04,
+   "answer_lang": "sv",
+   "answer_text": "Det var lugnt och vackert där.",
+   "zh": "那里安静美丽。",
+   "end": 107.9
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.4,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker om min stad.",
+   "answer_start": 115.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om min stad.",
+   "zh": "我喜欢我的城市。",
+   "end": 118.03
+  }
+ ]
+}

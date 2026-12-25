@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-84-dialogue",
+ "episode": 84,
+ "mode": "dialogue",
+ "title_zh": "综合复习：日常 vardag",
+ "title_sv": "Repetition: vardag",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-84-dialogue.mp3",
+ "duration": 143.29,
+ "turns": [
+  {
+   "prompt_sv": "Vad gör du på morgonen?",
+   "model_sv": "Jag vaknar klockan sex, äter frukost och går till bussen.",
+   "zh": "你早上做什么？—6点醒，吃早餐去乘公交。"
+  },
+  {
+   "prompt_sv": "Vad åt du till lunch i går?",
+   "model_sv": "Jag åt soppa och bröd. Det var gott och billigt.",
+   "zh": "你昨天午餐吃什么？—汤和面包，好吃便宜。"
+  },
+  {
+   "prompt_sv": "När handlar du mat?",
+   "model_sv": "Jag handlar på fredagar efter jobbet. Då köper jag mat för helgen.",
+   "zh": "你何时买菜？—周五下班后，买周末食物。"
+  },
+  {
+   "prompt_sv": "Vad gör du på kvällen hemma?",
+   "model_sv": "Jag lagar mat, tittar lite på tv och läser svenska.",
+   "zh": "你晚上在家做什么？—做饭，看会儿电视，读瑞典语。"
+  },
+  {
+   "prompt_sv": "Hur ofta städar du?",
+   "model_sv": "Jag städar på lördagar. Jag dammsuger och tvättar golvet.",
+   "zh": "你多久打扫一次？—周六打扫，吸尘拖地。"
+  },
+  {
+   "prompt_sv": "Vad ska du göra i helgen?",
+   "model_sv": "Jag ska träffa vänner och promenera i skogen.",
+   "zh": "你周末做什么？—见朋友去森林散步。"
+  },
+  {
+   "prompt_sv": "Dricker du kaffe eller te?",
+   "model_sv": "Jag dricker kaffe på morgonen och te på kvällen.",
+   "zh": "你喝咖啡还是茶？—早上咖啡晚上茶。"
+  },
+  {
+   "prompt_sv": "När går du och lägger dig?",
+   "model_sv": "Jag lägger mig klockan tio, för jag ska upp tidigt.",
+   "zh": "你何时睡觉？—10点，因为要早起。"
+  },
+  {
+   "prompt_sv": "Vad gör barnen efter skolan?",
+   "model_sv": "De äter mellanmål, gör läxor och leker ute.",
+   "zh": "孩子放学后做什么？—吃点心、做作业、户外玩。"
+  },
+  {
+   "prompt_sv": "Hur är vädret i dag?",
+   "model_sv": "Det är soligt men kallt. Jag tar på mig en varm jacka.",
+   "zh": "今天天气如何？—晴但冷，我穿暖夹克。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du på morgonen?",
+   "answer_start": 7.47,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaknar klockan sex, äter frukost och går till bussen.",
+   "zh": "你早上做什么？—6点醒，吃早餐去乘公交。",
+   "end": 12.48
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.98,
+   "orig_lang": "sv",
+   "orig_text": "Vad åt du till lunch i går?",
+   "answer_start": 21.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag åt soppa och bröd. Det var gott och billigt.",
+   "zh": "你昨天午餐吃什么？—汤和面包，好吃便宜。",
+   "end": 27.54
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.04,
+   "orig_lang": "sv",
+   "orig_text": "När handlar du mat?",
+   "answer_start": 36.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag handlar på fredagar efter jobbet. Då köper jag mat för helgen.",
+   "zh": "你何时买菜？—周五下班后，买周末食物。",
+   "end": 42.79
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.29,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du på kvällen hemma?",
+   "answer_start": 52.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag lagar mat, tittar lite på tv och läser svenska.",
+   "zh": "你晚上在家做什么？—做饭，看会儿电视，读瑞典语。",
+   "end": 57.07
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.57,
+   "orig_lang": "sv",
+   "orig_text": "Hur ofta städar du?",
+   "answer_start": 65.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag städar på lördagar. Jag dammsuger och tvättar golvet.",
+   "zh": "你多久打扫一次？—周六打扫，吸尘拖地。",
+   "end": 72.01
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.51,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska du göra i helgen?",
+   "answer_start": 80.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska träffa vänner och promenera i skogen.",
+   "zh": "你周末做什么？—见朋友去森林散步。",
+   "end": 85.03
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.53,
+   "orig_lang": "sv",
+   "orig_text": "Dricker du kaffe eller te?",
+   "answer_start": 94.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker kaffe på morgonen och te på kvällen.",
+   "zh": "你喝咖啡还是茶？—早上咖啡晚上茶。",
+   "end": 98.46
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.96,
+   "orig_lang": "sv",
+   "orig_text": "När går du och lägger dig?",
+   "answer_start": 107.23,
+   "answer_lang": "sv",
+   "answer_text": "Jag lägger mig klockan tio, för jag ska upp tidigt.",
+   "zh": "你何时睡觉？—10点，因为要早起。",
+   "end": 111.34
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.84,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör barnen efter skolan?",
+   "answer_start": 121.41,
+   "answer_lang": "sv",
+   "answer_text": "De äter mellanmål, gör läxor och leker ute.",
+   "zh": "孩子放学后做什么？—吃点心、做作业、户外玩。",
+   "end": 126.4
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 127.9,
+   "orig_lang": "sv",
+   "orig_text": "Hur är vädret i dag?",
+   "answer_start": 135.11,
+   "answer_lang": "sv",
+   "answer_text": "Det är soligt men kallt. Jag tar på mig en varm jacka.",
+   "zh": "今天天气如何？—晴但冷，我穿暖夹克。",
+   "end": 141.32
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-20-shadowing",
+ "episode": 20,
+ "mode": "shadowing",
+ "title_zh": "跟读：周末",
+ "title_sv": "På helgen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-20-shadowing.mp3",
+ "duration": 122.05,
+ "turns": [
+  {
+   "prompt_sv": "På lördag sover jag länge.",
+   "model_sv": "På lördag sover jag länge.",
+   "zh": "周六我睡懒觉。"
+  },
+  {
+   "prompt_sv": "Vi äter frukost tillsammans klockan nio.",
+   "model_sv": "Vi äter frukost tillsammans klockan nio.",
+   "zh": "我们九点一起吃早餐。"
+  },
+  {
+   "prompt_sv": "Sedan städar vi lägenheten.",
+   "model_sv": "Sedan städar vi lägenheten.",
+   "zh": "然后我们打扫公寓。"
+  },
+  {
+   "prompt_sv": "Barnen leker i parken på eftermiddagen.",
+   "model_sv": "Barnen leker i parken på eftermiddagen.",
+   "zh": "下午孩子在公园玩。"
+  },
+  {
+   "prompt_sv": "I lördags gick vi till sjön.",
+   "model_sv": "I lördags gick vi till sjön.",
+   "zh": "上周六我们去了湖边。"
+  },
+  {
+   "prompt_sv": "Vädret var fint och solen sken.",
+   "model_sv": "Vädret var fint och solen sken.",
+   "zh": "天气好，阳光明媚。"
+  },
+  {
+   "prompt_sv": "Vi åt glass och drack kaffe.",
+   "model_sv": "Vi åt glass och drack kaffe.",
+   "zh": "我们吃了冰淇淋，喝了咖啡。"
+  },
+  {
+   "prompt_sv": "På söndag handlar vi mat för veckan.",
+   "model_sv": "På söndag handlar vi mat för veckan.",
+   "zh": "周日我们买一周的食物。"
+  },
+  {
+   "prompt_sv": "Jag ringer mina föräldrar på söndag kväll.",
+   "model_sv": "Jag ringer mina föräldrar på söndag kväll.",
+   "zh": "周日晚我给父母打电话。"
+  },
+  {
+   "prompt_sv": "Helgen går fort, men den är skön.",
+   "model_sv": "Helgen går fort, men den är skön.",
+   "zh": "周末过得快，但很舒服。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "På lördag sover jag länge.",
+   "answer_start": 6.07,
+   "answer_lang": "sv",
+   "answer_text": "På lördag sover jag länge.",
+   "zh": "周六我睡懒觉。",
+   "end": 9.0
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 10.5,
+   "orig_lang": "sv",
+   "orig_text": "Vi äter frukost tillsammans klockan nio.",
+   "answer_start": 18.81,
+   "answer_lang": "sv",
+   "answer_text": "Vi äter frukost tillsammans klockan nio.",
+   "zh": "我们九点一起吃早餐。",
+   "end": 22.92
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.42,
+   "orig_lang": "sv",
+   "orig_text": "Sedan städar vi lägenheten.",
+   "answer_start": 31.47,
+   "answer_lang": "sv",
+   "answer_text": "Sedan städar vi lägenheten.",
+   "zh": "然后我们打扫公寓。",
+   "end": 34.79
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.29,
+   "orig_lang": "sv",
+   "orig_text": "Barnen leker i parken på eftermiddagen.",
+   "answer_start": 44.15,
+   "answer_lang": "sv",
+   "answer_text": "Barnen leker i parken på eftermiddagen.",
+   "zh": "下午孩子在公园玩。",
+   "end": 48.11
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.61,
+   "orig_lang": "sv",
+   "orig_text": "I lördags gick vi till sjön.",
+   "answer_start": 55.91,
+   "answer_lang": "sv",
+   "answer_text": "I lördags gick vi till sjön.",
+   "zh": "上周六我们去了湖边。",
+   "end": 58.89
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.39,
+   "orig_lang": "sv",
+   "orig_text": "Vädret var fint och solen sken.",
+   "answer_start": 67.54,
+   "answer_lang": "sv",
+   "answer_text": "Vädret var fint och solen sken.",
+   "zh": "天气好，阳光明媚。",
+   "end": 71.14
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.64,
+   "orig_lang": "sv",
+   "orig_text": "Vi åt glass och drack kaffe.",
+   "answer_start": 79.05,
+   "answer_lang": "sv",
+   "answer_text": "Vi åt glass och drack kaffe.",
+   "zh": "我们吃了冰淇淋，喝了咖啡。",
+   "end": 82.14
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.64,
+   "orig_lang": "sv",
+   "orig_text": "På söndag handlar vi mat för veckan.",
+   "answer_start": 90.8,
+   "answer_lang": "sv",
+   "answer_text": "På söndag handlar vi mat för veckan.",
+   "zh": "周日我们买一周的食物。",
+   "end": 94.3
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 95.8,
+   "orig_lang": "sv",
+   "orig_text": "Jag ringer mina föräldrar på söndag kväll.",
+   "answer_start": 103.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag ringer mina föräldrar på söndag kväll.",
+   "zh": "周日晚我给父母打电话。",
+   "end": 106.74
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.24,
+   "orig_lang": "sv",
+   "orig_text": "Helgen går fort, men den är skön.",
+   "answer_start": 116.2,
+   "answer_lang": "sv",
+   "answer_text": "Helgen går fort, men den är skön.",
+   "zh": "周末过得快，但很舒服。",
+   "end": 120.09
+  }
+ ]
+}

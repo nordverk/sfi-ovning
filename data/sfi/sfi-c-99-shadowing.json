@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-99-shadowing",
+ "episode": 99,
+ "mode": "shadowing",
+ "title_zh": "跟读：学校 skola",
+ "title_sv": "Skola",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-99-shadowing.mp3",
+ "duration": 129.04,
+ "turns": [
+  {
+   "prompt_sv": "Jag studerar svenska på SFI varje dag.",
+   "model_sv": "Jag studerar svenska på SFI varje dag.",
+   "zh": "我每天在SFI学瑞典语。"
+  },
+  {
+   "prompt_sv": "Läraren förklarar långsamt och tydligt.",
+   "model_sv": "Läraren förklarar långsamt och tydligt.",
+   "zh": "老师讲解缓慢清楚。"
+  },
+  {
+   "prompt_sv": "Jag frågar när jag inte förstår.",
+   "model_sv": "Jag frågar när jag inte förstår.",
+   "zh": "不懂时我提问。"
+  },
+  {
+   "prompt_sv": "Vi övar på att prata, läsa och skriva.",
+   "model_sv": "Vi övar på att prata, läsa och skriva.",
+   "zh": "我们练习说读写。"
+  },
+  {
+   "prompt_sv": "Läxan gör jag hemma på kvällen.",
+   "model_sv": "Läxan gör jag hemma på kvällen.",
+   "zh": "作业我晚上在家做。"
+  },
+  {
+   "prompt_sv": "Provet är nästa vecka, så jag repeterar.",
+   "model_sv": "Provet är nästa vecka, så jag repeterar.",
+   "zh": "考试下周，所以我复习。"
+  },
+  {
+   "prompt_sv": "Barnen går i skolan nära hemmet.",
+   "model_sv": "Barnen går i skolan nära hemmet.",
+   "zh": "孩子在家附近学校上学。"
+  },
+  {
+   "prompt_sv": "Föräldramötet är på torsdag kväll.",
+   "model_sv": "Föräldramötet är på torsdag kväll.",
+   "zh": "家长会周四晚上。"
+  },
+  {
+   "prompt_sv": "Efter SFI vill jag studera vidare.",
+   "model_sv": "Efter SFI vill jag studera vidare.",
+   "zh": "SFI后我想继续学习。"
+  },
+  {
+   "prompt_sv": "Det är roligt att lära sig tillsammans.",
+   "model_sv": "Det är roligt att lära sig tillsammans.",
+   "zh": "一起学习很有趣。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag studerar svenska på SFI varje dag.",
+   "answer_start": 8.47,
+   "answer_lang": "sv",
+   "answer_text": "Jag studerar svenska på SFI varje dag.",
+   "zh": "我每天在SFI学瑞典语。",
+   "end": 12.57
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.07,
+   "orig_lang": "sv",
+   "orig_text": "Läraren förklarar långsamt och tydligt.",
+   "answer_start": 22.29,
+   "answer_lang": "sv",
+   "answer_text": "Läraren förklarar långsamt och tydligt.",
+   "zh": "老师讲解缓慢清楚。",
+   "end": 26.49
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 27.99,
+   "orig_lang": "sv",
+   "orig_text": "Jag frågar när jag inte förstår.",
+   "answer_start": 34.54,
+   "answer_lang": "sv",
+   "answer_text": "Jag frågar när jag inte förstår.",
+   "zh": "不懂时我提问。",
+   "end": 37.66
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.16,
+   "orig_lang": "sv",
+   "orig_text": "Vi övar på att prata, läsa och skriva.",
+   "answer_start": 47.78,
+   "answer_lang": "sv",
+   "answer_text": "Vi övar på att prata, läsa och skriva.",
+   "zh": "我们练习说读写。",
+   "end": 52.1
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.6,
+   "orig_lang": "sv",
+   "orig_text": "Läxan gör jag hemma på kvällen.",
+   "answer_start": 60.15,
+   "answer_lang": "sv",
+   "answer_text": "Läxan gör jag hemma på kvällen.",
+   "zh": "作业我晚上在家做。",
+   "end": 63.27
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.77,
+   "orig_lang": "sv",
+   "orig_text": "Provet är nästa vecka, så jag repeterar.",
+   "answer_start": 73.14,
+   "answer_lang": "sv",
+   "answer_text": "Provet är nästa vecka, så jag repeterar.",
+   "zh": "考试下周，所以我复习。",
+   "end": 77.39
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 78.89,
+   "orig_lang": "sv",
+   "orig_text": "Barnen går i skolan nära hemmet.",
+   "answer_start": 86.25,
+   "answer_lang": "sv",
+   "answer_text": "Barnen går i skolan nära hemmet.",
+   "zh": "孩子在家附近学校上学。",
+   "end": 89.82
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.32,
+   "orig_lang": "sv",
+   "orig_text": "Föräldramötet är på torsdag kväll.",
+   "answer_start": 98.43,
+   "answer_lang": "sv",
+   "answer_text": "Föräldramötet är på torsdag kväll.",
+   "zh": "家长会周四晚上。",
+   "end": 102.08
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.58,
+   "orig_lang": "sv",
+   "orig_text": "Efter SFI vill jag studera vidare.",
+   "answer_start": 111.19,
+   "answer_lang": "sv",
+   "answer_text": "Efter SFI vill jag studera vidare.",
+   "zh": "SFI后我想继续学习。",
+   "end": 114.84
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.34,
+   "orig_lang": "sv",
+   "orig_text": "Det är roligt att lära sig tillsammans.",
+   "answer_start": 123.6,
+   "answer_lang": "sv",
+   "answer_text": "Det är roligt att lära sig tillsammans.",
+   "zh": "一起学习很有趣。",
+   "end": 127.08
+  }
+ ]
+}

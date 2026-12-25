@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-48-shadowing",
+ "episode": 48,
+ "mode": "shadowing",
+ "title_zh": "跟读：我的工作日",
+ "title_sv": "Min arbetsdag",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-48-shadowing.mp3",
+ "duration": 132.73,
+ "turns": [
+  {
+   "prompt_sv": "Jag vaknar klockan sex och äter frukost.",
+   "model_sv": "Jag vaknar klockan sex och äter frukost.",
+   "zh": "我6点醒，吃早餐。"
+  },
+  {
+   "prompt_sv": "Jag tar bussen till jobbet klockan sju.",
+   "model_sv": "Jag tar bussen till jobbet klockan sju.",
+   "zh": "我7点坐公交去上班。"
+  },
+  {
+   "prompt_sv": "På jobbet hälsar jag på mina kollegor.",
+   "model_sv": "På jobbet hälsar jag på mina kollegor.",
+   "zh": "在单位我和同事打招呼。"
+  },
+  {
+   "prompt_sv": "Jag jobbar i en butik och hjälper kunder.",
+   "model_sv": "Jag jobbar i en butik och hjälper kunder.",
+   "zh": "我在一家商店工作，帮助顾客。"
+  },
+  {
+   "prompt_sv": "Klockan tio dricker vi kaffe tillsammans.",
+   "model_sv": "Klockan tio dricker vi kaffe tillsammans.",
+   "zh": "10点我们一起喝咖啡。"
+  },
+  {
+   "prompt_sv": "Till lunch äter jag matlåda i köket.",
+   "model_sv": "Till lunch äter jag matlåda i köket.",
+   "zh": "午饭我在厨房吃便当。"
+  },
+  {
+   "prompt_sv": "På eftermiddagen städar jag och fyller på varor.",
+   "model_sv": "På eftermiddagen städar jag och fyller på varor.",
+   "zh": "下午我打扫、补货。"
+  },
+  {
+   "prompt_sv": "Min chef är snäll och svarar på mina frågor.",
+   "model_sv": "Min chef är snäll och svarar på mina frågor.",
+   "zh": "我的老板很友好，回答我的问题。"
+  },
+  {
+   "prompt_sv": "Jag slutar klockan sjutton och åker hem.",
+   "model_sv": "Jag slutar klockan sjutton och åker hem.",
+   "zh": "我17点下班回家。"
+  },
+  {
+   "prompt_sv": "På kvällen lagar jag mat och vilar hemma.",
+   "model_sv": "På kvällen lagar jag mat och vilar hemma.",
+   "zh": "晚上我做饭，在家休息。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag vaknar klockan sex och äter frukost.",
+   "answer_start": 8.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaknar klockan sex och äter frukost.",
+   "zh": "我6点醒，吃早餐。",
+   "end": 12.7
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.2,
+   "orig_lang": "sv",
+   "orig_text": "Jag tar bussen till jobbet klockan sju.",
+   "answer_start": 21.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar bussen till jobbet klockan sju.",
+   "zh": "我7点坐公交去上班。",
+   "end": 25.02
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.52,
+   "orig_lang": "sv",
+   "orig_text": "På jobbet hälsar jag på mina kollegor.",
+   "answer_start": 33.67,
+   "answer_lang": "sv",
+   "answer_text": "På jobbet hälsar jag på mina kollegor.",
+   "zh": "在单位我和同事打招呼。",
+   "end": 37.06
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.56,
+   "orig_lang": "sv",
+   "orig_text": "Jag jobbar i en butik och hjälper kunder.",
+   "answer_start": 46.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag jobbar i en butik och hjälper kunder.",
+   "zh": "我在一家商店工作，帮助顾客。",
+   "end": 50.36
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.86,
+   "orig_lang": "sv",
+   "orig_text": "Klockan tio dricker vi kaffe tillsammans.",
+   "answer_start": 59.52,
+   "answer_lang": "sv",
+   "answer_text": "Klockan tio dricker vi kaffe tillsammans.",
+   "zh": "10点我们一起喝咖啡。",
+   "end": 63.31
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.81,
+   "orig_lang": "sv",
+   "orig_text": "Till lunch äter jag matlåda i köket.",
+   "answer_start": 72.47,
+   "answer_lang": "sv",
+   "answer_text": "Till lunch äter jag matlåda i köket.",
+   "zh": "午饭我在厨房吃便当。",
+   "end": 76.27
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 77.77,
+   "orig_lang": "sv",
+   "orig_text": "På eftermiddagen städar jag och fyller på varor.",
+   "answer_start": 86.13,
+   "answer_lang": "sv",
+   "answer_text": "På eftermiddagen städar jag och fyller på varor.",
+   "zh": "下午我打扫、补货。",
+   "end": 90.45
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.95,
+   "orig_lang": "sv",
+   "orig_text": "Min chef är snäll och svarar på mina frågor.",
+   "answer_start": 100.52,
+   "answer_lang": "sv",
+   "answer_text": "Min chef är snäll och svarar på mina frågor.",
+   "zh": "我的老板很友好，回答我的问题。",
+   "end": 104.91
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.41,
+   "orig_lang": "sv",
+   "orig_text": "Jag slutar klockan sjutton och åker hem.",
+   "answer_start": 114.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag slutar klockan sjutton och åker hem.",
+   "zh": "我17点下班回家。",
+   "end": 117.99
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.49,
+   "orig_lang": "sv",
+   "orig_text": "På kvällen lagar jag mat och vilar hemma.",
+   "answer_start": 126.95,
+   "answer_lang": "sv",
+   "answer_text": "På kvällen lagar jag mat och vilar hemma.",
+   "zh": "晚上我做饭，在家休息。",
+   "end": 130.77
+  }
+ ]
+}

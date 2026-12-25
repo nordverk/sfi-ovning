@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-70-dialogue",
+ "episode": 70,
+ "mode": "dialogue",
+ "title_zh": "情景问答：报名运动课程和游泳馆",
+ "title_sv": "Anmäla sig till en kurs",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-70-dialogue.mp3",
+ "duration": 149.2,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Jag vill börja på en simkurs.",
+   "model_sv": "Hej! Vi har en simkurs för vuxna på tisdagar.",
+   "zh": "你好！我想上游泳课。—你好！我们周二有成人游泳课。"
+  },
+  {
+   "prompt_sv": "När börjar kursen?",
+   "model_sv": "Kursen börjar nästa vecka klockan arton.",
+   "zh": "课程什么时候开始？—下周18点开始。"
+  },
+  {
+   "prompt_sv": "Vad kostar kursen?",
+   "model_sv": "Kursen kostar åttahundra kronor för tio gånger.",
+   "zh": "课程多少钱？—十次课800克朗。"
+  },
+  {
+   "prompt_sv": "Hur anmäler jag mig?",
+   "model_sv": "Du anmäler dig på vår webbplats eller här i receptionen.",
+   "zh": "我怎样报名？—在我们网站或这里前台报名。"
+  },
+  {
+   "prompt_sv": "Vad ska jag ta med mig?",
+   "model_sv": "Ta med baddräkt, handduk och ett hänglås.",
+   "zh": "我要带什么？—带泳衣、毛巾和一把挂锁。"
+  },
+  {
+   "prompt_sv": "Jag kan inte simma så bra. Går det bra?",
+   "model_sv": "Ja, kursen är för nybörjare. Läraren hjälper dig.",
+   "zh": "我游泳不太好，可以吗？—可以，这是初学者课程，老师会帮你。"
+  },
+  {
+   "prompt_sv": "Finns det också yoga här?",
+   "model_sv": "Ja, vi har yoga på måndagar och torsdagar.",
+   "zh": "这里也有瑜伽吗？—有，我们周一和周四有瑜伽。"
+  },
+  {
+   "prompt_sv": "Kan min dotter gå på danskurs?",
+   "model_sv": "Ja, barn kan dansa här på lördagar.",
+   "zh": "我女儿能上舞蹈课吗？—能，孩子周六可以在这里跳舞。"
+  },
+  {
+   "prompt_sv": "Kan jag betala med Swish?",
+   "model_sv": "Ja, du kan betala med Swish eller kort.",
+   "zh": "我能用Swish付款吗？—能，可以用Swish或刷卡。"
+  },
+  {
+   "prompt_sv": "Bra, då anmäler jag mig nu. Tack!",
+   "model_sv": "Välkommen till kursen! Vi ses på tisdag.",
+   "zh": "好，我现在报名，谢谢！—欢迎来上课！周二见。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Jag vill börja på en simkurs.",
+   "answer_start": 12.07,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Vi har en simkurs för vuxna på tisdagar.",
+   "zh": "你好！我想上游泳课。—你好！我们周二有成人游泳课。",
+   "end": 17.47
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.97,
+   "orig_lang": "sv",
+   "orig_text": "När börjar kursen?",
+   "answer_start": 26.24,
+   "answer_lang": "sv",
+   "answer_text": "Kursen börjar nästa vecka klockan arton.",
+   "zh": "课程什么时候开始？—下周18点开始。",
+   "end": 30.13
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.63,
+   "orig_lang": "sv",
+   "orig_text": "Vad kostar kursen?",
+   "answer_start": 38.51,
+   "answer_lang": "sv",
+   "answer_text": "Kursen kostar åttahundra kronor för tio gånger.",
+   "zh": "课程多少钱？—十次课800克朗。",
+   "end": 43.1
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.6,
+   "orig_lang": "sv",
+   "orig_text": "Hur anmäler jag mig?",
+   "answer_start": 51.74,
+   "answer_lang": "sv",
+   "answer_text": "Du anmäler dig på vår webbplats eller här i receptionen.",
+   "zh": "我怎样报名？—在我们网站或这里前台报名。",
+   "end": 56.52
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.02,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska jag ta med mig?",
+   "answer_start": 64.51,
+   "answer_lang": "sv",
+   "answer_text": "Ta med baddräkt, handduk och ett hänglås.",
+   "zh": "我要带什么？—带泳衣、毛巾和一把挂锁。",
+   "end": 68.93
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.43,
+   "orig_lang": "sv",
+   "orig_text": "Jag kan inte simma så bra. Går det bra?",
+   "answer_start": 82.88,
+   "answer_lang": "sv",
+   "answer_text": "Ja, kursen är för nybörjare. Läraren hjälper dig.",
+   "zh": "我游泳不太好，可以吗？—可以，这是初学者课程，老师会帮你。",
+   "end": 89.0
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.5,
+   "orig_lang": "sv",
+   "orig_text": "Finns det också yoga här?",
+   "answer_start": 97.84,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi har yoga på måndagar och torsdagar.",
+   "zh": "这里也有瑜伽吗？—有，我们周一和周四有瑜伽。",
+   "end": 101.87
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.37,
+   "orig_lang": "sv",
+   "orig_text": "Kan min dotter gå på danskurs?",
+   "answer_start": 111.49,
+   "answer_lang": "sv",
+   "answer_text": "Ja, barn kan dansa här på lördagar.",
+   "zh": "我女儿能上舞蹈课吗？—能，孩子周六可以在这里跳舞。",
+   "end": 115.21
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.71,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag betala med Swish?",
+   "answer_start": 123.79,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du kan betala med Swish eller kort.",
+   "zh": "我能用Swish付款吗？—能，可以用Swish或刷卡。",
+   "end": 127.77
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 129.27,
+   "orig_lang": "sv",
+   "orig_text": "Bra, då anmäler jag mig nu. Tack!",
+   "answer_start": 141.79,
+   "answer_lang": "sv",
+   "answer_text": "Välkommen till kursen! Vi ses på tisdag.",
+   "zh": "好，我现在报名，谢谢！—欢迎来上课！周二见。",
+   "end": 147.24
+  }
+ ]
+}

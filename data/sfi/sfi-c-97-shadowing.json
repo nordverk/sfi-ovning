@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-97-shadowing",
+ "episode": 97,
+ "mode": "shadowing",
+ "title_zh": "跟读：健康 hälsa",
+ "title_sv": "Hälsa",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-97-shadowing.mp3",
+ "duration": 123.41,
+ "turns": [
+  {
+   "prompt_sv": "Jag mår bra och sover gott på natten.",
+   "model_sv": "Jag mår bra och sover gott på natten.",
+   "zh": "我感觉好夜里睡得香。"
+  },
+  {
+   "prompt_sv": "Det är bra att promenera varje dag.",
+   "model_sv": "Det är bra att promenera varje dag.",
+   "zh": "每天散步好。"
+  },
+  {
+   "prompt_sv": "Jag äter grönsaker och frukt varje dag.",
+   "model_sv": "Jag äter grönsaker och frukt varje dag.",
+   "zh": "我每天吃蔬菜水果。"
+  },
+  {
+   "prompt_sv": "Om jag har feber stannar jag hemma.",
+   "model_sv": "Om jag har feber stannar jag hemma.",
+   "zh": "如果发烧我留在家。"
+  },
+  {
+   "prompt_sv": "Jag har en tid på vårdcentralen i morgon.",
+   "model_sv": "Jag har en tid på vårdcentralen i morgon.",
+   "zh": "我明天诊所有预约。"
+  },
+  {
+   "prompt_sv": "Läkaren säger att jag ska vila.",
+   "model_sv": "Läkaren säger att jag ska vila.",
+   "zh": "医生说我应休息。"
+  },
+  {
+   "prompt_sv": "Medicinen köper jag på apoteket.",
+   "model_sv": "Medicinen köper jag på apoteket.",
+   "zh": "药我在药房买。"
+  },
+  {
+   "prompt_sv": "Jag dricker mycket vatten när det är varmt.",
+   "model_sv": "Jag dricker mycket vatten när det är varmt.",
+   "zh": "天热时我多喝水。"
+  },
+  {
+   "prompt_sv": "Barnen borstar tänderna morgon och kväll.",
+   "model_sv": "Barnen borstar tänderna morgon och kväll.",
+   "zh": "孩子早晚刷牙。"
+  },
+  {
+   "prompt_sv": "Det är viktigt att sova tillräckligt.",
+   "model_sv": "Det är viktigt att sova tillräckligt.",
+   "zh": "睡够重要。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag mår bra och sover gott på natten.",
+   "answer_start": 7.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår bra och sover gott på natten.",
+   "zh": "我感觉好夜里睡得香。",
+   "end": 10.59
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.09,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra att promenera varje dag.",
+   "answer_start": 18.99,
+   "answer_lang": "sv",
+   "answer_text": "Det är bra att promenera varje dag.",
+   "zh": "每天散步好。",
+   "end": 22.4
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.9,
+   "orig_lang": "sv",
+   "orig_text": "Jag äter grönsaker och frukt varje dag.",
+   "answer_start": 32.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter grönsaker och frukt varje dag.",
+   "zh": "我每天吃蔬菜水果。",
+   "end": 35.93
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.43,
+   "orig_lang": "sv",
+   "orig_text": "Om jag har feber stannar jag hemma.",
+   "answer_start": 44.08,
+   "answer_lang": "sv",
+   "answer_text": "Om jag har feber stannar jag hemma.",
+   "zh": "如果发烧我留在家。",
+   "end": 47.13
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.63,
+   "orig_lang": "sv",
+   "orig_text": "Jag har en tid på vårdcentralen i morgon.",
+   "answer_start": 56.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag har en tid på vårdcentralen i morgon.",
+   "zh": "我明天诊所有预约。",
+   "end": 60.49
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.99,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren säger att jag ska vila.",
+   "answer_start": 68.74,
+   "answer_lang": "sv",
+   "answer_text": "Läkaren säger att jag ska vila.",
+   "zh": "医生说我应休息。",
+   "end": 71.86
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.36,
+   "orig_lang": "sv",
+   "orig_text": "Medicinen köper jag på apoteket.",
+   "answer_start": 80.77,
+   "answer_lang": "sv",
+   "answer_text": "Medicinen köper jag på apoteket.",
+   "zh": "药我在药房买。",
+   "end": 84.35
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.85,
+   "orig_lang": "sv",
+   "orig_text": "Jag dricker mycket vatten när det är varmt.",
+   "answer_start": 93.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker mycket vatten när det är varmt.",
+   "zh": "天热时我多喝水。",
+   "end": 96.78
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.28,
+   "orig_lang": "sv",
+   "orig_text": "Barnen borstar tänderna morgon och kväll.",
+   "answer_start": 105.79,
+   "answer_lang": "sv",
+   "answer_text": "Barnen borstar tänderna morgon och kväll.",
+   "zh": "孩子早晚刷牙。",
+   "end": 109.61
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.11,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att sova tillräckligt.",
+   "answer_start": 118.11,
+   "answer_lang": "sv",
+   "answer_text": "Det är viktigt att sova tillräckligt.",
+   "zh": "睡够重要。",
+   "end": 121.45
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-87-dialogue",
+ "episode": 87,
+ "mode": "dialogue",
+ "title_zh": "综合复习：住房 bostad",
+ "title_sv": "Repetition: bostad",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-87-dialogue.mp3",
+ "duration": 149.29,
+ "turns": [
+  {
+   "prompt_sv": "Var bor du?",
+   "model_sv": "Jag bor i en lägenhet nära centrum. Det är nära till bussen.",
+   "zh": "你住哪里？—市中心附近公寓，离公交近。"
+  },
+  {
+   "prompt_sv": "Hur många rum har lägenheten?",
+   "model_sv": "Den har tre rum och kök. Barnen har ett eget rum.",
+   "zh": "公寓几间房？—三室一厨，孩子有自己房间。"
+  },
+  {
+   "prompt_sv": "Vad betalar du i hyra?",
+   "model_sv": "Jag betalar sju tusen kronor i månaden. El ingår inte.",
+   "zh": "你房租多少？—每月7000克朗，不含电费。"
+  },
+  {
+   "prompt_sv": "Vad gör du om kranen läcker?",
+   "model_sv": "Jag ringer hyresvärden och berättar om problemet.",
+   "zh": "水龙头漏水怎么办？—打电话给房东说明问题。"
+  },
+  {
+   "prompt_sv": "Var tvättar du kläder?",
+   "model_sv": "Jag tvättar i tvättstugan i källaren. Jag bokar tid på tavlan.",
+   "zh": "你在哪里洗衣服？—地下室洗衣房，在板上预约。"
+  },
+  {
+   "prompt_sv": "Är det lugnt i området?",
+   "model_sv": "Ja, det är lugnt. Det finns en park och en lekplats nära.",
+   "zh": "小区安静吗？—安静，附近有公园游乐场。"
+  },
+  {
+   "prompt_sv": "Vad finns i köket?",
+   "model_sv": "Det finns spis, kylskåp och ett litet bord.",
+   "zh": "厨房有什么？—炉灶、冰箱和小桌子。"
+  },
+  {
+   "prompt_sv": "När flyttade du hit?",
+   "model_sv": "Jag flyttade hit för två år sedan. Jag trivs bra här.",
+   "zh": "你何时搬来？—两年前，很喜欢这里。"
+  },
+  {
+   "prompt_sv": "Vad gör du med soporna?",
+   "model_sv": "Jag sorterar soporna och lägger dem i olika kärl.",
+   "zh": "你如何处理垃圾？—分类放入不同容器。"
+  },
+  {
+   "prompt_sv": "Vill du flytta till ett större boende?",
+   "model_sv": "Kanske senare. Nu är lägenheten lagom för oss.",
+   "zh": "你想搬到更大住房吗？—也许以后，现在正合适。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Var bor du?",
+   "answer_start": 6.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor i en lägenhet nära centrum. Det är nära till bussen.",
+   "zh": "你住哪里？—市中心附近公寓，离公交近。",
+   "end": 12.78
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.28,
+   "orig_lang": "sv",
+   "orig_text": "Hur många rum har lägenheten?",
+   "answer_start": 23.04,
+   "answer_lang": "sv",
+   "answer_text": "Den har tre rum och kök. Barnen har ett eget rum.",
+   "zh": "公寓几间房？—三室一厨，孩子有自己房间。",
+   "end": 29.19
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.69,
+   "orig_lang": "sv",
+   "orig_text": "Vad betalar du i hyra?",
+   "answer_start": 38.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag betalar sju tusen kronor i månaden. El ingår inte.",
+   "zh": "你房租多少？—每月7000克朗，不含电费。",
+   "end": 44.79
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.29,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du om kranen läcker?",
+   "answer_start": 54.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag ringer hyresvärden och berättar om problemet.",
+   "zh": "水龙头漏水怎么办？—打电话给房东说明问题。",
+   "end": 58.87
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.37,
+   "orig_lang": "sv",
+   "orig_text": "Var tvättar du kläder?",
+   "answer_start": 67.84,
+   "answer_lang": "sv",
+   "answer_text": "Jag tvättar i tvättstugan i källaren. Jag bokar tid på tavlan.",
+   "zh": "你在哪里洗衣服？—地下室洗衣房，在板上预约。",
+   "end": 74.61
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.11,
+   "orig_lang": "sv",
+   "orig_text": "Är det lugnt i området?",
+   "answer_start": 83.51,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är lugnt. Det finns en park och en lekplats nära.",
+   "zh": "小区安静吗？—安静，附近有公园游乐场。",
+   "end": 89.85
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.35,
+   "orig_lang": "sv",
+   "orig_text": "Vad finns i köket?",
+   "answer_start": 98.49,
+   "answer_lang": "sv",
+   "answer_text": "Det finns spis, kylskåp och ett litet bord.",
+   "zh": "厨房有什么？—炉灶、冰箱和小桌子。",
+   "end": 102.88
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 104.38,
+   "orig_lang": "sv",
+   "orig_text": "När flyttade du hit?",
+   "answer_start": 111.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag flyttade hit för två år sedan. Jag trivs bra här.",
+   "zh": "你何时搬来？—两年前，很喜欢这里。",
+   "end": 117.85
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.35,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du med soporna?",
+   "answer_start": 126.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag sorterar soporna och lägger dem i olika kärl.",
+   "zh": "你如何处理垃圾？—分类放入不同容器。",
+   "end": 130.87
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.37,
+   "orig_lang": "sv",
+   "orig_text": "Vill du flytta till ett större boende?",
+   "answer_start": 141.59,
+   "answer_lang": "sv",
+   "answer_text": "Kanske senare. Nu är lägenheten lagom för oss.",
+   "zh": "你想搬到更大住房吗？—也许以后，现在正合适。",
+   "end": 147.32
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-17-dialogue",
+ "episode": 17,
+ "mode": "dialogue",
+ "title_zh": "情景问答：问路",
+ "title_sv": "Fråga om vägen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-17-dialogue.mp3",
+ "duration": 128.46,
+ "turns": [
+  {
+   "prompt_sv": "Ursäkta, var är stationen?",
+   "model_sv": "Stationen är rakt fram, sedan till vänster.",
+   "zh": "请问车站在哪里？—车站直走，然后左转。"
+  },
+  {
+   "prompt_sv": "Är det långt till centrum?",
+   "model_sv": "Nej, det är tio minuter att gå.",
+   "zh": "到市中心远吗？—不远，走路十分钟。"
+  },
+  {
+   "prompt_sv": "Var ligger apoteket?",
+   "model_sv": "Apoteket ligger bredvid banken.",
+   "zh": "药房在哪里？—药房在银行旁边。"
+  },
+  {
+   "prompt_sv": "Hur kommer jag till skolan?",
+   "model_sv": "Ta buss nummer tre och gå av vid torget.",
+   "zh": "我怎么去学校？—坐三路公交，在广场下车。"
+  },
+  {
+   "prompt_sv": "Finns det en affär här nära?",
+   "model_sv": "Ja, det finns en affär på nästa gata.",
+   "zh": "附近有商店吗？—有，下一条街有商店。"
+  },
+  {
+   "prompt_sv": "Är biblioteket öppet i dag?",
+   "model_sv": "Ja, det är öppet till klockan sex.",
+   "zh": "图书馆今天开门吗？—开，开到六点。"
+  },
+  {
+   "prompt_sv": "Kan du visa på kartan?",
+   "model_sv": "Ja, vi är här och sjukhuset är där.",
+   "zh": "你能在地图上指一下吗？—可以，我们在这里，医院在那里。"
+  },
+  {
+   "prompt_sv": "Går jag rätt väg till parken?",
+   "model_sv": "Ja, parken är bakom skolan.",
+   "zh": "我去公园走对了吗？—对，公园在学校后面。"
+  },
+  {
+   "prompt_sv": "Var är toaletten?",
+   "model_sv": "Toaletten är längst in till höger.",
+   "zh": "洗手间在哪里？—洗手间在最里面右边。"
+  },
+  {
+   "prompt_sv": "Tack för hjälpen!",
+   "model_sv": "Ingen orsak!",
+   "zh": "谢谢帮忙！—不客气！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, var är stationen?",
+   "answer_start": 8.63,
+   "answer_lang": "sv",
+   "answer_text": "Stationen är rakt fram, sedan till vänster.",
+   "zh": "请问车站在哪里？—车站直走，然后左转。",
+   "end": 13.05
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.55,
+   "orig_lang": "sv",
+   "orig_text": "Är det långt till centrum?",
+   "answer_start": 21.89,
+   "answer_lang": "sv",
+   "answer_text": "Nej, det är tio minuter att gå.",
+   "zh": "到市中心远吗？—不远，走路十分钟。",
+   "end": 25.15
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.65,
+   "orig_lang": "sv",
+   "orig_text": "Var ligger apoteket?",
+   "answer_start": 34.38,
+   "answer_lang": "sv",
+   "answer_text": "Apoteket ligger bredvid banken.",
+   "zh": "药房在哪里？—药房在银行旁边。",
+   "end": 37.95
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.45,
+   "orig_lang": "sv",
+   "orig_text": "Hur kommer jag till skolan?",
+   "answer_start": 46.86,
+   "answer_lang": "sv",
+   "answer_text": "Ta buss nummer tre och gå av vid torget.",
+   "zh": "我怎么去学校？—坐三路公交，在广场下车。",
+   "end": 50.74
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.24,
+   "orig_lang": "sv",
+   "orig_text": "Finns det en affär här nära?",
+   "answer_start": 60.23,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det finns en affär på nästa gata.",
+   "zh": "附近有商店吗？—有，下一条街有商店。",
+   "end": 63.88
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.38,
+   "orig_lang": "sv",
+   "orig_text": "Är biblioteket öppet i dag?",
+   "answer_start": 74.14,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är öppet till klockan sex.",
+   "zh": "图书馆今天开门吗？—开，开到六点。",
+   "end": 77.74
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.24,
+   "orig_lang": "sv",
+   "orig_text": "Kan du visa på kartan?",
+   "answer_start": 87.16,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi är här och sjukhuset är där.",
+   "zh": "你能在地图上指一下吗？—可以，我们在这里，医院在那里。",
+   "end": 90.93
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.43,
+   "orig_lang": "sv",
+   "orig_text": "Går jag rätt väg till parken?",
+   "answer_start": 100.22,
+   "answer_lang": "sv",
+   "answer_text": "Ja, parken är bakom skolan.",
+   "zh": "我去公园走对了吗？—对，公园在学校后面。",
+   "end": 103.8
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 105.3,
+   "orig_lang": "sv",
+   "orig_text": "Var är toaletten?",
+   "answer_start": 112.7,
+   "answer_lang": "sv",
+   "answer_text": "Toaletten är längst in till höger.",
+   "zh": "洗手间在哪里？—洗手间在最里面右边。",
+   "end": 116.18
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.68,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen!",
+   "answer_start": 124.05,
+   "answer_lang": "sv",
+   "answer_text": "Ingen orsak!",
+   "zh": "谢谢帮忙！—不客气！",
+   "end": 126.49
+  }
+ ]
+}

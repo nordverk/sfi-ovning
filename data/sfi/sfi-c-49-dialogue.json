@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-49-dialogue",
+ "episode": 49,
+ "mode": "dialogue",
+ "title_zh": "情景问答：和老板说话",
+ "title_sv": "Prata med chefen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-49-dialogue.mp3",
+ "duration": 162.1,
+ "turns": [
+  {
+   "prompt_sv": "Hej Maria, kan jag prata med dig en stund?",
+   "model_sv": "Ja, självklart. Vad gäller det?",
+   "zh": "你好玛丽亚，能和你聊一会儿吗？—当然。什么事？"
+  },
+  {
+   "prompt_sv": "Jag är sjuk i dag och kan inte jobba.",
+   "model_sv": "Okej, stanna hemma och vila. Krya på dig!",
+   "zh": "我今天生病，不能上班。—好，在家休息。祝康复！"
+  },
+  {
+   "prompt_sv": "Tack. Ska jag ringa igen i morgon?",
+   "model_sv": "Ja, ring på morgonen om du fortfarande är sjuk.",
+   "zh": "谢谢。明天还要打电话吗？—要，如果还病着早上打。"
+  },
+  {
+   "prompt_sv": "Kan jag byta pass med Johan på fredag?",
+   "model_sv": "Ja, om Johan säger ja går det bra.",
+   "zh": "周五我能和约翰换班吗？—可以，如果约翰同意就行。"
+  },
+  {
+   "prompt_sv": "Jag behöver ledigt en dag nästa vecka.",
+   "model_sv": "Vilken dag? Skriv det på listan så tittar jag.",
+   "zh": "下周我需要休假一天。—哪天？写在表上我看看。"
+  },
+  {
+   "prompt_sv": "På onsdag ska jag till vårdcentralen med mitt barn.",
+   "model_sv": "Det förstår jag. Vi hittar en lösning.",
+   "zh": "周三我要带孩子去诊所。—我理解。我们想办法。"
+  },
+  {
+   "prompt_sv": "Ursäkta, jag kommer sent i dag. Bussen var sen.",
+   "model_sv": "Det är okej. Tack för att du ringde.",
+   "zh": "不好意思，我今天迟到。公交晚了。—没关系。谢谢你打电话。"
+  },
+  {
+   "prompt_sv": "Kan du visa mig hur maskinen fungerar igen?",
+   "model_sv": "Ja, kom här så visar jag dig långsamt.",
+   "zh": "能再给我演示机器怎么用吗？—好，过来我慢慢演示。"
+  },
+  {
+   "prompt_sv": "När får jag min lön?",
+   "model_sv": "Lönen kommer den tjugofemte varje månad.",
+   "zh": "我什么时候发工资？—工资每月25号发。"
+  },
+  {
+   "prompt_sv": "Tack för hjälpen, Maria!",
+   "model_sv": "Varsågod. Du gör ett bra jobb.",
+   "zh": "谢谢帮忙，玛丽亚！—不客气。你工作做得好。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej Maria, kan jag prata med dig en stund?",
+   "answer_start": 10.38,
+   "answer_lang": "sv",
+   "answer_text": "Ja, självklart. Vad gäller det?",
+   "zh": "你好玛丽亚，能和你聊一会儿吗？—当然。什么事？",
+   "end": 15.09
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.59,
+   "orig_lang": "sv",
+   "orig_text": "Jag är sjuk i dag och kan inte jobba.",
+   "answer_start": 25.61,
+   "answer_lang": "sv",
+   "answer_text": "Okej, stanna hemma och vila. Krya på dig!",
+   "zh": "我今天生病，不能上班。—好，在家休息。祝康复！",
+   "end": 31.47
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 32.97,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Ska jag ringa igen i morgon?",
+   "answer_start": 45.23,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ring på morgonen om du fortfarande är sjuk.",
+   "zh": "谢谢。明天还要打电话吗？—要，如果还病着早上打。",
+   "end": 49.48
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 50.98,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag byta pass med Johan på fredag?",
+   "answer_start": 60.06,
+   "answer_lang": "sv",
+   "answer_text": "Ja, om Johan säger ja går det bra.",
+   "zh": "周五我能和约翰换班吗？—可以，如果约翰同意就行。",
+   "end": 63.42
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.92,
+   "orig_lang": "sv",
+   "orig_text": "Jag behöver ledigt en dag nästa vecka.",
+   "answer_start": 74.98,
+   "answer_lang": "sv",
+   "answer_text": "Vilken dag? Skriv det på listan så tittar jag.",
+   "zh": "下周我需要休假一天。—哪天？写在表上我看看。",
+   "end": 80.24
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.74,
+   "orig_lang": "sv",
+   "orig_text": "På onsdag ska jag till vårdcentralen med mitt barn.",
+   "answer_start": 92.32,
+   "answer_lang": "sv",
+   "answer_text": "Det förstår jag. Vi hittar en lösning.",
+   "zh": "周三我要带孩子去诊所。—我理解。我们想办法。",
+   "end": 97.26
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.76,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, jag kommer sent i dag. Bussen var sen.",
+   "answer_start": 113.36,
+   "answer_lang": "sv",
+   "answer_text": "Det är okej. Tack för att du ringde.",
+   "zh": "不好意思，我今天迟到。公交晚了。—没关系。谢谢你打电话。",
+   "end": 117.82
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.32,
+   "orig_lang": "sv",
+   "orig_text": "Kan du visa mig hur maskinen fungerar igen?",
+   "answer_start": 129.51,
+   "answer_lang": "sv",
+   "answer_text": "Ja, kom här så visar jag dig långsamt.",
+   "zh": "能再给我演示机器怎么用吗？—好，过来我慢慢演示。",
+   "end": 133.28
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 134.78,
+   "orig_lang": "sv",
+   "orig_text": "När får jag min lön?",
+   "answer_start": 141.79,
+   "answer_lang": "sv",
+   "answer_text": "Lönen kommer den tjugofemte varje månad.",
+   "zh": "我什么时候发工资？—工资每月25号发。",
+   "end": 145.73
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.23,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen, Maria!",
+   "answer_start": 155.41,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod. Du gör ett bra jobb.",
+   "zh": "谢谢帮忙，玛丽亚！—不客气。你工作做得好。",
+   "end": 160.13
+  }
+ ]
+}

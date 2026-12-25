@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-22-dictation",
+ "episode": 22,
+ "mode": "dictation",
+ "title_zh": "听写：简单指令",
+ "title_sv": "Enkla instruktioner",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-22-dictation.mp3",
+ "duration": 117.28,
+ "turns": [
+  {
+   "prompt_sv": "Öppna boken på sidan tio.",
+   "model_sv": "Öppna boken på sidan tio.",
+   "zh": "打开书到第十页。"
+  },
+  {
+   "prompt_sv": "Läs texten högt, tack.",
+   "model_sv": "Läs texten högt, tack.",
+   "zh": "请大声读课文。"
+  },
+  {
+   "prompt_sv": "Skriv ditt namn här.",
+   "model_sv": "Skriv ditt namn här.",
+   "zh": "在这里写你的名字。"
+  },
+  {
+   "prompt_sv": "Lyssna och repetera efter mig.",
+   "model_sv": "Lyssna och repetera efter mig.",
+   "zh": "听，然后跟我重复。"
+  },
+  {
+   "prompt_sv": "Stäng dörren, tack.",
+   "model_sv": "Stäng dörren, tack.",
+   "zh": "请关门。"
+  },
+  {
+   "prompt_sv": "Kom i tid till lektionen.",
+   "model_sv": "Kom i tid till lektionen.",
+   "zh": "准时来上课。"
+  },
+  {
+   "prompt_sv": "Ta med penna och papper.",
+   "model_sv": "Ta med penna och papper.",
+   "zh": "带笔和纸来。"
+  },
+  {
+   "prompt_sv": "Ring mig i morgon kväll.",
+   "model_sv": "Ring mig i morgon kväll.",
+   "zh": "明天晚上给我打电话。"
+  },
+  {
+   "prompt_sv": "Vänta här en liten stund.",
+   "model_sv": "Vänta här en liten stund.",
+   "zh": "在这里等一会儿。"
+  },
+  {
+   "prompt_sv": "Gör läxan till på fredag.",
+   "model_sv": "Gör läxan till på fredag.",
+   "zh": "周五前做完作业。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Öppna boken på sidan tio.",
+   "answer_start": 7.89,
+   "answer_lang": "sv",
+   "answer_text": "Öppna boken på sidan tio.",
+   "zh": "打开书到第十页。",
+   "end": 11.06
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.56,
+   "orig_lang": "sv",
+   "orig_text": "Läs texten högt, tack.",
+   "answer_start": 20.51,
+   "answer_lang": "sv",
+   "answer_text": "Läs texten högt, tack.",
+   "zh": "请大声读课文。",
+   "end": 24.01
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.51,
+   "orig_lang": "sv",
+   "orig_text": "Skriv ditt namn här.",
+   "answer_start": 31.79,
+   "answer_lang": "sv",
+   "answer_text": "Skriv ditt namn här.",
+   "zh": "在这里写你的名字。",
+   "end": 34.53
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.03,
+   "orig_lang": "sv",
+   "orig_text": "Lyssna och repetera efter mig.",
+   "answer_start": 43.75,
+   "answer_lang": "sv",
+   "answer_text": "Lyssna och repetera efter mig.",
+   "zh": "听，然后跟我重复。",
+   "end": 47.08
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.58,
+   "orig_lang": "sv",
+   "orig_text": "Stäng dörren, tack.",
+   "answer_start": 55.27,
+   "answer_lang": "sv",
+   "answer_text": "Stäng dörren, tack.",
+   "zh": "请关门。",
+   "end": 58.05
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.55,
+   "orig_lang": "sv",
+   "orig_text": "Kom i tid till lektionen.",
+   "answer_start": 66.69,
+   "answer_lang": "sv",
+   "answer_text": "Kom i tid till lektionen.",
+   "zh": "准时来上课。",
+   "end": 69.69
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 71.19,
+   "orig_lang": "sv",
+   "orig_text": "Ta med penna och papper.",
+   "answer_start": 77.82,
+   "answer_lang": "sv",
+   "answer_text": "Ta med penna och papper.",
+   "zh": "带笔和纸来。",
+   "end": 80.82
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 82.32,
+   "orig_lang": "sv",
+   "orig_text": "Ring mig i morgon kväll.",
+   "answer_start": 89.0,
+   "answer_lang": "sv",
+   "answer_text": "Ring mig i morgon kväll.",
+   "zh": "明天晚上给我打电话。",
+   "end": 91.91
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 93.41,
+   "orig_lang": "sv",
+   "orig_text": "Vänta här en liten stund.",
+   "answer_start": 100.55,
+   "answer_lang": "sv",
+   "answer_text": "Vänta här en liten stund.",
+   "zh": "在这里等一会儿。",
+   "end": 103.6
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 105.1,
+   "orig_lang": "sv",
+   "orig_text": "Gör läxan till på fredag.",
+   "answer_start": 112.41,
+   "answer_lang": "sv",
+   "answer_text": "Gör läxan till på fredag.",
+   "zh": "周五前做完作业。",
+   "end": 115.32
+  }
+ ]
+}

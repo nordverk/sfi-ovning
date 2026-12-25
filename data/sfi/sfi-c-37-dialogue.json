@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-37-dialogue",
+ "episode": 37,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在医生那里",
+ "title_sv": "Hos läkaren",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-37-dialogue.mp3",
+ "duration": 169.5,
+ "turns": [
+  {
+   "prompt_sv": "Hej, vad kan jag hjälpa dig med i dag?",
+   "model_sv": "Hej. Jag har hostat i en vecka.",
+   "zh": "你好，今天我能帮你什么？—你好。我咳嗽一周了。"
+  },
+  {
+   "prompt_sv": "Har du feber?",
+   "model_sv": "Ja, i går hade jag trettioåtta grader.",
+   "zh": "你发烧吗？—是的，昨天38度。"
+  },
+  {
+   "prompt_sv": "Har du ont någonstans?",
+   "model_sv": "Jag har ont i halsen och i bröstet när jag hostar.",
+   "zh": "你哪里疼？—咳嗽时喉咙和胸口疼。"
+  },
+  {
+   "prompt_sv": "Tar du någon medicin nu?",
+   "model_sv": "Nej, bara tabletter mot feber ibland.",
+   "zh": "你现在吃药吗？—不，只是偶尔吃退烧片。"
+  },
+  {
+   "prompt_sv": "Är du allergisk mot någon medicin?",
+   "model_sv": "Nej, det tror jag inte.",
+   "zh": "你对药物过敏吗？—不，我觉得没有。"
+  },
+  {
+   "prompt_sv": "Jag ska lyssna på dina lungor. Andas djupt.",
+   "model_sv": "Okej. Är det farligt?",
+   "zh": "我听听你的肺。深呼吸。—好。危险吗？"
+  },
+  {
+   "prompt_sv": "Nej, det är en vanlig förkylning. Du ska vila hemma.",
+   "model_sv": "Ska jag ta antibiotika?",
+   "zh": "不，是普通感冒。你要在家休息。—要吃抗生素吗？"
+  },
+  {
+   "prompt_sv": "Nej, antibiotika hjälper inte mot förkylning.",
+   "model_sv": "Förstår. När kan jag gå till jobbet igen?",
+   "zh": "不，抗生素对感冒没用。—明白。我什么时候能回去上班？"
+  },
+  {
+   "prompt_sv": "Vila tre dagar. Ring igen om febern blir högre.",
+   "model_sv": "Tack, doktor. Jag vilar hemma.",
+   "zh": "休息三天。发烧更高再打电话。—谢谢医生。我在家休息。"
+  },
+  {
+   "prompt_sv": "Här är ett recept på hostmedicin. Hämta den på apoteket.",
+   "model_sv": "Tack så mycket. Hej då!",
+   "zh": "这是止咳药处方，去药房取。—非常感谢。再见！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, vad kan jag hjälpa dig med i dag?",
+   "answer_start": 9.15,
+   "answer_lang": "sv",
+   "answer_text": "Hej. Jag har hostat i en vecka.",
+   "zh": "你好，今天我能帮你什么？—你好。我咳嗽一周了。",
+   "end": 13.62
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.12,
+   "orig_lang": "sv",
+   "orig_text": "Har du feber?",
+   "answer_start": 21.48,
+   "answer_lang": "sv",
+   "answer_text": "Ja, i går hade jag trettioåtta grader.",
+   "zh": "你发烧吗？—是的，昨天38度。",
+   "end": 25.35
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.85,
+   "orig_lang": "sv",
+   "orig_text": "Har du ont någonstans?",
+   "answer_start": 34.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag har ont i halsen och i bröstet när jag hostar.",
+   "zh": "你哪里疼？—咳嗽时喉咙和胸口疼。",
+   "end": 38.7
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.2,
+   "orig_lang": "sv",
+   "orig_text": "Tar du någon medicin nu?",
+   "answer_start": 48.32,
+   "answer_lang": "sv",
+   "answer_text": "Nej, bara tabletter mot feber ibland.",
+   "zh": "你现在吃药吗？—不，只是偶尔吃退烧片。",
+   "end": 52.35
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.85,
+   "orig_lang": "sv",
+   "orig_text": "Är du allergisk mot någon medicin?",
+   "answer_start": 63.71,
+   "answer_lang": "sv",
+   "answer_text": "Nej, det tror jag inte.",
+   "zh": "你对药物过敏吗？—不，我觉得没有。",
+   "end": 66.52
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.02,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska lyssna på dina lungor. Andas djupt.",
+   "answer_start": 81.9,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Är det farligt?",
+   "zh": "我听听你的肺。深呼吸。—好。危险吗？",
+   "end": 85.77
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.27,
+   "orig_lang": "sv",
+   "orig_text": "Nej, det är en vanlig förkylning. Du ska vila hemma.",
+   "answer_start": 102.25,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag ta antibiotika?",
+   "zh": "不，是普通感冒。你要在家休息。—要吃抗生素吗？",
+   "end": 105.13
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.63,
+   "orig_lang": "sv",
+   "orig_text": "Nej, antibiotika hjälper inte mot förkylning.",
+   "answer_start": 118.63,
+   "answer_lang": "sv",
+   "answer_text": "Förstår. När kan jag gå till jobbet igen?",
+   "zh": "不，抗生素对感冒没用。—明白。我什么时候能回去上班？",
+   "end": 123.27
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 124.77,
+   "orig_lang": "sv",
+   "orig_text": "Vila tre dagar. Ring igen om febern blir högre.",
+   "answer_start": 140.2,
+   "answer_lang": "sv",
+   "answer_text": "Tack, doktor. Jag vilar hemma.",
+   "zh": "休息三天。发烧更高再打电话。—谢谢医生。我在家休息。",
+   "end": 145.17
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 146.67,
+   "orig_lang": "sv",
+   "orig_text": "Här är ett recept på hostmedicin. Hämta den på apoteket.",
+   "answer_start": 163.6,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Hej då!",
+   "zh": "这是止咳药处方，去药房取。—非常感谢。再见！",
+   "end": 167.54
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-98-shadowing",
+ "episode": 98,
+ "mode": "shadowing",
+ "title_zh": "跟读：住房 bostad",
+ "title_sv": "Bostad",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-98-shadowing.mp3",
+ "duration": 126.32,
+ "turns": [
+  {
+   "prompt_sv": "Jag bor i en lägenhet med tre rum.",
+   "model_sv": "Jag bor i en lägenhet med tre rum.",
+   "zh": "我住三居室公寓。"
+  },
+  {
+   "prompt_sv": "Hyran betalar jag i slutet av månaden.",
+   "model_sv": "Hyran betalar jag i slutet av månaden.",
+   "zh": "房租我月底付。"
+  },
+  {
+   "prompt_sv": "Köket är litet men ljust och fint.",
+   "model_sv": "Köket är litet men ljust och fint.",
+   "zh": "厨房小但明亮漂亮。"
+  },
+  {
+   "prompt_sv": "Jag tvättar kläder i tvättstugan.",
+   "model_sv": "Jag tvättar kläder i tvättstugan.",
+   "zh": "我在洗衣房洗衣服。"
+  },
+  {
+   "prompt_sv": "Grannarna är lugna och trevliga.",
+   "model_sv": "Grannarna är lugna och trevliga.",
+   "zh": "邻居安静友好。"
+  },
+  {
+   "prompt_sv": "Det finns en park nära vårt hus.",
+   "model_sv": "Det finns en park nära vårt hus.",
+   "zh": "我们房子附近有公园。"
+  },
+  {
+   "prompt_sv": "Om något går sönder ringer jag hyresvärden.",
+   "model_sv": "Om något går sönder ringer jag hyresvärden.",
+   "zh": "东西坏了我打电话给房东。"
+  },
+  {
+   "prompt_sv": "Vi sorterar soporna varje dag.",
+   "model_sv": "Vi sorterar soporna varje dag.",
+   "zh": "我们每天垃圾分类。"
+  },
+  {
+   "prompt_sv": "På balkongen dricker vi kaffe på sommaren.",
+   "model_sv": "På balkongen dricker vi kaffe på sommaren.",
+   "zh": "夏天我们在阳台喝咖啡。"
+  },
+  {
+   "prompt_sv": "Jag trivs bra i mitt område.",
+   "model_sv": "Jag trivs bra i mitt område.",
+   "zh": "我很喜欢我的小区。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag bor i en lägenhet med tre rum.",
+   "answer_start": 7.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor i en lägenhet med tre rum.",
+   "zh": "我住三居室公寓。",
+   "end": 11.21
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.71,
+   "orig_lang": "sv",
+   "orig_text": "Hyran betalar jag i slutet av månaden.",
+   "answer_start": 20.82,
+   "answer_lang": "sv",
+   "answer_text": "Hyran betalar jag i slutet av månaden.",
+   "zh": "房租我月底付。",
+   "end": 24.73
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.23,
+   "orig_lang": "sv",
+   "orig_text": "Köket är litet men ljust och fint.",
+   "answer_start": 34.5,
+   "answer_lang": "sv",
+   "answer_text": "Köket är litet men ljust och fint.",
+   "zh": "厨房小但明亮漂亮。",
+   "end": 38.58
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.08,
+   "orig_lang": "sv",
+   "orig_text": "Jag tvättar kläder i tvättstugan.",
+   "answer_start": 47.29,
+   "answer_lang": "sv",
+   "answer_text": "Jag tvättar kläder i tvättstugan.",
+   "zh": "我在洗衣房洗衣服。",
+   "end": 50.79
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.29,
+   "orig_lang": "sv",
+   "orig_text": "Grannarna är lugna och trevliga.",
+   "answer_start": 59.2,
+   "answer_lang": "sv",
+   "answer_text": "Grannarna är lugna och trevliga.",
+   "zh": "邻居安静友好。",
+   "end": 62.82
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.32,
+   "orig_lang": "sv",
+   "orig_text": "Det finns en park nära vårt hus.",
+   "answer_start": 71.33,
+   "answer_lang": "sv",
+   "answer_text": "Det finns en park nära vårt hus.",
+   "zh": "我们房子附近有公园。",
+   "end": 74.76
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.26,
+   "orig_lang": "sv",
+   "orig_text": "Om något går sönder ringer jag hyresvärden.",
+   "answer_start": 84.68,
+   "answer_lang": "sv",
+   "answer_text": "Om något går sönder ringer jag hyresvärden.",
+   "zh": "东西坏了我打电话给房东。",
+   "end": 88.57
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.07,
+   "orig_lang": "sv",
+   "orig_text": "Vi sorterar soporna varje dag.",
+   "answer_start": 96.82,
+   "answer_lang": "sv",
+   "answer_text": "Vi sorterar soporna varje dag.",
+   "zh": "我们每天垃圾分类。",
+   "end": 100.16
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.66,
+   "orig_lang": "sv",
+   "orig_text": "På balkongen dricker vi kaffe på sommaren.",
+   "answer_start": 109.17,
+   "answer_lang": "sv",
+   "answer_text": "På balkongen dricker vi kaffe på sommaren.",
+   "zh": "夏天我们在阳台喝咖啡。",
+   "end": 112.86
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.36,
+   "orig_lang": "sv",
+   "orig_text": "Jag trivs bra i mitt område.",
+   "answer_start": 121.07,
+   "answer_lang": "sv",
+   "answer_text": "Jag trivs bra i mitt område.",
+   "zh": "我很喜欢我的小区。",
+   "end": 124.36
+  }
+ ]
+}

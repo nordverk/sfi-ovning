@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-45-dialogue",
+ "episode": 45,
+ "mode": "dialogue",
+ "title_zh": "情景问答：孩子生病了，打电话请假",
+ "title_sv": "Barnet är sjukt – ringa skolan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-45-dialogue.mp3",
+ "duration": 161.75,
+ "turns": [
+  {
+   "prompt_sv": "Hej, det här är pappa till Sara i klass ett.",
+   "model_sv": "Hej! Är Sara sjuk i dag?",
+   "zh": "你好，我是一年级萨拉的爸爸。—你好！萨拉今天生病了吗？"
+  },
+  {
+   "prompt_sv": "Ja, hon har feber och ont i halsen.",
+   "model_sv": "Stackars Sara. Hon ska stanna hemma i dag.",
+   "zh": "是的，她发烧喉咙疼。—可怜的萨拉。她今天在家休息。"
+  },
+  {
+   "prompt_sv": "Hon hostar också och är mycket trött.",
+   "model_sv": "Ge henne vatten och låt henne vila.",
+   "zh": "她还咳嗽，很累。—给她喝水，让她休息。"
+  },
+  {
+   "prompt_sv": "Ska jag ringa vårdcentralen?",
+   "model_sv": "Om febern är hög i morgon också, ring 1177.",
+   "zh": "我要给诊所打电话吗？—如果明天还高烧，打1177。"
+  },
+  {
+   "prompt_sv": "När kan hon gå till skolan igen?",
+   "model_sv": "Hon ska vara frisk en hel dag först.",
+   "zh": "她什么时候能回学校？—她要先完全好一整天。"
+  },
+  {
+   "prompt_sv": "Jag stannar hemma med henne i dag.",
+   "model_sv": "Okej. Du kan anmäla vab till Försäkringskassan.",
+   "zh": "我今天在家陪她。—好。你可以向社保局申报护理孩子假。"
+  },
+  {
+   "prompt_sv": "Har klassen läxor i dag?",
+   "model_sv": "Nej, inga läxor i dag. Hon kan läsa en bok hemma.",
+   "zh": "今天班级有作业吗？—没有作业。她可以在家读本书。"
+  },
+  {
+   "prompt_sv": "Tack. Jag ringer igen i morgon.",
+   "model_sv": "Bra. Krya på Sara!",
+   "zh": "谢谢。我明天再打电话。—好。祝萨拉康复！"
+  },
+  {
+   "prompt_sv": "Ursäkta, kan du säga det en gång till, långsamt?",
+   "model_sv": "Självklart. Sara ska vila hemma i dag och i morgon.",
+   "zh": "不好意思，能慢慢再说一遍吗？—当然。萨拉今天和明天在家休息。"
+  },
+  {
+   "prompt_sv": "Nu förstår jag. Tack så mycket!",
+   "model_sv": "Varsågod. Hej då!",
+   "zh": "现在我明白了。非常感谢！—不客气。再见！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, det här är pappa till Sara i klass ett.",
+   "answer_start": 10.9,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Är Sara sjuk i dag?",
+   "zh": "你好，我是一年级萨拉的爸爸。—你好！萨拉今天生病了吗？",
+   "end": 15.05
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.55,
+   "orig_lang": "sv",
+   "orig_text": "Ja, hon har feber och ont i halsen.",
+   "answer_start": 27.07,
+   "answer_lang": "sv",
+   "answer_text": "Stackars Sara. Hon ska stanna hemma i dag.",
+   "zh": "是的，她发烧喉咙疼。—可怜的萨拉。她今天在家休息。",
+   "end": 32.32
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.82,
+   "orig_lang": "sv",
+   "orig_text": "Hon hostar också och är mycket trött.",
+   "answer_start": 42.65,
+   "answer_lang": "sv",
+   "answer_text": "Ge henne vatten och låt henne vila.",
+   "zh": "她还咳嗽，很累。—给她喝水，让她休息。",
+   "end": 46.13
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 47.63,
+   "orig_lang": "sv",
+   "orig_text": "Ska jag ringa vårdcentralen?",
+   "answer_start": 55.75,
+   "answer_lang": "sv",
+   "answer_text": "Om febern är hög i morgon också, ring 1177.",
+   "zh": "我要给诊所打电话吗？—如果明天还高烧，打1177。",
+   "end": 61.17
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.67,
+   "orig_lang": "sv",
+   "orig_text": "När kan hon gå till skolan igen?",
+   "answer_start": 71.11,
+   "answer_lang": "sv",
+   "answer_text": "Hon ska vara frisk en hel dag först.",
+   "zh": "她什么时候能回学校？—她要先完全好一整天。",
+   "end": 74.81
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.31,
+   "orig_lang": "sv",
+   "orig_text": "Jag stannar hemma med henne i dag.",
+   "answer_start": 84.42,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Du kan anmäla vab till Försäkringskassan.",
+   "zh": "我今天在家陪她。—好。你可以向社保局申报护理孩子假。",
+   "end": 90.11
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.61,
+   "orig_lang": "sv",
+   "orig_text": "Har klassen läxor i dag?",
+   "answer_start": 99.72,
+   "answer_lang": "sv",
+   "answer_text": "Nej, inga läxor i dag. Hon kan läsa en bok hemma.",
+   "zh": "今天班级有作业吗？—没有作业。她可以在家读本书。",
+   "end": 105.77
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.27,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Jag ringer igen i morgon.",
+   "answer_start": 119.34,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Krya på Sara!",
+   "zh": "谢谢。我明天再打电话。—好。祝萨拉康复！",
+   "end": 123.25
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 124.75,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, kan du säga det en gång till, långsamt?",
+   "answer_start": 136.63,
+   "answer_lang": "sv",
+   "answer_text": "Självklart. Sara ska vila hemma i dag och i morgon.",
+   "zh": "不好意思，能慢慢再说一遍吗？—当然。萨拉今天和明天在家休息。",
+   "end": 142.53
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 144.03,
+   "orig_lang": "sv",
+   "orig_text": "Nu förstår jag. Tack så mycket!",
+   "answer_start": 155.9,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod. Hej då!",
+   "zh": "现在我明白了。非常感谢！—不客气。再见！",
+   "end": 159.79
+  }
+ ]
+}

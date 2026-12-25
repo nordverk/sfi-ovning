@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-42-shadowing",
+ "episode": 42,
+ "mode": "shadowing",
+ "title_zh": "跟读：幼儿园的一天",
+ "title_sv": "En dag på förskolan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-42-shadowing.mp3",
+ "duration": 134.03,
+ "turns": [
+  {
+   "prompt_sv": "Barnen kommer till förskolan på morgonen.",
+   "model_sv": "Barnen kommer till förskolan på morgonen.",
+   "zh": "孩子们早上来到幼儿园。"
+  },
+  {
+   "prompt_sv": "Först äter de frukost tillsammans.",
+   "model_sv": "Först äter de frukost tillsammans.",
+   "zh": "先一起吃早餐。"
+  },
+  {
+   "prompt_sv": "Sedan leker de inne med bilar och dockor.",
+   "model_sv": "Sedan leker de inne med bilar och dockor.",
+   "zh": "然后在室内玩汽车和娃娃。"
+  },
+  {
+   "prompt_sv": "Klockan tio går alla ut på gården.",
+   "model_sv": "Klockan tio går alla ut på gården.",
+   "zh": "10点大家去院子里。"
+  },
+  {
+   "prompt_sv": "De springer, gungar och leker i sanden.",
+   "model_sv": "De springer, gungar och leker i sanden.",
+   "zh": "他们跑步、荡秋千、玩沙子。"
+  },
+  {
+   "prompt_sv": "Till lunch äter barnen pasta och grönsaker.",
+   "model_sv": "Till lunch äter barnen pasta och grönsaker.",
+   "zh": "午饭孩子吃意面和蔬菜。"
+  },
+  {
+   "prompt_sv": "Efter lunch lyssnar de på en saga.",
+   "model_sv": "Efter lunch lyssnar de på en saga.",
+   "zh": "午饭后他们听故事。"
+  },
+  {
+   "prompt_sv": "På eftermiddagen ritar de och sjunger sånger.",
+   "model_sv": "På eftermiddagen ritar de och sjunger sånger.",
+   "zh": "下午他们画画唱歌。"
+  },
+  {
+   "prompt_sv": "Personalen hjälper barnen att ta på sig kläderna.",
+   "model_sv": "Personalen hjälper barnen att ta på sig kläderna.",
+   "zh": "工作人员帮孩子穿衣服。"
+  },
+  {
+   "prompt_sv": "Föräldrarna hämtar barnen på eftermiddagen.",
+   "model_sv": "Föräldrarna hämtar barnen på eftermiddagen.",
+   "zh": "家长下午接孩子。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Barnen kommer till förskolan på morgonen.",
+   "answer_start": 7.71,
+   "answer_lang": "sv",
+   "answer_text": "Barnen kommer till förskolan på morgonen.",
+   "zh": "孩子们早上来到幼儿园。",
+   "end": 11.34
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.84,
+   "orig_lang": "sv",
+   "orig_text": "Först äter de frukost tillsammans.",
+   "answer_start": 20.4,
+   "answer_lang": "sv",
+   "answer_text": "Först äter de frukost tillsammans.",
+   "zh": "先一起吃早餐。",
+   "end": 24.09
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.59,
+   "orig_lang": "sv",
+   "orig_text": "Sedan leker de inne med bilar och dockor.",
+   "answer_start": 33.51,
+   "answer_lang": "sv",
+   "answer_text": "Sedan leker de inne med bilar och dockor.",
+   "zh": "然后在室内玩汽车和娃娃。",
+   "end": 37.42
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.92,
+   "orig_lang": "sv",
+   "orig_text": "Klockan tio går alla ut på gården.",
+   "answer_start": 46.43,
+   "answer_lang": "sv",
+   "answer_text": "Klockan tio går alla ut på gården.",
+   "zh": "10点大家去院子里。",
+   "end": 50.13
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.63,
+   "orig_lang": "sv",
+   "orig_text": "De springer, gungar och leker i sanden.",
+   "answer_start": 59.99,
+   "answer_lang": "sv",
+   "answer_text": "De springer, gungar och leker i sanden.",
+   "zh": "他们跑步、荡秋千、玩沙子。",
+   "end": 64.36
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.86,
+   "orig_lang": "sv",
+   "orig_text": "Till lunch äter barnen pasta och grönsaker.",
+   "answer_start": 74.28,
+   "answer_lang": "sv",
+   "answer_text": "Till lunch äter barnen pasta och grönsaker.",
+   "zh": "午饭孩子吃意面和蔬菜。",
+   "end": 78.45
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.95,
+   "orig_lang": "sv",
+   "orig_text": "Efter lunch lyssnar de på en saga.",
+   "answer_start": 87.11,
+   "answer_lang": "sv",
+   "answer_text": "Efter lunch lyssnar de på en saga.",
+   "zh": "午饭后他们听故事。",
+   "end": 90.57
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.07,
+   "orig_lang": "sv",
+   "orig_text": "På eftermiddagen ritar de och sjunger sånger.",
+   "answer_start": 100.28,
+   "answer_lang": "sv",
+   "answer_text": "På eftermiddagen ritar de och sjunger sånger.",
+   "zh": "下午他们画画唱歌。",
+   "end": 104.63
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.13,
+   "orig_lang": "sv",
+   "orig_text": "Personalen hjälper barnen att ta på sig kläderna.",
+   "answer_start": 114.39,
+   "answer_lang": "sv",
+   "answer_text": "Personalen hjälper barnen att ta på sig kläderna.",
+   "zh": "工作人员帮孩子穿衣服。",
+   "end": 118.45
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.95,
+   "orig_lang": "sv",
+   "orig_text": "Föräldrarna hämtar barnen på eftermiddagen.",
+   "answer_start": 127.96,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrarna hämtar barnen på eftermiddagen.",
+   "zh": "家长下午接孩子。",
+   "end": 132.07
+  }
+ ]
+}

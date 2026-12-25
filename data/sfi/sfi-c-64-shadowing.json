@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-64-shadowing",
+ "episode": 64,
+ "mode": "shadowing",
+ "title_zh": "跟读：兴趣爱好和运动",
+ "title_sv": "Intressen och sport",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-64-shadowing.mp3",
+ "duration": 120.91,
+ "turns": [
+  {
+   "prompt_sv": "På fritiden tycker jag om att läsa.",
+   "model_sv": "På fritiden tycker jag om att läsa.",
+   "zh": "业余时间我喜欢看书。"
+  },
+  {
+   "prompt_sv": "Jag springer i parken varje morgon.",
+   "model_sv": "Jag springer i parken varje morgon.",
+   "zh": "我每天早上在公园跑步。"
+  },
+  {
+   "prompt_sv": "Hon spelar fotboll på söndagar.",
+   "model_sv": "Hon spelar fotboll på söndagar.",
+   "zh": "她周日踢足球。"
+  },
+  {
+   "prompt_sv": "Vi simmar i simhallen på fredagar.",
+   "model_sv": "Vi simmar i simhallen på fredagar.",
+   "zh": "我们周五在游泳馆游泳。"
+  },
+  {
+   "prompt_sv": "Jag lyssnar på musik hemma.",
+   "model_sv": "Jag lyssnar på musik hemma.",
+   "zh": "我在家听音乐。"
+  },
+  {
+   "prompt_sv": "Han cyklar till jobbet varje dag.",
+   "model_sv": "Han cyklar till jobbet varje dag.",
+   "zh": "他每天骑车上班。"
+  },
+  {
+   "prompt_sv": "Jag målar och fotograferar på helgen.",
+   "model_sv": "Jag målar och fotograferar på helgen.",
+   "zh": "我周末画画和拍照。"
+  },
+  {
+   "prompt_sv": "Träning är bra för hälsan.",
+   "model_sv": "Träning är bra för hälsan.",
+   "zh": "锻炼对健康好。"
+  },
+  {
+   "prompt_sv": "Vi promenerar i skogen tillsammans.",
+   "model_sv": "Vi promenerar i skogen tillsammans.",
+   "zh": "我们一起在森林散步。"
+  },
+  {
+   "prompt_sv": "Jag går på gym två gånger i veckan.",
+   "model_sv": "Jag går på gym två gånger i veckan.",
+   "zh": "我一周去两次健身房。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "På fritiden tycker jag om att läsa.",
+   "answer_start": 7.11,
+   "answer_lang": "sv",
+   "answer_text": "På fritiden tycker jag om att läsa.",
+   "zh": "业余时间我喜欢看书。",
+   "end": 10.35
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 11.85,
+   "orig_lang": "sv",
+   "orig_text": "Jag springer i parken varje morgon.",
+   "answer_start": 19.11,
+   "answer_lang": "sv",
+   "answer_text": "Jag springer i parken varje morgon.",
+   "zh": "我每天早上在公园跑步。",
+   "end": 22.56
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.06,
+   "orig_lang": "sv",
+   "orig_text": "Hon spelar fotboll på söndagar.",
+   "answer_start": 31.12,
+   "answer_lang": "sv",
+   "answer_text": "Hon spelar fotboll på söndagar.",
+   "zh": "她周日踢足球。",
+   "end": 34.72
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.22,
+   "orig_lang": "sv",
+   "orig_text": "Vi simmar i simhallen på fredagar.",
+   "answer_start": 43.63,
+   "answer_lang": "sv",
+   "answer_text": "Vi simmar i simhallen på fredagar.",
+   "zh": "我们周五在游泳馆游泳。",
+   "end": 47.42
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.92,
+   "orig_lang": "sv",
+   "orig_text": "Jag lyssnar på musik hemma.",
+   "answer_start": 55.17,
+   "answer_lang": "sv",
+   "answer_text": "Jag lyssnar på musik hemma.",
+   "zh": "我在家听音乐。",
+   "end": 58.07
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.57,
+   "orig_lang": "sv",
+   "orig_text": "Han cyklar till jobbet varje dag.",
+   "answer_start": 66.53,
+   "answer_lang": "sv",
+   "answer_text": "Han cyklar till jobbet varje dag.",
+   "zh": "他每天骑车上班。",
+   "end": 69.7
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 71.2,
+   "orig_lang": "sv",
+   "orig_text": "Jag målar och fotograferar på helgen.",
+   "answer_start": 78.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag målar och fotograferar på helgen.",
+   "zh": "我周末画画和拍照。",
+   "end": 82.65
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.15,
+   "orig_lang": "sv",
+   "orig_text": "Träning är bra för hälsan.",
+   "answer_start": 90.71,
+   "answer_lang": "sv",
+   "answer_text": "Träning är bra för hälsan.",
+   "zh": "锻炼对健康好。",
+   "end": 93.97
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 95.47,
+   "orig_lang": "sv",
+   "orig_text": "Vi promenerar i skogen tillsammans.",
+   "answer_start": 103.08,
+   "answer_lang": "sv",
+   "answer_text": "Vi promenerar i skogen tillsammans.",
+   "zh": "我们一起在森林散步。",
+   "end": 106.78
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.28,
+   "orig_lang": "sv",
+   "orig_text": "Jag går på gym två gånger i veckan.",
+   "answer_start": 115.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag går på gym två gånger i veckan.",
+   "zh": "我一周去两次健身房。",
+   "end": 118.95
+  }
+ ]
+}

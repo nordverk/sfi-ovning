@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-95-shadowing",
+ "episode": 95,
+ "mode": "shadowing",
+ "title_zh": "跟读：日常 vardag",
+ "title_sv": "Vardagen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-95-shadowing.mp3",
+ "duration": 125.97,
+ "turns": [
+  {
+   "prompt_sv": "Jag vaknar tidigt och äter frukost hemma.",
+   "model_sv": "Jag vaknar tidigt och äter frukost hemma.",
+   "zh": "我早起在家吃早餐。"
+  },
+  {
+   "prompt_sv": "På morgonen tar jag bussen till skolan.",
+   "model_sv": "På morgonen tar jag bussen till skolan.",
+   "zh": "早上我乘公交去学校。"
+  },
+  {
+   "prompt_sv": "Efter jobbet handlar jag mat i affären.",
+   "model_sv": "Efter jobbet handlar jag mat i affären.",
+   "zh": "下班后我在商店买菜。"
+  },
+  {
+   "prompt_sv": "På kvällen lagar vi middag tillsammans.",
+   "model_sv": "På kvällen lagar vi middag tillsammans.",
+   "zh": "晚上我们一起做晚餐。"
+  },
+  {
+   "prompt_sv": "Barnen gör läxor och leker ute.",
+   "model_sv": "Barnen gör läxor och leker ute.",
+   "zh": "孩子做作业户外玩。"
+  },
+  {
+   "prompt_sv": "Jag städar och tvättar på lördagar.",
+   "model_sv": "Jag städar och tvättar på lördagar.",
+   "zh": "我周六打扫洗衣服。"
+  },
+  {
+   "prompt_sv": "På söndagen vilar vi och träffar vänner.",
+   "model_sv": "På söndagen vilar vi och träffar vänner.",
+   "zh": "周日我们休息见朋友。"
+  },
+  {
+   "prompt_sv": "Jag läser svenska lite varje dag.",
+   "model_sv": "Jag läser svenska lite varje dag.",
+   "zh": "我每天读一点瑞典语。"
+  },
+  {
+   "prompt_sv": "I dag är det soligt och varmt ute.",
+   "model_sv": "I dag är det soligt och varmt ute.",
+   "zh": "今天外面晴朗温暖。"
+  },
+  {
+   "prompt_sv": "Jag går och lägger mig klockan tio.",
+   "model_sv": "Jag går och lägger mig klockan tio.",
+   "zh": "我10点睡觉。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag vaknar tidigt och äter frukost hemma.",
+   "answer_start": 8.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag vaknar tidigt och äter frukost hemma.",
+   "zh": "我早起在家吃早餐。",
+   "end": 12.27
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.77,
+   "orig_lang": "sv",
+   "orig_text": "På morgonen tar jag bussen till skolan.",
+   "answer_start": 20.98,
+   "answer_lang": "sv",
+   "answer_text": "På morgonen tar jag bussen till skolan.",
+   "zh": "早上我乘公交去学校。",
+   "end": 24.37
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.87,
+   "orig_lang": "sv",
+   "orig_text": "Efter jobbet handlar jag mat i affären.",
+   "answer_start": 33.48,
+   "answer_lang": "sv",
+   "answer_text": "Efter jobbet handlar jag mat i affären.",
+   "zh": "下班后我在商店买菜。",
+   "end": 37.08
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.58,
+   "orig_lang": "sv",
+   "orig_text": "På kvällen lagar vi middag tillsammans.",
+   "answer_start": 45.84,
+   "answer_lang": "sv",
+   "answer_text": "På kvällen lagar vi middag tillsammans.",
+   "zh": "晚上我们一起做晚餐。",
+   "end": 49.53
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.03,
+   "orig_lang": "sv",
+   "orig_text": "Barnen gör läxor och leker ute.",
+   "answer_start": 58.34,
+   "answer_lang": "sv",
+   "answer_text": "Barnen gör läxor och leker ute.",
+   "zh": "孩子做作业户外玩。",
+   "end": 62.01
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.51,
+   "orig_lang": "sv",
+   "orig_text": "Jag städar och tvättar på lördagar.",
+   "answer_start": 70.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag städar och tvättar på lördagar.",
+   "zh": "我周六打扫洗衣服。",
+   "end": 74.2
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.7,
+   "orig_lang": "sv",
+   "orig_text": "På söndagen vilar vi och träffar vänner.",
+   "answer_start": 83.56,
+   "answer_lang": "sv",
+   "answer_text": "På söndagen vilar vi och träffar vänner.",
+   "zh": "周日我们休息见朋友。",
+   "end": 87.57
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.07,
+   "orig_lang": "sv",
+   "orig_text": "Jag läser svenska lite varje dag.",
+   "answer_start": 96.12,
+   "answer_lang": "sv",
+   "answer_text": "Jag läser svenska lite varje dag.",
+   "zh": "我每天读一点瑞典语。",
+   "end": 99.51
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.01,
+   "orig_lang": "sv",
+   "orig_text": "I dag är det soligt och varmt ute.",
+   "answer_start": 108.42,
+   "answer_lang": "sv",
+   "answer_text": "I dag är det soligt och varmt ute.",
+   "zh": "今天外面晴朗温暖。",
+   "end": 112.11
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 113.61,
+   "orig_lang": "sv",
+   "orig_text": "Jag går och lägger mig klockan tio.",
+   "answer_start": 120.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag går och lägger mig klockan tio.",
+   "zh": "我10点睡觉。",
+   "end": 124.0
+  }
+ ]
+}

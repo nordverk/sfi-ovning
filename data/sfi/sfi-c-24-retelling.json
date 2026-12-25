@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-24-retelling",
+ "episode": 24,
+ "mode": "retelling",
+ "title_zh": "复述：去商店买东西",
+ "title_sv": "Handla i affären",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-24-retelling.mp3",
+ "duration": 341.22,
+ "turns": [
+  {
+   "prompt_sv": "Ahmed gick till affären på lördag morgon. Han behövde mat till helgen. Han hade en lista i handen.",
+   "model_sv": "Ahmed gick till affären på lördag med en lista.",
+   "zh": "Ahmed周六早上拿着清单去商店。"
+  },
+  {
+   "prompt_sv": "Först köpte han bröd och mjölk. Sedan köpte han ägg och ost. Allt fanns i affären.",
+   "model_sv": "Ahmed köpte bröd, mjölk, ägg och ost.",
+   "zh": "Ahmed买了面包、牛奶、鸡蛋和奶酪。"
+  },
+  {
+   "prompt_sv": "Han letade efter tomater. Tomaterna var dyra den dagen. Han köpte bara två tomater.",
+   "model_sv": "Tomaterna var dyra, så Ahmed köpte bara två.",
+   "zh": "西红柿贵，Ahmed只买了两个。"
+  },
+  {
+   "prompt_sv": "I affären träffade han en vän. De pratade lite om vädret. Vännen skulle också handla mat.",
+   "model_sv": "Ahmed träffade en vän i affären.",
+   "zh": "Ahmed在商店遇到朋友。"
+  },
+  {
+   "prompt_sv": "Ahmed köpte också kyckling och ris. Det skulle bli middag på kvällen. Hans barn tycker om kyckling.",
+   "model_sv": "Ahmed köpte kyckling och ris till middag.",
+   "zh": "Ahmed买了鸡肉和米饭做晚饭。"
+  },
+  {
+   "prompt_sv": "Vid kassan betalade han med kort. Det kostade trehundra kronor. Han fick ett kvitto.",
+   "model_sv": "Ahmed betalade trehundra kronor med kort.",
+   "zh": "Ahmed刷卡付了三百克朗。"
+  },
+  {
+   "prompt_sv": "Han bar maten hem i två kassar. Kassen var tung. Han gick långsamt hem.",
+   "model_sv": "Ahmed bar två tunga kassar hem.",
+   "zh": "Ahmed提着两个重袋子回家。"
+  },
+  {
+   "prompt_sv": "Hemma lade han maten i kylen. Sedan drack han kaffe. Han vilade en stund.",
+   "model_sv": "Hemma lade Ahmed maten i kylen och vilade.",
+   "zh": "回家Ahmed把食物放进冰箱，休息一会儿。"
+  },
+  {
+   "prompt_sv": "På kvällen lagade han kyckling med ris. Familjen åt tillsammans. Maten var god.",
+   "model_sv": "På kvällen åt familjen kyckling med ris.",
+   "zh": "晚上全家吃了鸡肉配米饭。"
+  },
+  {
+   "prompt_sv": "Ahmed var nöjd med dagen. Han hade mat för hela helgen. I morgon ska han vila.",
+   "model_sv": "Ahmed var nöjd och hade mat för helgen.",
+   "zh": "Ahmed很满意，周末食物够了。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ahmed gick till affären på lördag morgon. Han behövde mat till helgen. Han hade en lista i handen.",
+   "answer_start": 29.52,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed gick till affären på lördag med en lista.",
+   "zh": "Ahmed周六早上拿着清单去商店。",
+   "end": 33.22
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 34.72,
+   "orig_lang": "sv",
+   "orig_text": "Först köpte han bröd och mjölk. Sedan köpte han ägg och ost. Allt fanns i affären.",
+   "answer_start": 63.76,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed köpte bröd, mjölk, ägg och ost.",
+   "zh": "Ahmed买了面包、牛奶、鸡蛋和奶酪。",
+   "end": 68.25
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 69.75,
+   "orig_lang": "sv",
+   "orig_text": "Han letade efter tomater. Tomaterna var dyra den dagen. Han köpte bara två tomater.",
+   "answer_start": 98.8,
+   "answer_lang": "sv",
+   "answer_text": "Tomaterna var dyra, så Ahmed köpte bara två.",
+   "zh": "西红柿贵，Ahmed只买了两个。",
+   "end": 103.28
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 104.78,
+   "orig_lang": "sv",
+   "orig_text": "I affären träffade han en vän. De pratade lite om vädret. Vännen skulle också handla mat.",
+   "answer_start": 133.97,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed träffade en vän i affären.",
+   "zh": "Ahmed在商店遇到朋友。",
+   "end": 137.36
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 138.86,
+   "orig_lang": "sv",
+   "orig_text": "Ahmed köpte också kyckling och ris. Det skulle bli middag på kvällen. Hans barn tycker om kyckling.",
+   "answer_start": 167.9,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed köpte kyckling och ris till middag.",
+   "zh": "Ahmed买了鸡肉和米饭做晚饭。",
+   "end": 171.62
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 173.12,
+   "orig_lang": "sv",
+   "orig_text": "Vid kassan betalade han med kort. Det kostade trehundra kronor. Han fick ett kvitto.",
+   "answer_start": 202.0,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed betalade trehundra kronor med kort.",
+   "zh": "Ahmed刷卡付了三百克朗。",
+   "end": 205.96
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 207.46,
+   "orig_lang": "sv",
+   "orig_text": "Han bar maten hem i två kassar. Kassen var tung. Han gick långsamt hem.",
+   "answer_start": 234.38,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed bar två tunga kassar hem.",
+   "zh": "Ahmed提着两个重袋子回家。",
+   "end": 237.79
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 239.29,
+   "orig_lang": "sv",
+   "orig_text": "Hemma lade han maten i kylen. Sedan drack han kaffe. Han vilade en stund.",
+   "answer_start": 267.93,
+   "answer_lang": "sv",
+   "answer_text": "Hemma lade Ahmed maten i kylen och vilade.",
+   "zh": "回家Ahmed把食物放进冰箱，休息一会儿。",
+   "end": 272.22
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 273.72,
+   "orig_lang": "sv",
+   "orig_text": "På kvällen lagade han kyckling med ris. Familjen åt tillsammans. Maten var god.",
+   "answer_start": 302.67,
+   "answer_lang": "sv",
+   "answer_text": "På kvällen åt familjen kyckling med ris.",
+   "zh": "晚上全家吃了鸡肉配米饭。",
+   "end": 306.44
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 307.94,
+   "orig_lang": "sv",
+   "orig_text": "Ahmed var nöjd med dagen. Han hade mat för hela helgen. I morgon ska han vila.",
+   "answer_start": 335.52,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed var nöjd och hade mat för helgen.",
+   "zh": "Ahmed很满意，周末食物够了。",
+   "end": 339.26
+  }
+ ]
+}

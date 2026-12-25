@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-39-dialogue",
+ "episode": 39,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在药房",
+ "title_sv": "På apoteket",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-39-dialogue.mp3",
+ "duration": 157.96,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag ska hämta medicin. Här är mitt recept.",
+   "model_sv": "Hej! Kan jag se din legitimation?",
+   "zh": "你好，我来取药。这是我的处方。—你好！能看你的证件吗？"
+  },
+  {
+   "prompt_sv": "Varsågod. Hur ska jag ta medicinen?",
+   "model_sv": "Ta en tablett på morgonen och en på kvällen.",
+   "zh": "给你。药怎么吃？—早上吃一片，晚上吃一片。"
+  },
+  {
+   "prompt_sv": "Ska jag ta den med mat?",
+   "model_sv": "Ja, ta den efter frukost och efter middag.",
+   "zh": "要随餐吃吗？—是的，早餐和晚餐后吃。"
+  },
+  {
+   "prompt_sv": "Hur många dagar ska jag ta den?",
+   "model_sv": "Du ska ta den i sju dagar.",
+   "zh": "要吃几天？—吃七天。"
+  },
+  {
+   "prompt_sv": "Jag behöver också något mot hosta.",
+   "model_sv": "Den här hostmedicinen är bra. Den kostar nittio kronor.",
+   "zh": "我还要止咳的东西。—这种止咳药不错，90克朗。"
+  },
+  {
+   "prompt_sv": "Har ni plåster och värktabletter?",
+   "model_sv": "Ja, plåster finns där borta och värktabletter här.",
+   "zh": "你们有创可贴和止痛片吗？—有，创可贴在那边，止痛片在这里。"
+  },
+  {
+   "prompt_sv": "Kan barn ta den här medicinen?",
+   "model_sv": "Nej, den är bara för vuxna. Fråga läkaren om barn.",
+   "zh": "孩子能吃这种药吗？—不，只给成人。孩子的事问医生。"
+  },
+  {
+   "prompt_sv": "Vad kostar allt tillsammans?",
+   "model_sv": "Det blir två hundra fyrtio kronor.",
+   "zh": "一共多少钱？—一共240克朗。"
+  },
+  {
+   "prompt_sv": "Kan jag betala med kort?",
+   "model_sv": "Ja, det går bra. Vill du ha en påse?",
+   "zh": "能刷卡吗？—可以。要袋子吗？"
+  },
+  {
+   "prompt_sv": "Ja tack. Tack för hjälpen!",
+   "model_sv": "Varsågod. Krya på dig!",
+   "zh": "要，谢谢。谢谢帮忙！—不客气。祝康复！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag ska hämta medicin. Här är mitt recept.",
+   "answer_start": 15.11,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Kan jag se din legitimation?",
+   "zh": "你好，我来取药。这是我的处方。—你好！能看你的证件吗？",
+   "end": 19.65
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.15,
+   "orig_lang": "sv",
+   "orig_text": "Varsågod. Hur ska jag ta medicinen?",
+   "answer_start": 34.0,
+   "answer_lang": "sv",
+   "answer_text": "Ta en tablett på morgonen och en på kvällen.",
+   "zh": "给你。药怎么吃？—早上吃一片，晚上吃一片。",
+   "end": 37.81
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.31,
+   "orig_lang": "sv",
+   "orig_text": "Ska jag ta den med mat?",
+   "answer_start": 46.45,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ta den efter frukost och efter middag.",
+   "zh": "要随餐吃吗？—是的，早餐和晚餐后吃。",
+   "end": 50.68
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.18,
+   "orig_lang": "sv",
+   "orig_text": "Hur många dagar ska jag ta den?",
+   "answer_start": 60.36,
+   "answer_lang": "sv",
+   "answer_text": "Du ska ta den i sju dagar.",
+   "zh": "要吃几天？—吃七天。",
+   "end": 63.6
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.1,
+   "orig_lang": "sv",
+   "orig_text": "Jag behöver också något mot hosta.",
+   "answer_start": 74.25,
+   "answer_lang": "sv",
+   "answer_text": "Den här hostmedicinen är bra. Den kostar nittio kronor.",
+   "zh": "我还要止咳的东西。—这种止咳药不错，90克朗。",
+   "end": 80.63
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 82.13,
+   "orig_lang": "sv",
+   "orig_text": "Har ni plåster och värktabletter?",
+   "answer_start": 90.83,
+   "answer_lang": "sv",
+   "answer_text": "Ja, plåster finns där borta och värktabletter här.",
+   "zh": "你们有创可贴和止痛片吗？—有，创可贴在那边，止痛片在这里。",
+   "end": 95.44
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 96.94,
+   "orig_lang": "sv",
+   "orig_text": "Kan barn ta den här medicinen?",
+   "answer_start": 105.51,
+   "answer_lang": "sv",
+   "answer_text": "Nej, den är bara för vuxna. Fråga läkaren om barn.",
+   "zh": "孩子能吃这种药吗？—不，只给成人。孩子的事问医生。",
+   "end": 112.01
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 113.51,
+   "orig_lang": "sv",
+   "orig_text": "Vad kostar allt tillsammans?",
+   "answer_start": 121.76,
+   "answer_lang": "sv",
+   "answer_text": "Det blir två hundra fyrtio kronor.",
+   "zh": "一共多少钱？—一共240克朗。",
+   "end": 125.1
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 126.6,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag betala med kort?",
+   "answer_start": 133.8,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det går bra. Vill du ha en påse?",
+   "zh": "能刷卡吗？—可以。要袋子吗？",
+   "end": 138.84
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.34,
+   "orig_lang": "sv",
+   "orig_text": "Ja tack. Tack för hjälpen!",
+   "answer_start": 151.7,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod. Krya på dig!",
+   "zh": "要，谢谢。谢谢帮忙！—不客气。祝康复！",
+   "end": 155.99
+  }
+ ]
+}

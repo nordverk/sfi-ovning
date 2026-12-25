@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-90-dialogue",
+ "episode": 90,
+ "mode": "dialogue",
+ "title_zh": "综合复习：交通与 resa",
+ "title_sv": "Repetition: trafik och resa",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-90-dialogue.mp3",
+ "duration": 138.3,
+ "turns": [
+  {
+   "prompt_sv": "Hur åker du till skolan?",
+   "model_sv": "Jag tar bussen. Resan tar tjugo minuter.",
+   "zh": "你如何去学校？—乘公交，20分钟。"
+  },
+  {
+   "prompt_sv": "Var köper du biljett?",
+   "model_sv": "Jag köper biljett i appen på mobilen.",
+   "zh": "你在哪里买票？—手机App里买。"
+  },
+  {
+   "prompt_sv": "När går nästa tåg?",
+   "model_sv": "Nästa tåg går klockan tre från spår två.",
+   "zh": "下一班火车何时？—3点从2号站台出发。"
+  },
+  {
+   "prompt_sv": "Är det långt till stationen?",
+   "model_sv": "Nej, det är fem minuter att gå härifrån.",
+   "zh": "到车站远吗？—不远，步行5分钟。"
+  },
+  {
+   "prompt_sv": "Vad gör du om bussen är sen?",
+   "model_sv": "Jag väntar och ringer skolan om jag blir sen.",
+   "zh": "公交晚了你怎么办？—等待，迟到就打电话给学校。"
+  },
+  {
+   "prompt_sv": "Har du körkort?",
+   "model_sv": "Ja, jag har körkort, men jag har ingen bil.",
+   "zh": "你有驾照吗？—有，但没有车。"
+  },
+  {
+   "prompt_sv": "Vart ska du resa på semestern?",
+   "model_sv": "Jag ska resa till Stockholm och hälsa på min bror.",
+   "zh": "假期去哪里旅行？—去斯德哥尔摩看哥哥。"
+  },
+  {
+   "prompt_sv": "Hur hittar du till vårdcentralen?",
+   "model_sv": "Gå rakt fram och sväng vänster vid affären.",
+   "zh": "如何找到诊所？—直走，在商店处左转。"
+  },
+  {
+   "prompt_sv": "Cyklar du på vintern?",
+   "model_sv": "Nej, på vintern tar jag bussen. Det är för kallt och halt.",
+   "zh": "你冬天骑车吗？—不，乘公交，太冷路滑。"
+  },
+  {
+   "prompt_sv": "Vad kostar en bussbiljett?",
+   "model_sv": "En biljett kostar trettio kronor för en vuxen.",
+   "zh": "公交票多少钱？—成人30克朗。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur åker du till skolan?",
+   "answer_start": 7.92,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar bussen. Resan tar tjugo minuter.",
+   "zh": "你如何去学校？—乘公交，20分钟。",
+   "end": 13.46
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.96,
+   "orig_lang": "sv",
+   "orig_text": "Var köper du biljett?",
+   "answer_start": 22.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag köper biljett i appen på mobilen.",
+   "zh": "你在哪里买票？—手机App里买。",
+   "end": 25.96
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 27.46,
+   "orig_lang": "sv",
+   "orig_text": "När går nästa tåg?",
+   "answer_start": 34.6,
+   "answer_lang": "sv",
+   "answer_text": "Nästa tåg går klockan tre från spår två.",
+   "zh": "下一班火车何时？—3点从2号站台出发。",
+   "end": 38.73
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.23,
+   "orig_lang": "sv",
+   "orig_text": "Är det långt till stationen?",
+   "answer_start": 47.96,
+   "answer_lang": "sv",
+   "answer_text": "Nej, det är fem minuter att gå härifrån.",
+   "zh": "到车站远吗？—不远，步行5分钟。",
+   "end": 51.77
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.27,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du om bussen är sen?",
+   "answer_start": 61.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag väntar och ringer skolan om jag blir sen.",
+   "zh": "公交晚了你怎么办？—等待，迟到就打电话给学校。",
+   "end": 65.74
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.24,
+   "orig_lang": "sv",
+   "orig_text": "Har du körkort?",
+   "answer_start": 74.18,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag har körkort, men jag har ingen bil.",
+   "zh": "你有驾照吗？—有，但没有车。",
+   "end": 78.36
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.86,
+   "orig_lang": "sv",
+   "orig_text": "Vart ska du resa på semestern?",
+   "answer_start": 88.62,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska resa till Stockholm och hälsa på min bror.",
+   "zh": "假期去哪里旅行？—去斯德哥尔摩看哥哥。",
+   "end": 92.66
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 94.16,
+   "orig_lang": "sv",
+   "orig_text": "Hur hittar du till vårdcentralen?",
+   "answer_start": 103.05,
+   "answer_lang": "sv",
+   "answer_text": "Gå rakt fram och sväng vänster vid affären.",
+   "zh": "如何找到诊所？—直走，在商店处左转。",
+   "end": 107.18
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.68,
+   "orig_lang": "sv",
+   "orig_text": "Cyklar du på vintern?",
+   "answer_start": 116.01,
+   "answer_lang": "sv",
+   "answer_text": "Nej, på vintern tar jag bussen. Det är för kallt och halt.",
+   "zh": "你冬天骑车吗？—不，乘公交，太冷路滑。",
+   "end": 122.47
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.97,
+   "orig_lang": "sv",
+   "orig_text": "Vad kostar en bussbiljett?",
+   "answer_start": 132.09,
+   "answer_lang": "sv",
+   "answer_text": "En biljett kostar trettio kronor för en vuxen.",
+   "zh": "公交票多少钱？—成人30克朗。",
+   "end": 136.33
+  }
+ ]
+}

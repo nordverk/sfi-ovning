@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-36-dialogue",
+ "episode": 36,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在诊所预约",
+ "title_sv": "Boka tid på vårdcentralen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-36-dialogue.mp3",
+ "duration": 163.89,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag vill boka en tid hos en läkare.",
+   "model_sv": "Hej! Vad har du för problem?",
+   "zh": "你好，我想预约医生。—你好！你有什么问题？"
+  },
+  {
+   "prompt_sv": "Jag har ont i ryggen sedan en vecka.",
+   "model_sv": "Okej. Kan du komma på torsdag klockan nio?",
+   "zh": "我背疼一周了。—好。周四九点能来吗？"
+  },
+  {
+   "prompt_sv": "Torsdag klockan nio passar bra.",
+   "model_sv": "Bra. Vad heter du och vad är ditt personnummer?",
+   "zh": "周四九点可以。—好。你叫什么，个人号码是多少？"
+  },
+  {
+   "prompt_sv": "Jag heter Li Wei. Behöver jag ta med legitimation?",
+   "model_sv": "Ja, ta med legitimation när du kommer.",
+   "zh": "我叫李伟。需要带身份证件吗？—需要，来时带证件。"
+  },
+  {
+   "prompt_sv": "Var ska jag anmäla mig?",
+   "model_sv": "Du anmäler dig i receptionen på vårdcentralen.",
+   "zh": "我在哪里登记？—在诊所前台登记。"
+  },
+  {
+   "prompt_sv": "Kan jag få en tolk? Min svenska är inte så bra.",
+   "model_sv": "Ja, vi kan boka en tolk. Vilket språk talar du?",
+   "zh": "能安排翻译吗？我的瑞典语不太好。—可以约翻译。你说什么语言？"
+  },
+  {
+   "prompt_sv": "Jag talar kinesiska.",
+   "model_sv": "Då bokar jag en kinesisk tolk till torsdag.",
+   "zh": "我说中文。—那我约周四的中文翻译。"
+  },
+  {
+   "prompt_sv": "Vad kostar besöket?",
+   "model_sv": "Det kostar tre hundra kronor. Du kan betala med kort.",
+   "zh": "看病多少钱？—300克朗。可以刷卡。"
+  },
+  {
+   "prompt_sv": "Om jag inte kan komma, vad ska jag göra?",
+   "model_sv": "Ring oss och avboka senast dagen före.",
+   "zh": "如果我不能来，怎么办？—打电话给我们，最迟前一天取消。"
+  },
+  {
+   "prompt_sv": "Tack för hjälpen! Då ses vi på torsdag.",
+   "model_sv": "Varsågod. Krya på dig!",
+   "zh": "谢谢帮忙！周四见。—不客气。祝康复！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag vill boka en tid hos en läkare.",
+   "answer_start": 10.38,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Vad har du för problem?",
+   "zh": "你好，我想预约医生。—你好！你有什么问题？",
+   "end": 14.46
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.96,
+   "orig_lang": "sv",
+   "orig_text": "Jag har ont i ryggen sedan en vecka.",
+   "answer_start": 25.12,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Kan du komma på torsdag klockan nio?",
+   "zh": "我背疼一周了。—好。周四九点能来吗？",
+   "end": 30.08
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.58,
+   "orig_lang": "sv",
+   "orig_text": "Torsdag klockan nio passar bra.",
+   "answer_start": 40.41,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Vad heter du och vad är ditt personnummer?",
+   "zh": "周四九点可以。—好。你叫什么，个人号码是多少？",
+   "end": 45.21
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.71,
+   "orig_lang": "sv",
+   "orig_text": "Jag heter Li Wei. Behöver jag ta med legitimation?",
+   "answer_start": 61.63,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ta med legitimation när du kommer.",
+   "zh": "我叫李伟。需要带身份证件吗？—需要，来时带证件。",
+   "end": 65.42
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.92,
+   "orig_lang": "sv",
+   "orig_text": "Var ska jag anmäla mig?",
+   "answer_start": 73.81,
+   "answer_lang": "sv",
+   "answer_text": "Du anmäler dig i receptionen på vårdcentralen.",
+   "zh": "我在哪里登记？—在诊所前台登记。",
+   "end": 78.29
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.79,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få en tolk? Min svenska är inte så bra.",
+   "answer_start": 94.33,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi kan boka en tolk. Vilket språk talar du?",
+   "zh": "能安排翻译吗？我的瑞典语不太好。—可以约翻译。你说什么语言？",
+   "end": 100.35
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.85,
+   "orig_lang": "sv",
+   "orig_text": "Jag talar kinesiska.",
+   "answer_start": 109.51,
+   "answer_lang": "sv",
+   "answer_text": "Då bokar jag en kinesisk tolk till torsdag.",
+   "zh": "我说中文。—那我约周四的中文翻译。",
+   "end": 113.57
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 115.07,
+   "orig_lang": "sv",
+   "orig_text": "Vad kostar besöket?",
+   "answer_start": 122.47,
+   "answer_lang": "sv",
+   "answer_text": "Det kostar tre hundra kronor. Du kan betala med kort.",
+   "zh": "看病多少钱？—300克朗。可以刷卡。",
+   "end": 128.4
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 129.9,
+   "orig_lang": "sv",
+   "orig_text": "Om jag inte kan komma, vad ska jag göra?",
+   "answer_start": 139.18,
+   "answer_lang": "sv",
+   "answer_text": "Ring oss och avboka senast dagen före.",
+   "zh": "如果我不能来，怎么办？—打电话给我们，最迟前一天取消。",
+   "end": 143.28
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 144.78,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen! Då ses vi på torsdag.",
+   "answer_start": 157.63,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod. Krya på dig!",
+   "zh": "谢谢帮忙！周四见。—不客气。祝康复！",
+   "end": 161.92
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-73-dictation",
+ "episode": 73,
+ "mode": "dictation",
+ "title_zh": "听写：数字、价格和金钱",
+ "title_sv": "Siffror, priser och pengar",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-73-dictation.mp3",
+ "duration": 143.11,
+ "turns": [
+  {
+   "prompt_sv": "Boken kostar hundratjugo kronor.",
+   "model_sv": "Boken kostar hundratjugo kronor.",
+   "zh": "这本书120克朗。"
+  },
+  {
+   "prompt_sv": "Ett kilo äpplen kostar tjugofem kronor.",
+   "model_sv": "Ett kilo äpplen kostar tjugofem kronor.",
+   "zh": "一公斤苹果25克朗。"
+  },
+  {
+   "prompt_sv": "Hyran är fem tusen femhundra kronor.",
+   "model_sv": "Hyran är fem tusen femhundra kronor.",
+   "zh": "房租5500克朗。"
+  },
+  {
+   "prompt_sv": "Jag sparar trehundra kronor varje månad.",
+   "model_sv": "Jag sparar trehundra kronor varje månad.",
+   "zh": "我每月存300克朗。"
+  },
+  {
+   "prompt_sv": "Biljetten kostar sjuttiofem kronor.",
+   "model_sv": "Biljetten kostar sjuttiofem kronor.",
+   "zh": "票75克朗。"
+  },
+  {
+   "prompt_sv": "Det blir nittio kronor totalt.",
+   "model_sv": "Det blir nittio kronor totalt.",
+   "zh": "一共90克朗。"
+  },
+  {
+   "prompt_sv": "Skorna kostar fyrahundrafemtio kronor på rea.",
+   "model_sv": "Skorna kostar fyrahundrafemtio kronor på rea.",
+   "zh": "鞋子打折450克朗。"
+  },
+  {
+   "prompt_sv": "Lönen kommer den tjugofemte.",
+   "model_sv": "Lönen kommer den tjugofemte.",
+   "zh": "工资25号发。"
+  },
+  {
+   "prompt_sv": "Kaffet och bullen kostar sextio kronor.",
+   "model_sv": "Kaffet och bullen kostar sextio kronor.",
+   "zh": "咖啡和面包卷60克朗。"
+  },
+  {
+   "prompt_sv": "Jag betalar tvåhundra kronor med Swish.",
+   "model_sv": "Jag betalar tvåhundra kronor med Swish.",
+   "zh": "我用Swish付200克朗。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Boken kostar hundratjugo kronor.",
+   "answer_start": 8.53,
+   "answer_lang": "sv",
+   "answer_text": "Boken kostar hundratjugo kronor.",
+   "zh": "这本书120克朗。",
+   "end": 12.25
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.75,
+   "orig_lang": "sv",
+   "orig_text": "Ett kilo äpplen kostar tjugofem kronor.",
+   "answer_start": 23.19,
+   "answer_lang": "sv",
+   "answer_text": "Ett kilo äpplen kostar tjugofem kronor.",
+   "zh": "一公斤苹果25克朗。",
+   "end": 27.37
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.87,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är fem tusen femhundra kronor.",
+   "answer_start": 38.2,
+   "answer_lang": "sv",
+   "answer_text": "Hyran är fem tusen femhundra kronor.",
+   "zh": "房租5500克朗。",
+   "end": 42.38
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.88,
+   "orig_lang": "sv",
+   "orig_text": "Jag sparar trehundra kronor varje månad.",
+   "answer_start": 53.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag sparar trehundra kronor varje månad.",
+   "zh": "我每月存300克朗。",
+   "end": 57.42
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.92,
+   "orig_lang": "sv",
+   "orig_text": "Biljetten kostar sjuttiofem kronor.",
+   "answer_start": 67.45,
+   "answer_lang": "sv",
+   "answer_text": "Biljetten kostar sjuttiofem kronor.",
+   "zh": "票75克朗。",
+   "end": 71.12
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.62,
+   "orig_lang": "sv",
+   "orig_text": "Det blir nittio kronor totalt.",
+   "answer_start": 80.51,
+   "answer_lang": "sv",
+   "answer_text": "Det blir nittio kronor totalt.",
+   "zh": "一共90克朗。",
+   "end": 83.85
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.35,
+   "orig_lang": "sv",
+   "orig_text": "Skorna kostar fyrahundrafemtio kronor på rea.",
+   "answer_start": 95.6,
+   "answer_lang": "sv",
+   "answer_text": "Skorna kostar fyrahundrafemtio kronor på rea.",
+   "zh": "鞋子打折450克朗。",
+   "end": 100.09
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.59,
+   "orig_lang": "sv",
+   "orig_text": "Lönen kommer den tjugofemte.",
+   "answer_start": 109.14,
+   "answer_lang": "sv",
+   "answer_text": "Lönen kommer den tjugofemte.",
+   "zh": "工资25号发。",
+   "end": 112.26
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 113.76,
+   "orig_lang": "sv",
+   "orig_text": "Kaffet och bullen kostar sextio kronor.",
+   "answer_start": 122.92,
+   "answer_lang": "sv",
+   "answer_text": "Kaffet och bullen kostar sextio kronor.",
+   "zh": "咖啡和面包卷60克朗。",
+   "end": 126.9
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.4,
+   "orig_lang": "sv",
+   "orig_text": "Jag betalar tvåhundra kronor med Swish.",
+   "answer_start": 137.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag betalar tvåhundra kronor med Swish.",
+   "zh": "我用Swish付200克朗。",
+   "end": 141.15
+  }
+ ]
+}

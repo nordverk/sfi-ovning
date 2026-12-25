@@ -11,12 +11,15 @@ const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
 const speed=()=>parseFloat($('#speed').value)||1;
+const TAG_LABELS=window.TAG_LABELS||{};
+const tagLabel=t=>TAG_LABELS[t]||(/[\u4e00-\u9fff]/.test(t)?t:null);
+const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
 
 async function init(){
-  try{const d=await(await fetch(CFG.catalog)).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
+  try{const d=await(await fetch(CFG.catalog,{cache:'no-cache'})).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
   catch(e){$('#list').textContent='目录加载失败，请刷新。';return}
   const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
-  EPS.forEach(e=>{e._search=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')].join(' '))});
+  EPS.forEach(e=>{e._search=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '))});
   buildToolbar();bindPlayer();renderAll();
   const last=store.get('last',null);
   if(last&&EPS.some(e=>e.id===last)){$('#continue').style.display='';$('#continue').onclick=()=>openEp(EPS.find(e=>e.id===last),true)}
@@ -85,7 +88,7 @@ function visible(){
     else if(!inDomain(e))return false;
     if(group!=='all'&&e.group!==group)return false;
     if(filter!=='all'&&(filter==='done')!==practiced.has(e.id))return false;
-    if(deptTag&&!norm((e.tags||[]).join(' ')+' '+e.group).includes(norm(deptTag)))return false;
+    if(deptTag&&!norm((e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')+' '+e.group).includes(norm(deptTag)))return false;
     return matches(e,terms);
   }).sort((a,b)=>{
     const ua=a.domain==='universal'?0:1,ub=b.domain==='universal'?0:1;
@@ -104,13 +107,18 @@ function render(){
     const other=EPS.filter(e=>!inDomain(e)&&matches(e,terms)).length;
     if(other)hint=`（其他类别还有 ${other} 集，打开「跨类别」一起看）`;
   }
-  $('#count').textContent=`共 ${list.length} 集 · 已练 ${practiced.size}/${EPS.length} ${hint}`;
+  const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
+  const domainEps=domain==='all'?EPS:EPS.filter(e=>e.domain===domain);
+  const domainZh=domain==='all'?'全部':(domains().find(d=>d[0]===domain)||[])[1]||domain;
+  $('#count').textContent=domain==='all'
+    ?`共 ${list.length} 集 · 已练 ${doneIn(EPS)}/${EPS.length} ${hint}`
+    :`共 ${list.length} 集 · ${domainZh} 已练 ${doneIn(domainEps)}/${domainEps.length} · 总已练 ${doneIn(EPS)}/${EPS.length} ${hint}`;
   $('#list').innerHTML=list.map(e=>`<div class="ep ${cur&&cur.id===e.id?'playing':''}">
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="练完打勾" aria-label="练完打勾">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
     <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">听写 · 等待更长（约4倍，写完点下一句）</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
-    <div>${(e.tags||[]).slice(0,6).map(t=>`<span class="tag" data-tag="${esc(t)}">${esc(t)}</span>`).join('')}</div></div></div>`).join('')
+    <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div></div>`).join('')
     ||'<p>没有符合的集，换个关键词试试。</p>';
   document.querySelectorAll('[data-open]').forEach(el=>{
     el.onclick=ev=>{if(ev.target.dataset.tag)return;openEp(EPS.find(e=>e.id===el.dataset.open))};

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-71-retelling",
+ "episode": 71,
+ "mode": "retelling",
+ "title_zh": "复述：去办事的一天",
+ "title_sv": "En dag med ärenden",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-71-retelling.mp3",
+ "duration": 263.05,
+ "turns": [
+  {
+   "prompt_sv": "På måndagen gick Ali till Arbetsförmedlingen. Han ville söka jobb som kock.",
+   "model_sv": "Ali gick till Arbetsförmedlingen för att söka jobb som kock.",
+   "zh": "周一Ali去就业局，想找厨师工作。"
+  },
+  {
+   "prompt_sv": "Han tog med sitt id-kort och skrev in sig. Personalen var vänlig.",
+   "model_sv": "Han skrev in sig med sitt id-kort.",
+   "zh": "他带身份证登记，工作人员很友好。"
+  },
+  {
+   "prompt_sv": "Sedan träffade han sin handläggare. De pratade om lediga jobb.",
+   "model_sv": "Han träffade sin handläggare och pratade om jobb.",
+   "zh": "然后他见了经办人，谈了空缺工作。"
+  },
+  {
+   "prompt_sv": "På eftermiddagen gick Ali till kommunen. Han ansökte om förskola till sin dotter.",
+   "model_sv": "På eftermiddagen ansökte han om förskola till sin dotter.",
+   "zh": "下午Ali去市政府，为女儿申请幼儿园。"
+  },
+  {
+   "prompt_sv": "Han fyllde i en blankett. Det tog tio minuter.",
+   "model_sv": "Han fyllde i en blankett på tio minuter.",
+   "zh": "他填了一张表，用了10分钟。"
+  },
+  {
+   "prompt_sv": "Sedan ringde han Försäkringskassan och frågade om barnbidrag.",
+   "model_sv": "Sedan ringde han Försäkringskassan om barnbidrag.",
+   "zh": "然后他打给社保局，问儿童津贴。"
+  },
+  {
+   "prompt_sv": "Kvinnan på telefonen förklarade långsamt. Ali förstod allt.",
+   "model_sv": "Kvinnan förklarade långsamt och Ali förstod.",
+   "zh": "电话里的女士慢慢解释，Ali都懂了。"
+  },
+  {
+   "prompt_sv": "På kvällen skickade Ali ett sms till sin lärare. Han berättade om dagen.",
+   "model_sv": "På kvällen skickade han ett sms till läraren.",
+   "zh": "晚上Ali给老师发短信，讲了这一天。"
+  },
+  {
+   "prompt_sv": "Ali var trött men glad. Nu visste han var han kunde få hjälp.",
+   "model_sv": "Ali var trött men glad och visste var han fick hjälp.",
+   "zh": "Ali累但开心，现在知道在哪里能得到帮助。"
+  },
+  {
+   "prompt_sv": "Nästa vecka ska han söka tre jobb och gå till skolan varje dag.",
+   "model_sv": "Nästa vecka ska han söka jobb och gå till skolan.",
+   "zh": "下周他要找三份工作，每天去学校。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "På måndagen gick Ali till Arbetsförmedlingen. Han ville söka jobb som kock.",
+   "answer_start": 22.44,
+   "answer_lang": "sv",
+   "answer_text": "Ali gick till Arbetsförmedlingen för att söka jobb som kock.",
+   "zh": "周一Ali去就业局，想找厨师工作。",
+   "end": 27.12
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.62,
+   "orig_lang": "sv",
+   "orig_text": "Han tog med sitt id-kort och skrev in sig. Personalen var vänlig.",
+   "answer_start": 49.26,
+   "answer_lang": "sv",
+   "answer_text": "Han skrev in sig med sitt id-kort.",
+   "zh": "他带身份证登记，工作人员很友好。",
+   "end": 52.74
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 54.24,
+   "orig_lang": "sv",
+   "orig_text": "Sedan träffade han sin handläggare. De pratade om lediga jobb.",
+   "answer_start": 74.8,
+   "answer_lang": "sv",
+   "answer_text": "Han träffade sin handläggare och pratade om jobb.",
+   "zh": "然后他见了经办人，谈了空缺工作。",
+   "end": 78.97
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 80.47,
+   "orig_lang": "sv",
+   "orig_text": "På eftermiddagen gick Ali till kommunen. Han ansökte om förskola till sin dotter.",
+   "answer_start": 106.17,
+   "answer_lang": "sv",
+   "answer_text": "På eftermiddagen ansökte han om förskola till sin dotter.",
+   "zh": "下午Ali去市政府，为女儿申请幼儿园。",
+   "end": 111.26
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.76,
+   "orig_lang": "sv",
+   "orig_text": "Han fyllde i en blankett. Det tog tio minuter.",
+   "answer_start": 131.69,
+   "answer_lang": "sv",
+   "answer_text": "Han fyllde i en blankett på tio minuter.",
+   "zh": "他填了一张表，用了10分钟。",
+   "end": 135.79
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 137.29,
+   "orig_lang": "sv",
+   "orig_text": "Sedan ringde han Försäkringskassan och frågade om barnbidrag.",
+   "answer_start": 153.2,
+   "answer_lang": "sv",
+   "answer_text": "Sedan ringde han Försäkringskassan om barnbidrag.",
+   "zh": "然后他打给社保局，问儿童津贴。",
+   "end": 157.52
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 159.02,
+   "orig_lang": "sv",
+   "orig_text": "Kvinnan på telefonen förklarade långsamt. Ali förstod allt.",
+   "answer_start": 180.56,
+   "answer_lang": "sv",
+   "answer_text": "Kvinnan förklarade långsamt och Ali förstod.",
+   "zh": "电话里的女士慢慢解释，Ali都懂了。",
+   "end": 184.97
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 186.47,
+   "orig_lang": "sv",
+   "orig_text": "På kvällen skickade Ali ett sms till sin lärare. Han berättade om dagen.",
+   "answer_start": 209.48,
+   "answer_lang": "sv",
+   "answer_text": "På kvällen skickade han ett sms till läraren.",
+   "zh": "晚上Ali给老师发短信，讲了这一天。",
+   "end": 213.54
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 215.04,
+   "orig_lang": "sv",
+   "orig_text": "Ali var trött men glad. Nu visste han var han kunde få hjälp.",
+   "answer_start": 235.27,
+   "answer_lang": "sv",
+   "answer_text": "Ali var trött men glad och visste var han fick hjälp.",
+   "zh": "Ali累但开心，现在知道在哪里能得到帮助。",
+   "end": 239.76
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 241.26,
+   "orig_lang": "sv",
+   "orig_text": "Nästa vecka ska han söka tre jobb och gå till skolan varje dag.",
+   "answer_start": 256.84,
+   "answer_lang": "sv",
+   "answer_text": "Nästa vecka ska han söka jobb och gå till skolan.",
+   "zh": "下周他要找三份工作，每天去学校。",
+   "end": 261.09
+  }
+ ]
+}

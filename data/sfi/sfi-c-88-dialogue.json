@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-88-dialogue",
+ "episode": 88,
+ "mode": "dialogue",
+ "title_zh": "综合复习：学校 skola",
+ "title_sv": "Repetition: skola",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-88-dialogue.mp3",
+ "duration": 153.55,
+ "turns": [
+  {
+   "prompt_sv": "När börjar lektionen?",
+   "model_sv": "Lektionen börjar klockan nio. Vi ska vara i klassrummet i tid.",
+   "zh": "课何时开始？—9点，要准时到教室。"
+  },
+  {
+   "prompt_sv": "Vad lär du dig på SFI?",
+   "model_sv": "Jag lär mig svenska: att prata, läsa och skriva.",
+   "zh": "你在SFI学什么？—学瑞典语说读写。"
+  },
+  {
+   "prompt_sv": "Vem är din lärare?",
+   "model_sv": "Min lärare heter Anna. Hon är snäll och förklarar bra.",
+   "zh": "你的老师是谁？—Anna，友善讲解好。"
+  },
+  {
+   "prompt_sv": "Vad gör du om du inte förstår?",
+   "model_sv": "Jag frågar läraren eller en klasskamrat. Det är okej att fråga.",
+   "zh": "不懂时你怎么办？—问老师或同学，可以问。"
+  },
+  {
+   "prompt_sv": "När har ni prov?",
+   "model_sv": "Vi har prov nästa fredag. Jag ska repetera hemma.",
+   "zh": "你们何时考试？—下周五，我在家复习。"
+  },
+  {
+   "prompt_sv": "Hur går det för ditt barn i skolan?",
+   "model_sv": "Det går bra. Hon tycker om matematik och idrott.",
+   "zh": "你孩子在学校如何？—很好，喜欢数学体育。"
+  },
+  {
+   "prompt_sv": "När är föräldramötet?",
+   "model_sv": "Föräldramötet är på torsdag klockan arton i skolan.",
+   "zh": "家长会何时？—周四18点在学校。"
+  },
+  {
+   "prompt_sv": "Vad behöver barnet till skolan?",
+   "model_sv": "Barnet behöver väska, penna och gymnastikkläder.",
+   "zh": "孩子上学需要什么？—书包、笔和体育服。"
+  },
+  {
+   "prompt_sv": "Varför är du sen i dag?",
+   "model_sv": "Förlåt, bussen var sen. Jag ska åka tidigare i morgon.",
+   "zh": "你今天为何迟到？—抱歉公交晚了，明天早出发。"
+  },
+  {
+   "prompt_sv": "Vad vill du studera efter SFI?",
+   "model_sv": "Jag vill studera till undersköterska på komvux.",
+   "zh": "SFI后想学什么？—想在成人教育学护理助理。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "När börjar lektionen?",
+   "answer_start": 7.92,
+   "answer_lang": "sv",
+   "answer_text": "Lektionen börjar klockan nio. Vi ska vara i klassrummet i tid.",
+   "zh": "课何时开始？—9点，要准时到教室。",
+   "end": 14.59
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.09,
+   "orig_lang": "sv",
+   "orig_text": "Vad lär du dig på SFI?",
+   "answer_start": 24.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag lär mig svenska: att prata, läsa och skriva.",
+   "zh": "你在SFI学什么？—学瑞典语说读写。",
+   "end": 29.33
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.83,
+   "orig_lang": "sv",
+   "orig_text": "Vem är din lärare?",
+   "answer_start": 37.98,
+   "answer_lang": "sv",
+   "answer_text": "Min lärare heter Anna. Hon är snäll och förklarar bra.",
+   "zh": "你的老师是谁？—Anna，友善讲解好。",
+   "end": 44.1
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.6,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du om du inte förstår?",
+   "answer_start": 53.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag frågar läraren eller en klasskamrat. Det är okej att fråga.",
+   "zh": "不懂时你怎么办？—问老师或同学，可以问。",
+   "end": 60.46
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.96,
+   "orig_lang": "sv",
+   "orig_text": "När har ni prov?",
+   "answer_start": 68.91,
+   "answer_lang": "sv",
+   "answer_text": "Vi har prov nästa fredag. Jag ska repetera hemma.",
+   "zh": "你们何时考试？—下周五，我在家复习。",
+   "end": 74.74
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.24,
+   "orig_lang": "sv",
+   "orig_text": "Hur går det för ditt barn i skolan?",
+   "answer_start": 85.07,
+   "answer_lang": "sv",
+   "answer_text": "Det går bra. Hon tycker om matematik och idrott.",
+   "zh": "你孩子在学校如何？—很好，喜欢数学体育。",
+   "end": 90.71
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.21,
+   "orig_lang": "sv",
+   "orig_text": "När är föräldramötet?",
+   "answer_start": 100.58,
+   "answer_lang": "sv",
+   "answer_text": "Föräldramötet är på torsdag klockan arton i skolan.",
+   "zh": "家长会何时？—周四18点在学校。",
+   "end": 105.48
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.98,
+   "orig_lang": "sv",
+   "orig_text": "Vad behöver barnet till skolan?",
+   "answer_start": 115.48,
+   "answer_lang": "sv",
+   "answer_text": "Barnet behöver väska, penna och gymnastikkläder.",
+   "zh": "孩子上学需要什么？—书包、笔和体育服。",
+   "end": 120.6
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.1,
+   "orig_lang": "sv",
+   "orig_text": "Varför är du sen i dag?",
+   "answer_start": 130.08,
+   "answer_lang": "sv",
+   "answer_text": "Förlåt, bussen var sen. Jag ska åka tidigare i morgon.",
+   "zh": "你今天为何迟到？—抱歉公交晚了，明天早出发。",
+   "end": 136.63
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 138.13,
+   "orig_lang": "sv",
+   "orig_text": "Vad vill du studera efter SFI?",
+   "answer_start": 147.41,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill studera till undersköterska på komvux.",
+   "zh": "SFI后想学什么？—想在成人教育学护理助理。",
+   "end": 151.59
+  }
+ ]
+}

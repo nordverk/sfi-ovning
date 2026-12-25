@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-15-dialogue",
+ "episode": 15,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在服装店",
+ "title_sv": "I klädaffären",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-15-dialogue.mp3",
+ "duration": 126.99,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag letar efter en jacka.",
+   "model_sv": "Jackorna hänger där borta till höger.",
+   "zh": "你好，我在找一件外套。—外套挂在右边那边。"
+  },
+  {
+   "prompt_sv": "Vilken storlek har du?",
+   "model_sv": "Jag har storlek medium.",
+   "zh": "你穿什么尺码？—我穿中号。"
+  },
+  {
+   "prompt_sv": "Finns jackan i blått?",
+   "model_sv": "Ja, den finns i blått och svart.",
+   "zh": "这外套有蓝色的吗？—有，有蓝色和黑色。"
+  },
+  {
+   "prompt_sv": "Får jag prova den?",
+   "model_sv": "Ja, provrummet är där borta.",
+   "zh": "我可以试穿吗？—可以，试衣间在那边。"
+  },
+  {
+   "prompt_sv": "Hur sitter jackan?",
+   "model_sv": "Den är lite stor. Har du en mindre?",
+   "zh": "外套合身吗？—有点大，有小一点的吗？"
+  },
+  {
+   "prompt_sv": "Hur mycket kostar den?",
+   "model_sv": "Den kostar fyrahundra kronor.",
+   "zh": "多少钱？—四百克朗。"
+  },
+  {
+   "prompt_sv": "Är den på rea?",
+   "model_sv": "Ja, i dag är det halva priset.",
+   "zh": "它打折吗？—是的，今天半价。"
+  },
+  {
+   "prompt_sv": "Jag tar den blå jackan.",
+   "model_sv": "Bra val! Vill du ha en påse?",
+   "zh": "我要这件蓝外套。—好选择！要袋子吗？"
+  },
+  {
+   "prompt_sv": "Kan jag byta den om den inte passar?",
+   "model_sv": "Ja, du kan byta inom trettio dagar med kvitto.",
+   "zh": "不合身可以换吗？—可以，三十天内凭小票换。"
+  },
+  {
+   "prompt_sv": "Tack så mycket!",
+   "model_sv": "Tack själv, ha en bra dag!",
+   "zh": "非常感谢！—也谢谢你，祝愉快！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag letar efter en jacka.",
+   "answer_start": 8.96,
+   "answer_lang": "sv",
+   "answer_text": "Jackorna hänger där borta till höger.",
+   "zh": "你好，我在找一件外套。—外套挂在右边那边。",
+   "end": 12.44
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.94,
+   "orig_lang": "sv",
+   "orig_text": "Vilken storlek har du?",
+   "answer_start": 21.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag har storlek medium.",
+   "zh": "你穿什么尺码？—我穿中号。",
+   "end": 24.65
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.15,
+   "orig_lang": "sv",
+   "orig_text": "Finns jackan i blått?",
+   "answer_start": 33.55,
+   "answer_lang": "sv",
+   "answer_text": "Ja, den finns i blått och svart.",
+   "zh": "这外套有蓝色的吗？—有，有蓝色和黑色。",
+   "end": 37.15
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.65,
+   "orig_lang": "sv",
+   "orig_text": "Får jag prova den?",
+   "answer_start": 45.21,
+   "answer_lang": "sv",
+   "answer_text": "Ja, provrummet är där borta.",
+   "zh": "我可以试穿吗？—可以，试衣间在那边。",
+   "end": 48.6
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 50.1,
+   "orig_lang": "sv",
+   "orig_text": "Hur sitter jackan?",
+   "answer_start": 57.05,
+   "answer_lang": "sv",
+   "answer_text": "Den är lite stor. Har du en mindre?",
+   "zh": "外套合身吗？—有点大，有小一点的吗？",
+   "end": 62.06
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.56,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket kostar den?",
+   "answer_start": 70.83,
+   "answer_lang": "sv",
+   "answer_text": "Den kostar fyrahundra kronor.",
+   "zh": "多少钱？—四百克朗。",
+   "end": 74.29
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.79,
+   "orig_lang": "sv",
+   "orig_text": "Är den på rea?",
+   "answer_start": 82.16,
+   "answer_lang": "sv",
+   "answer_text": "Ja, i dag är det halva priset.",
+   "zh": "它打折吗？—是的，今天半价。",
+   "end": 85.73
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.23,
+   "orig_lang": "sv",
+   "orig_text": "Jag tar den blå jackan.",
+   "answer_start": 94.76,
+   "answer_lang": "sv",
+   "answer_text": "Bra val! Vill du ha en påse?",
+   "zh": "我要这件蓝外套。—好选择！要袋子吗？",
+   "end": 99.44
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 100.94,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag byta den om den inte passar?",
+   "answer_start": 109.97,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du kan byta inom trettio dagar med kvitto.",
+   "zh": "不合身可以换吗？—可以，三十天内凭小票换。",
+   "end": 114.33
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 115.83,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket!",
+   "answer_start": 122.01,
+   "answer_lang": "sv",
+   "answer_text": "Tack själv, ha en bra dag!",
+   "zh": "非常感谢！—也谢谢你，祝愉快！",
+   "end": 125.03
+  }
+ ]
+}

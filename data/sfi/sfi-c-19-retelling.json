@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-19-retelling",
+ "episode": 19,
+ "mode": "retelling",
+ "title_zh": "复述：莉娜的一天",
+ "title_sv": "Linas dag",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-19-retelling.mp3",
+ "duration": 346.35,
+ "turns": [
+  {
+   "prompt_sv": "Lina vaknade klockan sex i morse. Hon åt frukost med sin familj. Sedan åkte hon buss till skolan.",
+   "model_sv": "Lina vaknade klockan sex och åkte buss till skolan.",
+   "zh": "莉娜六点醒，和家人吃早餐，坐公交去学校。"
+  },
+  {
+   "prompt_sv": "I skolan läste hon svenska med sin klass. Läraren var snäll. Lina lärde sig nya ord.",
+   "model_sv": "Lina läste svenska i skolan och lärde sig nya ord.",
+   "zh": "莉娜在学校学瑞典语，学了新词。"
+  },
+  {
+   "prompt_sv": "På rasten drack hon kaffe med en vän. De pratade om helgen. Vännen heter Sara.",
+   "model_sv": "På rasten drack Lina kaffe med sin vän Sara.",
+   "zh": "休息时莉娜和朋友Sara喝咖啡。"
+  },
+  {
+   "prompt_sv": "Efter skolan gick Lina till affären. Hon köpte mjölk, bröd och äpplen. Hon betalade med kort.",
+   "model_sv": "Efter skolan köpte Lina mat i affären.",
+   "zh": "放学后莉娜在商店买了食物。"
+  },
+  {
+   "prompt_sv": "Hemma lagade hon middag. Hon lagade soppa och sallad. Familjen åt tillsammans.",
+   "model_sv": "Hemma lagade Lina soppa och sallad till middag.",
+   "zh": "在家莉娜做了汤和沙拉当晚饭。"
+  },
+  {
+   "prompt_sv": "På kvällen hjälpte hon barnen med läxorna. Sedan läste hon en bok. Hon var lite trött.",
+   "model_sv": "På kvällen hjälpte Lina barnen och läste en bok.",
+   "zh": "晚上莉娜帮孩子做作业，看了书。"
+  },
+  {
+   "prompt_sv": "Klockan nio tittade familjen på tv. Programmet var roligt. Barnen skrattade mycket.",
+   "model_sv": "Familjen tittade på tv klockan nio.",
+   "zh": "九点全家看电视。"
+  },
+  {
+   "prompt_sv": "Lina gick och lade sig klockan tio. Hon sov gott hela natten. I morgon är det en ny dag.",
+   "model_sv": "Lina lade sig klockan tio och sov gott.",
+   "zh": "莉娜十点睡觉，睡得很好。"
+  },
+  {
+   "prompt_sv": "I morgon ska hon till skolan igen. Hon ska läsa mer svenska. Hon vill bli bättre.",
+   "model_sv": "I morgon ska Lina läsa mer svenska i skolan.",
+   "zh": "明天莉娜要在学校多学瑞典语。"
+  },
+  {
+   "prompt_sv": "Lina trivs med sitt liv i Sverige. Hon har vänner och familj här. Varje dag lär hon sig något nytt.",
+   "model_sv": "Lina trivs i Sverige och lär sig något nytt varje dag.",
+   "zh": "莉娜在瑞典过得好，每天学新东西。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Lina vaknade klockan sex i morse. Hon åt frukost med sin familj. Sedan åkte hon buss till skolan.",
+   "answer_start": 29.67,
+   "answer_lang": "sv",
+   "answer_text": "Lina vaknade klockan sex och åkte buss till skolan.",
+   "zh": "莉娜六点醒，和家人吃早餐，坐公交去学校。",
+   "end": 34.2
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.7,
+   "orig_lang": "sv",
+   "orig_text": "I skolan läste hon svenska med sin klass. Läraren var snäll. Lina lärde sig nya ord.",
+   "answer_start": 64.65,
+   "answer_lang": "sv",
+   "answer_text": "Lina läste svenska i skolan och lärde sig nya ord.",
+   "zh": "莉娜在学校学瑞典语，学了新词。",
+   "end": 69.14
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.64,
+   "orig_lang": "sv",
+   "orig_text": "På rasten drack hon kaffe med en vän. De pratade om helgen. Vännen heter Sara.",
+   "answer_start": 99.2,
+   "answer_lang": "sv",
+   "answer_text": "På rasten drack Lina kaffe med sin vän Sara.",
+   "zh": "休息时莉娜和朋友Sara喝咖啡。",
+   "end": 103.13
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 104.63,
+   "orig_lang": "sv",
+   "orig_text": "Efter skolan gick Lina till affären. Hon köpte mjölk, bröd och äpplen. Hon betalade med kort.",
+   "answer_start": 134.25,
+   "answer_lang": "sv",
+   "answer_text": "Efter skolan köpte Lina mat i affären.",
+   "zh": "放学后莉娜在商店买了食物。",
+   "end": 138.12
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.62,
+   "orig_lang": "sv",
+   "orig_text": "Hemma lagade hon middag. Hon lagade soppa och sallad. Familjen åt tillsammans.",
+   "answer_start": 168.17,
+   "answer_lang": "sv",
+   "answer_text": "Hemma lagade Lina soppa och sallad till middag.",
+   "zh": "在家莉娜做了汤和沙拉当晚饭。",
+   "end": 172.37
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 173.87,
+   "orig_lang": "sv",
+   "orig_text": "På kvällen hjälpte hon barnen med läxorna. Sedan läste hon en bok. Hon var lite trött.",
+   "answer_start": 202.75,
+   "answer_lang": "sv",
+   "answer_text": "På kvällen hjälpte Lina barnen och läste en bok.",
+   "zh": "晚上莉娜帮孩子做作业，看了书。",
+   "end": 206.78
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 208.28,
+   "orig_lang": "sv",
+   "orig_text": "Klockan nio tittade familjen på tv. Programmet var roligt. Barnen skrattade mycket.",
+   "answer_start": 237.13,
+   "answer_lang": "sv",
+   "answer_text": "Familjen tittade på tv klockan nio.",
+   "zh": "九点全家看电视。",
+   "end": 240.88
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 242.38,
+   "orig_lang": "sv",
+   "orig_text": "Lina gick och lade sig klockan tio. Hon sov gott hela natten. I morgon är det en ny dag.",
+   "answer_start": 271.4,
+   "answer_lang": "sv",
+   "answer_text": "Lina lade sig klockan tio och sov gott.",
+   "zh": "莉娜十点睡觉，睡得很好。",
+   "end": 275.55
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 277.05,
+   "orig_lang": "sv",
+   "orig_text": "I morgon ska hon till skolan igen. Hon ska läsa mer svenska. Hon vill bli bättre.",
+   "answer_start": 305.03,
+   "answer_lang": "sv",
+   "answer_text": "I morgon ska Lina läsa mer svenska i skolan.",
+   "zh": "明天莉娜要在学校多学瑞典语。",
+   "end": 308.95
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 310.45,
+   "orig_lang": "sv",
+   "orig_text": "Lina trivs med sitt liv i Sverige. Hon har vänner och familj här. Varje dag lär hon sig något nytt.",
+   "answer_start": 339.95,
+   "answer_lang": "sv",
+   "answer_text": "Lina trivs i Sverige och lär sig något nytt varje dag.",
+   "zh": "莉娜在瑞典过得好，每天学新东西。",
+   "end": 344.39
+  }
+ ]
+}

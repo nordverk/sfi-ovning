@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-74-dictation",
+ "episode": 74,
+ "mode": "dictation",
+ "title_zh": "听写：电话、短信和邮件",
+ "title_sv": "Telefon, sms och mejl",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-74-dictation.mp3",
+ "duration": 141.88,
+ "turns": [
+  {
+   "prompt_sv": "Ring mig i morgon klockan tio.",
+   "model_sv": "Ring mig i morgon klockan tio.",
+   "zh": "明天10点打给我。"
+  },
+  {
+   "prompt_sv": "Jag skickar ett sms till läraren.",
+   "model_sv": "Jag skickar ett sms till läraren.",
+   "zh": "我给老师发短信。"
+  },
+  {
+   "prompt_sv": "Tack för ditt mejl, Sara.",
+   "model_sv": "Tack för ditt mejl, Sara.",
+   "zh": "谢谢你的邮件，Sara。"
+  },
+  {
+   "prompt_sv": "Mitt telefonnummer är noll sju tre, fyrtiofem, sextioåtta, nittio.",
+   "model_sv": "Mitt telefonnummer är noll sju tre, fyrtiofem, sextioåtta, nittio.",
+   "zh": "我的电话号码是073-45 68 90。"
+  },
+  {
+   "prompt_sv": "Mötet är på fredag klockan tretton.",
+   "model_sv": "Mötet är på fredag klockan tretton.",
+   "zh": "会议周五13点。"
+  },
+  {
+   "prompt_sv": "Jag kan inte komma i dag, jag är sjuk.",
+   "model_sv": "Jag kan inte komma i dag, jag är sjuk.",
+   "zh": "我今天来不了，我生病了。"
+  },
+  {
+   "prompt_sv": "Skicka adressen till mig, tack.",
+   "model_sv": "Skicka adressen till mig, tack.",
+   "zh": "请把地址发给我，谢谢。"
+  },
+  {
+   "prompt_sv": "Vi ses vid biblioteket klockan tre.",
+   "model_sv": "Vi ses vid biblioteket klockan tre.",
+   "zh": "我们3点在图书馆见。"
+  },
+  {
+   "prompt_sv": "Svara gärna på mejlet i kväll.",
+   "model_sv": "Svara gärna på mejlet i kväll.",
+   "zh": "请今晚回复邮件。"
+  },
+  {
+   "prompt_sv": "Ha en bra dag och vi hörs snart!",
+   "model_sv": "Ha en bra dag och vi hörs snart!",
+   "zh": "祝今天愉快，我们很快联系！"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ring mig i morgon klockan tio.",
+   "answer_start": 8.06,
+   "answer_lang": "sv",
+   "answer_text": "Ring mig i morgon klockan tio.",
+   "zh": "明天10点打给我。",
+   "end": 11.5
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag skickar ett sms till läraren.",
+   "answer_start": 21.23,
+   "answer_lang": "sv",
+   "answer_text": "Jag skickar ett sms till läraren.",
+   "zh": "我给老师发短信。",
+   "end": 24.67
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.17,
+   "orig_lang": "sv",
+   "orig_text": "Tack för ditt mejl, Sara.",
+   "answer_start": 33.19,
+   "answer_lang": "sv",
+   "answer_text": "Tack för ditt mejl, Sara.",
+   "zh": "谢谢你的邮件，Sara。",
+   "end": 36.29
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.79,
+   "orig_lang": "sv",
+   "orig_text": "Mitt telefonnummer är noll sju tre, fyrtiofem, sextioåtta, nittio.",
+   "answer_start": 52.83,
+   "answer_lang": "sv",
+   "answer_text": "Mitt telefonnummer är noll sju tre, fyrtiofem, sextioåtta, nittio.",
+   "zh": "我的电话号码是073-45 68 90。",
+   "end": 59.83
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.33,
+   "orig_lang": "sv",
+   "orig_text": "Mötet är på fredag klockan tretton.",
+   "answer_start": 69.92,
+   "answer_lang": "sv",
+   "answer_text": "Mötet är på fredag klockan tretton.",
+   "zh": "会议周五13点。",
+   "end": 73.73
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.23,
+   "orig_lang": "sv",
+   "orig_text": "Jag kan inte komma i dag, jag är sjuk.",
+   "answer_start": 83.76,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan inte komma i dag, jag är sjuk.",
+   "zh": "我今天来不了，我生病了。",
+   "end": 87.09
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.59,
+   "orig_lang": "sv",
+   "orig_text": "Skicka adressen till mig, tack.",
+   "answer_start": 96.95,
+   "answer_lang": "sv",
+   "answer_text": "Skicka adressen till mig, tack.",
+   "zh": "请把地址发给我，谢谢。",
+   "end": 100.47
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.97,
+   "orig_lang": "sv",
+   "orig_text": "Vi ses vid biblioteket klockan tre.",
+   "answer_start": 111.02,
+   "answer_lang": "sv",
+   "answer_text": "Vi ses vid biblioteket klockan tre.",
+   "zh": "我们3点在图书馆见。",
+   "end": 114.81
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.31,
+   "orig_lang": "sv",
+   "orig_text": "Svara gärna på mejlet i kväll.",
+   "answer_start": 123.92,
+   "answer_lang": "sv",
+   "answer_text": "Svara gärna på mejlet i kväll.",
+   "zh": "请今晚回复邮件。",
+   "end": 127.25
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.75,
+   "orig_lang": "sv",
+   "orig_text": "Ha en bra dag och vi hörs snart!",
+   "answer_start": 136.59,
+   "answer_lang": "sv",
+   "answer_text": "Ha en bra dag och vi hörs snart!",
+   "zh": "祝今天愉快，我们很快联系！",
+   "end": 139.92
+  }
+ ]
+}

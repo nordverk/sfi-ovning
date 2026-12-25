@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-46-dictation",
+ "episode": 46,
+ "mode": "dictation",
+ "title_zh": "听写：学校和幼儿园的时间",
+ "title_sv": "Skola och förskola – tider",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-46-dictation.mp3",
+ "duration": 139.19,
+ "turns": [
+  {
+   "prompt_sv": "Förskolan öppnar klockan sex på morgonen.",
+   "model_sv": "Förskolan öppnar klockan sex på morgonen.",
+   "zh": "幼儿园早上6点开门。"
+  },
+  {
+   "prompt_sv": "Skolan börjar klockan åtta varje dag.",
+   "model_sv": "Skolan börjar klockan åtta varje dag.",
+   "zh": "学校每天8点开始。"
+  },
+  {
+   "prompt_sv": "Adam går i klass två och är åtta år.",
+   "model_sv": "Adam går i klass två och är åtta år.",
+   "zh": "亚当上二年级，八岁。"
+  },
+  {
+   "prompt_sv": "Lunch i skolan är klockan elva och trettio.",
+   "model_sv": "Lunch i skolan är klockan elva och trettio.",
+   "zh": "学校午饭11点半。"
+  },
+  {
+   "prompt_sv": "Föräldramötet är på tisdag klockan arton.",
+   "model_sv": "Föräldramötet är på tisdag klockan arton.",
+   "zh": "家长会周二18点。"
+  },
+  {
+   "prompt_sv": "Barnen har idrott på torsdagar.",
+   "model_sv": "Barnen har idrott på torsdagar.",
+   "zh": "孩子周四上体育课。"
+  },
+  {
+   "prompt_sv": "Jag hämtar min dotter klockan sexton.",
+   "model_sv": "Jag hämtar min dotter klockan sexton.",
+   "zh": "我16点接女儿。"
+  },
+  {
+   "prompt_sv": "Mei är fyra år och går på förskolan.",
+   "model_sv": "Mei är fyra år och går på förskolan.",
+   "zh": "梅四岁，上幼儿园。"
+  },
+  {
+   "prompt_sv": "Läxan ska vara klar på fredag.",
+   "model_sv": "Läxan ska vara klar på fredag.",
+   "zh": "作业周五要完成。"
+  },
+  {
+   "prompt_sv": "Fritids stänger klockan sjutton.",
+   "model_sv": "Fritids stänger klockan sjutton.",
+   "zh": "课后托管17点关门。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Förskolan öppnar klockan sex på morgonen.",
+   "answer_start": 9.22,
+   "answer_lang": "sv",
+   "answer_text": "Förskolan öppnar klockan sex på morgonen.",
+   "zh": "幼儿园早上6点开门。",
+   "end": 13.15
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.65,
+   "orig_lang": "sv",
+   "orig_text": "Skolan börjar klockan åtta varje dag.",
+   "answer_start": 23.18,
+   "answer_lang": "sv",
+   "answer_text": "Skolan börjar klockan åtta varje dag.",
+   "zh": "学校每天8点开始。",
+   "end": 27.02
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.52,
+   "orig_lang": "sv",
+   "orig_text": "Adam går i klass två och är åtta år.",
+   "answer_start": 37.16,
+   "answer_lang": "sv",
+   "answer_text": "Adam går i klass två och är åtta år.",
+   "zh": "亚当上二年级，八岁。",
+   "end": 40.98
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.48,
+   "orig_lang": "sv",
+   "orig_text": "Lunch i skolan är klockan elva och trettio.",
+   "answer_start": 51.58,
+   "answer_lang": "sv",
+   "answer_text": "Lunch i skolan är klockan elva och trettio.",
+   "zh": "学校午饭11点半。",
+   "end": 55.75
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.25,
+   "orig_lang": "sv",
+   "orig_text": "Föräldramötet är på tisdag klockan arton.",
+   "answer_start": 66.76,
+   "answer_lang": "sv",
+   "answer_text": "Föräldramötet är på tisdag klockan arton.",
+   "zh": "家长会周二18点。",
+   "end": 70.93
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.43,
+   "orig_lang": "sv",
+   "orig_text": "Barnen har idrott på torsdagar.",
+   "answer_start": 79.98,
+   "answer_lang": "sv",
+   "answer_text": "Barnen har idrott på torsdagar.",
+   "zh": "孩子周四上体育课。",
+   "end": 83.44
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.94,
+   "orig_lang": "sv",
+   "orig_text": "Jag hämtar min dotter klockan sexton.",
+   "answer_start": 93.46,
+   "answer_lang": "sv",
+   "answer_text": "Jag hämtar min dotter klockan sexton.",
+   "zh": "我16点接女儿。",
+   "end": 96.99
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.49,
+   "orig_lang": "sv",
+   "orig_text": "Mei är fyra år och går på förskolan.",
+   "answer_start": 107.59,
+   "answer_lang": "sv",
+   "answer_text": "Mei är fyra år och går på förskolan.",
+   "zh": "梅四岁，上幼儿园。",
+   "end": 111.41
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.91,
+   "orig_lang": "sv",
+   "orig_text": "Läxan ska vara klar på fredag.",
+   "answer_start": 120.57,
+   "answer_lang": "sv",
+   "answer_text": "Läxan ska vara klar på fredag.",
+   "zh": "作业周五要完成。",
+   "end": 123.81
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 125.31,
+   "orig_lang": "sv",
+   "orig_text": "Fritids stänger klockan sjutton.",
+   "answer_start": 133.6,
+   "answer_lang": "sv",
+   "answer_text": "Fritids stänger klockan sjutton.",
+   "zh": "课后托管17点关门。",
+   "end": 137.23
+  }
+ ]
+}

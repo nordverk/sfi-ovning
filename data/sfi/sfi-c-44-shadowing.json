@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-44-shadowing",
+ "episode": 44,
+ "mode": "shadowing",
+ "title_zh": "跟读：学校的一天",
+ "title_sv": "En dag i skolan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-44-shadowing.mp3",
+ "duration": 134.53,
+ "turns": [
+  {
+   "prompt_sv": "Eleverna börjar skolan klockan åtta.",
+   "model_sv": "Eleverna börjar skolan klockan åtta.",
+   "zh": "学生8点开始上学。"
+  },
+  {
+   "prompt_sv": "På morgonen har vi svenska och matematik.",
+   "model_sv": "På morgonen har vi svenska och matematik.",
+   "zh": "早上我们上瑞典语和数学。"
+  },
+  {
+   "prompt_sv": "Läraren skriver på tavlan och eleverna lyssnar.",
+   "model_sv": "Läraren skriver på tavlan och eleverna lyssnar.",
+   "zh": "老师在黑板上写，学生听。"
+  },
+  {
+   "prompt_sv": "På rasten leker barnen ute på skolgården.",
+   "model_sv": "På rasten leker barnen ute på skolgården.",
+   "zh": "休息时孩子在操场玩。"
+  },
+  {
+   "prompt_sv": "I matsalen äter vi lunch tillsammans.",
+   "model_sv": "I matsalen äter vi lunch tillsammans.",
+   "zh": "我们在食堂一起吃午饭。"
+  },
+  {
+   "prompt_sv": "På eftermiddagen har vi engelska och bild.",
+   "model_sv": "På eftermiddagen har vi engelska och bild.",
+   "zh": "下午我们上英语和美术。"
+  },
+  {
+   "prompt_sv": "Eleverna lånar böcker på skolbiblioteket.",
+   "model_sv": "Eleverna lånar böcker på skolbiblioteket.",
+   "zh": "学生在学校图书馆借书。"
+  },
+  {
+   "prompt_sv": "Jag gör mina läxor hemma efter skolan.",
+   "model_sv": "Jag gör mina läxor hemma efter skolan.",
+   "zh": "放学后我在家做作业。"
+  },
+  {
+   "prompt_sv": "Min lärare är snäll och hjälper mig.",
+   "model_sv": "Min lärare är snäll och hjälper mig.",
+   "zh": "我的老师很友好，帮助我。"
+  },
+  {
+   "prompt_sv": "På fredagar slutar vi tidigt och går hem.",
+   "model_sv": "På fredagar slutar vi tidigt och går hem.",
+   "zh": "周五我们早放学回家。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Eleverna börjar skolan klockan åtta.",
+   "answer_start": 7.66,
+   "answer_lang": "sv",
+   "answer_text": "Eleverna börjar skolan klockan åtta.",
+   "zh": "学生8点开始上学。",
+   "end": 11.33
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.83,
+   "orig_lang": "sv",
+   "orig_text": "På morgonen har vi svenska och matematik.",
+   "answer_start": 21.0,
+   "answer_lang": "sv",
+   "answer_text": "På morgonen har vi svenska och matematik.",
+   "zh": "早上我们上瑞典语和数学。",
+   "end": 24.91
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.41,
+   "orig_lang": "sv",
+   "orig_text": "Läraren skriver på tavlan och eleverna lyssnar.",
+   "answer_start": 34.98,
+   "answer_lang": "sv",
+   "answer_text": "Läraren skriver på tavlan och eleverna lyssnar.",
+   "zh": "老师在黑板上写，学生听。",
+   "end": 39.35
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.85,
+   "orig_lang": "sv",
+   "orig_text": "På rasten leker barnen ute på skolgården.",
+   "answer_start": 49.06,
+   "answer_lang": "sv",
+   "answer_text": "På rasten leker barnen ute på skolgården.",
+   "zh": "休息时孩子在操场玩。",
+   "end": 53.17
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 54.67,
+   "orig_lang": "sv",
+   "orig_text": "I matsalen äter vi lunch tillsammans.",
+   "answer_start": 62.48,
+   "answer_lang": "sv",
+   "answer_text": "I matsalen äter vi lunch tillsammans.",
+   "zh": "我们在食堂一起吃午饭。",
+   "end": 66.3
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.8,
+   "orig_lang": "sv",
+   "orig_text": "På eftermiddagen har vi engelska och bild.",
+   "answer_start": 75.61,
+   "answer_lang": "sv",
+   "answer_text": "På eftermiddagen har vi engelska och bild.",
+   "zh": "下午我们上英语和美术。",
+   "end": 79.86
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.36,
+   "orig_lang": "sv",
+   "orig_text": "Eleverna lånar böcker på skolbiblioteket.",
+   "answer_start": 89.78,
+   "answer_lang": "sv",
+   "answer_text": "Eleverna lånar böcker på skolbiblioteket.",
+   "zh": "学生在学校图书馆借书。",
+   "end": 93.95
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 95.45,
+   "orig_lang": "sv",
+   "orig_text": "Jag gör mina läxor hemma efter skolan.",
+   "answer_start": 103.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag gör mina läxor hemma efter skolan.",
+   "zh": "放学后我在家做作业。",
+   "end": 106.84
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.34,
+   "orig_lang": "sv",
+   "orig_text": "Min lärare är snäll och hjälper mig.",
+   "answer_start": 115.39,
+   "answer_lang": "sv",
+   "answer_text": "Min lärare är snäll och hjälper mig.",
+   "zh": "我的老师很友好，帮助我。",
+   "end": 119.06
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.56,
+   "orig_lang": "sv",
+   "orig_text": "På fredagar slutar vi tidigt och går hem.",
+   "answer_start": 128.58,
+   "answer_lang": "sv",
+   "answer_text": "På fredagar slutar vi tidigt och går hem.",
+   "zh": "周五我们早放学回家。",
+   "end": 132.56
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sfi-c-92-dialogue",
+ "episode": 92,
+ "mode": "dialogue",
+ "title_zh": "综合复习： myndighet 与 viktiga ärenden",
+ "title_sv": "Repetition: myndigheter",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-92-dialogue.mp3",
+ "duration": 149.98,
+ "turns": [
+  {
+   "prompt_sv": "Var ansöker man om förskoleplats?",
+   "model_sv": "Man ansöker på kommunens hemsida eller på medborgarkontoret.",
+   "zh": "在哪里申请幼儿园名额？—市镇网站或公民服务处。"
+  },
+  {
+   "prompt_sv": "Vad ska du ta med till mötet?",
+   "model_sv": "Jag ska ta med legitimation och brevet från myndigheten.",
+   "zh": "开会带什么？—身份证件和机关信件。"
+  },
+  {
+   "prompt_sv": "Hur bokar man tid hos tandläkaren?",
+   "model_sv": "Man ringer kliniken eller bokar på nätet.",
+   "zh": "如何预约牙医？—打电话或网上预约。"
+  },
+  {
+   "prompt_sv": "Vad gör du om du tappar ditt kort?",
+   "model_sv": "Jag ringer banken direkt och spärrar kortet.",
+   "zh": "丢卡怎么办？—立即打电话给银行挂失。"
+  },
+  {
+   "prompt_sv": "Var hämtar man ett paket?",
+   "model_sv": "Man hämtar paketet på postombudet med legitimation.",
+   "zh": "在哪里取包裹？—邮政代理点凭证件取。"
+  },
+  {
+   "prompt_sv": "Hur anmäler man flytt?",
+   "model_sv": "Man anmäler flytt hos Skatteverket på nätet.",
+   "zh": "如何报告搬家？—在税务局网站报告。"
+  },
+  {
+   "prompt_sv": "Vad frågar du på biblioteket?",
+   "model_sv": "Jag frågar var böckerna på lätt svenska finns.",
+   "zh": "你在图书馆问什么？—简单瑞典语书在哪里。"
+  },
+  {
+   "prompt_sv": "När öppnar medborgarkontoret?",
+   "model_sv": "Det öppnar klockan nio på vardagar.",
+   "zh": "公民服务处何时开门？—工作日9点。"
+  },
+  {
+   "prompt_sv": "Kan du få hjälp på ditt språk?",
+   "model_sv": "Ja, ibland kan man boka tolk. Man frågar i förväg.",
+   "zh": "能得到你的语言帮助吗？—有时可预约口译，提前问。"
+  },
+  {
+   "prompt_sv": "Vad gör du om brevet är svårt att förstå?",
+   "model_sv": "Jag ber om hjälp och läser brevet långsamt en gång till.",
+   "zh": "信难懂怎么办？—求助并慢慢再读一遍。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Var ansöker man om förskoleplats?",
+   "answer_start": 9.93,
+   "answer_lang": "sv",
+   "answer_text": "Man ansöker på kommunens hemsida eller på medborgarkontoret.",
+   "zh": "在哪里申请幼儿园名额？—市镇网站或公民服务处。",
+   "end": 15.47
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.97,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska du ta med till mötet?",
+   "answer_start": 24.89,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska ta med legitimation och brevet från myndigheten.",
+   "zh": "开会带什么？—身份证件和机关信件。",
+   "end": 29.45
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.95,
+   "orig_lang": "sv",
+   "orig_text": "Hur bokar man tid hos tandläkaren?",
+   "answer_start": 40.56,
+   "answer_lang": "sv",
+   "answer_text": "Man ringer kliniken eller bokar på nätet.",
+   "zh": "如何预约牙医？—打电话或网上预约。",
+   "end": 44.62
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.12,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du om du tappar ditt kort?",
+   "answer_start": 54.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag ringer banken direkt och spärrar kortet.",
+   "zh": "丢卡怎么办？—立即打电话给银行挂失。",
+   "end": 58.81
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.31,
+   "orig_lang": "sv",
+   "orig_text": "Var hämtar man ett paket?",
+   "answer_start": 68.68,
+   "answer_lang": "sv",
+   "answer_text": "Man hämtar paketet på postombudet med legitimation.",
+   "zh": "在哪里取包裹？—邮政代理点凭证件取。",
+   "end": 73.29
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.79,
+   "orig_lang": "sv",
+   "orig_text": "Hur anmäler man flytt?",
+   "answer_start": 82.51,
+   "answer_lang": "sv",
+   "answer_text": "Man anmäler flytt hos Skatteverket på nätet.",
+   "zh": "如何报告搬家？—在税务局网站报告。",
+   "end": 87.0
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.5,
+   "orig_lang": "sv",
+   "orig_text": "Vad frågar du på biblioteket?",
+   "answer_start": 97.14,
+   "answer_lang": "sv",
+   "answer_text": "Jag frågar var böckerna på lätt svenska finns.",
+   "zh": "你在图书馆问什么？—简单瑞典语书在哪里。",
+   "end": 101.05
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.55,
+   "orig_lang": "sv",
+   "orig_text": "När öppnar medborgarkontoret?",
+   "answer_start": 112.02,
+   "answer_lang": "sv",
+   "answer_text": "Det öppnar klockan nio på vardagar.",
+   "zh": "公民服务处何时开门？—工作日9点。",
+   "end": 115.67
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.17,
+   "orig_lang": "sv",
+   "orig_text": "Kan du få hjälp på ditt språk?",
+   "answer_start": 125.29,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ibland kan man boka tolk. Man frågar i förväg.",
+   "zh": "能得到你的语言帮助吗？—有时可预约口译，提前问。",
+   "end": 131.77
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.27,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du om brevet är svårt att förstå?",
+   "answer_start": 143.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag ber om hjälp och läser brevet långsamt en gång till.",
+   "zh": "信难懂怎么办？—求助并慢慢再读一遍。",
+   "end": 148.02
+  }
+ ]
+}
