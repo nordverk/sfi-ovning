@@ -454,7 +454,7 @@ function tick(force){
   $('#time').textContent=fmt(t)+' / '+fmt(d);
   if(Math.floor(t)%5===0&&t>0)store.set('pos:'+cur.id,t);
   const i=turnAt(t),sub=$('#sub');
-  $('#skip').style.display=(i>=0&&t>=origEnd(tl[i])&&t<tl[i].answer_start&&!extendTimer)?'':'none';
+  $('#skip').style.visibility=(i>=0&&t>=origEnd(tl[i])&&t<tl[i].answer_start&&!extendTimer)?'visible':'hidden';
   if(i<0){if(force||lastTickTurn!==-2){sub.innerHTML=subMode?'':T('（字幕关）','(Subtitles off)');lastTickTurn=-2}return}
   const x=tl[i],oe=origEnd(x),waitDur=Math.max(0.1,x.answer_start-oe);
   // auto-skip once per turn

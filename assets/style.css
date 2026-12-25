@@ -94,3 +94,16 @@ main{padding-bottom:96px}
 #topbtn{bottom:96px}
 @media(prefers-color-scheme:dark){#player{background:#14251a;border-color:#16a34a}}
 #speed{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+
+/* fixed-width player buttons: labels change (play/pause, subtitle mode,
+   done/undo, speed, wait) but button positions must never shift */
+.controls button,.prow button,#miniplayer button{text-align:center;white-space:nowrap;flex:none;font-variant-numeric:tabular-nums}
+#play{min-width:96px}#back,#fwd{min-width:72px}#speed{min-width:64px}
+#prev,#next{min-width:108px}#skip{min-width:96px}
+#autoskip{min-width:128px}#sentence{min-width:132px}
+#wminus,#wplus{min-width:72px}
+#waitlabel{display:inline-block;min-width:176px;text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+#subbtn{min-width:160px}#done{min-width:164px}#nextep{min-width:116px}
+:lang(en) #subbtn{min-width:244px}:lang(en) #done{min-width:176px}
+#miniplay{min-width:46px}#minibtn{min-width:88px}#closeplayer{min-width:44px}
+#time{display:inline-block;min-width:104px;text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
