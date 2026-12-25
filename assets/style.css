@@ -121,3 +121,15 @@ main{padding-bottom:96px}
 #vocabpop .add{background:#14532d;color:#fff}
 #vocabbtn{position:fixed;left:14px;bottom:84px;z-index:11;border:1px solid #14532d;background:#fff;color:#14532d;border-radius:999px;padding:9px 14px;cursor:pointer;font-weight:700}
 @media(prefers-color-scheme:dark){#vocabpop{background:#1f2937;color:#e5e7eb}#vocabpop input{background:#111827;color:#e5e7eb}#vocabbtn{background:#1f2937}}
+
+/* SFI level-first hierarchy + reading/writing/dictation-input */
+.skillhead{font-size:17px;margin:18px 0 4px}
+.rwbox{background:#fff;border:1px solid #e2e2e2;border-radius:14px;padding:16px;margin:10px 0;line-height:1.6}
+.rwtext{background:#f0fdf4;border-radius:10px;padding:12px;margin:10px 0;white-space:normal}
+.rwq{border:1px solid #e2e2e2;border-radius:10px;margin:10px 0;padding:10px 12px}
+.rwopt{display:block;margin:6px 0;cursor:pointer}
+.rwinput{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:15px}
+.rwtextarea{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:15px;line-height:1.6}
+.rwfb{margin-top:6px;font-size:14px}.rwfb.ok{color:#15803d}.rwfb.bad{color:#b91c1c}
+.dok{color:#15803d;font-weight:700}.dbad{color:#b91c1c;text-decoration:underline}
+@media(prefers-color-scheme:dark){.rwbox{background:#1f2937;border-color:#374151}.rwtext{background:#14251a}.rwq{border-color:#374151}.rwinput,.rwtextarea{background:#111827;color:#e5e7eb;border-color:#4b5563}}
