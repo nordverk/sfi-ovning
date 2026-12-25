@@ -1,5 +1,8 @@
 'use strict';
 const CFG=window.APP_CFG,$=s=>document.querySelector(s);
+const LANG=CFG.kind==='tolk'?((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('tolk:lang')||'zh'):'zh';
+if(CFG.kind==='tolk'){localStorage.setItem('tolk:lang',LANG);CFG.catalog=LANG==='en'?'tolk-catalog.en.json':'tolk-catalog.json';CFG.key=LANG==='en'?'tolk:en:':'tolk:';CFG.waitText=LANG==='en'?'Interpret now':'请口译';CFG.sub1=LANG==='en'?'Original only':'只原文';CFG.sub2=LANG==='en'?'Original + translation':'原文+译文';CFG.groupLabel=LANG==='en'?'Department / topic':'科室/主题';document.documentElement.lang=LANG==='en'?'en':'zh-CN'}
+const T=(zh,en)=>LANG==='en'?en:zh;
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
 let view='home',expandedGroup=null,shownByGroup={};const PAGE=20;
@@ -13,14 +16,28 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
 const speed=()=>parseFloat($('#speed').value)||1;
 const TAG_LABELS=window.TAG_LABELS||{};
-const tagLabel=t=>{const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
+const tagLabel=t=>{if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
 
 function termIn(hay,term){if(!term)return false;if(term.length<=3&&/^[a-z0-9]+$/.test(term))return new RegExp('(^|[^a-z0-9])'+term+'([^a-z0-9]|$)').test(hay);return hay.includes(term)}
 function stemIn(hay,term){const st=term.replace(/(en|et|na|n)$/,'');return st.length>=6&&st!==term&&hay.includes(st)}
-async function init(){
+function applyStatic(){
+  if(CFG.kind!=='tolk')return;
+  const seg=$('#langseg');if(seg){seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.lang===LANG);b.onclick=()=>{if(b.dataset.lang!==LANG){localStorage.setItem('tolk:lang',b.dataset.lang);location.search='?lang='+b.dataset.lang}}})}
+  if(LANG!=='en')return;
+  document.title='Swedish Interpreting Practice · Kontakttolk';
+  const h=document.querySelector('header h1');if(h)h.textContent='Swedish Interpreting Practice · Kontakttolk';
+  const hp=document.querySelector('header p');if(hp)hp.textContent='General / Social / Medical / Migration / Legal — listen, interpret, then hear the reference';
+  const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
+  set('#clear','✕ Clear');set('#backbtn','← Categories');set('#continue','▶ Continue');
+  set('#play','▶ Play');set('#back','−10s');set('#fwd','+10s');set('#prev','◀ Previous');set('#next','Next ▶');
+  set('#skip','Skip wait');set('#wminus','Wait −');set('#wplus','Wait +');set('#nextep','Next episode');set('#minibtn','Minimise');
+  const f=$('#filter');if(f)f.innerHTML='<option value="all">All</option><option value="todo">Not done</option><option value="done">Done</option>';
+  const foot=document.querySelector('.foot');if(foot)foot.textContent='Simulated dialogues for practice only; medical/legal content is not professional advice.';
+}
+async function init(){applyStatic();bindPlayer();syncToggles();
   try{const d=await(await fetch(CFG.catalog,{cache:'no-cache'})).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
-  catch(e){$('#list').textContent='目录加载失败，请刷新。';return}
+  catch(e){$('#list').textContent=T('目录加载失败，请刷新。','Failed to load catalogue. Please refresh.');return}
   practiced=new Set([...practiced].filter(id=>EPS.some(e=>e.id===id)));store.set('practiced',[...practiced]);
   const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
   const synEntries=(SYN||[]).map(x=>({all:[x.tag,x.zh,...(x.zh||'').split(/[/、]/),...(x.aliases||[])].map(norm).filter(Boolean),zhParts:(x.zh||'').split(/[/、]/).map(norm).filter(Boolean)}));
@@ -34,9 +51,9 @@ async function init(){
     }
     e._search=base+' '+extra.join(' ');
   });
-  buildToolbar();bindPlayer();renderAll();
+  buildToolbar();renderAll();
   const last=store.get('last',null);
-  if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML='▶ 继续练习<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
+  if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
   $('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';expandedGroup=null;shownByGroup={}}render()});
   $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query)$('#clear').click()});
@@ -56,7 +73,7 @@ async function init(){
   },{passive:true});
   syncCross();syncToggles();
 }
-function syncCross(){$('#cross').textContent='跨类别 '+(cross?'开':'关');$('#cross').classList.toggle('on',cross)}
+function syncCross(){$('#cross').textContent=T('跨类别 ','Cross-category ')+(cross?T('开','On'):T('关','Off'));$('#cross').classList.toggle('on',cross)}
 const SEARCH_PLACEHOLDERS={
   all:'搜索标题、部门、标签，如 糖尿病、asyl、polis',
   universal:'搜索通用，如 保密、第一人称、问候',
@@ -67,6 +84,7 @@ const SEARCH_PLACEHOLDERS={
 };
 function syncSearchPlaceholder(){
   if(CFG.kind!=='tolk')return;
+  if(LANG==='en'){$('#search').placeholder=domain==='medical'?'Search medical, e.g. mödravård, diabetes, emergency':'Search title, department, tag, e.g. diabetes, asyl, polis';return}
   const key=(view==='home'||!SEARCH_PLACEHOLDERS[domain])?'all':domain;
   $('#search').placeholder=SEARCH_PLACEHOLDERS[key];
 }
@@ -79,7 +97,7 @@ function inDomain(e){
   return false;
 }
 function buildToolbar(){
-  const tabs=[['all','全部'],...domains()];
+  const tabs=[['all',T('全部','All')],...domains()];
   $('#tabs').innerHTML=tabs.map(([d,z])=>{
     const n=d==='all'?EPS:EPS.filter(e=>e.domain===d);
     return `<button data-d="${d}" class="${domain===d?'on':''}">${esc(z)} ${n.filter(e=>practiced.has(e.id)).length}/${n.length}</button>`}).join('');
@@ -87,7 +105,7 @@ function buildToolbar(){
   // department / group grid panel (no horizontal scroll)
   const gs=[...new Map(EPS.filter(inDomain).map(e=>[e.group,EPS.filter(x=>inDomain(x)&&x.group===e.group).length])).entries()];
   $('#deptbtn').textContent=(CFG.groupLabel||'类别')+' '+gs.length+' ▾';
-  $('#deptpanel').innerHTML=`<button class="chip ${group==='all'?'on':''}" data-g="all">全部</button>`+
+  $('#deptpanel').innerHTML=`<button class="chip ${group==='all'?'on':''}" data-g="all">${T('全部','All')}</button>`+
     gs.map(([g,n])=>`<button class="chip ${group===g?'on':''}" data-g="${esc(g)}">${esc(tagLabel(g)||g)} ${n}</button>`).join('');
   document.querySelectorAll('#deptpanel .chip').forEach(b=>b.onclick=()=>{group=b.dataset.g;view='list';expandedGroup=null;shownByGroup={};$('#deptpanel').style.display='none';buildToolbar();render();window.scrollTo({top:0})});
 }
@@ -130,18 +148,21 @@ function renderAll(){buildToolbar();render()}
 const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
 const pct=(a,b)=>b?Math.round(a/b*100):0;
 function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id?'playing':''}">
-    <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="练完打勾" aria-label="练完打勾">
+    <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('练完打勾','Mark done')}" aria-label="${T('练完打勾','Mark done')}">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
-    <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">听写 · 等待更长（约4倍，写完点下一句）</span>':''}</div>
+    <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
     <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div></div>`}
 function cardHTML(title,desc,eps,attrs){
   const d=doneIn(eps);
+  if(!eps.length)return `<button class="catcard" disabled aria-disabled="true"><span class="catname">${esc(title)}</span>
+  <span class="catdesc">${esc(desc)}</span>
+  <span class="catmeta">${T('即将推出','Coming soon')}</span></button>`;
   return `<button class="catcard" ${attrs}><span class="catname">${esc(title)}</span>
   <span class="catdesc">${esc(desc)}</span>
-  <span class="catmeta">${eps.length} 集 · 已练 ${d}/${eps.length}</span>
+  <span class="catmeta">${eps.length} ${T('集 · 已练','episodes · Done')} ${d}/${eps.length}</span>
   <span class="barwrap"><span class="barfill" style="width:${pct(d,eps.length)}%"></span></span>
-  <span class="catgo">${d&&d<eps.length?'继续练 →':d===eps.length&&eps.length?'已练完 ✓ 再练 →':'开始练 →'}</span></button>`;
+  <span class="catgo">${d&&d<eps.length?T('继续练 →','Continue →'):d===eps.length&&eps.length?T('已练完 ✓ 再练 →','Done ✓ Again →'):T('开始练 →','Start →')}</span></button>`;
 }
 function renderHome(){
   const home=$('#home');if(!home)return false;
@@ -154,13 +175,18 @@ function renderHome(){
     h+='<div class="catgrid">'+modes.map(([m,desc])=>cardHTML(m,desc,EPS.filter(e=>e.domain===sfiLevel&&e.group===m),`data-mode="${m}"`)).join('')+'</div>';
     h+=`<p class="homehint">先选级别，再选一种练习。也可以直接在上方搜索主题。</p>`;
   }else{
-    const cards=[['universal','通用','问候、保密、第一人称等每场都用的开场结尾'],
+    const cards=LANG==='en'?[['universal','General','Greetings, confidentiality, first person — openings and closings for every assignment'],
+      ['social','Social services','Financial assistance, children and family, elderly care, LSS, work and insurance'],
+      ['medical','Medical','Health centre, emergency, specialties, cross-department'],
+      ['migration','Migration','Asylum, residence permits, reception and integration'],
+      ['legal','Legal','Police, court, prosecutor, everyday law']]
+    :[['universal','通用','问候、保密、第一人称等每场都用的开场结尾'],
       ['social','社会服务','经济援助、儿童家庭、养老、LSS、就业社保'],
       ['medical','医疗','社区门诊、急诊、各专科、跨科室'],
       ['migration','移民','庇护、居留许可、接收融入'],
       ['legal','法律','警察、法庭、检察官、日常法律']];
     h+='<div class="catgrid">'+cards.map(([d,z,desc])=>cardHTML(z,desc,EPS.filter(e=>e.domain===d),`data-domain="${d}"`)).join('')+'</div>';
-    h+=`<p class="homehint">选一个类别开始。通用集也会置顶出现在每个类别里。也可以直接在上方搜索部门或标签。</p>`;
+    h+=`<p class="homehint">${T('选一个类别开始。通用集也会置顶出现在每个类别里。也可以直接在上方搜索部门或标签。','Choose a category to start. General episodes are also pinned at the top of each category. Or search above.')}</p>`;
   }
   home.innerHTML=h;home.style.display='block';
   home.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.level;store.set('level',sfiLevel);render()});
@@ -174,7 +200,7 @@ function render(){
   if(view==='home'&&!query&&!deptTag&&renderHome()){
     if(back)back.style.display='none';
     $('#list').innerHTML='';
-    $('#count').textContent=`总进度：已练 ${doneIn(EPS)}/${EPS.length} 集（${pct(doneIn(EPS),EPS.length)}%）`;
+    $('#count').textContent=T(`总进度：已练 ${doneIn(EPS)}/${EPS.length} 集（${pct(doneIn(EPS),EPS.length)}%）`,`Progress: ${doneIn(EPS)}/${EPS.length} episodes done (${pct(doneIn(EPS),EPS.length)}%)`);
     return;
   }
   if(home)home.style.display='none';
@@ -184,24 +210,24 @@ function render(){
   if((query||deptTag)&&!cross&&domain!=='all'){
     const terms=queryTerms();
     const other=EPS.filter(e=>!inDomain(e)&&matches(e,terms)).length;
-    if(other)hint=`（其他类别还有 ${other} 集，打开「跨类别」一起看）`;
+    if(other)hint=T(`（其他类别还有 ${other} 集，打开「跨类别」一起看）`,`(${other} more in other categories — turn on Cross-category)`);
   }
   const scope=visible(true);
   const domainEps=domain==='all'?EPS:EPS.filter(e=>e.domain===domain);
-  const domainZh=domain==='all'?'全部':(domains().find(d=>d[0]===domain)||[])[1]||domain;
+  const domainZh=domain==='all'?T('全部','All'):(domains().find(d=>d[0]===domain)||[])[1]||domain;
   const uniEps=EPS.filter(e=>e.domain==='universal');
   const narrowed=!!query||!!deptTag||group!=='all'||filter!=='all';
   let countText;
   if(narrowed){
-    countText=`筛选结果 ${list.length} 集 · 本范围已练 ${doneIn(scope)}/${scope.length}`;
+    countText=T(`筛选结果 ${list.length} 集 · 本范围已练 ${doneIn(scope)}/${scope.length}`,`${list.length} results · Done in this view ${doneIn(scope)}/${scope.length}`);
   }else if(domain==='all'){
-    countText=`共 ${EPS.length} 集 · 已练 ${doneIn(EPS)}/${EPS.length}`;
+    countText=T(`共 ${EPS.length} 集 · 已练 ${doneIn(EPS)}/${EPS.length}`,`${EPS.length} episodes · Done ${doneIn(EPS)}/${EPS.length}`);
   }else if(CFG.universalTop&&domain!=='universal'&&uniEps.length){
-    countText=`${domainZh} ${domainEps.length} 集 + 通用 ${uniEps.length} 集（置顶）· 本页已练 ${doneIn(scope)}/${scope.length}`;
+    countText=T(`${domainZh} ${domainEps.length} 集 + 通用 ${uniEps.length} 集（置顶）· 本页已练 ${doneIn(scope)}/${scope.length}`,`${domainZh} ${domainEps.length} episodes + General ${uniEps.length} (pinned) · Done here ${doneIn(scope)}/${scope.length}`);
   }else{
-    countText=`${domainZh} ${domainEps.length} 集 · 已练 ${doneIn(domainEps)}/${domainEps.length}`;
+    countText=T(`${domainZh} ${domainEps.length} 集 · 已练 ${doneIn(domainEps)}/${domainEps.length}`,`${domainZh} ${domainEps.length} episodes · Done ${doneIn(domainEps)}/${domainEps.length}`);
   }
-  if(!(domain==='all'&&!narrowed))countText+=` · 总已练 ${doneIn(EPS)}/${EPS.length}`;
+  if(!(domain==='all'&&!narrowed))countText+=T(` · 总已练 ${doneIn(EPS)}/${EPS.length}`,` · Total done ${doneIn(EPS)}/${EPS.length}`);
   $('#count').textContent=countText+(hint?' '+hint:'');
   // group into accordion sections, only one expanded, paginated inside
   const groups=[];const byKey=new Map();
@@ -217,13 +243,13 @@ function render(){
     return `<section class="acc ${open?'open':''}">
     <button class="acchead" data-groupkey="${esc(g.key)}" aria-expanded="${open}">
       <span class="accname">${esc(g.key)}</span>
-      <span class="accmeta">${g.eps.length} 集 · 已练 ${d}/${g.eps.length}</span>
+      <span class="accmeta">${g.eps.length} ${T('集 · 已练','episodes · Done')} ${d}/${g.eps.length}</span>
       <span class="barwrap small"><span class="barfill" style="width:${pct(d,g.eps.length)}%"></span></span>
       <span class="chev" aria-hidden="true">⌄</span></button>
     ${open?`<div class="accbody">${g.eps.slice(0,shown).map(epHTML).join('')}
-      ${shown<g.eps.length?`<button class="loadmore" data-more="${esc(g.key)}">加载更多（已显示 ${shown}/${g.eps.length}）</button>`:''}
+      ${shown<g.eps.length?`<button class="loadmore" data-more="${esc(g.key)}">${T('加载更多（已显示','Load more (showing')} ${shown}/${g.eps.length}${T('）',')')}</button>`:''}
     </div>`:''}</section>`;
-  }).join('')||'<p>没有符合的集，换个关键词试试。</p>';
+  }).join('')||`<p>${T('没有符合的集，换个关键词试试。','No matching episodes. Try another keyword.')}</p>`;
   document.querySelectorAll('[data-groupkey]').forEach(b=>b.onclick=()=>{
     expandedGroup=expandedGroup===b.dataset.groupkey?null:b.dataset.groupkey;render();
   });
@@ -249,10 +275,11 @@ async function openEp(ep,resume){
   if(!ep)return;
   cur=ep;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();
   $('#player').style.display='block';$('#player').classList.remove('mini');
-  $('#ptitle').textContent=ep.title;$('#sub').innerHTML='加载字幕…';
+  $('#ptitle').textContent=ep.title;$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
   if(ep.mode==='dictation'){sentenceMode=true;autoSkip=false;if(waitFactor<4)waitFactor=4;store.set('sentence',true);store.set('autoskip',false)}
   syncToggles();syncDone();render();
-  try{const d=await(await fetch(ep.data)).json();tl=d.timeline||[]}catch(e){tl=[];$('#sub').textContent='字幕加载失败，音频仍可播放。'}
+  try{const du=new URL(ep.data,new URL(CFG.catalog,location.href));const r=await fetch(du);if(!r.ok)throw new Error(r.status);const d=await r.json();tl=d.timeline||d.turns||[]}catch(e){tl=[];$('#sub').textContent=T('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.')}
+  audio.onerror=()=>{$('#sub').textContent=T('音频加载失败，请检查网络后重试。','Audio failed to load. Check your connection and retry.')};
   audio.src=ep.audio;audio.playbackRate=speed();
   const pos=resume?store.get('pos:'+ep.id,0):0;
   audio.onloadedmetadata=()=>{if(pos>3&&pos<audio.duration-5)audio.currentTime=pos;tick()};
@@ -263,10 +290,10 @@ function turnAt(t){return tl.findIndex(x=>t>=x.start&&t<x.end)}
 function clearExtend(){if(extendTimer){clearInterval(extendTimer);extendTimer=null}extendUntil=0}
 function bindPlayer(){
   const play=$('#play');
-  play.onclick=()=>{if(audio.paused){clearExtend();audio.play()}else audio.pause()};
-  $('#miniplay').onclick=()=>audio.paused?audio.play():audio.pause();
-  audio.onplay=()=>{play.textContent='⏸ 暂停';$('#miniplay').textContent='⏸';startRaf()};
-  audio.onpause=()=>{play.textContent='▶ 播放';$('#miniplay').textContent='▶'};
+  play.onclick=()=>{if(!cur)return;if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause()};
+  $('#miniplay').onclick=()=>{if(!cur)return;audio.paused?audio.play().catch(()=>{}):audio.pause()};
+  audio.onplay=()=>{play.textContent=T('⏸ 暂停','⏸ Pause');$('#miniplay').textContent='⏸';startRaf()};
+  audio.onpause=()=>{play.textContent=T('▶ 播放','▶ Play');$('#miniplay').textContent='▶'};
   $('#back').onclick=()=>seekTo(audio.currentTime-10);
   $('#fwd').onclick=()=>seekTo(audio.currentTime+10);
   $('#speed').onchange=()=>{if(!inWait())audio.playbackRate=speed()};
@@ -275,27 +302,27 @@ function bindPlayer(){
   $('#prev').onclick=prevSentence;
   $('#next').onclick=nextSentence;
   $('#skip').onclick=skipWait;
-  $('#nextep').onclick=()=>{const list=visible();const i=list.indexOf(cur);const nxt=list[i+1]||EPS[EPS.indexOf(cur)+1];if(nxt)openEp(nxt)};
+  $('#nextep').onclick=()=>{if(!cur)return;const list=visible();const i=list.indexOf(cur);const nxt=list[i+1]||EPS[EPS.indexOf(cur)+1];if(nxt)openEp(nxt)};
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   $('#subbtn').onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(autoSkip)sentenceMode=false;store.set('autoskip',autoSkip);store.set('sentence',sentenceMode);syncToggles()};
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(sentenceMode)autoSkip=false;store.set('sentence',sentenceMode);store.set('autoskip',autoSkip);syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);
   $('#wplus').onclick=()=>setWait(waitFactor*1.2);
-  $('#minibtn').onclick=()=>{$('#player').classList.toggle('mini');$('#minibtn').textContent=$('#player').classList.contains('mini')?'展开':'收起'};
+  $('#minibtn').onclick=()=>{$('#player').classList.toggle('mini');$('#minibtn').textContent=$('#player').classList.contains('mini')?T('展开','Expand'):T('收起','Minimise')};
   $('#closeplayer').onclick=()=>{audio.pause();$('#player').style.display='none'};
   audio.addEventListener('timeupdate',()=>tick());
   audio.addEventListener('seeked',()=>tick(true));
   audio.onended=()=>{if(cur){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}};
 }
-function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?'已练 ✓（点取消）':'练完打勾'}
+function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已练 ✓（点取消）','Done ✓ (tap to undo)'):T('练完打勾','Mark done')}
 function seekTo(t){clearExtend();sentencePausedAt=-1;skipArmedFor=-1;audio.currentTime=Math.max(0,Math.min(t,(audio.duration||1e9)-0.1));tick(true)}
 function setWait(f){waitFactor=Math.min(4,Math.max(0.4,Math.round(f*100)/100));store.set('wait',waitFactor);syncToggles();tick(true)}
 function syncToggles(){
-  $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent='自动跳过等待 '+(autoSkip?'开':'关');
-  $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent='逐句模式 '+(sentenceMode?'开':'关');
-  $('#subbtn').textContent='字幕：'+['关',CFG.sub1,CFG.sub2][subMode];
-  $('#waitlabel').textContent='等待 ×'+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?'（听写约4倍）':'');
+  $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过等待 ','Auto-skip wait ')+(autoSkip?T('开','On'):T('关','Off'));
+  $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式 ','Sentence mode ')+(sentenceMode?T('开','On'):T('关','Off'));
+  $('#subbtn').textContent=T('字幕：','Subtitles: ')+[T('关','Off'),CFG.sub1,CFG.sub2][subMode];
+  $('#waitlabel').textContent=T('等待 ×','Wait ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写约4倍）',' (dictation ~4x)'):'' );
 }
 function inWait(){const i=turnAt(audio.currentTime);return i>=0&&audio.currentTime>=origEnd(tl[i])&&audio.currentTime<tl[i].answer_start}
 function skipWait(){
@@ -304,7 +331,7 @@ function skipWait(){
   if(i>=0&&audio.currentTime<tl[i].answer_start){audio.currentTime=tl[i].answer_start;audio.playbackRate=speed();audio.play();tick(true)}
 }
 function prevSentence(){
-  if(!tl.length)return;
+  if(!tl.length){seekTo(audio.currentTime-15);return}
   clearExtend();sentencePausedAt=-1;
   const t=audio.currentTime;let i=turnAt(t);
   if(i<0)i=tl.findIndex(x=>x.start>t)-1;
@@ -312,7 +339,7 @@ function prevSentence(){
   if(tl[Math.max(0,j)]){audio.currentTime=tl[Math.max(0,j)].start;audio.playbackRate=speed();audio.play();tick(true)}
 }
 function nextSentence(){
-  if(!tl.length)return;
+  if(!tl.length){seekTo(audio.currentTime+15);return}
   clearExtend();
   if(sentencePausedAt>=0){const j=sentencePausedAt+1;sentencePausedAt=-1;if(tl[j]){audio.currentTime=tl[j].start;audio.play();tick(true)}return}
   const i=turnAt(audio.currentTime);
@@ -328,7 +355,7 @@ function tick(force){
   if(Math.floor(t)%5===0&&t>0)store.set('pos:'+cur.id,t);
   const i=turnAt(t),sub=$('#sub');
   $('#skip').style.display=(i>=0&&t>=origEnd(tl[i])&&t<tl[i].answer_start&&!extendTimer)?'':'none';
-  if(i<0){if(force||lastTickTurn!==-2){sub.innerHTML=subMode?'':'（字幕关）';lastTickTurn=-2}return}
+  if(i<0){if(force||lastTickTurn!==-2){sub.innerHTML=subMode?'':T('（字幕关）','(Subtitles off)');lastTickTurn=-2}return}
   const x=tl[i],oe=origEnd(x),waitDur=Math.max(0.1,x.answer_start-oe);
   // auto-skip once per turn
   if(t>=oe&&t<x.answer_start&&autoSkip&&skipArmedFor!==i){skipArmedFor=i;skipWait();return}
@@ -350,7 +377,7 @@ function tick(force){
   // sentence mode: pause at end of answer
   if(sentenceMode&&tl[i+1]&&t>=x.end-0.2&&sentencePausedAt!==i&&!audio.paused){
     sentencePausedAt=i;audio.pause();
-    sub.innerHTML=subtitle(x,'answer')+'<div class="wait">逐句模式：点「下一句」继续</div>';return;
+    sub.innerHTML=subtitle(x,'answer')+'<div class="wait">'+T('逐句模式：点「下一句」继续','Sentence mode: tap Next to continue')+'</div>';return;
   }
   if(sentencePausedAt===i&&audio.paused)return;
   if(t<oe)sub.innerHTML=subtitle(x,'orig');
@@ -360,15 +387,15 @@ function tick(force){
   }else sub.innerHTML=subtitle(x,'answer');
 }
 function subtitle(x,phase,left){
-  if(!subMode)return '（字幕关）';
+  if(!subMode)return T('（字幕关）','(Subtitles off)');
   const hideOrig=cur.mode==='retelling'||cur.mode==='dictation';
   const orig=(hideOrig&&phase!=='answer')?'🎧 先听，不要看原文':esc(x.orig_text);
   const who=x.speaker?`<span class="who">${esc(x.speaker)}</span> `:'';
   let h=`<div>${who}${orig}</div>`;
-  if(phase==='wait')h+=`<div class="wait">${CFG.waitText} · 还剩 ${Math.ceil(left)} 秒</div>`;
+  if(phase==='wait')h+=`<div class="wait">${CFG.waitText} · ${T('还剩','left')} ${Math.ceil(left)} ${T('秒','s')}</div>`;
   if(phase==='answer'){
     if(subMode===2&&x.zh&&cur.mode)h+=`<div class="ans">${esc(x.answer_text)}<br>${esc(x.zh)}</div>`;
-    else if(subMode===2)h+=`<div class="ans">参考译文：${esc(x.answer_text)}</div>`;
+    else if(subMode===2)h+=`<div class="ans">${T('参考译文：','Reference: ')}${esc(x.answer_text)}</div>`;
     else h+=`<div class="ans">${esc(x.answer_text)}</div>`;
   }
   return h;
