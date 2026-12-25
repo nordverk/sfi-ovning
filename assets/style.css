@@ -113,8 +113,9 @@ main{padding-bottom:96px}
 #sub::-webkit-scrollbar{display:none;width:0;height:0}
 @media(max-width:640px){#sub{font-size:15px;line-height:1.45;min-height:calc(4*1.45em + 20px);padding:9px 10px}}
 @media(max-width:400px){#sub{font-size:14px;min-height:calc(5*1.45em + 18px)}}
-#sub .w{cursor:pointer;border-bottom:1px dotted #93c5fd}
-#sub .w:hover{background:rgba(147,197,253,.25)}
+#sub,#sub div{text-align:left;word-spacing:normal;letter-spacing:normal}
+#sub .w{cursor:pointer;border-bottom:1px dotted rgba(147,197,253,.35)}
+#sub .w:hover{background:rgba(147,197,253,.18);border-bottom-color:rgba(147,197,253,.8)}
 #vocabpop{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:60;background:#fff;color:#111;border:1px solid #14532d;border-radius:14px;padding:14px;box-shadow:0 8px 30px rgba(0,0,0,.3);width:min(92vw,380px)}
 #vocabpop input{width:100%;padding:9px;border:1px solid #ccc;border-radius:8px;font-size:15px;margin:8px 0}
 #vocabpop button{border:1px solid #ccc;background:#fff;border-radius:8px;padding:8px 14px;cursor:pointer;margin-right:6px}
