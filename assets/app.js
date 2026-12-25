@@ -489,15 +489,59 @@ function tick(force){
 function subtitle(x,phase,left){
   if(!subMode)return T('（字幕关）','(Subtitles off)');
   const hideOrig=cur.mode==='retelling'||cur.mode==='dictation';
-  const orig=(hideOrig&&phase!=='answer')?'🎧 先听，不要看原文':esc(x.orig_text);
+  const orig=(hideOrig&&phase!=='answer')?'🎧 先听，不要看原文':wrapW(esc(x.orig_text));
   const who=x.speaker?`<span class="who">${esc(x.speaker)}</span> `:'';
   let h=`<div>${who}${orig}</div>`;
   if(phase==='wait')h+=`<div class="wait">${CFG.waitText} · ${T('还剩','left')} ${Math.ceil(left)} ${T('秒','s')}</div>`;
   if(phase==='answer'){
-    if(subMode===2&&x.zh&&cur.mode)h+=`<div class="ans">${esc(x.answer_text)}<br>${esc(x.zh)}</div>`;
-    else if(subMode===2)h+=`<div class="ans">${T('参考译文：','Reference: ')}${esc(x.answer_text)}</div>`;
-    else h+=`<div class="ans">${esc(x.answer_text)}</div>`;
+    if(subMode===2&&x.zh&&cur.mode)h+=`<div class="ans">${wrapW(esc(x.answer_text))}<br>${esc(x.zh)}</div>`;
+    else if(subMode===2)h+=`<div class="ans">${T('参考译文：','Reference: ')}${wrapW(esc(x.answer_text))}</div>`;
+    else h+=`<div class="ans">${wrapW(esc(x.answer_text))}</div>`;
   }
   return h;
 }
+
+/* vocab: click Swedish word -> auto meaning (local dict -> MyMemory free API, cached) -> confirm -> save */
+function wrapW(h){return h.replace(/[A-Za-zÅÄÖåäöÉé]{3,}/g,m=>`<span class="w" data-w="${m}">${m}</span>`)}
+let dictLoaded=false;
+function loadDict(){if(dictLoaded||window.TOLK_DICT)return Promise.resolve();dictLoaded=true;
+ return new Promise(r=>{const sc=document.createElement('script');sc.src='assets/dict.js';sc.onload=r;sc.onerror=r;document.head.appendChild(sc)})}
+function dictLookup(w){const d=window.TOLK_DICT||{};w=w.toLowerCase();
+ if(d[w])return d[w];
+ for(const suf of ['arna','erna','orna','ande','arne','aren','heten','heten','ar','er','or','en','et','na','n','t','a','e','s']){const b=w.slice(0,-suf.length);if(b.length>2&&d[b])return d[b];if(b.length>2&&d[b+'a'])return d[b+'a'];if(b.length>2&&d[b+'e'])return d[b+'e']}
+ return null}
+async function autoMeaning(w){
+ const local=dictLookup(w);const en=document.documentElement.lang==='en';
+ if(local&&(en?local[1]:local[0]))return en?local[1]:local[0];
+ const cache=JSON.parse(localStorage.getItem('vocabCache')||'{}');const key=w.toLowerCase()+(en?'|en':'|zh');
+ if(cache[key])return cache[key];
+ try{const r=await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=sv&tl='+(en?'en':'zh-CN')+'&dt=t&q='+encodeURIComponent(w));
+  const j=await r.json();const t=((j[0]||[]).map(x=>x[0]).join('')||'').trim();
+  if(t&&t.toLowerCase()!==w.toLowerCase()){cache[key]=t;localStorage.setItem('vocabCache',JSON.stringify(cache));return t}}catch(e){}
+ return local?(local[0]||local[1]||''):'';
+}
+document.addEventListener('click',async e=>{
+ const el=e.target.closest&&e.target.closest('#sub .w');if(!el)return;
+ const w=el.dataset.w;await loadDict();
+ let pop=document.getElementById('vocabpop');if(pop)pop.remove();
+ pop=document.createElement('div');pop.id='vocabpop';
+ pop.innerHTML=`<b style="font-size:19px">${esc(w)}</b> <button id="vpron">🔊</button><div id="vmean" style="color:#666;margin-top:4px">查询中…</div><input id="vinput" placeholder="意思（自动填写，可修改）"><button class="add" id="vadd">加入生词本</button><button id="vclose">关闭</button>`;
+ document.body.appendChild(pop);
+ pop.querySelector('#vclose').onclick=()=>pop.remove();
+ pop.querySelector('#vpron').onclick=()=>{const u=new SpeechSynthesisUtterance(w);u.lang='sv-SE';speechSynthesis.speak(u)};
+ const mean=await autoMeaning(w);
+ const inp=pop.querySelector('#vinput');if(inp){inp.value=mean;pop.querySelector('#vmean').textContent=mean?'自动释义，确认后加入：':'未查到，请手动填写：'}
+ pop.querySelector('#vadd').onclick=()=>{const v=JSON.parse(localStorage.getItem('vocab')||'[]');
+  if(!v.find(x=>x.w.toLowerCase()===w.toLowerCase()))v.push({w,m:inp.value.trim(),t:Date.now()});
+  localStorage.setItem('vocab',JSON.stringify(v));pop.innerHTML=`<b>${esc(w)}</b> 已加入生词本 ✓ <button onclick="document.getElementById('vocabpop').remove()">关闭</button>`;updVocabBtn()};
+});
+function updVocabBtn(){let b=document.getElementById('vocabbtn');const n=JSON.parse(localStorage.getItem('vocab')||'[]').length;
+ if(!b){b=document.createElement('button');b.id='vocabbtn';document.body.appendChild(b);
+  b.onclick=()=>{const v=JSON.parse(localStorage.getItem('vocab')||'[]');
+   let pop=document.getElementById('vocabpop');if(pop)pop.remove();pop=document.createElement('div');pop.id='vocabpop';
+   pop.innerHTML='<b>生词本 ('+v.length+')</b><div style="max-height:40vh;overflow:auto;margin:8px 0">'+(v.map(x=>`<div>${esc(x.w)} — ${esc(x.m)}</div>`).join('')||'点字幕里的瑞典语词添加')+'</div><button onclick="document.getElementById(\'vocabpop\').remove()">关闭</button>';
+   document.body.appendChild(pop)}}
+ b.textContent='生词本 '+n}
+updVocabBtn();
+
 init();
