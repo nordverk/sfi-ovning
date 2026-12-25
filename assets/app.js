@@ -388,6 +388,7 @@ async function openEp(ep,resume){
   syncToggles();syncDone();render();
   requestAnimationFrame(()=>{const el=document.querySelector(`[data-ep="${ep.id}"]`);if(el&&(resume||el.getBoundingClientRect().bottom>innerHeight))el.scrollIntoView({behavior:'smooth',block:'start'})});
   try{const du=new URL(dataUrl(ep),new URL(CFG.catalog,location.href));const r=await fetch(du);if(!r.ok)throw new Error(r.status);const d=await r.json();tl=(d.timeline||d.turns||[]).filter(x=>isFinite(x.start)&&isFinite(x.answer_start)&&isFinite(x.end))}catch(e){tl=[];$('#sub').textContent=T('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.')}
+  fitSubHeight();
   audio.onerror=()=>{$('#sub').textContent=T('音频加载失败，请检查网络后重试。','Audio failed to load. Check your connection and retry.')};
   audio.src=ep.audio;audio.playbackRate=speed();
   const pos=resume?store.get('pos:'+ep.id,0):0;
@@ -395,6 +396,20 @@ async function openEp(ep,resume){
   audio.play().catch(()=>{});
   startRaf();
 }
+/* Subtitle box: fixed height for the whole episode = tallest turn at the
+   current width (Xi's idea), so buttons below never move and the font
+   never shrinks. Recomputed on load, subtitle-mode change and resize. */
+function fitSubHeight(){const sub=$('#sub');if(!sub)return;
+  if(!tl.length){sub.style.height='';return}
+  if(!subMode){sub.style.height='calc(1.5em + 20px)';return}
+  const cs=getComputedStyle(sub),probe=document.createElement('div');
+  probe.style.cssText='position:absolute;visibility:hidden;left:-9999px;top:0;box-sizing:border-box;overflow:visible;width:'+sub.clientWidth+'px;font:'+cs.font+';line-height:'+cs.lineHeight+';padding:'+cs.padding;
+  document.body.appendChild(probe);
+  let max=0;for(const x of tl){probe.innerHTML=subtitle(x,'answer');if(probe.scrollHeight>max)max=probe.scrollHeight}
+  probe.remove();
+  const cap=Math.max(140,Math.round(innerHeight*0.45));
+  sub.style.height=Math.min(Math.max(max,64),cap)+'px'}
+addEventListener('resize',()=>{if(playerOpen&&tl.length)fitSubHeight()});
 function turnAt(t){return tl.findIndex(x=>t>=x.start&&t<x.end)}
 function clearExtend(){if(extendTimer){clearInterval(extendTimer);extendTimer=null}extendUntil=0}
 function bindPlayer(){
@@ -414,7 +429,7 @@ function bindPlayer(){
   $('#skip').onclick=skipWait;
   $('#nextep').onclick=()=>{if(!cur)return;const list=visible();const i=list.indexOf(cur);const nxt=list[i+1]||EPS[EPS.indexOf(cur)+1];if(nxt)openEp(nxt)};
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
-  $('#subbtn').onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();tick(true)};
+  $('#subbtn').onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(autoSkip)sentenceMode=false;store.set('autoskip',autoSkip);store.set('sentence',sentenceMode);syncToggles()};
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(sentenceMode)autoSkip=false;store.set('sentence',sentenceMode);store.set('autoskip',autoSkip);syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);

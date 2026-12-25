@@ -135,3 +135,37 @@ main{padding-bottom:96px}
 .rwfb{margin-top:6px;font-size:14px}.rwfb.ok{color:#15803d}.rwfb.bad{color:#b91c1c}
 .dok{color:#15803d;font-weight:700}.dbad{color:#b91c1c;text-decoration:underline}
 @media(prefers-color-scheme:dark){.rwbox{background:#1f2937;border-color:#374151}.rwtext{background:#14251a}.rwq{border-color:#374151}.rwinput,.rwtextarea{background:#111827;color:#e5e7eb;border-color:#4b5563}}
+
+/* compact responsive player (Xi 2026-12-25): subtitle on top with fixed
+   per-episode height (JS fitSubHeight), progress row, then grid buttons.
+   Cells are equal-width so label changes never shift positions; the old
+   per-button min-widths scattered buttons on narrow screens. */
+#player{padding:10px}
+#player .prow{gap:6px}
+#ptitle{font-size:15px;line-height:1.3}
+#sub{height:calc(3*1.5em + 20px);min-height:0;max-height:none;overflow-y:auto;scrollbar-width:none;margin:6px 0}
+.prow2{display:flex;align-items:center;gap:8px;margin:2px 0 8px}
+.prow2 #seek{flex:1;min-width:0;margin:0}
+.prow2 #time{min-width:92px;text-align:right;font-size:13px;color:#374151}
+.controls{display:grid;gap:6px;margin-top:6px}
+.controls.transport{grid-template-columns:repeat(5,1fr);margin-top:0}
+.controls.tools{grid-template-columns:repeat(4,1fr)}
+.controls button{width:100%;min-width:0!important;height:44px;padding:4px 2px;font-size:13px;line-height:1.15;white-space:normal;overflow:hidden;border-radius:10px}
+.controls.transport button{height:48px;font-size:14px}
+#play{background:#14532d;color:#fff;border-color:#14532d;font-weight:700}
+#waitlabel{display:flex;align-items:center;justify-content:center;min-width:0;height:44px;font-size:12px;line-height:1.15;text-align:center;color:#374151;background:rgba(20,83,45,.07);border-radius:10px;padding:2px;overflow:hidden}
+#done,#nextep{grid-column:span 2}
+@media(min-width:720px){
+  .controls.tools{grid-template-columns:repeat(5,1fr)}
+  #done,#nextep{grid-column:span 1}
+  .controls button{font-size:14px}
+}
+@media(max-width:400px){
+  #player{padding:8px}
+  .controls{gap:5px}
+  .controls button{font-size:12px;height:42px}
+  .controls.transport button{font-size:13px;height:46px}
+  #waitlabel{font-size:11px;height:42px}
+  .prow2 #time{min-width:80px;font-size:12px}
+}
+@media(prefers-color-scheme:dark){.prow2 #time,#waitlabel{color:#d1d5db}#waitlabel{background:rgba(255,255,255,.08)}}
