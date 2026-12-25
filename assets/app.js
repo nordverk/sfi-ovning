@@ -515,6 +515,15 @@ function subtitle(x,phase,left){
 /* SFI reading/writing/dictation-input, filtered by selected level (C/D) */
 function rwLevelSeg(){return `<div class="levelseg" role="group" aria-label="级别">${[['sfi-c','SFI C'],['sfi-d','SFI D']].map(([d,z])=>`<button data-rwlevel="${d}" class="${sfiLevel===d?'on':''}">${z}</button>`).join('')}</div>`}
 function bindRWLevel(root){root.querySelectorAll('[data-rwlevel]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.rwlevel;store.set('level',sfiLevel);rwItem=null;render()})}
+/* Opening a reading/writing/dictation item must land at the top of that
+   item's content, not wherever the list was scrolled to (Xi 2026-12-25).
+   Double rAF: wait for the new item to lay out (and for any focus/scroll
+   anchoring from the clicked list row) before positioning. Offset clears
+   the sticky toolbar. */
+function scrollRWTop(){requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  const el=document.querySelector('#list .rwbox');
+  if(el)window.scrollTo(0,Math.max(0,el.getBoundingClientRect().top+window.scrollY-84));
+  else window.scrollTo(0,0)}))}
 function rwItems(){if(!RW)return[];const L=levelLetter();
   return rwView==='reading'?RW.reading.filter(x=>x.sfi_level===L)
     :rwView==='writing'?RW.writing.filter(x=>x.sfi_level===L)
@@ -536,7 +545,7 @@ function renderRW(){
       const best=store.get('rwbest:'+x.id,null);
       return `<div class="ep"><div class="t" data-rwopen="${x.id}" role="button" tabindex="0"><div class="title">${title}</div><div class="meta">SFI ${L} · ${meta}${best!=null?' · 最佳 '+best+' 分':''}</div></div></div>`}).join('');
     bindRWLevel(list);
-    list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);render();window.scrollTo({top:0})});
+    list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);render();scrollRWTop()});
     return;
   }
   if(rwView==='reading')renderReading(list,rwItem);
@@ -636,7 +645,7 @@ function renderDictInput(list,x){
   list.querySelector('#diktplay').onclick=()=>playDikt(1);
   list.querySelector('#diktslow').onclick=()=>playDikt(0.75);
   list.querySelector('#diktshow').onclick=()=>{list.querySelector('#diktfb').innerHTML='<p><b>'+esc(x.text_sv)+'</b></p>'};
-  list.querySelector('#diktnext').onclick=()=>{const items=rwItems();const i=items.findIndex(y=>y.id===x.id);rwItem=items[(i+1)%items.length];render();window.scrollTo({top:0})};
+  list.querySelector('#diktnext').onclick=()=>{const items=rwItems();const i=items.findIndex(y=>y.id===x.id);rwItem=items[(i+1)%items.length];render();scrollRWTop()};
   list.querySelector('#diktcheck').onclick=()=>{
     const clean=t=>t.toLowerCase().replace(/[.,!?;:"]/g,'').trim().split(/\s+/).filter(Boolean);
     const target=clean(x.text_sv),got=clean(list.querySelector('#diktin').value);
