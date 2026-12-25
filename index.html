@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SFI 瑞典语听力口语练习</title><meta name="description" content="跟读 / 情景问答 / 复述 / 听写，SFI C 与 D 级"><link rel="stylesheet" href="assets/style.css"></head><body>
+<header><h1>SFI 瑞典语听力口语练习</h1><p>跟读 / 情景问答 / 复述 / 听写，SFI C 与 D 级 · <a style="color:#bbf7d0" href="https://nordverk.github.io/tolk-ovning/">口译练习 →</a></p></header>
+<div id="toolbar"><div class="bar">
+<div class="tabs" id="tabs"></div>
+<div class="search"><input id="search" placeholder="搜索标题、部门、标签，如 mödravård、Arbetsförmedlingen、糖尿病" aria-label="搜索">
+<button id="clear" style="display:none" aria-label="清除搜索">×</button>
+<select id="filter" aria-label="筛选"><option value="all">全部</option><option value="todo">未练</option><option value="done">已练</option></select>
+<button id="cross">跨类别 关</button><button id="deptbtn">类别 ▾</button></div>
+<div id="deptpanel" style="display:none"></div>
+</div></div>
+<main><button id="continue" style="display:none">▶ 继续练习</button><div class="progress" id="count"></div><div id="list">加载中…</div>
+<p class="foot">练习材料为模拟对话，仅供学习；医疗/法律内容不构成专业建议。</p></main>
+<button id="topbtn" style="display:none" aria-label="回到顶部">↑</button>
+<div id="player" style="display:none"><div class="inner">
+<div class="prow"><div id="ptitle"></div><button id="miniplay">▶</button><button id="minibtn">收起</button><button id="closeplayer" aria-label="关闭播放器">×</button></div>
+<div id="sub"></div>
+<div class="controls"><button id="play">▶ 播放</button><button id="back">−10秒</button><button id="fwd">+10秒</button>
+<input type="range" id="seek" min="0" max="1000" value="0" aria-label="进度"><span id="time"></span>
+<select id="speed" aria-label="速度"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option></select></div>
+<div class="controls" style="margin-top:6px"><button id="prev">◀ 上一句</button><button id="next">下一句 ▶</button>
+<button id="skip" style="display:none">跳过等待</button><button id="autoskip">自动跳过等待 关</button><button id="sentence">逐句模式 关</button>
+<button id="wminus">等待−</button><span id="waitlabel"></span><button id="wplus">等待+</button>
+<button id="subbtn">字幕</button><button id="done">练完打勾</button><button id="nextep">下一集</button></div>
+</div></div>
+<script>window.APP_CFG={catalog:'sfi-catalog.json',key:'sfi:',sub1:'只瑞典语',sub2:'瑞典语+中文',waitText:'请说 / 请写',groupLabel:'模式'}</script><script src="assets/app.js"></script></body></html>
