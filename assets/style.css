@@ -69,7 +69,26 @@ a{color:#14532d}
 
 #langseg{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}#langseg button{padding:10px 16px;border-radius:999px;font-size:16px}#langseg button.on{background:#2563eb;color:#fff}#langseg button:disabled{opacity:.45}
 
-/* unified bottom-fixed player (web + space) */
-#player{padding-bottom:calc(10px + env(safe-area-inset-bottom));max-height:72vh;overflow:auto}
 .catcard:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
 .catcard:disabled:hover{border-color:#e2e2e2;box-shadow:none}
+
+/* inline player under episode title (matches space version); floating mini
+   player only when scrolled away */
+main{padding-bottom:96px}
+.ep{flex-wrap:wrap;scroll-margin-top:76px}
+.inlineplayer{flex-basis:100%;width:100%}
+#player{position:static;left:auto;right:auto;bottom:auto;max-height:none;overflow:visible;
+  margin-top:10px;padding:12px;border:1px solid #14532d;border-radius:12px;
+  background:#f0fdf4;box-shadow:none}
+#player .inner{max-width:none}
+#player.mini #sub,#player.mini .controls{display:block}
+#miniplayer{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;
+  align-items:center;gap:10px;background:#14532d;color:#fff;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#miniplayer button{border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;
+  border-radius:8px;padding:8px 12px;cursor:pointer;font-size:14px;white-space:nowrap}
+#mini2play{font-size:16px;min-width:46px}
+#minititle{flex:1;font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#topbtn{bottom:96px}
+@media(prefers-color-scheme:dark){#player{background:#14251a;border-color:#16a34a}}
