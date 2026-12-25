@@ -1,0 +1,39 @@
+# nordverk SFI Swedish practice
+
+> nordverk SFI practice has 210 episodes: 100 at SFI C and 110 at SFI D. Modes are dialogue Q&A (99), shadowing (57), retelling (29) and dictation (25), on everyday themes such as healthcare, shopping, housing, work and school.
+
+Practice app: https://nordverk.github.io/sfi-ovning/
+Last updated: 2026-12-25
+
+## Pages (zh / en / sv)
+- [SFI C/D 瑞典语听力口语练习（210 集）](https://nordverk.github.io/sfi-ovning/seo/zh/): nordverk SFI 练习 210 集：C 级 100 集、D 级 110 集。跟读、情景问答、复述、听写，练听力与口语，为 SFI nationella prov 做准备。
+- [SFI C/D Swedish listening and speaking practice (210 episodes)](https://nordverk.github.io/sfi-ovning/seo/en/): nordverk SFI practice, 210 episodes: 100 at SFI C and 110 at SFI D. Dialogue Q&A, shadowing, retelling and dictation for listening and speaking, preparing for the SFI nationella prov.
+- [SFI C/D: hörförståelse och muntlig övning (210 avsnitt)](https://nordverk.github.io/sfi-ovning/seo/sv/): nordverk SFI-övning, 210 avsnitt: 100 på SFI C och 110 på SFI D. Dialogfrågor, skuggning, återberättande och diktamen för hörförståelse och tal, inför nationella prov i SFI.
+- [SFI C 瑞典语听力口语练习（100 集）](https://nordverk.github.io/sfi-ovning/seo/zh/sfi-c.html): nordverk SFI C 练习 100 集：情景问答、跟读、复述、听写，日常生活主题。开口说瑞典语，为 SFI C nationella prov 打基础。
+- [SFI C Swedish listening and speaking practice (100 episodes)](https://nordverk.github.io/sfi-ovning/seo/en/sfi-c.html): nordverk SFI C practice, 100 episodes: dialogue Q&A, shadowing, retelling and dictation on everyday themes. Speak Swedish aloud and build towards the SFI C nationella prov.
+- [SFI C: hörförståelse och muntlig övning (100 avsnitt)](https://nordverk.github.io/sfi-ovning/seo/sv/sfi-c.html): nordverk SFI C-övning, 100 avsnitt: dialogfrågor, skuggning, återberättande och diktamen med vardagsteman. Tala svenska högt och bygg grunden inför nationella prov i SFI C.
+- [SFI D 瑞典语听力口语练习（110 集）](https://nordverk.github.io/sfi-ovning/seo/zh/sfi-d.html): nordverk SFI D 练习 110 集：情景问答、跟读、复述、听写，表达观点与叙述经历。为 SFI D nationella prov 的听力与口语部分做准备。
+- [SFI D Swedish listening and speaking practice (110 episodes)](https://nordverk.github.io/sfi-ovning/seo/en/sfi-d.html): nordverk SFI D practice, 110 episodes: dialogue Q&A, shadowing, retelling and dictation, expressing opinions and narrating experiences. Prepare listening and speaking for the SFI D nationella prov.
+- [SFI D: hörförståelse och muntlig övning (110 avsnitt)](https://nordverk.github.io/sfi-ovning/seo/sv/sfi-d.html): nordverk SFI D-övning, 110 avsnitt: dialogfrågor, skuggning, återberättande och diktamen, uttrycka åsikter och berätta om erfarenheter. Förbered hörförståelse och tal inför nationella prov i SFI D.
+- [SFI nationella prov 备考：四部分怎么练](https://nordverk.github.io/sfi-ovning/seo/zh/nationella-prov.html): nordverk SFI nationella prov 备考指南：听力 hörförståelse、口语 muntlig、阅读 läsförståelse、写作 skrivning 四部分练法，配合 210 集听力口语练习。
+- [SFI nationella prov preparation: practising all four parts](https://nordverk.github.io/sfi-ovning/seo/en/nationella-prov.html): nordverk guide to the SFI nationella prov: how to practise hörförståelse, muntlig färdighet, läsförståelse and skrivning, with 210 listening and speaking episodes.
+- [Nationella prov i SFI: öva alla fyra delarna](https://nordverk.github.io/sfi-ovning/seo/sv/nationella-prov.html): nordverk guide till nationella prov i SFI: så övar du hörförståelse, muntlig färdighet, läsförståelse och skrivning, med 210 avsnitt för hörförståelse och tal.
+- [SFI 瑞典语听力练习（hörförståelse）](https://nordverk.github.io/sfi-ovning/seo/zh/horforstaelse.html): nordverk SFI 听力练习：210 集中的情景问答、复述与听写练 hörförståelse，C/D 两级，变速与字幕对照，为 nationella prov 听力做准备。
+- [SFI Swedish listening practice (hörförståelse)](https://nordverk.github.io/sfi-ovning/seo/en/horforstaelse.html): nordverk SFI listening practice: dialogue Q&A, retelling and dictation from 210 episodes train hörförståelse at C and D level, with speed control and subtitles, for the nationella prov.
+- [SFI hörförståelse: övning på svenska](https://nordverk.github.io/sfi-ovning/seo/sv/horforstaelse.html): nordverk SFI-övning i hörförståelse: dialogfrågor, återberättande och diktamen bland 210 avsnitt på C- och D-nivå, med hastighetsval och textning, inför nationella prov.
+- [SFI 瑞典语口语练习（muntlig färdighet）](https://nordverk.github.io/sfi-ovning/seo/zh/muntlig-fardighet.html): nordverk SFI 口语练习：跟读 57 集纠音、情景问答 99 集开口回答、复述练连贯表达。C/D 两级，为 nationella prov 口语做准备。
+- [SFI Swedish speaking practice (muntlig färdighet)](https://nordverk.github.io/sfi-ovning/seo/en/muntlig-fardighet.html): nordverk SFI speaking practice: 57 shadowing episodes for pronunciation, 99 dialogue Q&A episodes for answering aloud, retelling for fluency. C and D level, for the nationella prov speaking test.
+- [SFI muntlig färdighet: övning på svenska](https://nordverk.github.io/sfi-ovning/seo/sv/muntlig-fardighet.html): nordverk SFI-övning i muntlig färdighet: 57 avsnitt skuggning för uttal, 99 dialogfrågor för att svara högt, återberättande för flyt. C- och D-nivå, inför det muntliga nationella provet.
+- [SFI 瑞典语阅读练习方法（läsförståelse）](https://nordverk.github.io/sfi-ovning/seo/zh/lasforstaelse.html): nordverk SFI 阅读方法：läsförståelse 先看问题、找关键词、同义替换与主旨题，配合 210 集听力口语积累词汇，为 nationella prov 阅读做准备。
+- [SFI Swedish reading method (läsförståelse)](https://nordverk.github.io/sfi-ovning/seo/en/lasforstaelse.html): nordverk SFI reading method: questions first, keyword hunting, synonyms and main-idea questions for läsförståelse, with vocabulary from 210 listening and speaking episodes, for the nationella prov.
+- [SFI läsförståelse: metod på svenska](https://nordverk.github.io/sfi-ovning/seo/sv/lasforstaelse.html): nordverk metod för läsförståelse i SFI: frågor först, nyckelord, synonymer och huvudtanke, med ordförråd från 210 avsnitt för hörförståelse och tal, inför nationella prov.
+- [SFI 瑞典语写作练习方法（skrivning）](https://nordverk.github.io/sfi-ovning/seo/zh/skrivning.html): nordverk SFI 写作方法：skrivning 正式信与非正式信结构、按要点写作、连接词与检查清单，配合听写练拼写，为 nationella prov 写作做准备。
+- [SFI Swedish writing method (skrivning)](https://nordverk.github.io/sfi-ovning/seo/en/skrivning.html): nordverk SFI writing method: formal and informal letter structure, writing to bullet points, connectors and a checking list for skrivning, with dictation for spelling, for the nationella prov.
+- [SFI skrivning: metod på svenska](https://nordverk.github.io/sfi-ovning/seo/sv/skrivning.html): nordverk metod för skrivning i SFI: formella och informella brev, skriva efter punkter, bindeord och kontrollista, med diktamen för stavning, inför nationella prov.
+
+## Method and sources
+Episode counts come from the nordverk SFI practice catalogue (checked 2026-12-25: 210 episodes, C 100 / D 110). Dialogues are simulated; for test information see Skolverket and your school.
+
+## Notes
+All dialogues are simulated and for learning only; medical, legal and migration content is not professional advice and does not replace official exam guidance. Check Kammarkollegiet / Skolverket for current requirements.
+Other nordverk practice: https://nordverk.github.io/tolk-ovning/seo/

@@ -1,0 +1,6 @@
+# nordverk — note: crawlers read robots.txt at the domain root
+# (nordverk.github.io/robots.txt); this copy documents intent for this
+# project path and points to the sitemap for manual submission.
+User-agent: *
+Allow: /
+Sitemap: https://nordverk.github.io/sfi-ovning/seo/sitemap.xml
