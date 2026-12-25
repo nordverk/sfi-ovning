@@ -93,3 +93,4 @@ main{padding-bottom:96px}
 #minititle{flex:1;font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #topbtn{bottom:96px}
 @media(prefers-color-scheme:dark){#player{background:#14251a;border-color:#16a34a}}
+#speed{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
