@@ -38,3 +38,8 @@ a{color:#14532d}
 #sub .who{color:#93c5fd;font-size:12px;text-transform:uppercase}
 .foot{color:#888;font-size:12px;margin:18px 0}
 @media(prefers-color-scheme:dark){#toolbar{background:#111827}.search button,.search select,.prow button,#topbtn{background:#1f2937;color:#e5e7eb;border-color:#4b5563}}
+.search{flex-wrap:wrap}.search input{min-width:180px}
+.search button.clearbtn{background:#dc2626;color:#fff;border:2px solid #b91c1c;border-radius:10px;padding:0 18px;min-height:44px;min-width:88px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 1px 4px rgba(220,38,38,.35)}
+.search button.clearbtn:hover{background:#b91c1c}.search button.clearbtn:active{transform:scale(.97)}
+@media(prefers-color-scheme:dark){.search button.clearbtn{background:#dc2626;color:#fff;border-color:#f87171}}
+
