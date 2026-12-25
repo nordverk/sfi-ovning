@@ -2,31 +2,46 @@
 const CFG=window.APP_CFG,$=s=>document.querySelector(s);
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
+let view='home',expandedGroup=null,shownByGroup={};const PAGE=20;
 let waitFactor=1,autoSkip=false,sentenceMode=false,subMode=2;
 let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-1,skipArmedFor=-1;
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
-waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);
+waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
 const speed=()=>parseFloat($('#speed').value)||1;
 const TAG_LABELS=window.TAG_LABELS||{};
-const tagLabel=t=>TAG_LABELS[t]||(/[\u4e00-\u9fff]/.test(t)?t:null);
+const tagLabel=t=>{const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
 
+function termIn(hay,term){if(!term)return false;if(term.length<=3&&/^[a-z0-9]+$/.test(term))return new RegExp('(^|[^a-z0-9])'+term+'([^a-z0-9]|$)').test(hay);return hay.includes(term)}
+function stemIn(hay,term){const st=term.replace(/(en|et|na|n)$/,'');return st.length>=6&&st!==term&&hay.includes(st)}
 async function init(){
   try{const d=await(await fetch(CFG.catalog,{cache:'no-cache'})).json();EPS=d.episodes||[];SYN=d.synonyms||[];}
   catch(e){$('#list').textContent='目录加载失败，请刷新。';return}
+  practiced=new Set([...practiced].filter(id=>EPS.some(e=>e.id===id)));store.set('practiced',[...practiced]);
   const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
-  EPS.forEach(e=>{e._search=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '))});
+  const synEntries=(SYN||[]).map(x=>({all:[x.tag,x.zh,...(x.zh||'').split(/[/、]/),...(x.aliases||[])].map(norm).filter(Boolean),zhParts:(x.zh||'').split(/[/、]/).map(norm).filter(Boolean)}));
+  EPS.forEach(e=>{
+    const base=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '));
+    const zhTokens=[e.group,e.domain_zh,...(e.tags||[])].filter(t=>t&&/[\u4e00-\u9fff]/.test(t)&&t.length>=2);
+    const extra=[];
+    for(const en of synEntries){
+      const hit=en.all.some(a=>termIn(base,a)||stemIn(base,a))||en.zhParts.some(z=>zhTokens.some(t=>z.includes(t)||t.includes(z)));
+      if(hit)extra.push(...en.all);
+    }
+    e._search=base+' '+extra.join(' ');
+  });
   buildToolbar();bindPlayer();renderAll();
   const last=store.get('last',null);
-  if(last&&EPS.some(e=>e.id===last)){$('#continue').style.display='';$('#continue').onclick=()=>openEp(EPS.find(e=>e.id===last),true)}
-  $('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';render()});
-  $('#clear').onclick=()=>{$('#search').value='';query='';$('#clear').style.display='none';render();$('#search').focus()};
+  if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML='▶ 继续练习<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
+  $('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';expandedGroup=null;shownByGroup={}}render()});
+  $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query)$('#clear').click()});
-  $('#filter').onchange=e=>{filter=e.target.value;render()};
+  $('#filter').onchange=e=>{filter=e.target.value;if(filter!=='all')view='list';render()};
+  const bb=$('#backbtn');if(bb)bb.onclick=()=>{view='home';query='';deptTag='';$('#search').value='';$('#clear').style.display='none';render();window.scrollTo({top:0})};
   $('#cross').onclick=()=>{cross=!cross;store.set('cross',cross);syncCross();render()};
   $('#deptbtn').onclick=()=>{const p=$('#deptpanel');p.style.display=p.style.display==='none'?'block':'none'};
   $('#topbtn').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
@@ -55,20 +70,20 @@ function buildToolbar(){
   $('#tabs').innerHTML=tabs.map(([d,z])=>{
     const n=d==='all'?EPS:EPS.filter(e=>e.domain===d);
     return `<button data-d="${d}" class="${domain===d?'on':''}">${esc(z)} ${n.filter(e=>practiced.has(e.id)).length}/${n.length}</button>`}).join('');
-  document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{domain=b.dataset.d;group='all';deptTag='';buildToolbar();render()});
+  document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{domain=b.dataset.d;group='all';deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render()});
   // department / group grid panel (no horizontal scroll)
   const gs=[...new Map(EPS.filter(inDomain).map(e=>[e.group,EPS.filter(x=>inDomain(x)&&x.group===e.group).length])).entries()];
   $('#deptbtn').textContent=(CFG.groupLabel||'类别')+' '+gs.length+' ▾';
   $('#deptpanel').innerHTML=`<button class="chip ${group==='all'?'on':''}" data-g="all">全部</button>`+
-    gs.map(([g,n])=>`<button class="chip ${group===g?'on':''}" data-g="${esc(g)}">${esc(g)} ${n}</button>`).join('');
-  document.querySelectorAll('#deptpanel .chip').forEach(b=>b.onclick=()=>{group=b.dataset.g;$('#deptpanel').style.display='none';buildToolbar();render();window.scrollTo({top:0})});
+    gs.map(([g,n])=>`<button class="chip ${group===g?'on':''}" data-g="${esc(g)}">${esc(tagLabel(g)||g)} ${n}</button>`).join('');
+  document.querySelectorAll('#deptpanel .chip').forEach(b=>b.onclick=()=>{group=b.dataset.g;view='list';expandedGroup=null;shownByGroup={};$('#deptpanel').style.display='none';buildToolbar();render();window.scrollTo({top:0})});
 }
 function queryTerms(){
   if(!query)return null;
   const terms=new Set([query]);
   for(const s of SYN){
     const all=[s.tag,s.zh,...s.aliases].map(norm);
-    if(all.some(a=>a===query||a.includes(query)||query.includes(a)&&a.length>=3)){
+    if(all.some(a=>a===query||(/[一-鿿]/.test(query)&&a.includes(query))||(query.length>=4&&a.startsWith(query))||(a.length>=6&&query.includes(a)))){
       all.forEach(a=>terms.add(a));
     }
   }
@@ -76,18 +91,18 @@ function queryTerms(){
 }
 function matches(e,terms){
   if(!terms)return true;
-  if(terms.some(t=>e._search.includes(t)))return true;
+  if(terms.some(t=>termIn(e._search,t)))return true;
   // synonym canonical tag may appear in episode tags/title via zh label
   return false;
 }
-function visible(){
+function visible(ignorePracticedFilter){
   const terms=queryTerms();
   const searching=!!query||!!deptTag;
   return EPS.filter(e=>{
     if(searching&&cross){/* all domains */}
     else if(!inDomain(e))return false;
     if(group!=='all'&&e.group!==group)return false;
-    if(filter!=='all'&&(filter==='done')!==practiced.has(e.id))return false;
+    if(!ignorePracticedFilter&&filter!=='all'&&(filter==='done')!==practiced.has(e.id))return false;
     if(deptTag&&!norm((e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')+' '+e.group).includes(norm(deptTag)))return false;
     return matches(e,terms);
   }).sort((a,b)=>{
@@ -99,7 +114,57 @@ function visible(){
   });
 }
 function renderAll(){buildToolbar();render()}
+const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
+const pct=(a,b)=>b?Math.round(a/b*100):0;
+function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id?'playing':''}">
+    <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="练完打勾" aria-label="练完打勾">
+    <div class="t" data-open="${e.id}" role="button" tabindex="0">
+    <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">听写 · 等待更长（约4倍，写完点下一句）</span>':''}</div>
+    <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
+    <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div></div>`}
+function cardHTML(title,desc,eps,attrs){
+  const d=doneIn(eps);
+  return `<button class="catcard" ${attrs}><span class="catname">${esc(title)}</span>
+  <span class="catdesc">${esc(desc)}</span>
+  <span class="catmeta">${eps.length} 集 · 已练 ${d}/${eps.length}</span>
+  <span class="barwrap"><span class="barfill" style="width:${pct(d,eps.length)}%"></span></span>
+  <span class="catgo">${d&&d<eps.length?'继续练 →':d===eps.length&&eps.length?'已练完 ✓ 再练 →':'开始练 →'}</span></button>`;
+}
+function renderHome(){
+  const home=$('#home');if(!home)return false;
+  let h='';
+  if(CFG.kind==='sfi'){
+    h+=`<div class="levelseg" role="group" aria-label="级别">${[['sfi-c','SFI C'],['sfi-d','SFI D']].map(([d,z])=>{
+      const eps=EPS.filter(e=>e.domain===d);
+      return `<button data-level="${d}" class="${sfiLevel===d?'on':''}">${z}<small>${doneIn(eps)}/${eps.length} 集</small></button>`}).join('')}</div>`;
+    const modes=[['情景问答','听问题，自己回答，再听参考说法'],['跟读','听一句，跟读一句，练发音语调'],['复述','听一段，用自己的话复述'],['听写','听句子写下来，等待更长']];
+    h+='<div class="catgrid">'+modes.map(([m,desc])=>cardHTML(m,desc,EPS.filter(e=>e.domain===sfiLevel&&e.group===m),`data-mode="${m}"`)).join('')+'</div>';
+    h+=`<p class="homehint">先选级别，再选一种练习。也可以直接在上方搜索主题。</p>`;
+  }else{
+    const cards=[['universal','通用','问候、保密、第一人称等每场都用的开场结尾'],
+      ['social','社会服务','经济援助、儿童家庭、养老、LSS、就业社保'],
+      ['medical','医疗','社区门诊、急诊、各专科、跨科室'],
+      ['migration','移民','庇护、居留许可、接收融入'],
+      ['legal','法律','警察、法庭、检察官、日常法律']];
+    h+='<div class="catgrid">'+cards.map(([d,z,desc])=>cardHTML(z,desc,EPS.filter(e=>e.domain===d),`data-domain="${d}"`)).join('')+'</div>';
+    h+=`<p class="homehint">选一个类别开始。通用集也会置顶出现在每个类别里。也可以直接在上方搜索部门或标签。</p>`;
+  }
+  home.innerHTML=h;home.style.display='block';
+  home.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.level;store.set('level',sfiLevel);render()});
+  home.querySelectorAll('[data-domain]').forEach(b=>b.onclick=()=>{domain=b.dataset.domain;group='all';deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
+  home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
+  return true;
+}
 function render(){
+  const home=$('#home'),back=$('#backbtn');
+  if(view==='home'&&!query&&!deptTag&&renderHome()){
+    if(back)back.style.display='none';
+    $('#list').innerHTML='';
+    $('#count').textContent=`总进度：已练 ${doneIn(EPS)}/${EPS.length} 集（${pct(doneIn(EPS),EPS.length)}%）`;
+    return;
+  }
+  if(home)home.style.display='none';
+  if(back)back.style.display='';
   const list=visible();
   let hint='';
   if((query||deptTag)&&!cross&&domain!=='all'){
@@ -107,24 +172,55 @@ function render(){
     const other=EPS.filter(e=>!inDomain(e)&&matches(e,terms)).length;
     if(other)hint=`（其他类别还有 ${other} 集，打开「跨类别」一起看）`;
   }
-  const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
+  const scope=visible(true);
   const domainEps=domain==='all'?EPS:EPS.filter(e=>e.domain===domain);
   const domainZh=domain==='all'?'全部':(domains().find(d=>d[0]===domain)||[])[1]||domain;
-  $('#count').textContent=domain==='all'
-    ?`共 ${list.length} 集 · 已练 ${doneIn(EPS)}/${EPS.length} ${hint}`
-    :`共 ${list.length} 集 · ${domainZh} 已练 ${doneIn(domainEps)}/${domainEps.length} · 总已练 ${doneIn(EPS)}/${EPS.length} ${hint}`;
-  $('#list').innerHTML=list.map(e=>`<div class="ep ${cur&&cur.id===e.id?'playing':''}">
-    <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="练完打勾" aria-label="练完打勾">
-    <div class="t" data-open="${e.id}" role="button" tabindex="0">
-    <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">听写 · 等待更长（约4倍，写完点下一句）</span>':''}</div>
-    <div class="meta">${esc(e.domain_zh)} · ${esc(e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
-    <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div></div>`).join('')
-    ||'<p>没有符合的集，换个关键词试试。</p>';
+  const uniEps=EPS.filter(e=>e.domain==='universal');
+  const narrowed=!!query||!!deptTag||group!=='all'||filter!=='all';
+  let countText;
+  if(narrowed){
+    countText=`筛选结果 ${list.length} 集 · 本范围已练 ${doneIn(scope)}/${scope.length}`;
+  }else if(domain==='all'){
+    countText=`共 ${EPS.length} 集 · 已练 ${doneIn(EPS)}/${EPS.length}`;
+  }else if(CFG.universalTop&&domain!=='universal'&&uniEps.length){
+    countText=`${domainZh} ${domainEps.length} 集 + 通用 ${uniEps.length} 集（置顶）· 本页已练 ${doneIn(scope)}/${scope.length}`;
+  }else{
+    countText=`${domainZh} ${domainEps.length} 集 · 已练 ${doneIn(domainEps)}/${domainEps.length}`;
+  }
+  if(!(domain==='all'&&!narrowed))countText+=` · 总已练 ${doneIn(EPS)}/${EPS.length}`;
+  $('#count').textContent=countText+(hint?' '+hint:'');
+  // group into accordion sections, only one expanded, paginated inside
+  const groups=[];const byKey=new Map();
+  for(const e of list){
+    const label=(domain==='all'||cross||query)?`${e.domain_zh} · ${tagLabel(e.group)||e.group}`:(tagLabel(e.group)||e.group);
+    if(!byKey.has(label)){const g={key:label,eps:[]};byKey.set(label,g);groups.push(g)}
+    byKey.get(label).eps.push(e);
+  }
+  if(!groups.some(g=>g.key===expandedGroup))expandedGroup=groups.length?groups[0].key:null;
+  $('#list').innerHTML=groups.map(g=>{
+    const open=g.key===expandedGroup,d=doneIn(g.eps);
+    const shown=Math.min(shownByGroup[g.key]||PAGE,g.eps.length);
+    return `<section class="acc ${open?'open':''}">
+    <button class="acchead" data-groupkey="${esc(g.key)}" aria-expanded="${open}">
+      <span class="accname">${esc(g.key)}</span>
+      <span class="accmeta">${g.eps.length} 集 · 已练 ${d}/${g.eps.length}</span>
+      <span class="barwrap small"><span class="barfill" style="width:${pct(d,g.eps.length)}%"></span></span>
+      <span class="chev">${open?'▾':'▸'}</span></button>
+    ${open?`<div class="accbody">${g.eps.slice(0,shown).map(epHTML).join('')}
+      ${shown<g.eps.length?`<button class="loadmore" data-more="${esc(g.key)}">加载更多（已显示 ${shown}/${g.eps.length}）</button>`:''}
+    </div>`:''}</section>`;
+  }).join('')||'<p>没有符合的集，换个关键词试试。</p>';
+  document.querySelectorAll('[data-groupkey]').forEach(b=>b.onclick=()=>{
+    expandedGroup=expandedGroup===b.dataset.groupkey?null:b.dataset.groupkey;render();
+  });
+  document.querySelectorAll('[data-more]').forEach(b=>b.onclick=()=>{
+    shownByGroup[b.dataset.more]=(shownByGroup[b.dataset.more]||PAGE)+PAGE;render();
+  });
   document.querySelectorAll('[data-open]').forEach(el=>{
     el.onclick=ev=>{if(ev.target.dataset.tag)return;openEp(EPS.find(e=>e.id===el.dataset.open))};
     el.onkeydown=ev=>{if(ev.key==='Enter')openEp(EPS.find(e=>e.id===el.dataset.open))};
   });
-  document.querySelectorAll('.tag[data-tag]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();$('#search').value=el.dataset.tag;query=norm(el.dataset.tag);$('#clear').style.display='';render()});
+  document.querySelectorAll('.tag[data-tag]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();$('#search').value=el.dataset.tag;query=norm(el.dataset.tag);view='list';expandedGroup=null;shownByGroup={};$('#clear').style.display='';render()});
   document.querySelectorAll('input[type=checkbox][data-id]').forEach(c=>c.onchange=()=>{
     c.checked?practiced.add(c.dataset.id):practiced.delete(c.dataset.id);
     store.set('practiced',[...practiced]);buildToolbar();render();

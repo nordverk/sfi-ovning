@@ -43,3 +43,26 @@ a{color:#14532d}
 .search button.clearbtn:hover{background:#b91c1c}.search button.clearbtn:active{transform:scale(.97)}
 @media(prefers-color-scheme:dark){.search button.clearbtn{background:#dc2626;color:#fff;border-color:#f87171}}
 
+/* category-card home + accordion list */
+#continue{width:100%;text-align:left;font-size:17px;font-weight:700;padding:14px 16px;border-radius:14px;margin:12px 0 4px}
+#continue span{display:block;font-size:14px;font-weight:400;opacity:.9;margin-top:3px}
+.catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:14px 0}
+.catcard{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:16px;cursor:pointer;font:inherit;color:inherit}
+.catcard:hover{border-color:#14532d;box-shadow:0 2px 10px rgba(20,83,45,.12)}
+.catname{font-size:19px;font-weight:700}.catdesc{font-size:13px;color:#666;line-height:1.45;min-height:36px}
+.catmeta{font-size:13px;color:#374151}.catgo{color:#14532d;font-weight:700;font-size:14px}
+.barwrap{display:block;height:8px;background:#e5e7eb;border-radius:99px;overflow:hidden}
+.barwrap.small{flex:1;min-width:60px;height:6px}
+.barfill{display:block;height:100%;background:#16a34a;border-radius:99px}
+.levelseg{display:flex;gap:10px;margin:14px 0 2px}
+.levelseg button{flex:1;border:2px solid #ccc;background:#fff;border-radius:14px;padding:12px;cursor:pointer;font-size:17px;font-weight:700;color:inherit}
+.levelseg button small{display:block;font-size:12px;font-weight:400;color:#666;margin-top:2px}
+.levelseg button.on{border-color:#14532d;background:#dcfce7}
+.homehint{color:#666;font-size:13px}
+#backbtn{border:1px solid #ccc;background:#fff;border-radius:10px;padding:9px 14px;cursor:pointer;font-size:14px;margin-top:10px;color:inherit}
+.acc{background:#fff;border:1px solid #e2e2e2;border-radius:14px;margin:10px 0;overflow:hidden}
+.acchead{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;padding:14px 16px;cursor:pointer;font:inherit;color:inherit;text-align:left}
+.accname{font-weight:700;font-size:16px}.accmeta{font-size:13px;color:#666;white-space:nowrap}.chev{font-size:18px;color:#14532d}
+.accbody{padding:0 12px 12px}.accbody .ep{margin:8px 0}
+.loadmore{width:100%;border:1px solid #14532d;background:#f0fdf4;color:#14532d;border-radius:10px;padding:11px;cursor:pointer;font-size:14px;font-weight:600}
+@media(prefers-color-scheme:dark){.catcard,.acc,.levelseg button,#backbtn{background:#1f2937;border-color:#374151}.catdesc,.accmeta,.homehint,.levelseg button small{color:#9ca3af}.levelseg button.on{background:#14532d}.barwrap{background:#374151}.loadmore{background:#14532d;color:#fff}}
