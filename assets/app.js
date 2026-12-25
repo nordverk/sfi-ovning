@@ -219,7 +219,7 @@ function render(){
       <span class="accname">${esc(g.key)}</span>
       <span class="accmeta">${g.eps.length} 集 · 已练 ${d}/${g.eps.length}</span>
       <span class="barwrap small"><span class="barfill" style="width:${pct(d,g.eps.length)}%"></span></span>
-      <span class="chev">${open?'▾':'▸'}</span></button>
+      <span class="chev" aria-hidden="true">⌄</span></button>
     ${open?`<div class="accbody">${g.eps.slice(0,shown).map(epHTML).join('')}
       ${shown<g.eps.length?`<button class="loadmore" data-more="${esc(g.key)}">加载更多（已显示 ${shown}/${g.eps.length}）</button>`:''}
     </div>`:''}</section>`;

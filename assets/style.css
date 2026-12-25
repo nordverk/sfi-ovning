@@ -62,7 +62,7 @@ a{color:#14532d}
 #backbtn{border:1px solid #ccc;background:#fff;border-radius:10px;padding:9px 14px;cursor:pointer;font-size:14px;margin-top:10px;color:inherit}
 .acc{background:#fff;border:1px solid #e2e2e2;border-radius:14px;margin:10px 0;overflow:hidden}
 .acchead{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;padding:14px 16px;cursor:pointer;font:inherit;color:inherit;text-align:left}
-.accname{font-weight:700;font-size:16px}.accmeta{font-size:13px;color:#666;white-space:nowrap}.chev{font-size:18px;color:#14532d}
+.accname{font-weight:700;font-size:16px}.accmeta{font-size:13px;color:#666;white-space:nowrap}.chev{margin-left:auto;font-size:22px;line-height:1;color:#14532d;transition:transform .25s ease}.acc.open .chev{transform:rotate(180deg)}
 .accbody{padding:0 12px 12px}.accbody .ep{margin:8px 0}
 .loadmore{width:100%;border:1px solid #14532d;background:#f0fdf4;color:#14532d;border-radius:10px;padding:11px;cursor:pointer;font-size:14px;font-weight:600}
 @media(prefers-color-scheme:dark){.catcard,.acc,.levelseg button,#backbtn{background:#1f2937;border-color:#374151}.catdesc,.accmeta,.homehint,.levelseg button small{color:#9ca3af}.levelseg button.on{background:#14532d}.barwrap{background:#374151}.loadmore{background:#14532d;color:#fff}}
