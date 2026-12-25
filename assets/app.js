@@ -15,7 +15,7 @@ waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
-const SPEEDS=[1,1.25,1.5,2,0.75];let speedIdx=Math.max(0,SPEEDS.indexOf(store.get('speed',1)));const speed=()=>SPEEDS[speedIdx];
+const SPEEDS=[1,1.1,1.25,1.5,0.75];let speedIdx=Math.max(0,SPEEDS.indexOf(store.get('speed',1)));const speed=()=>SPEEDS[speedIdx];
 const syncSpeed=()=>{const b=$('#speed');if(b){b.textContent=speed()+'×';b.setAttribute('aria-label',T('播放速度 ','Speed ')+speed()+'×'+T('，点击切换',', tap to change'));b.title=T('播放速度，点击切换','Playback speed, tap to change')}};
 const TAG_LABELS=window.TAG_LABELS||{};
 const tagLabel=t=>{if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
