@@ -5,6 +5,7 @@ if(CFG.kind==='tolk'){localStorage.setItem('tolk:lang',LANG);CFG.catalog=LANG===
 const T=(zh,en)=>LANG==='en'?en:zh;
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
+let playerOpen=false,playerObserver=null,playerInView=true;
 let view='home',expandedGroup=null,shownByGroup={};const PAGE=20;
 let waitFactor=1,autoSkip=false,sentenceMode=false,subMode=2;
 let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-1,skipArmedFor=-1;
@@ -31,7 +32,7 @@ function applyStatic(){
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
   set('#clear','✕ Clear');set('#backbtn','← Categories');set('#continue','▶ Continue');
   set('#play','▶ Play');set('#back','−10s');set('#fwd','+10s');set('#prev','◀ Previous');set('#next','Next ▶');
-  set('#skip','Skip wait');set('#wminus','Wait −');set('#wplus','Wait +');set('#nextep','Next episode');set('#minibtn','Minimise');
+  set('#skip','Skip wait');set('#wminus','Wait −');set('#wplus','Wait +');set('#nextep','Next episode');set('#minibtn','Collapse');
   const f=$('#filter');if(f)f.innerHTML='<option value="all">All</option><option value="todo">Not done</option><option value="done">Done</option>';
   const foot=document.querySelector('.foot');if(foot)foot.textContent='Simulated dialogues for practice only; medical/legal content is not professional advice.';
 }
@@ -147,12 +148,13 @@ function visible(ignorePracticedFilter){
 function renderAll(){buildToolbar();render()}
 const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
 const pct=(a,b)=>b?Math.round(a/b*100):0;
-function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id?'playing':''}">
+function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id&&playerOpen?'playing':''}" data-ep="${e.id}">
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('练完打勾','Mark done')}" aria-label="${T('练完打勾','Mark done')}">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
     <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
-    <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div></div>`}
+    <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div>
+    ${cur&&cur.id===e.id&&playerOpen?'<div class="inlineplayer" id="inlineplayer"></div>':''}</div>`}
 function cardHTML(title,desc,eps,attrs){
   const d=doneIn(eps);
   if(!eps.length)return `<button class="catcard" disabled aria-disabled="true"><span class="catname">${esc(title)}</span>
@@ -194,13 +196,98 @@ function renderHome(){
   home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
   return true;
 }
+
+// Inline player (space-version UX): expands under the episode title like a
+// dropdown; a floating mini player appears at the bottom only when the
+// inline player is scrolled out of view, with a button back to the episode.
+function ensurePlayerChrome(){
+  if($('#miniplayer'))return;
+  const holder=document.createElement('div');holder.id='playerholder';holder.style.display='none';document.body.appendChild(holder);
+  const mini=document.createElement('div');mini.id='miniplayer';mini.style.display='none';
+  mini.innerHTML=`<button id="mini2play" aria-label="${T('播放/暂停','Play/Pause')}">▶</button><div id="minititle"></div><button id="minireturn">${T('⤴ 回到集数','⤴ Return to episode')}</button><button id="miniclose" aria-label="${T('关闭播放器','Close player')}">×</button>`;
+  document.body.appendChild(mini);
+  $('#mini2play').onclick=()=>{if(!cur)return;audio.paused?audio.play().catch(()=>{}):audio.pause()};
+  $('#minireturn').onclick=returnToEpisode;
+  $('#miniclose').onclick=()=>{closePlayer();render()};
+}
+function updateMini(){
+  const mini=$('#miniplayer');if(!mini)return;
+  const show=playerOpen&&!!cur&&!playerInView;
+  mini.style.display=show?'flex':'none';
+  if(show)$('#minititle').textContent=cur.title;
+}
+function detachPlayer(){
+  ensurePlayerChrome();
+  const pl=$('#player');
+  if(pl&&pl.parentNode!==$('#playerholder'))$('#playerholder').appendChild(pl);
+  if(playerObserver){playerObserver.disconnect();playerObserver=null}
+}
+function attachPlayer(){
+  ensurePlayerChrome();
+  const pl=$('#player'),slot=$('#inlineplayer');
+  if(slot&&playerOpen){
+    slot.appendChild(pl);pl.style.display='block';pl.classList.remove('mini');
+    playerInView=true;
+    if('IntersectionObserver' in window){
+      playerObserver=new IntersectionObserver(es=>{
+        playerInView=es.some(e=>e.isIntersecting);updateMini();
+      },{threshold:0});
+      playerObserver.observe(slot);
+    }
+  }else{
+    detachPlayer();pl.style.display='none';playerInView=false;
+  }
+  updateMini();
+}
+function groupLabelFor(e){
+  return (domain==='all'||cross||query)?`${e.domain_zh} · ${tagLabel(e.group)||e.group}`:(tagLabel(e.group)||e.group);
+}
+function ensureExpanded(ep){
+  const list=visible();
+  if(!list.some(e=>e.id===ep.id))return false;
+  const label=groupLabelFor(ep);
+  expandedGroup=label;
+  const inGroup=list.filter(e=>groupLabelFor(e)===label);
+  const idx=inGroup.findIndex(e=>e.id===ep.id);
+  shownByGroup[label]=Math.max(shownByGroup[label]||PAGE,idx+1);
+  return true;
+}
+function returnToEpisode(){
+  if(!cur)return;
+  // restore a view in which the current episode (and its inline player) exists
+  query='';deptTag='';filter='all';group='all';view='list';
+  const si=$('#search');if(si)si.value='';
+  const cl=$('#clear');if(cl)cl.style.display='none';
+  const fi=$('#filter');if(fi)fi.value='all';
+  domain=cur.domain;buildToolbar();ensureExpanded(cur);render();
+  requestAnimationFrame(()=>{
+    const el=document.querySelector(`[data-ep="${cur.id}"]`);
+    if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+}
+function closePlayer(){
+  audio.pause();playerOpen=false;cur=null;tl=[];clearExtend();
+  detachPlayer();$('#player').style.display='none';playerInView=true;updateMini();
+}
+function dataUrl(ep){
+  const u=ep.data||'';
+  // R2 public URLs have no CORS headers, so an absolute data URL fails to
+  // fetch in the browser (subtitles/timeline never load and the sentence
+  // buttons look dead). The same JSON is shipped same-origin; use that.
+  const m=u.match(/\/(data-en|data)\/([^/]+\.json)$/);
+  if(CFG.kind==='tolk'&&/^https?:\/\//.test(u)&&m)
+    return (m[1]==='data-en'?'data-en/':'data/tolk/')+m[2];
+  return u;
+}
 function render(){
+  detachPlayer();
   syncSearchPlaceholder();
   const home=$('#home'),back=$('#backbtn');
   if(view==='home'&&!query&&!deptTag&&renderHome()){
     if(back)back.style.display='none';
     $('#list').innerHTML='';
     $('#count').textContent=T(`总进度：已练 ${doneIn(EPS)}/${EPS.length} 集（${pct(doneIn(EPS),EPS.length)}%）`,`Progress: ${doneIn(EPS)}/${EPS.length} episodes done (${pct(doneIn(EPS),EPS.length)}%)`);
+    attachPlayer();
     return;
   }
   if(home)home.style.display='none';
@@ -232,7 +319,7 @@ function render(){
   // group into accordion sections, only one expanded, paginated inside
   const groups=[];const byKey=new Map();
   for(const e of list){
-    const label=(domain==='all'||cross||query)?`${e.domain_zh} · ${tagLabel(e.group)||e.group}`:(tagLabel(e.group)||e.group);
+    const label=groupLabelFor(e);
     if(!byKey.has(label)){const g={key:label,eps:[]};byKey.set(label,g);groups.push(g)}
     byKey.get(label).eps.push(e);
   }
@@ -266,6 +353,7 @@ function render(){
     store.set('practiced',[...practiced]);buildToolbar();render();
     if(cur&&cur.id===c.dataset.id)syncDone();
   });
+  attachPlayer();
 }
 function origEnd(t){
   const ratio=cur&&cur.mode?({shadowing:1.1,dictation:1.4,dialogue:1.7,retelling:2.4}[cur.mode]||0.95):0.95;
@@ -273,12 +361,20 @@ function origEnd(t){
 }
 async function openEp(ep,resume){
   if(!ep)return;
-  cur=ep;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();
-  $('#player').style.display='block';$('#player').classList.remove('mini');
+  // dropdown behaviour: clicking the open episode again collapses it
+  if(playerOpen&&cur&&cur.id===ep.id&&!resume){closePlayer();render();return}
+  cur=ep;playerOpen=true;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();
+  if(view!=='list'||!ensureExpanded(ep)){
+    query='';deptTag='';filter='all';group='all';view='list';domain=ep.domain;
+    const si=$('#search');if(si)si.value='';
+    const fi=$('#filter');if(fi)fi.value='all';
+    buildToolbar();ensureExpanded(ep);
+  }
   $('#ptitle').textContent=ep.title;$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
   if(ep.mode==='dictation'){sentenceMode=true;autoSkip=false;if(waitFactor<4)waitFactor=4;store.set('sentence',true);store.set('autoskip',false)}
   syncToggles();syncDone();render();
-  try{const du=new URL(ep.data,new URL(CFG.catalog,location.href));const r=await fetch(du);if(!r.ok)throw new Error(r.status);const d=await r.json();tl=d.timeline||d.turns||[]}catch(e){tl=[];$('#sub').textContent=T('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.')}
+  requestAnimationFrame(()=>{const el=document.querySelector(`[data-ep="${ep.id}"]`);if(el&&(resume||el.getBoundingClientRect().bottom>innerHeight))el.scrollIntoView({behavior:'smooth',block:'start'})});
+  try{const du=new URL(dataUrl(ep),new URL(CFG.catalog,location.href));const r=await fetch(du);if(!r.ok)throw new Error(r.status);const d=await r.json();tl=(d.timeline||d.turns||[]).filter(x=>isFinite(x.start)&&isFinite(x.answer_start)&&isFinite(x.end))}catch(e){tl=[];$('#sub').textContent=T('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.')}
   audio.onerror=()=>{$('#sub').textContent=T('音频加载失败，请检查网络后重试。','Audio failed to load. Check your connection and retry.')};
   audio.src=ep.audio;audio.playbackRate=speed();
   const pos=resume?store.get('pos:'+ep.id,0):0;
@@ -289,16 +385,17 @@ async function openEp(ep,resume){
 function turnAt(t){return tl.findIndex(x=>t>=x.start&&t<x.end)}
 function clearExtend(){if(extendTimer){clearInterval(extendTimer);extendTimer=null}extendUntil=0}
 function bindPlayer(){
+  ensurePlayerChrome();
   const play=$('#play');
   play.onclick=()=>{if(!cur)return;if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause()};
   $('#miniplay').onclick=()=>{if(!cur)return;audio.paused?audio.play().catch(()=>{}):audio.pause()};
-  audio.onplay=()=>{play.textContent=T('⏸ 暂停','⏸ Pause');$('#miniplay').textContent='⏸';startRaf()};
-  audio.onpause=()=>{play.textContent=T('▶ 播放','▶ Play');$('#miniplay').textContent='▶'};
+  audio.onplay=()=>{play.textContent=T('⏸ 暂停','⏸ Pause');$('#miniplay').textContent='⏸';const m=$('#mini2play');if(m)m.textContent='⏸';startRaf()};
+  audio.onpause=()=>{play.textContent=T('▶ 播放','▶ Play');$('#miniplay').textContent='▶';const m=$('#mini2play');if(m)m.textContent='▶'};
   $('#back').onclick=()=>seekTo(audio.currentTime-10);
   $('#fwd').onclick=()=>seekTo(audio.currentTime+10);
   $('#speed').onchange=()=>{if(!inWait())audio.playbackRate=speed()};
   const seek=$('#seek');
-  seek.addEventListener('input',()=>{if(audio.duration)seekTo(seek.value/1000*audio.duration)});
+  seek.addEventListener('input',()=>{const d=audio.duration||(cur&&cur.duration);if(d)seekTo(seek.value/1000*d)});
   $('#prev').onclick=prevSentence;
   $('#next').onclick=nextSentence;
   $('#skip').onclick=skipWait;
@@ -309,8 +406,8 @@ function bindPlayer(){
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(sentenceMode)autoSkip=false;store.set('sentence',sentenceMode);store.set('autoskip',autoSkip);syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);
   $('#wplus').onclick=()=>setWait(waitFactor*1.2);
-  $('#minibtn').onclick=()=>{$('#player').classList.toggle('mini');$('#minibtn').textContent=$('#player').classList.contains('mini')?T('展开','Expand'):T('收起','Minimise')};
-  $('#closeplayer').onclick=()=>{audio.pause();$('#player').style.display='none'};
+  $('#minibtn').textContent=T('收起','Collapse');$('#minibtn').onclick=()=>{closePlayer();render()};
+  $('#closeplayer').onclick=()=>{closePlayer();render()};
   audio.addEventListener('timeupdate',()=>tick());
   audio.addEventListener('seeked',()=>tick(true));
   audio.onended=()=>{if(cur){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}};
