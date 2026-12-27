@@ -218,3 +218,31 @@ main{padding-bottom:96px}
 @media(max-width:420px){#minitime{display:none}}
 
 /*20261227-batch*/#vocabbtn{left:auto;right:14px;bottom:calc(84px + env(safe-area-inset-bottom));max-width:46vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 8px rgba(0,0,0,.18)}html[dir=rtl] #vocabbtn{right:auto;left:14px}body{padding-bottom:150px}
+
+/*20261227-player2 redesign: top speed+✕, play5/wait5/mode4 rows, settings,
+   two-row floating mini player, vocab ✕*/
+.controls.waitrow{grid-template-columns:repeat(5,1fr)}
+.controls.moderow{grid-template-columns:repeat(4,1fr)}
+#done,#nextep{grid-column:auto}
+@media(min-width:720px){.controls.waitrow{grid-template-columns:repeat(5,1fr)}.controls.moderow{grid-template-columns:repeat(4,1fr)}}
+.prow #speed{min-width:56px;height:36px;border:1px solid #ccc;background:#fff;border-radius:8px;cursor:pointer;font-size:14px}
+#closeplayer{min-width:40px;height:36px;font-size:16px}
+.prow2 #subbtn{flex:none;border:1px solid #ccc;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;font-size:13px;white-space:nowrap;color:inherit}
+.prow2 #subbtn.on{background:#14532d;color:#fff;border-color:#14532d}
+#playersettings{margin-top:8px;font-size:14px}
+#playersettings summary{cursor:pointer;padding:6px 2px;color:#374151}
+.setrow{display:flex;align-items:center;gap:8px;padding:7px 2px;cursor:pointer}
+.setrow select{flex:1;min-width:0;padding:7px;border:1px solid #ccc;border-radius:8px;background:#fff;color:inherit;font-size:14px}
+.setrow input[type=checkbox]{width:20px;height:20px;flex:none;margin:0}
+#vocabpop .vocabx{position:absolute;top:6px;right:6px;width:34px;height:34px;padding:0;margin:0;border-radius:50%;font-size:15px;line-height:1}
+html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
+#miniplayer{flex-direction:column;align-items:stretch;gap:6px}
+.minirow1{display:flex;align-items:center;gap:8px}
+.minirow1 #minititle{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+#minispeed{flex:none;min-width:56px;height:34px;font-variant-numeric:tabular-nums}
+.minirow2{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.minirow2 button{height:44px;padding:4px 2px;font-size:12px;line-height:1.15;white-space:normal;overflow:hidden;border-radius:10px}
+.minirow2 #mini2play{font-size:18px;background:#fff;color:#14532d;font-weight:700}
+.minirow2 button:disabled{opacity:.35}
+@media(max-width:400px){.prow2 #time{min-width:74px}.prow2 #subbtn{padding:6px 7px;font-size:12px}.minirow2 button{font-size:11px}}
+@media(prefers-color-scheme:dark){.prow #speed,.prow2 #subbtn,.setrow select{background:#1f2937;color:#e5e7eb;border-color:#4b5563}.prow2 #subbtn.on{background:#14532d;color:#fff}#playersettings summary{color:#d1d5db}}

@@ -12,12 +12,14 @@ let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
+let autoNext=store.get('autonext',false),bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';
+let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
 let RW=null,rwView=null,rwItem=null,skill='listen',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':'D';
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
 const SPEEDS=[1,1.1,1.25,1.5,0.75];let speedIdx=Math.max(0,SPEEDS.indexOf(store.get('speed',1)));const speed=()=>SPEEDS[speedIdx];
-const syncSpeed=()=>{const b=$('#speed');if(b){b.textContent=speed()+'×';b.setAttribute('aria-label',T('播放速度 ','Speed ')+speed()+'×'+T('，点击切换',', tap to change'));b.title=T('播放速度，点击切换','Playback speed, tap to change')}};
+const syncSpeed=()=>{['#speed','#minispeed'].forEach(sel=>{const b=$(sel);if(b){b.textContent=speed()+'×';b.setAttribute('aria-label',T('播放速度 ','Speed ')+speed()+'×'+T('，点击切换',', tap to change'));b.title=T('播放速度，点击切换','Playback speed, tap to change')}})};
 const TAG_LABELS=window.TAG_LABELS||{};
 const tagLabel=t=>{if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
@@ -34,7 +36,7 @@ function applyStatic(){
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
   set('#clear','✕ Clear');set('#backbtn','← Categories');set('#continue','▶ Continue');
   set('#play','▶ Play');set('#back','−10s');set('#fwd','+10s');set('#prev','◀ Previous');set('#next','Next ▶');
-  set('#skip','Skip wait');set('#wminus','Wait −');set('#wplus','Wait +');set('#nextep','Next episode');set('#minibtn','Collapse');
+  set('#skip','Skip this wait');set('#wminus','Wait −');set('#wplus','Wait +');set('#nextep','Next episode');
   const f=$('#filter');if(f)f.innerHTML='<option value="all">All</option><option value="todo">Not done</option><option value="done">Done</option>';
   const foot=document.querySelector('.foot');if(foot)foot.textContent='Simulated dialogues for practice only; medical/legal content is not professional advice.';
 }
@@ -60,7 +62,7 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
   $('#search').addEventListener('focus',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display='none'});$('#search').addEventListener('blur',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display=''});/*searchFocus*/$('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';skill='listen';rwView=null;rwItem=null;syncSkillBar();expandedGroup=null;shownByGroup={}}render()});
   $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query)$('#clear').click()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query&&!document.getElementById('vocabpop'))$('#clear').click()});
   $('#filter').onchange=e=>{filter=e.target.value;if(filter!=='all')view='list';render()};
   const bb=$('#backbtn');if(bb)bb.onclick=()=>{if(rwItem){rwItem=null;render();window.scrollTo({top:0});return}rwView=null;skill='listen';syncSkillBar();view='home';query='';deptTag='';$('#search').value='';$('#clear').style.display='none';render();window.scrollTo({top:0})};
   $('#cross').onclick=()=>{cross=!cross;store.set('cross',cross);syncCross();render()};
@@ -212,18 +214,22 @@ function ensurePlayerChrome(){
   if($('#miniplayer'))return;
   const holder=document.createElement('div');holder.id='playerholder';holder.style.display='none';document.body.appendChild(holder);
   const mini=document.createElement('div');mini.id='miniplayer';mini.style.display='none';
-  mini.innerHTML=`<button id="miniprev" aria-label="上一句">◀</button><button id="mini2play" aria-label="${T('播放/暂停','Play/Pause')}">▶</button><button id="mininext" aria-label="下一句">▶|</button><div id="minititle"></div><span id="minitime"></span><button id="minireturn">${T('⤴ 回到集数','⤴ Return to episode')}</button><button id="miniclose" aria-label="${T('关闭播放器','Close player')}">×</button>`;
+  mini.innerHTML=`<div class="minirow1"><div id="minititle"></div><button id="minispeed" aria-label="${T('播放速度，点击切换','Playback speed, tap to change','سرعة التشغيل، انقر للتبديل')}">1×</button></div><div class="minirow2"><button id="miniprevep">${T('上一集','Prev ep.','الحلقة السابقة')}</button><button id="miniprev">${T('上一句','Prev','السابق')}</button><button id="mini2play" aria-label="${T('播放/暂停','Play/Pause','تشغيل/إيقاف مؤقت')}">▶</button><button id="mininext">${T('下一句','Next','التالي')}</button><button id="minineptep">${T('下一集','Next ep.','الحلقة التالية')}</button><button id="minireturn">${T('回到位置','Back','العودة')}</button></div>`;
   document.body.appendChild(mini);
-  $('#mini2play').onclick=()=>{if(!cur)return;audio.paused?audio.play().catch(()=>{}):audio.pause()};
+  $('#mini2play').onclick=()=>{if(!cur)return;cancelAutoNext();audio.paused?audio.play().catch(()=>{}):audio.pause()};
   $('#miniprev').onclick=()=>prevSentence();$('#mininext').onclick=()=>nextSentence();
   $('#minireturn').onclick=returnToEpisode;
-  $('#miniclose').onclick=()=>{closePlayer();render()};
+  $('#miniprevep').onclick=()=>{const p=prevEpisode();if(p)openEp(p)};
+  $('#minineptep').onclick=()=>{const p=nextEpisode();if(p)openEp(p)};
+  syncSpeed();
 }
 function updateMini(){
   const mini=$('#miniplayer');if(!mini)return;
   const show=playerOpen&&!!cur&&!playerInView;
   mini.style.display=show?'flex':'none';
-  if(show)$('#minititle').textContent=cur.title;
+  if(show){$('#minititle').textContent=cur.title;syncSpeed();
+    const pe=$('#miniprevep'),ne=$('#minineptep');
+    if(pe)pe.disabled=!prevEpisode();if(ne)ne.disabled=!nextEpisode();}
 }
 function detachPlayer(){
   ensurePlayerChrome();
@@ -276,7 +282,7 @@ function returnToEpisode(){
 }
 function closePlayer(){
   restoreDictSnap();
-  audio.pause();playerOpen=false;cur=null;tl=[];clearExtend();
+  cancelAutoNext();audio.pause();playerOpen=false;cur=null;tl=[];clearExtend();syncMediaSession();
   detachPlayer();$('#player').style.display='none';playerInView=true;updateMini();
 }
 function dataUrl(ep){
@@ -378,14 +384,14 @@ async function openEp(ep,resume){
   if(!ep)return;
   // dropdown behaviour: clicking the open episode again collapses it
   if(playerOpen&&cur&&cur.id===ep.id&&!resume){closePlayer();render();return}
-  cur=ep;playerOpen=true;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();
+  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();
   if(view!=='list'||!ensureExpanded(ep)){
     query='';deptTag='';filter='all';group='all';view='list';domain=ep.domain;
     const si=$('#search');if(si)si.value='';
     const fi=$('#filter');if(fi)fi.value='all';
     buildToolbar();ensureExpanded(ep);
   }
-  $('#ptitle').textContent=ep.title;$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
+  $('#ptitle').textContent=ep.title;syncMediaSession();$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
   if(ep.mode==='dictation'){if(!dictSnap)dictSnap={waitFactor,sentenceMode,autoSkip};sentenceMode=true;autoSkip=false;if(waitFactor<4)waitFactor=4}
   else restoreDictSnap();
   syncToggles();syncDone();render();
@@ -416,56 +422,132 @@ addEventListener('resize',()=>{if(playerOpen&&tl.length)fitSubHeight()});
 function restoreDictSnap(){if(dictSnap){waitFactor=dictSnap.waitFactor;sentenceMode=dictSnap.sentenceMode;autoSkip=dictSnap.autoSkip;dictSnap=null;syncToggles()}}
 function turnAt(t){return tl.findIndex(x=>t>=x.start&&t<x.end)}
 function clearExtend(){if(extendTimer){clearInterval(extendTimer);extendTimer=null}extendUntil=0}
+/* Player settings (2026-12-27 redesign): auto-next with chime, background
+   mode (auto-stop vs background + Media Session), replay translation. */
+function cancelAutoNext(){autoNextGen++;if(autoNextTimer){clearTimeout(autoNextTimer);autoNextTimer=null}if(chimeAudio){try{chimeAudio.pause()}catch(e){}}}
+function nextEpisode(){if(!cur)return null;const list=visible();const i=list.indexOf(cur);return list[i+1]||EPS[EPS.indexOf(cur)+1]||null}
+function prevEpisode(){if(!cur)return null;const list=visible();const i=list.indexOf(cur);return (i>0?list[i-1]:null)||EPS[EPS.indexOf(cur)-1]||null}
+function chimeFallback(){ // only if assets/chime.mp3 cannot load
+  try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;const ctx=chimeFallback.ctx||(chimeFallback.ctx=new AC());if(ctx.resume)ctx.resume();
+  [[1318.51,0],[1760,0.32]].forEach(([f,off])=>{const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+off;o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.22,t+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t+0.7);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+0.75)})}catch(e){}
+}
+function playChime(done){
+  let finished=false;const finish=()=>{if(!finished){finished=true;if(done)done()}};
+  const fail=()=>{chimeFallback();setTimeout(finish,1050)};
+  try{
+    if(!chimeAudio){chimeAudio=new Audio('assets/chime.mp3');chimeAudio.preload='auto'}
+    chimeAudio.onended=finish;chimeAudio.onerror=fail;
+    try{chimeAudio.currentTime=0}catch(e){}
+    const p=chimeAudio.play();if(p&&p.catch)p.catch(fail);
+    setTimeout(finish,1600); // never block auto-next on a stuck chime
+  }catch(e){fail()}
+}
+function onEpisodeEnded(){
+  if(!cur)return;
+  practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render();
+  if(!autoNext||!playerOpen)return;
+  const nxt=nextEpisode(),endedId=cur.id,gen=autoNextGen; // nxt null at last episode: chime, then stop (no wrap)
+  playChime(()=>{
+    if(gen!==autoNextGen||!autoNext||!playerOpen||!cur||cur.id!==endedId||!nxt)return;
+    autoNextTimer=setTimeout(()=>{autoNextTimer=null;if(gen===autoNextGen&&autoNext&&playerOpen&&cur&&cur.id===endedId)openEp(nxt)},2000);
+  });
+}
+function replayAnswer(){ // seek to current turn's answer_start and play the translation
+  if(!cur||!tl.length)return;
+  cancelAutoNext();clearExtend();
+  let i=sentencePausedAt>=0?sentencePausedAt:turnAt(audio.currentTime);
+  if(i<0){i=0;for(let j=0;j<tl.length;j++)if(tl[j].answer_start<=audio.currentTime)i=j}
+  sentencePausedAt=-1;skipArmedFor=-1;
+  audio.currentTime=tl[i].answer_start;audio.playbackRate=speed();audio.play().catch(()=>{});tick(true);
+}
+function syncMediaSession(){
+  if(!('mediaSession' in navigator))return;
+  try{
+    if(bgMode!=='background'||!cur){
+      navigator.mediaSession.metadata=null;navigator.mediaSession.playbackState='none';
+      ['play','pause','previoustrack','nexttrack','seekbackward','seekforward','stop'].forEach(a=>{try{navigator.mediaSession.setActionHandler(a,null)}catch(e){}});
+      return;
+    }
+    navigator.mediaSession.metadata=new MediaMetadata({title:cur.title,artist:CFG.kind==='sfi'?'SFI 瑞典语练习':'瑞典语口译练习 · Kontakttolk',album:[cur.domain_zh,cur.group].filter(Boolean).join(' · ')});
+    const set=(a,fn)=>{try{navigator.mediaSession.setActionHandler(a,fn)}catch(e){}};
+    set('play',()=>{cancelAutoNext();audio.play().catch(()=>{})});
+    set('pause',()=>audio.pause());
+    set('previoustrack',()=>prevSentence());
+    set('nexttrack',()=>nextSentence());
+    set('seekbackward',d=>seekTo(audio.currentTime-((d&&d.seekOffset)||10)));
+    set('seekforward',d=>seekTo(audio.currentTime+((d&&d.seekOffset)||10)));
+    set('stop',()=>{closePlayer();render()});
+    navigator.mediaSession.playbackState=audio.paused?'paused':'playing';
+  }catch(e){}
+}
+function syncSettings(){
+  const an=$('#autonext'),bg=$('#bgmode');if(!an||!bg)return;
+  an.checked=autoNext;bg.value=bgMode;
+  const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
+  set('#settingssummary',T('⚙ 设置','⚙ Settings','⚙ الإعدادات'));
+  set('#autonextlabel',T('播完自动下一集（提示音后间隔2秒）','Auto-play next episode (chime, then 2s gap)','تشغيل الحلقة التالية تلقائيًا (تنبيه ثم ثانيتان)'));
+  set('#bgmodelabel',T('切到后台时','When app goes to background','عند الانتقال إلى الخلفية'));
+  const o1=$('#bgmode option[value="background"]'),o2=$('#bgmode option[value="autostop"]');
+  if(o1)o1.textContent=T('继续播放（锁屏/通知栏控制）','Keep playing (lock-screen controls)','الاستمرار في التشغيل (أدوات شاشة القفل)');
+  if(o2)o2.textContent=T('自动暂停','Pause automatically','إيقاف مؤقت تلقائيًا');
+  set('#replay',T('重播译文','Replay translation','إعادة الترجمة'));
+  set('#skip',T('跳过本句等待','Skip this wait','تخطي انتظار هذه الجملة'));
+}
 function bindPlayer(){
   ensurePlayerChrome();
   const play=$('#play');
-  play.onclick=()=>{if(!cur)return;if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause()};
-  $('#miniplay').onclick=()=>{if(!cur)return;audio.paused?audio.play().catch(()=>{}):audio.pause()};
-  audio.onplay=()=>{wlOn();play.textContent=T('⏸ 暂停','⏸ Pause');$('#miniplay').textContent='⏸';const m=$('#mini2play');if(m)m.textContent='⏸';startRaf()};
-  audio.onpause=()=>{if(!extendTimer)wlOff();play.textContent=T('▶ 播放','▶ Play');$('#miniplay').textContent='▶';const m=$('#mini2play');if(m)m.textContent='▶'};
+  play.onclick=()=>{if(!cur)return;cancelAutoNext();if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause()};
+  audio.onplay=()=>{wlOn();play.textContent=T('⏸ 暂停','⏸ Pause');const m=$('#mini2play');if(m)m.textContent='⏸';syncMediaSession();startRaf()};
+  audio.onpause=()=>{if(!extendTimer)wlOff();play.textContent=T('▶ 播放','▶ Play');const m=$('#mini2play');if(m)m.textContent='▶';syncMediaSession()};
   $('#back').onclick=()=>seekTo(audio.currentTime-10);
   $('#fwd').onclick=()=>seekTo(audio.currentTime+10);
-  if(!document.documentElement.dataset.speedBound){document.documentElement.dataset.speedBound='1';document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#speed')){speedIdx=(speedIdx+1)%SPEEDS.length;store.set('speed',speed());syncSpeed();audio.playbackRate=speed()}})}syncSpeed();
+  if(!document.documentElement.dataset.speedBound){document.documentElement.dataset.speedBound='1';document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#speed,#minispeed')){speedIdx=(speedIdx+1)%SPEEDS.length;store.set('speed',speed());syncSpeed();audio.playbackRate=speed()}})}syncSpeed();
   const seek=$('#seek');
   seek.addEventListener('input',()=>{const d=audio.duration||(cur&&cur.duration);if(d)seekTo(seek.value/1000*d)});
   $('#prev').onclick=prevSentence;
   $('#next').onclick=nextSentence;
   $('#skip').onclick=skipWait;
-  $('#nextep').onclick=()=>{if(!cur)return;const list=visible();const i=list.indexOf(cur);const nxt=list[i+1]||EPS[EPS.indexOf(cur)+1];if(nxt)openEp(nxt)};
+  $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
+  $('#replay').onclick=replayAnswer;
+  $('#autonext').onchange=e=>{autoNext=e.target.checked;store.set('autonext',autoNext);if(!autoNext)cancelAutoNext()};
+  $('#bgmode').onchange=e=>{bgMode=e.target.value==='autostop'?'autostop':'background';store.set('bgmode',bgMode);syncMediaSession()};
+  syncSettings();
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   $('#subbtn').onclick=()=>{subMode=subMode===2?1:subMode===1?0:2;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(!(cur&&cur.mode==='dictation')){store.set('autoskip',autoSkip);store.set('sentence',sentenceMode)}syncToggles()};
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(!(cur&&cur.mode==='dictation')){store.set('sentence',sentenceMode);store.set('autoskip',autoSkip)}syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);
   $('#wplus').onclick=()=>setWait(waitFactor*1.2);
-  $('#minibtn').textContent=T('收起','Collapse');$('#minibtn').onclick=()=>{closePlayer();render()};
   $('#closeplayer').onclick=()=>{closePlayer();render()};
   audio.addEventListener('timeupdate',()=>tick());
   audio.addEventListener('seeked',()=>tick(true));
-  audio.onended=()=>{if(cur){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}};
+  audio.onended=onEpisodeEnded;
 }
-function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已练 ✓（点取消）','Done ✓ (tap to undo)'):T('练完打勾','Mark done')}
+function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已打勾 ✓','Done ✓ (tap to undo)','تم ✓'):T('打勾','Mark done','وضع علامة')}
 let _wl=null;async function wlOn(){try{if('wakeLock' in navigator&&!_wl){_wl=await navigator.wakeLock.request('screen');_wl.addEventListener('release',()=>{_wl=null})}}catch(e){}}
 function wlOff(){try{if(_wl)_wl.release()}catch(e){}_wl=null}
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&typeof audio!=='undefined'&&audio&&!audio.paused)wlOn()});
-function seekTo(t){clearExtend();sentencePausedAt=-1;skipArmedFor=-1;audio.currentTime=Math.max(0,Math.min(t,(audio.duration||1e9)-0.1));tick(true)}
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='hidden'){if(bgMode==='autostop'&&cur){cancelAutoNext();clearExtend();if(!audio.paused)audio.pause()}}
+  else if(typeof audio!=='undefined'&&audio&&!audio.paused)wlOn();
+});
+function seekTo(t){cancelAutoNext();clearExtend();sentencePausedAt=-1;skipArmedFor=-1;audio.currentTime=Math.max(0,Math.min(t,(audio.duration||1e9)-0.1));tick(true)}
 function setWait(f){waitFactor=Math.min(4,Math.max(0.4,Math.round(f*100)/100));if(!(cur&&cur.mode==='dictation'))store.set('wait',waitFactor);syncToggles();tick(true)}
 function syncToggles(){
-  $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过等待','Auto-skip wait');$('#autoskip').setAttribute('aria-pressed',autoSkip);
+  $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过','Auto-skip','تخطي تلقائي');$('#autoskip').setAttribute('aria-pressed',autoSkip);
   $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式','Sentence mode');$('#sentence').setAttribute('aria-pressed',sentenceMode);
-  $('#subbtn').classList.toggle('on',subMode>0);$('#subbtn').textContent=subMode?T('字幕：','Subtitles: ')+[CFG.sub1,CFG.sub2][subMode-1]:T('字幕','Subtitles');$('#subbtn').setAttribute('aria-pressed',subMode>0);
-  $('#waitlabel').textContent=T('等待 ×','Wait ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写约4倍）',' (dictation ~4x)'):'' );
+  $('#subbtn').classList.toggle('on',subMode>0);$('#subbtn').textContent=subMode?[CFG.sub1,CFG.sub2][subMode-1]:T('字幕关','Subs off','الترجمة متوقفة');$('#subbtn').title=T('字幕模式，点击切换','Subtitle mode, tap to change','وضع الترجمة، انقر للتبديل');$('#subbtn').setAttribute('aria-pressed',subMode>0);
+  $('#waitlabel').textContent=T('倍率 ×','Wait ×','الانتظار ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写）',' (dict.)',' (إملاء)'):'' );
   ['#wminus','#wplus'].forEach(sel=>{const b=$(sel);if(b){b.disabled=autoSkip;b.style.opacity=autoSkip?'.35':'';b.style.pointerEvents=autoSkip?'none':''}});const wl=$('#waitlabel');if(wl)wl.style.opacity=autoSkip?'.35':'';
 }
 function inWait(){const i=turnAt(audio.currentTime);return i>=0&&audio.currentTime>=origEnd(tl[i])&&audio.currentTime<tl[i].answer_start}
 function skipWait(){
   const i=turnAt(audio.currentTime);
-  clearExtend();
+  cancelAutoNext();clearExtend();
   if(i>=0&&audio.currentTime<tl[i].answer_start){audio.currentTime=tl[i].answer_start;audio.playbackRate=speed();audio.play();tick(true)}
 }
 function prevSentence(){
   if(!tl.length){seekTo(audio.currentTime-15);return}
-  clearExtend();sentencePausedAt=-1;
+  cancelAutoNext();clearExtend();sentencePausedAt=-1;
   const t=audio.currentTime;let i=turnAt(t);
   if(i<0)i=tl.findIndex(x=>x.start>t)-1;
   const j=i-1; // direct previous sentence, one tap (Xi 2026-12-27)
@@ -473,7 +555,7 @@ function prevSentence(){
 }
 function nextSentence(){
   if(!tl.length){seekTo(audio.currentTime+15);return}
-  clearExtend();
+  cancelAutoNext();clearExtend();
   if(sentencePausedAt>=0){const j=sentencePausedAt+1;sentencePausedAt=-1;if(tl[j]){audio.currentTime=tl[j].start;audio.play();tick(true)}return}
   const i=turnAt(audio.currentTime);
   const j=i>=0?i+1:tl.findIndex(x=>x.start>audio.currentTime);
@@ -484,7 +566,7 @@ function tick(force){
   if(!cur)return;
   const t=audio.currentTime,d=audio.duration||cur.duration||1;
   if(document.activeElement!==$('#seek'))$('#seek').value=Math.round(t/d*1000);
-  $('#time').textContent=fmt(t)+' / '+fmt(d);const mt=$('#minitime');if(mt)mt.textContent=fmt(t)+' / '+fmt(d);
+  $('#time').textContent=fmt(t)+' / '+fmt(d);
   if(Math.floor(t)%5===0&&t>0)store.set('pos:'+cur.id,t);
   const i=turnAt(t),sub=$('#sub');
   $('#skip').style.visibility=(i>=0&&t>=origEnd(tl[i])&&t<tl[i].answer_start&&!extendTimer)?'visible':'hidden';
@@ -867,6 +949,17 @@ function renderDictInput(list,x){
   };
 }
 
+/* Vocab dialog: ✕ button, click-outside and Esc all close it. */
+function closeVocab(){const p=document.getElementById('vocabpop');if(p)p.remove()}
+function vocabCloseBtn(){return `<button class="vocabx" aria-label="${T('关闭','Close','إغلاق')}" onclick="document.getElementById('vocabpop').remove()">✕</button>`}
+document.addEventListener('click',e=>{
+  const p=document.getElementById('vocabpop');if(!p)return;
+  if(!document.contains(e.target))return; // internal action re-rendered the dialog
+  if(p.contains(e.target))return;
+  if(e.target.closest&&e.target.closest('#sub .w,.rwbox .w,#vocabbtn'))return;
+  p.remove();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeVocab()});
 /* vocab: click Swedish word -> auto meaning (local dict -> MyMemory free API, cached) -> confirm -> save */
 function wrapW(h){return h.split(/(<[^>]+>)/g).map(part=>part.startsWith('<')?part:part.replace(/[A-Za-zÅÄÖåäöÉé]{3,}/g,m=>`<span class="w" data-w="${m}">${m}</span>`)).join('')}
 let dictLoaded=false;
@@ -891,20 +984,20 @@ document.addEventListener('click',async e=>{
  const w=el.dataset.w;await loadDict();
  let pop=document.getElementById('vocabpop');if(pop)pop.remove();
  pop=document.createElement('div');pop.id='vocabpop';
- pop.innerHTML=`<b style="font-size:19px">${esc(w)}</b><div id="vmean" style="color:#666;margin-top:4px">查询中…</div><input id="vinput" placeholder="意思（自动填写，可修改）"><button class="add" id="vadd">加入生词本</button><button id="vclose">关闭</button>`;
+ pop.innerHTML=vocabCloseBtn()+`<b style="font-size:19px">${esc(w)}</b><div id="vmean" style="color:#666;margin-top:4px">查询中…</div><input id="vinput" placeholder="意思（自动填写，可修改）"><button class="add" id="vadd">加入生词本</button><button id="vclose">关闭</button>`;
  document.body.appendChild(pop);
  pop.querySelector('#vclose').onclick=()=>pop.remove();
  const mean=await autoMeaning(w);
  const inp=pop.querySelector('#vinput');if(inp){inp.value=mean;pop.querySelector('#vmean').textContent=mean?'自动释义，确认后加入：':'未查到，请手动填写：'}
  pop.querySelector('#vadd').onclick=()=>{const v=JSON.parse(localStorage.getItem('vocab')||'[]');
   if(!v.find(x=>x.w.toLowerCase()===w.toLowerCase()))v.push({w,m:inp.value.trim(),t:Date.now(),stage:0,due:Date.now()});
-  localStorage.setItem('vocab',JSON.stringify(v));pop.innerHTML=`<b>${esc(w)}</b> 已加入生词本 ✓ <button onclick="document.getElementById('vocabpop').remove()">关闭</button>`;updVocabBtn()};
+  localStorage.setItem('vocab',JSON.stringify(v));pop.innerHTML=vocabCloseBtn()+`<b>${esc(w)}</b> 已加入生词本 ✓ <button onclick="document.getElementById('vocabpop').remove()">关闭</button>`;updVocabBtn()};
 });
 function updVocabBtn(){let b=document.getElementById('vocabbtn');const n=JSON.parse(localStorage.getItem('vocab')||'[]').length;
  if(!b){b=document.createElement('button');b.id='vocabbtn';document.body.appendChild(b);
   b.onclick=()=>{if(CFG.kind==='sfi'){skill='vocab';rwView=null;rwItem=null;syncSkillBar();render();window.scrollTo({top:0});return}const v=JSON.parse(localStorage.getItem('vocab')||'[]');
    let pop=document.getElementById('vocabpop');if(pop)pop.remove();pop=document.createElement('div');pop.id='vocabpop';
-   pop.innerHTML='<b>生词本 ('+v.length+')</b><div style="max-height:40vh;overflow:auto;margin:8px 0">'+(v.map(x=>`<div>${esc(x.w)} — ${esc(x.m)}</div>`).join('')||'点字幕里的瑞典语词添加')+'</div><button onclick="document.getElementById(\'vocabpop\').remove()">关闭</button>';
+   pop.innerHTML=vocabCloseBtn()+'<b>生词本 ('+v.length+')</b><div style="max-height:40vh;overflow:auto;margin:8px 0">'+(v.map(x=>`<div>${esc(x.w)} — ${esc(x.m)}</div>`).join('')||'点字幕里的瑞典语词添加')+'</div><button onclick="document.getElementById(\'vocabpop\').remove()">关闭</button>';
    document.body.appendChild(pop)}}
  b.textContent='生词本 '+n}
 updVocabBtn();
