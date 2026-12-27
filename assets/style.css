@@ -227,8 +227,8 @@ main{padding-bottom:96px}
 @media(min-width:720px){.controls.waitrow{grid-template-columns:repeat(5,1fr)}.controls.moderow{grid-template-columns:repeat(4,1fr)}}
 .prow #speed{min-width:56px;height:36px;border:1px solid #ccc;background:#fff;border-radius:8px;cursor:pointer;font-size:14px}
 #closeplayer{min-width:40px;height:36px;font-size:16px}
-.prow2 #subbtn{flex:none;border:1px solid #ccc;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;font-size:13px;white-space:nowrap;color:inherit}
-.prow2 #subbtn.on{background:#14532d;color:#fff;border-color:#14532d}
+.prow #subbtn{flex:none;border:1px solid #ccc;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;font-size:13px;white-space:nowrap;color:inherit}
+.prow #subbtn.on{background:#14532d;color:#fff;border-color:#14532d}
 #playersettings{margin-top:8px;font-size:14px}
 #playersettings summary{cursor:pointer;padding:6px 2px;color:#374151}
 .setrow{display:flex;align-items:center;gap:8px;padding:7px 2px;cursor:pointer}
@@ -244,5 +244,10 @@ html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
 .minirow2 button{height:44px;padding:4px 2px;font-size:12px;line-height:1.15;white-space:normal;overflow:hidden;border-radius:10px}
 .minirow2 #mini2play{font-size:18px;background:#fff;color:#14532d;font-weight:700}
 .minirow2 button:disabled{opacity:.35}
-@media(max-width:400px){.prow2 #time{min-width:74px}.prow2 #subbtn{padding:6px 7px;font-size:12px}.minirow2 button{font-size:11px}}
-@media(prefers-color-scheme:dark){.prow #speed,.prow2 #subbtn,.setrow select{background:#1f2937;color:#e5e7eb;border-color:#4b5563}.prow2 #subbtn.on{background:#14532d;color:#fff}#playersettings summary{color:#d1d5db}}
+@media(max-width:400px){.prow2 #time{min-width:74px}.prow #subbtn{padding:6px 7px;font-size:12px}.minirow2 button{font-size:11px}}
+@media(prefers-color-scheme:dark){.prow #speed,.prow #subbtn,.setrow select{background:#1f2937;color:#e5e7eb;border-color:#4b5563}.prow #subbtn.on{background:#14532d;color:#fff}#playersettings summary{color:#d1d5db}}
+
+/* player3: compact subtitle btn in title row, long seek bar */
+#ptitle{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prow #subbtn{min-width:0!important;height:36px;padding:0 8px;font-size:12px}
+.prow2 #seek{flex:1}

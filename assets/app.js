@@ -157,7 +157,7 @@ function renderAll(){buildToolbar();render()}
 const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
 const pct=(a,b)=>b?Math.round(a/b*100):0;
 function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id&&playerOpen?'playing':''}" data-ep="${e.id}">
-    <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('练完打勾','Mark done')}" aria-label="${T('练完打勾','Mark done')}">
+    <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('标记完成','Mark done')}" aria-label="${T('标记完成','Mark done')}">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
     <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
@@ -523,7 +523,7 @@ function bindPlayer(){
   audio.addEventListener('seeked',()=>tick(true));
   audio.onended=onEpisodeEnded;
 }
-function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已打勾 ✓','Done ✓ (tap to undo)','تم ✓'):T('打勾','Mark done','وضع علامة')}
+function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已完成 ✓','Done ✓ (tap to undo)','تم الإنجاز ✓'):T('标记完成','Mark done','وضع علامة إنجاز')}
 let _wl=null;async function wlOn(){try{if('wakeLock' in navigator&&!_wl){_wl=await navigator.wakeLock.request('screen');_wl.addEventListener('release',()=>{_wl=null})}}catch(e){}}
 function wlOff(){try{if(_wl)_wl.release()}catch(e){}_wl=null}
 document.addEventListener('visibilitychange',()=>{
@@ -533,7 +533,7 @@ document.addEventListener('visibilitychange',()=>{
 function seekTo(t){cancelAutoNext();clearExtend();sentencePausedAt=-1;skipArmedFor=-1;audio.currentTime=Math.max(0,Math.min(t,(audio.duration||1e9)-0.1));tick(true)}
 function setWait(f){waitFactor=Math.min(4,Math.max(0.4,Math.round(f*100)/100));if(!(cur&&cur.mode==='dictation'))store.set('wait',waitFactor);syncToggles();tick(true)}
 function syncToggles(){
-  $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过','Auto-skip','تخطي تلقائي');$('#autoskip').setAttribute('aria-pressed',autoSkip);
+  $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过等待','Auto-skip wait','تخطي الانتظار تلقائياً');$('#autoskip').setAttribute('aria-pressed',autoSkip);
   $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式','Sentence mode');$('#sentence').setAttribute('aria-pressed',sentenceMode);
   $('#subbtn').classList.toggle('on',subMode>0);$('#subbtn').textContent=subMode?[CFG.sub1,CFG.sub2][subMode-1]:T('字幕关','Subs off','الترجمة متوقفة');$('#subbtn').title=T('字幕模式，点击切换','Subtitle mode, tap to change','وضع الترجمة، انقر للتبديل');$('#subbtn').setAttribute('aria-pressed',subMode>0);
   $('#waitlabel').textContent=T('倍率 ×','Wait ×','الانتظار ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写）',' (dict.)',' (إملاء)'):'' );
