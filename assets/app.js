@@ -58,7 +58,7 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   buildToolbar();syncSkillBar();renderAll();
   const last=store.get('last',null);
   if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
-  $('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';skill='listen';rwView=null;rwItem=null;syncSkillBar();expandedGroup=null;shownByGroup={}}render()});
+  $('#search').addEventListener('focus',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display='none'});$('#search').addEventListener('blur',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display=''});/*searchFocus*/$('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';skill='listen';rwView=null;rwItem=null;syncSkillBar();expandedGroup=null;shownByGroup={}}render()});
   $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query)$('#clear').click()});
   $('#filter').onchange=e=>{filter=e.target.value;if(filter!=='all')view='list';render()};
@@ -124,6 +124,8 @@ function queryTerms(){
   }
   return [...terms].filter(t=>t.length>=2||/[\u4e00-\u9fff]/.test(t));
 }
+const STOD_GROUPS=['基础练习','住房','经济家庭','成瘾','治疗康复','tvang','安全退出团伙'];
+const isStodQuery=()=>['stod och utredning','stod och utredningsenhet','stod- och utredningsenhet'].includes(query);
 function matches(e,terms){
   if(!terms)return true;
   if(terms.some(t=>termIn(e._search,t)))return true;
@@ -134,13 +136,14 @@ function visible(ignorePracticedFilter){
   const terms=queryTerms();
   const searching=!!query||!!deptTag;
   return EPS.filter(e=>{
-    if(searching&&cross){/* all domains */}
+    if(searching&&(cross||isStodQuery())){/* all domains */}
     else if(!inDomain(e))return false;
     if(group!=='all'&&e.group!==group)return false;
     if(!ignorePracticedFilter&&filter!=='all'&&(filter==='done')!==practiced.has(e.id))return false;
     if(deptTag&&!norm((e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')+' '+e.group).includes(norm(deptTag)))return false;
+    if(isStodQuery())return e.domain==='social'&&STOD_GROUPS.includes(e.group);
     return matches(e,terms);
-  }).sort((a,b)=>{
+  }).sort((a,b)=>{if(isStodQuery()){const ga=STOD_GROUPS.indexOf(a.group),gb=STOD_GROUPS.indexOf(b.group);if(ga!==gb)return ga-gb;return (a.priority??999)-(b.priority??999)||a.title.localeCompare(b.title)}
     const ua=a.domain==='universal'?0:1,ub=b.domain==='universal'?0:1;
     if(domain!=='universal'&&ua!==ub)return ua-ub;
     const da=domains().findIndex(d=>d[0]===a.domain),db=domains().findIndex(d=>d[0]===b.domain);
@@ -176,13 +179,11 @@ function renderHome(){
     h+='';
     const modes=[['情景问答','听问题，自己回答，再听参考说法'],['跟读','听一句，跟读一句，练发音语调'],['复述','听一段，用自己的话复述'],['听写','听句子写下来，等待更长']];
     h+='<h2 class="skillhead">听力口语</h2><div class="catgrid">'+modes.map(([m,desc])=>cardHTML(m,desc,EPS.filter(e=>e.domain===sfiLevel&&e.group===m),`data-mode="${m}"`)).join('')+'</div>';
-    const L=levelLetter(),rc=RW?RW.reading.filter(x=>x.sfi_level===L).length:0,wc=RW?RW.writing.filter(x=>x.sfi_level===L).length:0,dc=RW?RW.dictation_samples.filter(x=>x.sfi_level===L).length:0;
-    const rwCard=(view,name,desc,n,unit)=>`<button class="catcard" data-rw="${view}"><span class="catname">${name}</span><span class="catdesc">${desc}</span><span class="catmeta">SFI ${L} · ${n} ${unit}</span><span class="catgo">开始练 →</span></button>`;
-    h+='<h2 class="skillhead">阅读 / 写作 / 听写输入</h2><div class="catgrid">'
-      +rwCard('reading','阅读','读短文答题，自动判分+原文依据',rc,'篇')
-      +rwCard('writing','写作','按要点写信，范文对照+自查清单',wc,'题')
-      +rwCard('dict','听写输入','听句子打字，逐词对比对错',dc,'句')+'</div>';
-    h+=`<p class="homehint">先选级别（SFI C / D），再选听说读写。当前级别：SFI ${L}，下面所有练习都只显示这一级。也可以直接在上方搜索主题。</p>`;
+    /* Reading/writing/dictation-input live only under their own skill
+       tabs above (Xi 2026-12-25) — no entries at the bottom of the
+       听力口语 list. */
+    const L=levelLetter();
+    h+=`<p class="homehint">先选级别（SFI C / D），再用上方页签选听说读写。当前级别：SFI ${L}，所有练习都只显示这一级。也可以直接在上方搜索主题。</p>`;
   }else{
     const cards=LANG==='en'?[['universal','General','Greetings, confidentiality, first person — openings and closings for every assignment'],
       ['social','Social services','Financial assistance, children and family, elderly care, LSS, work and insurance'],
@@ -200,7 +201,6 @@ function renderHome(){
   home.innerHTML=h;home.style.display='block';
   home.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.level;store.set('level',sfiLevel);render()});
   home.querySelectorAll('[data-domain]').forEach(b=>b.onclick=()=>{domain=b.dataset.domain;group='all';deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
-  home.querySelectorAll('[data-rw]').forEach(b=>b.onclick=()=>{skill=b.dataset.rw;rwView=b.dataset.rw;rwItem=null;view='rw';syncSkillBar();render();window.scrollTo({top:0})});
   home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{skill='listen';syncSkillBar();domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
   return true;
 }
@@ -421,8 +421,8 @@ function bindPlayer(){
   const play=$('#play');
   play.onclick=()=>{if(!cur)return;if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause()};
   $('#miniplay').onclick=()=>{if(!cur)return;audio.paused?audio.play().catch(()=>{}):audio.pause()};
-  audio.onplay=()=>{play.textContent=T('⏸ 暂停','⏸ Pause');$('#miniplay').textContent='⏸';const m=$('#mini2play');if(m)m.textContent='⏸';startRaf()};
-  audio.onpause=()=>{play.textContent=T('▶ 播放','▶ Play');$('#miniplay').textContent='▶';const m=$('#mini2play');if(m)m.textContent='▶'};
+  audio.onplay=()=>{wlOn();play.textContent=T('⏸ 暂停','⏸ Pause');$('#miniplay').textContent='⏸';const m=$('#mini2play');if(m)m.textContent='⏸';startRaf()};
+  audio.onpause=()=>{if(!extendTimer)wlOff();play.textContent=T('▶ 播放','▶ Play');$('#miniplay').textContent='▶';const m=$('#mini2play');if(m)m.textContent='▶'};
   $('#back').onclick=()=>seekTo(audio.currentTime-10);
   $('#fwd').onclick=()=>seekTo(audio.currentTime+10);
   if(!document.documentElement.dataset.speedBound){document.documentElement.dataset.speedBound='1';document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#speed')){speedIdx=(speedIdx+1)%SPEEDS.length;store.set('speed',speed());syncSpeed();audio.playbackRate=speed()}})}syncSpeed();
@@ -434,8 +434,8 @@ function bindPlayer(){
   $('#nextep').onclick=()=>{if(!cur)return;const list=visible();const i=list.indexOf(cur);const nxt=list[i+1]||EPS[EPS.indexOf(cur)+1];if(nxt)openEp(nxt)};
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   $('#subbtn').onclick=()=>{subMode=subMode===2?1:subMode===1?0:2;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
-  $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(autoSkip)sentenceMode=false;if(!(cur&&cur.mode==='dictation')){store.set('autoskip',autoSkip);store.set('sentence',sentenceMode)}syncToggles()};
-  $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(sentenceMode)autoSkip=false;if(!(cur&&cur.mode==='dictation')){store.set('sentence',sentenceMode);store.set('autoskip',autoSkip)}syncToggles()};
+  $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(!(cur&&cur.mode==='dictation')){store.set('autoskip',autoSkip);store.set('sentence',sentenceMode)}syncToggles()};
+  $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(!(cur&&cur.mode==='dictation')){store.set('sentence',sentenceMode);store.set('autoskip',autoSkip)}syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);
   $('#wplus').onclick=()=>setWait(waitFactor*1.2);
   $('#minibtn').textContent=T('收起','Collapse');$('#minibtn').onclick=()=>{closePlayer();render()};
@@ -445,6 +445,9 @@ function bindPlayer(){
   audio.onended=()=>{if(cur){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}};
 }
 function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已练 ✓（点取消）','Done ✓ (tap to undo)'):T('练完打勾','Mark done')}
+let _wl=null;async function wlOn(){try{if('wakeLock' in navigator&&!_wl){_wl=await navigator.wakeLock.request('screen');_wl.addEventListener('release',()=>{_wl=null})}}catch(e){}}
+function wlOff(){try{if(_wl)_wl.release()}catch(e){}_wl=null}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&typeof audio!=='undefined'&&audio&&!audio.paused)wlOn()});
 function seekTo(t){clearExtend();sentencePausedAt=-1;skipArmedFor=-1;audio.currentTime=Math.max(0,Math.min(t,(audio.duration||1e9)-0.1));tick(true)}
 function setWait(f){waitFactor=Math.min(4,Math.max(0.4,Math.round(f*100)/100));if(!(cur&&cur.mode==='dictation'))store.set('wait',waitFactor);syncToggles();tick(true)}
 function syncToggles(){
@@ -452,6 +455,7 @@ function syncToggles(){
   $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式','Sentence mode');$('#sentence').setAttribute('aria-pressed',sentenceMode);
   $('#subbtn').classList.toggle('on',subMode>0);$('#subbtn').textContent=subMode?T('字幕：','Subtitles: ')+[CFG.sub1,CFG.sub2][subMode-1]:T('字幕','Subtitles');$('#subbtn').setAttribute('aria-pressed',subMode>0);
   $('#waitlabel').textContent=T('等待 ×','Wait ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写约4倍）',' (dictation ~4x)'):'' );
+  ['#wminus','#wplus'].forEach(sel=>{const b=$(sel);if(b){b.disabled=autoSkip;b.style.opacity=autoSkip?'.35':'';b.style.pointerEvents=autoSkip?'none':''}});const wl=$('#waitlabel');if(wl)wl.style.opacity=autoSkip?'.35':'';
 }
 function inWait(){const i=turnAt(audio.currentTime);return i>=0&&audio.currentTime>=origEnd(tl[i])&&audio.currentTime<tl[i].answer_start}
 function skipWait(){
@@ -464,7 +468,7 @@ function prevSentence(){
   clearExtend();sentencePausedAt=-1;
   const t=audio.currentTime;let i=turnAt(t);
   if(i<0)i=tl.findIndex(x=>x.start>t)-1;
-  const j=(i>=0&&t-tl[i].start>2)?i:i-1;
+  const j=i-1; // direct previous sentence, one tap (Xi 2026-12-27)
   if(tl[Math.max(0,j)]){audio.currentTime=tl[Math.max(0,j)].start;audio.playbackRate=speed();audio.play();tick(true)}
 }
 function nextSentence(){
@@ -495,7 +499,7 @@ function tick(force){
   if(t>=oe&&waitFactor>1&&!extendTimer&&t>=x.answer_start-0.35&&t<x.answer_start&&!audio.paused){
     const extra=(waitFactor-1)*waitDur;
     audio.pause();extendUntil=Date.now()+extra*1000;
-    extendTimer=setInterval(()=>{
+    wlOn();extendTimer=setInterval(()=>{
       const left=(extendUntil-Date.now())/1000;
       if(left<=0){clearExtend();audio.currentTime=x.answer_start;audio.playbackRate=speed();audio.play()}
       else sub.innerHTML=subtitle(x,'wait',left);
@@ -674,7 +678,7 @@ function renderReading(list,x){
   <p class="btnrow"><button class="loadmore" id="rwexam" style="width:auto">考试模式（计时 ${x.estimated_minutes} 分钟，隐藏生词提示）</button>
   <span id="rwtimer" class="rwtimer" style="display:none"></span></p>
   <p id="rwinstr">${esc(x.instruction_zh)}</p><div class="rwtext" id="rwtext">${textHTML()}</div>
-  <p id="rwgloss">${x.glossary.map((g,i)=>`<button class="tag" data-gloss="${i}" title="点加入生词本" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(g.sv)} = ${esc(g.zh)} ＋</button>`).join(' ')}</p>
+  <p id="rwgloss">${x.glossary.filter(g=>!TRIVIAL_GLOSS.has(g.sv.toLowerCase())).map((g,i)=>`<button class="tag" data-gloss="${i}" data-sv="${esc(g.sv)}" data-zh="${esc(g.zh)}" title="点加入/取消生词本" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(g.sv)} = ${esc(g.zh)} ＋</button>`).join(' ')}</p>
   ${x.questions.map((q,i)=>`<fieldset class="rwq"><legend>${i+1}. ${wrapW(esc(q.question_sv))}<br><small class="qzh">${esc(q.question_zh)}</small></legend>
     ${q.options_sv?q.options_sv.map((o,j)=>`<label class="rwopt"><input type="radio" name="q${i}" value="${j}"> ${wrapW(esc(o))}</label>`).join('')
       :`<input class="rwinput" id="q${i}" placeholder="用瑞典语短语回答">`}
@@ -696,10 +700,10 @@ function renderReading(list,x){
         if(left<=0){clearInterval(examTimer);examTimer=null;timerEl.textContent='⏱ 时间到，请交卷';grade()}},1000)}
   };
   list.querySelectorAll('[data-gloss]').forEach(b=>b.onclick=()=>{
-    const g=x.glossary[+b.dataset.gloss];
-    const v=vocabAll();
-    if(!v.find(y=>y.w.toLowerCase()===g.sv.toLowerCase())){v.push({w:g.sv,m:g.zh,t:Date.now(),stage:0,due:Date.now()});vocabSave(v)}
-    b.textContent=g.sv+' = '+g.zh+' ✓ 已加入';
+    const g={sv:b.dataset.sv,zh:b.dataset.zh};
+    const v=vocabAll();const ix=v.findIndex(y=>y.w.toLowerCase()===g.sv.toLowerCase());
+    if(ix>=0){v.splice(ix,1);b.textContent=g.sv+' = '+g.zh+' ＋'}else{v.push({w:g.sv,m:g.zh,t:Date.now(),stage:0,due:Date.now()});b.textContent=g.sv+' = '+g.zh+' ✓ 已加入（点取消）'}
+    vocabSave(v);
   });
   const answered=i=>{const q=x.questions[i];
     return q.options_sv?!!list.querySelector(`input[name=q${i}]:checked`)
