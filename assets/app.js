@@ -391,7 +391,7 @@ async function openEp(ep,resume){
     const fi=$('#filter');if(fi)fi.value='all';
     buildToolbar();ensureExpanded(ep);
   }
-  $('#ptitle').textContent=ep.title;syncMediaSession();$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
+  $('#ptitle').textContent=shortTitle(ep.title);$('#ptitle').title=ep.title;syncMediaSession();$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
   if(ep.mode==='dictation'){if(!dictSnap)dictSnap={waitFactor,sentenceMode,autoSkip};sentenceMode=true;autoSkip=false;if(waitFactor<4)waitFactor=4}
   else restoreDictSnap();
   syncToggles();syncDone();render();
@@ -523,6 +523,7 @@ function bindPlayer(){
   audio.addEventListener('seeked',()=>tick(true));
   audio.onended=onEpisodeEnded;
 }
+function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice(m.index).trim();const i=String(t).indexOf('：');return i>=0?String(t).slice(i+1).trim():t}
 function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已完成 ✓','Done ✓ (tap to undo)','تم الإنجاز ✓'):T('标记完成','Mark done','وضع علامة إنجاز')}
 let _wl=null;async function wlOn(){try{if('wakeLock' in navigator&&!_wl){_wl=await navigator.wakeLock.request('screen');_wl.addEventListener('release',()=>{_wl=null})}}catch(e){}}
 function wlOff(){try{if(_wl)_wl.release()}catch(e){}_wl=null}
