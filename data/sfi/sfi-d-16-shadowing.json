@@ -1,1 +1,194 @@
-{"timeline":[{"start":0.0,"answer_start":9.12,"end":13.68,"orig_text":"Lönen betalas ut den tjugofemte varje månad.","answer_text":"Lönen betalas ut den tjugofemte varje månad.","zh":"工资每月25号发放。","speaker":"prompt","direction":"sv->sv"},{"start":15.18,"answer_start":24.26,"end":28.62,"orig_text":"På lönebeskedet ser man bruttolön och nettolön.","answer_text":"På lönebeskedet ser man bruttolön och nettolön.","zh":"工资单上能看到税前和税后工资。","speaker":"prompt","direction":"sv->sv"},{"start":30.12,"answer_start":39.7,"end":44.36,"orig_text":"Skatten dras automatiskt från lönen varje månad.","answer_text":"Skatten dras automatiskt från lönen varje månad.","zh":"税每月自动从工资扣除。","speaker":"prompt","direction":"sv->sv"},{"start":45.86,"answer_start":55.18,"end":59.89,"orig_text":"OB-tillägg får man när man arbetar kvällar och helger.","answer_text":"OB-tillägg får man när man arbetar kvällar och helger.","zh":"晚上和周末工作有OB补贴。","speaker":"prompt","direction":"sv->sv"},{"start":61.39,"answer_start":70.36,"end":74.85,"orig_text":"Den här månaden fick jag extra betalt för övertid.","answer_text":"Den här månaden fick jag extra betalt för övertid.","zh":"这个月我有加班费。","speaker":"prompt","direction":"sv->sv"},{"start":76.35,"answer_start":85.57,"end":90.25,"orig_text":"Semesterersättningen betalas ut när man har semester.","answer_text":"Semesterersättningen betalas ut när man har semester.","zh":"年假补贴休假时发放。","speaker":"prompt","direction":"sv->sv"},{"start":91.75,"answer_start":101.58,"end":106.28,"orig_text":"Det är viktigt att kontrollera lönebeskedet varje månad.","answer_text":"Det är viktigt att kontrollera lönebeskedet varje månad.","zh":"每月核对工资单很重要。","speaker":"prompt","direction":"sv->sv"},{"start":107.78,"answer_start":116.55,"end":120.87,"orig_text":"Om något är fel ska man kontakta lönekontoret.","answer_text":"Om något är fel ska man kontakta lönekontoret.","zh":"有错误要联系工资办公室。","speaker":"prompt","direction":"sv->sv"},{"start":122.37,"answer_start":132.81,"end":138.04,"orig_text":"En del av lönen går till pensionen, tjänstepension heter det.","answer_text":"En del av lönen går till pensionen, tjänstepension heter det.","zh":"一部分工资进养老金，叫职业养老金。","speaker":"prompt","direction":"sv->sv"},{"start":139.54,"answer_start":149.17,"end":153.92,"orig_text":"Jag sparar en del av lönen varje månad till framtiden.","answer_text":"Jag sparar en del av lönen varje månad till framtiden.","zh":"我每月存一部分工资为将来。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-16-shadowing",
+ "episode": 16,
+ "mode": "shadowing",
+ "title_zh": "跟读：工资单",
+ "title_sv": "Lönebeskedet",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-16-shadowing.mp3",
+ "duration": 156.39,
+ "turns": [
+  {
+   "prompt_sv": "Lönen betalas ut den tjugofemte varje månad.",
+   "model_sv": "Lönen betalas ut den tjugofemte varje månad.",
+   "zh": "工资每月25号发放。"
+  },
+  {
+   "prompt_sv": "På lönebeskedet ser man bruttolön och nettolön.",
+   "model_sv": "På lönebeskedet ser man bruttolön och nettolön.",
+   "zh": "工资单上能看到税前和税后工资。"
+  },
+  {
+   "prompt_sv": "Skatten dras automatiskt från lönen varje månad.",
+   "model_sv": "Skatten dras automatiskt från lönen varje månad.",
+   "zh": "税每月自动从工资扣除。"
+  },
+  {
+   "prompt_sv": "OB-tillägg får man när man arbetar kvällar och helger.",
+   "model_sv": "OB-tillägg får man när man arbetar kvällar och helger.",
+   "zh": "晚上和周末工作有OB补贴。"
+  },
+  {
+   "prompt_sv": "Den här månaden fick jag extra betalt för övertid.",
+   "model_sv": "Den här månaden fick jag extra betalt för övertid.",
+   "zh": "这个月我有加班费。"
+  },
+  {
+   "prompt_sv": "Semesterersättningen betalas ut när man har semester.",
+   "model_sv": "Semesterersättningen betalas ut när man har semester.",
+   "zh": "年假补贴休假时发放。"
+  },
+  {
+   "prompt_sv": "Det är viktigt att kontrollera lönebeskedet varje månad.",
+   "model_sv": "Det är viktigt att kontrollera lönebeskedet varje månad.",
+   "zh": "每月核对工资单很重要。"
+  },
+  {
+   "prompt_sv": "Om något är fel ska man kontakta lönekontoret.",
+   "model_sv": "Om något är fel ska man kontakta lönekontoret.",
+   "zh": "有错误要联系工资办公室。"
+  },
+  {
+   "prompt_sv": "En del av lönen går till pensionen, tjänstepension heter det.",
+   "model_sv": "En del av lönen går till pensionen, tjänstepension heter det.",
+   "zh": "一部分工资进养老金，叫职业养老金。"
+  },
+  {
+   "prompt_sv": "Jag sparar en del av lönen varje månad till framtiden.",
+   "model_sv": "Jag sparar en del av lönen varje månad till framtiden.",
+   "zh": "我每月存一部分工资为将来。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Lönen betalas ut den tjugofemte varje månad.",
+   "answer_start": 9.12,
+   "answer_lang": "sv",
+   "answer_text": "Lönen betalas ut den tjugofemte varje månad.",
+   "zh": "工资每月25号发放。",
+   "end": 13.68
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.18,
+   "orig_lang": "sv",
+   "orig_text": "På lönebeskedet ser man bruttolön och nettolön.",
+   "answer_start": 24.26,
+   "answer_lang": "sv",
+   "answer_text": "På lönebeskedet ser man bruttolön och nettolön.",
+   "zh": "工资单上能看到税前和税后工资。",
+   "end": 28.62
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.12,
+   "orig_lang": "sv",
+   "orig_text": "Skatten dras automatiskt från lönen varje månad.",
+   "answer_start": 39.7,
+   "answer_lang": "sv",
+   "answer_text": "Skatten dras automatiskt från lönen varje månad.",
+   "zh": "税每月自动从工资扣除。",
+   "end": 44.36
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.86,
+   "orig_lang": "sv",
+   "orig_text": "OB-tillägg får man när man arbetar kvällar och helger.",
+   "answer_start": 55.49,
+   "answer_lang": "sv",
+   "answer_text": "OB-tillägg får man när man arbetar kvällar och helger.",
+   "zh": "晚上和周末工作有OB补贴。",
+   "end": 60.31
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.81,
+   "orig_lang": "sv",
+   "orig_text": "Den här månaden fick jag extra betalt för övertid.",
+   "answer_start": 70.78,
+   "answer_lang": "sv",
+   "answer_text": "Den här månaden fick jag extra betalt för övertid.",
+   "zh": "这个月我有加班费。",
+   "end": 75.27
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.77,
+   "orig_lang": "sv",
+   "orig_text": "Semesterersättningen betalas ut när man har semester.",
+   "answer_start": 85.99,
+   "answer_lang": "sv",
+   "answer_text": "Semesterersättningen betalas ut när man har semester.",
+   "zh": "年假补贴休假时发放。",
+   "end": 90.67
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.17,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att kontrollera lönebeskedet varje månad.",
+   "answer_start": 102.0,
+   "answer_lang": "sv",
+   "answer_text": "Det är viktigt att kontrollera lönebeskedet varje månad.",
+   "zh": "每月核对工资单很重要。",
+   "end": 106.7
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.2,
+   "orig_lang": "sv",
+   "orig_text": "Om något är fel ska man kontakta lönekontoret.",
+   "answer_start": 116.97,
+   "answer_lang": "sv",
+   "answer_text": "Om något är fel ska man kontakta lönekontoret.",
+   "zh": "有错误要联系工资办公室。",
+   "end": 121.29
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.79,
+   "orig_lang": "sv",
+   "orig_text": "En del av lönen går till pensionen, tjänstepension heter det.",
+   "answer_start": 133.23,
+   "answer_lang": "sv",
+   "answer_text": "En del av lönen går till pensionen, tjänstepension heter det.",
+   "zh": "一部分工资进养老金，叫职业养老金。",
+   "end": 138.46
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.96,
+   "orig_lang": "sv",
+   "orig_text": "Jag sparar en del av lönen varje månad till framtiden.",
+   "answer_start": 149.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag sparar en del av lönen varje månad till framtiden.",
+   "zh": "我每月存一部分工资为将来。",
+   "end": 154.34
+  }
+ ]
+}

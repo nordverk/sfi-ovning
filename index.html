@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SFI 瑞典语练习 C/D</title><meta name="description" content="跟读 / 情景问答 / 复述 / 听写，SFI C 与 D 级"><link rel="stylesheet" href="assets/style.css?v=20261227-player4"></head><body>
+<title>SFI 瑞典语练习 C/D</title><meta name="description" content="跟读 / 情景问答 / 复述 / 听写，SFI C 与 D 级"><link rel="stylesheet" href="assets/style.css?v=20261227-player7"></head><body>
 <header><h1>SFI 瑞典语练习</h1><p>先选级别 C / D，再选听说读写</p></header>
 <div id="toolbar"><div class="bar">
 <div class="tabs" id="tabs"></div>
@@ -17,11 +17,12 @@
 <div id="sub"></div>
 <div class="prow2"><input type="range" id="seek" min="0" max="1000" value="0" aria-label="进度"><span id="time"></span></div>
 <div class="controls transport"><button id="prev">◀ 上一句</button><button id="back">−10秒</button><button id="play">▶ 播放</button><button id="fwd">+10秒</button><button id="next">下一句 ▶</button></div>
-<div class="controls waitrow"><button id="skip" style="visibility:hidden">跳过本句等待</button><button id="autoskip">自动跳过等待</button><button id="wminus">等待−</button><span id="waitlabel"></span><button id="wplus">等待+</button></div>
+<div class="controls waitrow"><button id="skip" disabled>跳过等待</button><button id="autoskip">自动跳过等待</button><button id="wminus">等待−</button><span id="waitlabel"></span><button id="wplus">等待+</button></div>
 <div class="controls moderow"><button id="sentence">逐句模式</button><button id="replay">重播译文</button><button id="done">标记完成</button><button id="nextep">下一集</button></div>
 <details id="playersettings"><summary id="settingssummary">⚙ 设置</summary>
+<label class="setrow"><input type="checkbox" id="automark"><span id="automarklabel">播完自动标记完成</span></label>
 <label class="setrow"><input type="checkbox" id="autonext"><span id="autonextlabel">播完自动下一集（提示音后间隔2秒）</span></label>
 <label class="setrow"><span id="bgmodelabel">切到后台时</span><select id="bgmode"><option value="background">继续播放（锁屏/通知栏控制）</option><option value="autostop">自动暂停</option></select></label>
 </details>
 </div></div>
-<script>window.APP_CFG={kind:'sfi',catalog:'sfi-catalog.json',key:'sfi:',sub1:'只瑞典语',sub2:'瑞典语+中文',waitText:'请说 / 请写',groupLabel:'模式',rw:'read-write.json',dikt:'dictation/'}</script><script src="assets/app.js?v=20261227-player4"></script></body></html>
+<script>window.APP_CFG={kind:'sfi',catalog:'sfi-catalog.json',key:'sfi:',sub1:'只瑞典语',sub2:'瑞典语+中文',waitText:'请说 / 请写',groupLabel:'模式',rw:'read-write.json',dikt:'dictation/'}</script><script src="assets/app.js?v=20261227-vocab3"></script></body></html>

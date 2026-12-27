@@ -251,3 +251,19 @@ html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
 #ptitle{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .prow #subbtn{min-width:0!important;height:36px;padding:0 8px;font-size:12px}
 .prow2 #seek{flex:1}
+
+/*20261227-skipvocab: skip-wait always visible (grey/disabled outside a
+   wait, green with countdown during one); compact floating vocab
+   生词本 due/total with the due number in red (muted when 0).*/
+#skip:disabled{opacity:.38;cursor:not-allowed;background:#e5e7eb;color:#6b7280;border-color:#d1d5db}
+#skip.skip-on{background:#14532d;color:#fff;border-color:#14532d;font-weight:700;cursor:pointer}
+#vocabbtn{padding:8px 12px;font-variant-numeric:tabular-nums}
+#vocabbtn .vocabdue{color:#dc2626}
+#vocabbtn .vocabdue0{color:inherit;opacity:.55}
+@media(prefers-color-scheme:dark){#skip:disabled{background:#374151;color:#9ca3af;border-color:#4b5563}#vocabbtn .vocabdue{color:#f87171}#vocabbtn .vocabdue0{color:inherit}}
+
+/*20261227-navbounds: prev/next sentence and next-episode grey at the
+   bounds (inline player; floating mini already dims via .minirow2)*/
+#prev:disabled,#next:disabled,#nextep:disabled{opacity:.38;cursor:not-allowed;background:#e5e7eb;color:#6b7280;border-color:#d1d5db}
+.minirow2 button:disabled{cursor:not-allowed}
+@media(prefers-color-scheme:dark){#prev:disabled,#next:disabled,#nextep:disabled{background:#374151;color:#9ca3af;border-color:#4b5563}}

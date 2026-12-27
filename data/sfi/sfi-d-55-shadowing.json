@@ -1,1 +1,194 @@
-{"timeline":[{"start":0.0,"answer_start":10.89,"end":16.7,"orig_text":"Varje månad får jag fakturor för hyra, el och mobiltelefon.","answer_text":"Varje månad får jag fakturor för hyra, el och mobiltelefon.","zh":"每月我收到房租、电费、手机账单。","speaker":"prompt","direction":"sv->sv"},{"start":18.2,"answer_start":29.38,"end":35.02,"orig_text":"Jag betalar räkningarna i bankappen några dagar före förfallodagen.","answer_text":"Jag betalar räkningarna i bankappen några dagar före förfallodagen.","zh":"我在到期日前几天用银行应用付账。","speaker":"prompt","direction":"sv->sv"},{"start":36.52,"answer_start":46.3,"end":51.22,"orig_text":"På fakturan står det OCR-nummer som jag måste skriva rätt.","answer_text":"På fakturan står det OCR-nummer som jag måste skriva rätt.","zh":"发票上有OCR号码，必须写对。","speaker":"prompt","direction":"sv->sv"},{"start":52.72,"answer_start":62.55,"end":67.06,"orig_text":"Om man betalar för sent kan man få en påminnelseavgift.","answer_text":"Om man betalar för sent kan man få en påminnelseavgift.","zh":"逾期付款可能有催款费。","speaker":"prompt","direction":"sv->sv"},{"start":68.56,"answer_start":80.76,"end":86.76,"orig_text":"Jag har autogiro för hyran, så den betalas automatiskt varje månad.","answer_text":"Jag har autogiro för hyran, så den betalas automatiskt varje månad.","zh":"房租我设了自动扣款，每月自动支付。","speaker":"prompt","direction":"sv->sv"},{"start":88.26,"answer_start":99.96,"end":105.98,"orig_text":"Ibland får jag e-faktura direkt till internetbanken, vilket är bekvämt.","answer_text":"Ibland får jag e-faktura direkt till internetbanken, vilket är bekvämt.","zh":"有时电子发票直接到网银，很方便。","speaker":"prompt","direction":"sv->sv"},{"start":107.48,"answer_start":119.48,"end":125.69,"orig_text":"När elräkningen var ovanligt hög ringde jag företaget och frågade varför.","answer_text":"När elräkningen var ovanligt hög ringde jag företaget och frågade varför.","zh":"电费异常高时我打电话问公司原因。","speaker":"prompt","direction":"sv->sv"},{"start":127.19,"answer_start":137.32,"end":142.0,"orig_text":"Det visade sig att priset hade stigit under den kalla vintern.","answer_text":"Det visade sig att priset hade stigit under den kalla vintern.","zh":"原来寒冬期间价格上涨了。","speaker":"prompt","direction":"sv->sv"},{"start":143.5,"answer_start":154.24,"end":159.78,"orig_text":"Jag sparar alla fakturor i en pärm, ifall jag behöver dem senare.","answer_text":"Jag sparar alla fakturor i en pärm, ifall jag behöver dem senare.","zh":"我把所有发票存文件夹，以备后用。","speaker":"prompt","direction":"sv->sv"},{"start":161.28,"answer_start":171.97,"end":177.34,"orig_text":"Att betala i tid är viktigt om man vill undvika problem med krediter.","answer_text":"Att betala i tid är viktigt om man vill undvika problem med krediter.","zh":"按时付款对避免信贷问题很重要。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-55-shadowing",
+ "episode": 55,
+ "mode": "shadowing",
+ "title_zh": "跟读：发票与付款",
+ "title_sv": "Fakturor och betalningar",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-55-shadowing.mp3",
+ "duration": 179.71,
+ "turns": [
+  {
+   "prompt_sv": "Varje månad får jag fakturor för hyra, el och mobiltelefon.",
+   "model_sv": "Varje månad får jag fakturor för hyra, el och mobiltelefon.",
+   "zh": "每月我收到房租、电费、手机账单。"
+  },
+  {
+   "prompt_sv": "Jag betalar räkningarna i bankappen några dagar före förfallodagen.",
+   "model_sv": "Jag betalar räkningarna i bankappen några dagar före förfallodagen.",
+   "zh": "我在到期日前几天用银行应用付账。"
+  },
+  {
+   "prompt_sv": "På fakturan står det OCR-nummer som jag måste skriva rätt.",
+   "model_sv": "På fakturan står det OCR-nummer som jag måste skriva rätt.",
+   "zh": "发票上有OCR号码，必须写对。"
+  },
+  {
+   "prompt_sv": "Om man betalar för sent kan man få en påminnelseavgift.",
+   "model_sv": "Om man betalar för sent kan man få en påminnelseavgift.",
+   "zh": "逾期付款可能有催款费。"
+  },
+  {
+   "prompt_sv": "Jag har autogiro för hyran, så den betalas automatiskt varje månad.",
+   "model_sv": "Jag har autogiro för hyran, så den betalas automatiskt varje månad.",
+   "zh": "房租我设了自动扣款，每月自动支付。"
+  },
+  {
+   "prompt_sv": "Ibland får jag e-faktura direkt till internetbanken, vilket är bekvämt.",
+   "model_sv": "Ibland får jag e-faktura direkt till internetbanken, vilket är bekvämt.",
+   "zh": "有时电子发票直接到网银，很方便。"
+  },
+  {
+   "prompt_sv": "När elräkningen var ovanligt hög ringde jag företaget och frågade varför.",
+   "model_sv": "När elräkningen var ovanligt hög ringde jag företaget och frågade varför.",
+   "zh": "电费异常高时我打电话问公司原因。"
+  },
+  {
+   "prompt_sv": "Det visade sig att priset hade stigit under den kalla vintern.",
+   "model_sv": "Det visade sig att priset hade stigit under den kalla vintern.",
+   "zh": "原来寒冬期间价格上涨了。"
+  },
+  {
+   "prompt_sv": "Jag sparar alla fakturor i en pärm, ifall jag behöver dem senare.",
+   "model_sv": "Jag sparar alla fakturor i en pärm, ifall jag behöver dem senare.",
+   "zh": "我把所有发票存文件夹，以备后用。"
+  },
+  {
+   "prompt_sv": "Att betala i tid är viktigt om man vill undvika problem med krediter.",
+   "model_sv": "Att betala i tid är viktigt om man vill undvika problem med krediter.",
+   "zh": "按时付款对避免信贷问题很重要。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Varje månad får jag fakturor för hyra, el och mobiltelefon.",
+   "answer_start": 10.89,
+   "answer_lang": "sv",
+   "answer_text": "Varje månad får jag fakturor för hyra, el och mobiltelefon.",
+   "zh": "每月我收到房租、电费、手机账单。",
+   "end": 16.7
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.2,
+   "orig_lang": "sv",
+   "orig_text": "Jag betalar räkningarna i bankappen några dagar före förfallodagen.",
+   "answer_start": 29.38,
+   "answer_lang": "sv",
+   "answer_text": "Jag betalar räkningarna i bankappen några dagar före förfallodagen.",
+   "zh": "我在到期日前几天用银行应用付账。",
+   "end": 35.02
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.52,
+   "orig_lang": "sv",
+   "orig_text": "På fakturan står det OCR-nummer som jag måste skriva rätt.",
+   "answer_start": 46.4,
+   "answer_lang": "sv",
+   "answer_text": "På fakturan står det OCR-nummer som jag måste skriva rätt.",
+   "zh": "发票上有OCR号码，必须写对。",
+   "end": 51.54
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.04,
+   "orig_lang": "sv",
+   "orig_text": "Om man betalar för sent kan man få en påminnelseavgift.",
+   "answer_start": 62.87,
+   "answer_lang": "sv",
+   "answer_text": "Om man betalar för sent kan man få en påminnelseavgift.",
+   "zh": "逾期付款可能有催款费。",
+   "end": 67.38
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.88,
+   "orig_lang": "sv",
+   "orig_text": "Jag har autogiro för hyran, så den betalas automatiskt varje månad.",
+   "answer_start": 81.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag har autogiro för hyran, så den betalas automatiskt varje månad.",
+   "zh": "房租我设了自动扣款，每月自动支付。",
+   "end": 87.08
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.58,
+   "orig_lang": "sv",
+   "orig_text": "Ibland får jag e-faktura direkt till internetbanken, vilket är bekvämt.",
+   "answer_start": 100.28,
+   "answer_lang": "sv",
+   "answer_text": "Ibland får jag e-faktura direkt till internetbanken, vilket är bekvämt.",
+   "zh": "有时电子发票直接到网银，很方便。",
+   "end": 106.3
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.8,
+   "orig_lang": "sv",
+   "orig_text": "När elräkningen var ovanligt hög ringde jag företaget och frågade varför.",
+   "answer_start": 119.8,
+   "answer_lang": "sv",
+   "answer_text": "När elräkningen var ovanligt hög ringde jag företaget och frågade varför.",
+   "zh": "电费异常高时我打电话问公司原因。",
+   "end": 126.01
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 127.51,
+   "orig_lang": "sv",
+   "orig_text": "Det visade sig att priset hade stigit under den kalla vintern.",
+   "answer_start": 137.64,
+   "answer_lang": "sv",
+   "answer_text": "Det visade sig att priset hade stigit under den kalla vintern.",
+   "zh": "原来寒冬期间价格上涨了。",
+   "end": 142.32
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 143.82,
+   "orig_lang": "sv",
+   "orig_text": "Jag sparar alla fakturor i en pärm, ifall jag behöver dem senare.",
+   "answer_start": 154.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag sparar alla fakturor i en pärm, ifall jag behöver dem senare.",
+   "zh": "我把所有发票存文件夹，以备后用。",
+   "end": 160.1
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 161.6,
+   "orig_lang": "sv",
+   "orig_text": "Att betala i tid är viktigt om man vill undvika problem med krediter.",
+   "answer_start": 172.29,
+   "answer_lang": "sv",
+   "answer_text": "Att betala i tid är viktigt om man vill undvika problem med krediter.",
+   "zh": "按时付款对避免信贷问题很重要。",
+   "end": 177.66
+  }
+ ]
+}
