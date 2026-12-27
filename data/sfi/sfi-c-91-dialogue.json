@@ -6,7 +6,7 @@
  "title_sv": "Repetition: familj och fritid",
  "level": "SFI kurs C (~A2/A2+)",
  "audio": "podcast/sfi-c/sfi-c-91-dialogue.mp3",
- "duration": 144.42,
+ "duration": 141.45,
  "turns": [
   {
    "prompt_sv": "Hur många är ni i familjen?",
@@ -71,124 +71,124 @@
    "answer_lang": "sv",
    "answer_text": "Vi är fyra: jag, min man och två barn.",
    "zh": "你们家几口人？—四口，我、丈夫和两个孩子。",
-   "end": 12.73
+   "end": 12.58
   },
   {
    "turn": 2,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 14.23,
+   "start": 14.08,
    "orig_lang": "sv",
    "orig_text": "Vad gör barnen på fritiden?",
-   "answer_start": 22.54,
+   "answer_start": 22.39,
    "answer_lang": "sv",
    "answer_text": "Dottern spelar fotboll och sonen ritar och läser.",
    "zh": "孩子业余做什么？—女儿踢足球，儿子画画读书。",
-   "end": 27.29
+   "end": 26.64
   },
   {
    "turn": 3,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 28.79,
+   "start": 28.14,
    "orig_lang": "sv",
    "orig_text": "Träffar du vänner ofta?",
-   "answer_start": 36.19,
+   "answer_start": 35.54,
    "answer_lang": "sv",
    "answer_text": "Ja, vi träffas på helgen och dricker kaffe tillsammans.",
    "zh": "你常和朋友见面吗？—周末见面一起喝咖啡。",
-   "end": 40.99
+   "end": 39.91
   },
   {
    "turn": 4,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 42.49,
+   "start": 41.41,
    "orig_lang": "sv",
    "orig_text": "Vad tycker du om att göra på fritiden?",
-   "answer_start": 51.71,
+   "answer_start": 50.63,
    "answer_lang": "sv",
    "answer_text": "Jag tycker om att promenera, laga mat och lyssna på musik.",
    "zh": "你业余喜欢做什么？—散步、做饭、听音乐。",
-   "end": 56.65
+   "end": 55.31
   },
   {
    "turn": 5,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 58.15,
+   "start": 56.81,
    "orig_lang": "sv",
    "orig_text": "Var bor dina föräldrar?",
-   "answer_start": 65.81,
+   "answer_start": 64.47,
    "answer_lang": "sv",
    "answer_text": "Mina föräldrar bor i mitt hemland. Vi pratar på telefon varje vecka.",
    "zh": "你父母住哪里？—在祖国，每周通电话。",
-   "end": 72.89
+   "end": 71.04
   },
   {
    "turn": 6,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 74.39,
+   "start": 72.54,
    "orig_lang": "sv",
    "orig_text": "Ska ni fira födelsedag?",
-   "answer_start": 82.83,
+   "answer_start": 80.98,
    "answer_lang": "sv",
    "answer_text": "Ja, min dotter fyller tio år på lördag. Vi ska ha tårta.",
    "zh": "你们庆祝生日吗？—女儿周六10岁，吃蛋糕。",
-   "end": 89.02
+   "end": 87.08
   },
   {
    "turn": 7,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 90.52,
+   "start": 88.58,
    "orig_lang": "sv",
    "orig_text": "Går barnen på förskola?",
-   "answer_start": 98.12,
+   "answer_start": 96.18,
    "answer_lang": "sv",
    "answer_text": "Ja, sonen går på förskola nära hemmet.",
    "zh": "孩子上幼儿园吗？—儿子上家附近幼儿园。",
-   "end": 102.27
+   "end": 100.19
   },
   {
    "turn": 8,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 103.77,
+   "start": 101.69,
    "orig_lang": "sv",
    "orig_text": "Vad gör ni tillsammans på söndagar?",
-   "answer_start": 112.8,
+   "answer_start": 110.72,
    "answer_lang": "sv",
    "answer_text": "Vi äter frukost länge och går till parken.",
    "zh": "周日一起做什么？—慢慢吃早餐去公园。",
-   "end": 116.88
+   "end": 114.39
   },
   {
    "turn": 9,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 118.38,
+   "start": 115.89,
    "orig_lang": "sv",
    "orig_text": "Har du något husdjur?",
-   "answer_start": 126.04,
+   "answer_start": 123.55,
    "answer_lang": "sv",
    "answer_text": "Nej, men barnen vill ha en katt.",
    "zh": "你有宠物吗？—没有，但孩子想要猫。",
-   "end": 129.61
+   "end": 127.05
   },
   {
    "turn": 10,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 131.11,
+   "start": 128.55,
    "orig_lang": "sv",
    "orig_text": "När ringer du din familj?",
-   "answer_start": 138.64,
+   "answer_start": 136.08,
    "answer_lang": "sv",
    "answer_text": "Jag ringer dem på söndag kväll varje vecka.",
    "zh": "你何时给家人打电话？—每周日晚上。",
-   "end": 142.46
+   "end": 139.47
   }
  ]
 }

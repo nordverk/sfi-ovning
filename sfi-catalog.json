@@ -13,7 +13,7 @@
     "SFI C",
     "Presentation"
    ],
-   "duration": 124,
+   "duration": 122,
    "priority": 1,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-01-dialogue.mp3",
    "data": "data/sfi/sfi-c-01-dialogue.json"
@@ -31,7 +31,7 @@
     "SFI C",
     "Jag heter Li Na"
    ],
-   "duration": 122,
+   "duration": 120,
    "priority": 2,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-02-shadowing.mp3",
    "data": "data/sfi/sfi-c-02-shadowing.json"
@@ -49,7 +49,7 @@
     "SFI C",
     "Min familj"
    ],
-   "duration": 129,
+   "duration": 127,
    "priority": 3,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-03-dialogue.mp3",
    "data": "data/sfi/sfi-c-03-dialogue.json"
@@ -103,7 +103,7 @@
     "SFI C",
     "Hemma på kvällen"
    ],
-   "duration": 117,
+   "duration": 115,
    "priority": 6,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-06-shadowing.mp3",
    "data": "data/sfi/sfi-c-06-shadowing.json"
@@ -643,7 +643,7 @@
     "SFI C",
     "Boka tid på vårdcentralen"
    ],
-   "duration": 164,
+   "duration": 169,
    "priority": 36,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-36-dialogue.mp3",
    "data": "data/sfi/sfi-c-36-dialogue.json"
@@ -805,7 +805,7 @@
     "SFI C",
     "Barnet är sjukt – ringa skolan"
    ],
-   "duration": 162,
+   "duration": 167,
    "priority": 45,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-45-dialogue.mp3",
    "data": "data/sfi/sfi-c-45-dialogue.json"
@@ -1633,7 +1633,7 @@
     "SFI C",
     "Repetition: familj och fritid"
    ],
-   "duration": 144,
+   "duration": 141,
    "priority": 91,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-91-dialogue.mp3",
    "data": "data/sfi/sfi-c-91-dialogue.json"
@@ -3145,7 +3145,7 @@
     "SFI D",
     "Presentera dig själv"
    ],
-   "duration": 177,
+   "duration": 173,
    "priority": 75,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-75-shadowing.mp3",
    "data": "data/sfi/sfi-d-75-shadowing.json"

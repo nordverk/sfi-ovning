@@ -1,1 +1,194 @@
-{"timeline":[{"start":0.0,"answer_start":6.2,"end":9.18,"orig_text":"Jag kommer hem klockan fem.","answer_text":"Jag kommer hem klockan fem.","zh":"我五点到家。","speaker":"prompt","direction":"sv->sv"},{"start":10.68,"answer_start":17.48,"end":20.82,"orig_text":"Först lagar jag middag i köket.","answer_text":"Först lagar jag middag i köket.","zh":"我先在厨房做晚饭。","speaker":"prompt","direction":"sv->sv"},{"start":22.32,"answer_start":29.02,"end":32.33,"orig_text":"Vi äter middag klockan sex.","answer_text":"Vi äter middag klockan sex.","zh":"我们六点吃晚饭。","speaker":"prompt","direction":"sv->sv"},{"start":33.83,"answer_start":40.49,"end":43.61,"orig_text":"Efter maten diskar min man.","answer_text":"Efter maten diskar min man.","zh":"饭后我丈夫洗碗。","speaker":"prompt","direction":"sv->sv"},{"start":45.11,"answer_start":51.91,"end":55.3,"orig_text":"Barnen gör läxor vid bordet.","answer_text":"Barnen gör läxor vid bordet.","zh":"孩子在桌边做作业。","speaker":"prompt","direction":"sv->sv"},{"start":56.8,"answer_start":63.9,"end":67.21,"orig_text":"Jag läser svenska i en timme.","answer_text":"Jag läser svenska i en timme.","zh":"我读一小时瑞典语。","speaker":"prompt","direction":"sv->sv"},{"start":68.71,"answer_start":76.38,"end":79.9,"orig_text":"Ibland tittar vi på tv tillsammans.","answer_text":"Ibland tittar vi på tv tillsammans.","zh":"有时我们一起看电视。","speaker":"prompt","direction":"sv->sv"},{"start":81.4,"answer_start":87.71,"end":90.56,"orig_text":"I går tittade vi på en film.","answer_text":"I går tittade vi på en film.","zh":"昨天我们看了一部电影。","speaker":"prompt","direction":"sv->sv"},{"start":92.06,"answer_start":99.67,"end":103.58,"orig_text":"Filmen var rolig och barnen skrattade.","answer_text":"Filmen var rolig och barnen skrattade.","zh":"电影很有趣，孩子笑了。","speaker":"prompt","direction":"sv->sv"},{"start":105.08,"answer_start":112.04,"end":115.45,"orig_text":"Klockan tio är det dags att sova.","answer_text":"Klockan tio är det dags att sova.","zh":"十点该睡觉了。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-06-shadowing",
+ "episode": 6,
+ "mode": "shadowing",
+ "title_zh": "跟读：晚上在家",
+ "title_sv": "Hemma på kvällen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-06-shadowing.mp3",
+ "duration": 115.13,
+ "turns": [
+  {
+   "prompt_sv": "Jag kommer hem klockan fem.",
+   "model_sv": "Jag kommer hem klockan fem.",
+   "zh": "我五点到家。"
+  },
+  {
+   "prompt_sv": "Först lagar jag middag i köket.",
+   "model_sv": "Först lagar jag middag i köket.",
+   "zh": "我先在厨房做晚饭。"
+  },
+  {
+   "prompt_sv": "Vi äter middag klockan sex.",
+   "model_sv": "Vi äter middag klockan sex.",
+   "zh": "我们六点吃晚饭。"
+  },
+  {
+   "prompt_sv": "Efter maten diskar min man.",
+   "model_sv": "Efter maten diskar min man.",
+   "zh": "饭后我丈夫洗碗。"
+  },
+  {
+   "prompt_sv": "Barnen gör läxor vid bordet.",
+   "model_sv": "Barnen gör läxor vid bordet.",
+   "zh": "孩子在桌边做作业。"
+  },
+  {
+   "prompt_sv": "Jag läser svenska i en timme.",
+   "model_sv": "Jag läser svenska i en timme.",
+   "zh": "我读一小时瑞典语。"
+  },
+  {
+   "prompt_sv": "Ibland tittar vi på tv tillsammans.",
+   "model_sv": "Ibland tittar vi på tv tillsammans.",
+   "zh": "有时我们一起看电视。"
+  },
+  {
+   "prompt_sv": "I går tittade vi på en film.",
+   "model_sv": "I går tittade vi på en film.",
+   "zh": "昨天我们看了一部电影。"
+  },
+  {
+   "prompt_sv": "Filmen var rolig och barnen skrattade.",
+   "model_sv": "Filmen var rolig och barnen skrattade.",
+   "zh": "电影很有趣，孩子笑了。"
+  },
+  {
+   "prompt_sv": "Klockan tio är det dags att sova.",
+   "model_sv": "Klockan tio är det dags att sova.",
+   "zh": "十点该睡觉了。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag kommer hem klockan fem.",
+   "answer_start": 6.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag kommer hem klockan fem.",
+   "zh": "我五点到家。",
+   "end": 8.96
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 10.46,
+   "orig_lang": "sv",
+   "orig_text": "Först lagar jag middag i köket.",
+   "answer_start": 17.26,
+   "answer_lang": "sv",
+   "answer_text": "Först lagar jag middag i köket.",
+   "zh": "我先在厨房做晚饭。",
+   "end": 20.31
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.81,
+   "orig_lang": "sv",
+   "orig_text": "Vi äter middag klockan sex.",
+   "answer_start": 28.51,
+   "answer_lang": "sv",
+   "answer_text": "Vi äter middag klockan sex.",
+   "zh": "我们六点吃晚饭。",
+   "end": 31.51
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.01,
+   "orig_lang": "sv",
+   "orig_text": "Efter maten diskar min man.",
+   "answer_start": 39.67,
+   "answer_lang": "sv",
+   "answer_text": "Efter maten diskar min man.",
+   "zh": "饭后我丈夫洗碗。",
+   "end": 42.64
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.14,
+   "orig_lang": "sv",
+   "orig_text": "Barnen gör läxor vid bordet.",
+   "answer_start": 50.94,
+   "answer_lang": "sv",
+   "answer_text": "Barnen gör läxor vid bordet.",
+   "zh": "孩子在桌边做作业。",
+   "end": 53.99
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 55.49,
+   "orig_lang": "sv",
+   "orig_text": "Jag läser svenska i en timme.",
+   "answer_start": 62.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag läser svenska i en timme.",
+   "zh": "我读一小时瑞典语。",
+   "end": 65.78
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.28,
+   "orig_lang": "sv",
+   "orig_text": "Ibland tittar vi på tv tillsammans.",
+   "answer_start": 74.95,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tittar vi på tv tillsammans.",
+   "zh": "有时我们一起看电视。",
+   "end": 78.41
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.91,
+   "orig_lang": "sv",
+   "orig_text": "I går tittade vi på en film.",
+   "answer_start": 86.22,
+   "answer_lang": "sv",
+   "answer_text": "I går tittade vi på en film.",
+   "zh": "昨天我们看了一部电影。",
+   "end": 89.03
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.53,
+   "orig_lang": "sv",
+   "orig_text": "Filmen var rolig och barnen skrattade.",
+   "answer_start": 98.14,
+   "answer_lang": "sv",
+   "answer_text": "Filmen var rolig och barnen skrattade.",
+   "zh": "电影很有趣，孩子笑了。",
+   "end": 101.57
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.07,
+   "orig_lang": "sv",
+   "orig_text": "Klockan tio är det dags att sova.",
+   "answer_start": 110.03,
+   "answer_lang": "sv",
+   "answer_text": "Klockan tio är det dags att sova.",
+   "zh": "十点该睡觉了。",
+   "end": 113.15
+  }
+ ]
+}

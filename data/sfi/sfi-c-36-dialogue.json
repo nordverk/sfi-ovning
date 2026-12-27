@@ -6,7 +6,7 @@
  "title_sv": "Boka tid på vårdcentralen",
  "level": "SFI kurs C (~A2/A2+)",
  "audio": "podcast/sfi-c/sfi-c-36-dialogue.mp3",
- "duration": 163.89,
+ "duration": 168.62,
  "turns": [
   {
    "prompt_sv": "Hej, jag vill boka en tid hos en läkare.",
@@ -67,128 +67,128 @@
    "start": 0.0,
    "orig_lang": "sv",
    "orig_text": "Hej, jag vill boka en tid hos en läkare.",
-   "answer_start": 10.38,
+   "answer_start": 10.58,
    "answer_lang": "sv",
    "answer_text": "Hej! Vad har du för problem?",
    "zh": "你好，我想预约医生。—你好！你有什么问题？",
-   "end": 14.46
+   "end": 14.66
   },
   {
    "turn": 2,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 15.96,
+   "start": 16.16,
    "orig_lang": "sv",
    "orig_text": "Jag har ont i ryggen sedan en vecka.",
-   "answer_start": 25.12,
+   "answer_start": 25.24,
    "answer_lang": "sv",
    "answer_text": "Okej. Kan du komma på torsdag klockan nio?",
    "zh": "我背疼一周了。—好。周四九点能来吗？",
-   "end": 30.08
+   "end": 30.2
   },
   {
    "turn": 3,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 31.58,
+   "start": 31.7,
    "orig_lang": "sv",
    "orig_text": "Torsdag klockan nio passar bra.",
-   "answer_start": 40.41,
+   "answer_start": 41.05,
    "answer_lang": "sv",
    "answer_text": "Bra. Vad heter du och vad är ditt personnummer?",
    "zh": "周四九点可以。—好。你叫什么，个人号码是多少？",
-   "end": 45.21
+   "end": 45.85
   },
   {
    "turn": 4,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 46.71,
+   "start": 47.35,
    "orig_lang": "sv",
    "orig_text": "Jag heter Li Wei. Behöver jag ta med legitimation?",
-   "answer_start": 61.63,
+   "answer_start": 62.66,
    "answer_lang": "sv",
    "answer_text": "Ja, ta med legitimation när du kommer.",
    "zh": "我叫李伟。需要带身份证件吗？—需要，来时带证件。",
-   "end": 65.42
+   "end": 66.45
   },
   {
    "turn": 5,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 66.92,
+   "start": 67.95,
    "orig_lang": "sv",
    "orig_text": "Var ska jag anmäla mig?",
-   "answer_start": 73.81,
+   "answer_start": 75.74,
    "answer_lang": "sv",
    "answer_text": "Du anmäler dig i receptionen på vårdcentralen.",
    "zh": "我在哪里登记？—在诊所前台登记。",
-   "end": 78.29
+   "end": 80.22
   },
   {
    "turn": 6,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 79.79,
+   "start": 81.72,
    "orig_lang": "sv",
    "orig_text": "Kan jag få en tolk? Min svenska är inte så bra.",
-   "answer_start": 94.33,
+   "answer_start": 96.83,
    "answer_lang": "sv",
    "answer_text": "Ja, vi kan boka en tolk. Vilket språk talar du?",
    "zh": "能安排翻译吗？我的瑞典语不太好。—可以约翻译。你说什么语言？",
-   "end": 100.35
+   "end": 102.85
   },
   {
    "turn": 7,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 101.85,
+   "start": 104.35,
    "orig_lang": "sv",
    "orig_text": "Jag talar kinesiska.",
-   "answer_start": 109.51,
+   "answer_start": 112.53,
    "answer_lang": "sv",
    "answer_text": "Då bokar jag en kinesisk tolk till torsdag.",
    "zh": "我说中文。—那我约周四的中文翻译。",
-   "end": 113.57
+   "end": 116.59
   },
   {
    "turn": 8,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 115.07,
+   "start": 118.09,
    "orig_lang": "sv",
    "orig_text": "Vad kostar besöket?",
-   "answer_start": 122.47,
+   "answer_start": 126.08,
    "answer_lang": "sv",
    "answer_text": "Det kostar tre hundra kronor. Du kan betala med kort.",
    "zh": "看病多少钱？—300克朗。可以刷卡。",
-   "end": 128.4
+   "end": 132.01
   },
   {
    "turn": 9,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 129.9,
+   "start": 133.51,
    "orig_lang": "sv",
    "orig_text": "Om jag inte kan komma, vad ska jag göra?",
-   "answer_start": 139.18,
+   "answer_start": 142.79,
    "answer_lang": "sv",
    "answer_text": "Ring oss och avboka senast dagen före.",
    "zh": "如果我不能来，怎么办？—打电话给我们，最迟前一天取消。",
-   "end": 143.28
+   "end": 146.89
   },
   {
    "turn": 10,
    "speaker": "prompt",
    "direction": "sv->sv",
-   "start": 144.78,
+   "start": 148.39,
    "orig_lang": "sv",
    "orig_text": "Tack för hjälpen! Då ses vi på torsdag.",
-   "answer_start": 157.63,
+   "answer_start": 162.34,
    "answer_lang": "sv",
    "answer_text": "Varsågod. Krya på dig!",
    "zh": "谢谢帮忙！周四见。—不客气。祝康复！",
-   "end": 161.92
+   "end": 166.63
   }
  ]
 }
