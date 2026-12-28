@@ -12,7 +12,7 @@ let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
-let autoNext=store.get('autonext',false),autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';
+let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
 let RW=null,rwView=null,rwItem=null,skill='listen',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':'D';
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
@@ -504,6 +504,16 @@ function adjacentEpisode(dir){
 }
 function nextEpisode(){return adjacentEpisode(1)}
 function prevEpisode(){return adjacentEpisode(-1)}
+/* Auto-jump to next unfinished (Xi 2026-12-28): scan the visible grouped
+   order after cur, ignoring only the done/todo filter, for the first
+   episode not marked done. No wrap-around. */
+function nextUnfinishedEpisode(){
+  if(!cur)return null;
+  const order=groupedOrder(visible(true)).flatMap(g=>g.eps);
+  const i=order.indexOf(cur);if(i<0)return null;
+  for(let j=i+1;j<order.length;j++)if(!practiced.has(order[j].id))return order[j];
+  return null;
+}
 function chimeFallback(){ // only if assets/chime.mp3 cannot load
   try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;const ctx=chimeFallback.ctx||(chimeFallback.ctx=new AC());if(ctx.resume)ctx.resume();
   [[1318.51,0],[1760,0.32]].forEach(([f,off])=>{const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+off;o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.22,t+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t+0.7);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+0.75)})}catch(e){}
@@ -522,11 +532,11 @@ function playChime(done){
 function onEpisodeEnded(){
   if(!cur)return;syncSkipBtn(null);syncSentenceBounds();
   if(autoMark){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}
-  if(!autoNext||!playerOpen)return;
-  const nxt=nextEpisode(),endedId=cur.id,gen=autoNextGen; // nxt null at last episode: chime, then stop (no wrap)
+  if(autoNextMode==='off'||!playerOpen)return;
+  const nxt=autoNextMode==='todo'?nextUnfinishedEpisode():nextEpisode(),endedId=cur.id,gen=autoNextGen; // nxt null: chime, then stop (no wrap)
   playChime(()=>{
-    if(gen!==autoNextGen||!autoNext||!playerOpen||!cur||cur.id!==endedId||!nxt)return;
-    autoNextTimer=setTimeout(()=>{autoNextTimer=null;if(gen===autoNextGen&&autoNext&&playerOpen&&cur&&cur.id===endedId)openEp(nxt)},2000);
+    if(gen!==autoNextGen||autoNextMode==='off'||!playerOpen||!cur||cur.id!==endedId||!nxt)return;
+    autoNextTimer=setTimeout(()=>{autoNextTimer=null;if(gen===autoNextGen&&autoNextMode!=='off'&&playerOpen&&cur&&cur.id===endedId)openEp(nxt)},2000);
   });
 }
 function replayAnswer(){ // seek to current turn's answer_start and play the translation
@@ -557,18 +567,34 @@ function syncMediaSession(){
     navigator.mediaSession.playbackState=audio.paused?'paused':'playing';
   }catch(e){}
 }
+/* Replay button label (Xi 2026-12-28): before the current turn's answer
+   has been shown it plays the answer (播译文); once shown it replays it
+   (重播译文). Sentence-mode pause sits after the answer: replay. */
+function syncReplayLabel(){
+  const b=$('#replay');if(!b)return;
+  let shown=false;
+  if(cur&&tl.length){
+    if(sentencePausedAt>=0)shown=true;
+    else{const i=curTurnIdx();shown=i>=0&&audio.currentTime>=tl[i].answer_start}
+  }
+  const t=shown?T('重播译文','Replay translation','إعادة الترجمة'):T('播译文','Play translation','تشغيل الترجمة');
+  if(b.textContent!==t)b.textContent=t;
+}
 function syncSettings(){
-  const an=$('#autonext'),am=$('#automark'),bg=$('#bgmode');
-  if(an)an.checked=autoNext;if(am)am.checked=autoMark;if(bg)bg.value=bgMode;
+  const an=document.querySelectorAll('input[name="autonext"]'),am=$('#automark'),bg=$('#bgmode');
+  an.forEach(r=>r.checked=r.value===autoNextMode);if(am)am.checked=autoMark;if(bg)bg.value=bgMode;
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
   set('#settingssummary',T('⚙ 设置','⚙ Settings','⚙ الإعدادات'));
   set('#automarklabel',T('播完自动标记完成','Mark episode done when it finishes','وضع علامة إنجاز عند انتهاء الحلقة'));
-  set('#autonextlabel',T('播完自动下一集（提示音后间隔2秒）','Auto-play next episode (chime, then 2s gap)','تشغيل الحلقة التالية تلقائيًا (تنبيه ثم ثانيتان)'));
+  set('#autonextlabel',T('播完后（提示音后间隔2秒）','When episode ends (chime, then 2s gap)','عند انتهاء الحلقة (تنبيه ثم ثانيتان)'));
+  set('#autonextofflabel',T('不自动跳转','Don’t advance automatically','لا تنتقل تلقائيًا'));
+  set('#autonextnextlabel',T('自动跳转下一集','Automatically go to the next episode','الانتقال تلقائيًا إلى الحلقة التالية'));
+  set('#autonexttodolabel',T('自动跳转下一集未完成','Automatically go to the next unfinished episode','الانتقال تلقائيًا إلى الحلقة التالية غير المنجزة'));
   set('#bgmodelabel',T('切到后台时','When app goes to background','عند الانتقال إلى الخلفية'));
   const o1=$('#bgmode option[value="background"]'),o2=$('#bgmode option[value="autostop"]');
   if(o1)o1.textContent=T('继续播放（锁屏/通知栏控制）','Keep playing (lock-screen controls)','الاستمرار في التشغيل (أدوات شاشة القفل)');
   if(o2)o2.textContent=T('自动暂停','Pause automatically','إيقاف مؤقت تلقائيًا');
-  set('#replay',T('重播译文','Replay translation','إعادة الترجمة'));
+  syncReplayLabel();
   syncSkipBtn(null);
 }
 function bindPlayer(){
@@ -587,10 +613,11 @@ function bindPlayer(){
   $('#skip').onclick=skipWait;
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
   const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
-  const anEl=$('#autonext');if(anEl)anEl.onchange=e=>{autoNext=e.target.checked;store.set('autonext',autoNext);if(!autoNext)cancelAutoNext()};
+  document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   const bgEl=$('#bgmode');if(bgEl)bgEl.onchange=e=>{bgMode=e.target.value==='autostop'?'autostop':'background';store.set('bgmode',bgMode);syncMediaSession()};
   syncSettings();
+  const updEl=$('#updated');if(updEl&&CFG.updated)updEl.textContent='最后更新：'+CFG.updated;
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   $('#subbtn').onclick=()=>{subMode=subMode===2?1:subMode===1?0:2;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(!(cur&&cur.mode==='dictation')){store.set('autoskip',autoSkip);store.set('sentence',sentenceMode)}syncToggles()};
@@ -688,7 +715,7 @@ function nextSentence(){
 function startRaf(){if(rafId)return;const loop=()=>{tick();rafId=(!audio.paused||extendTimer)?requestAnimationFrame(loop):null};rafId=requestAnimationFrame(loop)}
 function tick(force){
   if(!cur)return;
-  syncSentenceBounds();
+  syncSentenceBounds();syncReplayLabel();
   const t=audio.currentTime,d=audio.duration||cur.duration||1;
   if(document.activeElement!==$('#seek'))$('#seek').value=Math.round(t/d*1000);
   $('#time').textContent=fmt(t)+' / '+fmt(d);

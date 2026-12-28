@@ -233,7 +233,7 @@ main{padding-bottom:96px}
 #playersettings summary{cursor:pointer;padding:6px 2px;color:#374151}
 .setrow{display:flex;align-items:center;gap:8px;padding:7px 2px;cursor:pointer}
 .setrow select{flex:1;min-width:0;padding:7px;border:1px solid #ccc;border-radius:8px;background:#fff;color:inherit;font-size:14px}
-.setrow input[type=checkbox]{width:20px;height:20px;flex:none;margin:0}
+.setrow input[type=checkbox],.setrow input[type=radio]{width:20px;height:20px;flex:none;margin:0}
 #vocabpop .vocabx{position:absolute;top:6px;right:6px;width:34px;height:34px;padding:0;margin:0;border-radius:50%;font-size:15px;line-height:1}
 html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
 #miniplayer{flex-direction:column;align-items:stretch;gap:6px}
@@ -267,3 +267,5 @@ html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
 #prev:disabled,#next:disabled,#nextep:disabled{opacity:.38;cursor:not-allowed;background:#e5e7eb;color:#6b7280;border-color:#d1d5db}
 .minirow2 button:disabled{cursor:not-allowed}
 @media(prefers-color-scheme:dark){#prev:disabled,#next:disabled,#nextep:disabled{background:#374151;color:#9ca3af;border-color:#4b5563}}
+
+#updated{color:#888;font-size:12px;margin:4px 0 18px}
