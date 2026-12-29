@@ -19,7 +19,7 @@ const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
 const SPEEDS=[1,1.1,1.25,1.5,0.75];let speedIdx=Math.max(0,SPEEDS.indexOf(store.get('speed',1)));const speed=()=>SPEEDS[speedIdx];
-const syncSpeed=()=>{['#speed','#minispeed'].forEach(sel=>{const b=$(sel);if(b){b.textContent=T('速度 ','Speed ','السرعة ')+speed()+'×';b.setAttribute('aria-label',T('播放速度 ','Speed ')+speed()+'×'+T('，点击切换',', tap to change'));b.title=T('播放速度，点击切换','Playback speed, tap to change')}})};
+const syncSpeed=()=>{const wide=window.innerWidth>=560;['#speed','#minispeed'].forEach(sel=>{const b=$(sel);if(b){b.textContent=(sel==='#speed'&&wide?T('播放速度 ','Playback speed ','سرعة التشغيل '):T('速度 ','Speed ','السرعة '))+speed()+'×';b.setAttribute('aria-label',T('播放速度 ','Playback speed ','سرعة التشغيل ')+speed()+'×'+T('，点击切换',', tap to change','، انقر للتبديل'));b.title=T('播放速度，点击切换','Playback speed, tap to change','سرعة التشغيل، انقر للتبديل')}})};window.addEventListener('resize',()=>syncSpeed());
 const TAG_LABELS=window.TAG_LABELS||{};
 const tagLabel=t=>{if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};

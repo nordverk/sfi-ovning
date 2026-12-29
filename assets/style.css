@@ -288,3 +288,13 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 120px)}
 :lang(en) .prow #speed{min-width:158px}:lang(ar) .prow #speed{min-width:140px}
 @media(max-width:400px){.prow .subseglabel{padding:0 6px}.prow .subseg button{padding:0 8px;font-size:12px}.prow #speed{min-width:108px;font-size:13px;padding:0 6px}}
 @media(prefers-color-scheme:dark){.prow .subseg{border-color:#4b5563}.prow .subseglabel{background:#111827;color:#d1d5db}.prow .subseg button{background:#1f2937;color:#e5e7eb;border-inline-start-color:#4b5563}.prow .subseg button.on{background:#14532d;color:#fff}}
+
+/*20261229-prowfit: top row never overflows on mobile*/
+#player .prow{width:100%;min-width:0;box-sizing:border-box;gap:4px}
+.prow .subseg{flex:1 1 auto;min-width:0}
+.prow .subseglabel{flex:none;padding:0 6px;font-size:12px}
+.prow .subseg button{flex:1 1 0;min-width:0;padding:0 4px;font-size:12px}
+.prow #speed{flex:none;min-width:0;margin-inline-start:0;padding:0 8px;font-size:13px}
+.prow #closeplayer{flex:none;width:36px;height:36px;padding:0}
+@media(min-width:560px){.prow .subseg{flex:none}.prow .subseg button{flex:none;padding:0 11px;font-size:13px}.prow .subseglabel{padding:0 8px;font-size:13px}.prow #speed{margin-inline-start:auto;padding:0 10px;font-size:14px}}
+@media(max-width:380px){.prow .subseglabel{padding:0 4px}.prow .subseg button{padding:0 2px}.prow #speed{padding:0 6px}}
