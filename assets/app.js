@@ -593,8 +593,8 @@ function syncSettings(){
   set('#autonextnextlabel',T('自动跳转下一集','Automatically go to the next episode','الانتقال تلقائيًا إلى الحلقة التالية'));
   set('#autonexttodolabel',T('自动跳转下一集未完成','Automatically go to the next unfinished episode','الانتقال تلقائيًا إلى الحلقة التالية غير المنجزة'));
   set('#bgmodelabel',T('切到后台时','When app goes to background','عند الانتقال إلى الخلفية'));
-  set('#bgmodebackgroundlabel',T('继续播放（锁屏/通知栏控制）','Keep playing (lock-screen controls)','الاستمرار في التشغيل (أدوات شاشة القفل)'));
-  set('#bgmodeautostoplabel',T('自动暂停（切回时自动继续）','Pause automatically (resume on return)','إيقاف مؤقت تلقائيًا (استئناف عند العودة)'));
+  set('#bgmodebackgroundlabel',T('后台和锁屏时继续播放','Keep playing in background and on lock screen','الاستمرار في التشغيل في الخلفية وعلى شاشة القفل'));
+  set('#bgmodeautostoplabel',T('切到后台时自动暂停（回来自动继续）','Pause automatically in background (resume on return)','إيقاف مؤقت تلقائيًا في الخلفية (استئناف عند العودة)'));
   syncReplayLabel();
   syncSkipBtn(null);
 }
