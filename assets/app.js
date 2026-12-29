@@ -12,7 +12,7 @@ let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
-let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';
+let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';let bgAutoPaused=false;
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
 let RW=null,rwView=null,rwItem=null,skill='listen',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':sfiLevel==='sva-g2'?'G2':'D';const levelName=()=>sfiLevel==='sva-g2'?'SVA grund delkurs 2':'SFI '+levelLetter();const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning'};
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
@@ -583,8 +583,8 @@ function syncReplayLabel(){
   if(b.textContent!==t)b.textContent=t;
 }
 function syncSettings(){
-  const an=document.querySelectorAll('input[name="autonext"]'),am=$('#automark'),bg=$('#bgmode');
-  an.forEach(r=>r.checked=r.value===autoNextMode);if(am)am.checked=autoMark;if(bg)bg.value=bgMode;
+  const an=document.querySelectorAll('input[name="autonext"]'),am=$('#automark');
+  an.forEach(r=>r.checked=r.value===autoNextMode);if(am)am.checked=autoMark;document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.checked=r.value===bgMode);
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
   set('#settingssummary',T('⚙ 设置','⚙ Settings','⚙ الإعدادات'));
   set('#automarklabel',T('播完自动标记完成','Mark episode done when it finishes','وضع علامة إنجاز عند انتهاء الحلقة'));
@@ -593,9 +593,8 @@ function syncSettings(){
   set('#autonextnextlabel',T('自动跳转下一集','Automatically go to the next episode','الانتقال تلقائيًا إلى الحلقة التالية'));
   set('#autonexttodolabel',T('自动跳转下一集未完成','Automatically go to the next unfinished episode','الانتقال تلقائيًا إلى الحلقة التالية غير المنجزة'));
   set('#bgmodelabel',T('切到后台时','When app goes to background','عند الانتقال إلى الخلفية'));
-  const o1=$('#bgmode option[value="background"]'),o2=$('#bgmode option[value="autostop"]');
-  if(o1)o1.textContent=T('继续播放（锁屏/通知栏控制）','Keep playing (lock-screen controls)','الاستمرار في التشغيل (أدوات شاشة القفل)');
-  if(o2)o2.textContent=T('自动暂停','Pause automatically','إيقاف مؤقت تلقائيًا');
+  set('#bgmodebackgroundlabel',T('继续播放（锁屏/通知栏控制）','Keep playing (lock-screen controls)','الاستمرار في التشغيل (أدوات شاشة القفل)'));
+  set('#bgmodeautostoplabel',T('自动暂停（切回时自动继续）','Pause automatically (resume on return)','إيقاف مؤقت تلقائيًا (استئناف عند العودة)'));
   syncReplayLabel();
   syncSkipBtn(null);
 }
@@ -617,7 +616,7 @@ function bindPlayer(){
   const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
   document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
-  const bgEl=$('#bgmode');if(bgEl)bgEl.onchange=e=>{bgMode=e.target.value==='autostop'?'autostop':'background';store.set('bgmode',bgMode);syncMediaSession()};
+  document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;bgMode=e.target.value==='autostop'?'autostop':'background';bgAutoPaused=false;store.set('bgmode',bgMode);syncMediaSession()});
   syncSettings();
   const updEl=$('#updated');if(updEl&&CFG.updated)updEl.textContent='最后更新：'+CFG.updated;
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
@@ -636,8 +635,8 @@ function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已完�
 let _wl=null;async function wlOn(){try{if('wakeLock' in navigator&&!_wl){_wl=await navigator.wakeLock.request('screen');_wl.addEventListener('release',()=>{_wl=null})}}catch(e){}}
 function wlOff(){try{if(_wl)_wl.release()}catch(e){}_wl=null}
 document.addEventListener('visibilitychange',()=>{
-  if(document.visibilityState==='hidden'){if(bgMode==='autostop'&&cur){cancelAutoNext();clearExtend();if(!audio.paused)audio.pause()}}
-  else if(typeof audio!=='undefined'&&audio&&!audio.paused)wlOn();
+  if(document.visibilityState==='hidden'){if(bgMode==='autostop'&&cur){cancelAutoNext();clearExtend();bgAutoPaused=!audio.paused&&!audio.ended;if(bgAutoPaused)audio.pause()}}
+  else{const resume=bgAutoPaused;bgAutoPaused=false;if(resume&&bgMode==='autostop'&&cur&&audio.paused&&!audio.ended)audio.play().catch(()=>{});if(typeof audio!=='undefined'&&audio&&!audio.paused)wlOn()}
 });
 function seekTo(t){cancelAutoNext();clearExtend();sentencePausedAt=-1;skipArmedFor=-1;audio.currentTime=Math.max(0,Math.min(t,(audio.duration||1e9)-0.1));tick(true)}
 function setWait(f){waitFactor=Math.min(4,Math.max(0.4,Math.round(f*100)/100));if(!(cur&&cur.mode==='dictation'))store.set('wait',waitFactor);syncToggles();tick(true)}
