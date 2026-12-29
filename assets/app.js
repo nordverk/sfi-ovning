@@ -246,11 +246,12 @@ function renderHome(){
   let h='';
   if(CFG.kind==='sfi'){
     h+='';
-    const modes=[['情景问答','听问题，自己回答，再听参考说法'],['跟读','听一句，跟读一句，练发音语调'],['复述','听一段，用自己的话复述'],['听写','听句子写下来，等待更长']];
+    const modes=[['情景问答','听问题，自己回答，再听参考说法'],['跟读','听一句，跟读一句，练发音语调'],['复述','听一段，用自己的话复述']];
     h+='<h2 class="skillhead">听力口语</h2><div class="catgrid">'+modes.map(([m,desc])=>cardHTML(m,desc,EPS.filter(e=>e.domain===sfiLevel&&e.group===m),`data-mode="${m}"`)).join('')+'</div>';
-    /* Reading/writing/dictation-input live only under their own skill
-       tabs above (Xi 2026-12-25) — no entries at the bottom of the
-       听力口语 list. */
+    /* Reading/writing/dictation live only under their own skill tabs
+       above (Xi 2026-12-25/29) — dictation episodes merged into the
+       听写输入 tab, so no 听写 card here (it showed 即将推出 for
+       SVA grund, which has no dictation episodes). */
     const L=levelLetter();
     h+=`<p class="homehint">先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听说读写。当前级别：${levelName()}，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。也可以直接在上方搜索主题。</p>`;
   }else{
@@ -294,6 +295,7 @@ function updateMini(){
   const mini=$('#miniplayer');if(!mini)return;
   const show=playerOpen&&!!cur&&!playerInView;
   mini.style.display=show?'flex':'none';
+  document.documentElement.style.setProperty('--minih',(show?mini.offsetHeight:0)+'px');document.body.classList.toggle('mini-on',show);
   if(cur){syncEpisodeBounds();syncSentenceBounds()}
   if(show){$('#minititle').textContent=cur.title;syncSpeed()}
 }
@@ -873,7 +875,8 @@ function renderRW(){
   $('#backbtn').style.display='';$('#backbtn').textContent=rwItem?'← 返回列表':'← 返回分类';
   const names={reading:'阅读',writing:'写作',dict:'听写输入'};
   const items=rwItems(),L=levelLetter();
-  $('#count').textContent=`${levelName()} · ${names[rwView]} · 共 ${items.length} ${rwView==='reading'?'篇':rwView==='writing'?'题':'句'}`;
+  const diktN=rwView==='dict'?EPS.filter(e=>e.domain===sfiLevel&&e.group==='听写').length:0;
+  $('#count').textContent=`${levelName()} · ${names[rwView]} · 共 ${items.length} ${rwView==='reading'?'篇':rwView==='writing'?'题':'句'}${diktN?' + '+diktN+' 集听写':''}`;
   const list=$('#list');
   if(!RW){list.innerHTML='<p>阅读/写作数据加载失败，请刷新。</p>';return}
   if(!rwItem){
@@ -895,10 +898,21 @@ function renderRW(){
       const genres=[...new Set(items.map(x=>x.genre_sv))];
       for(const gn of genres){const g=items.filter(x=>x.genre_sv===gn);
         body+=`<h3 class="rwgroup">${esc(gn)} (${g.length})</h3>`+g.map(row).join('')}
-    }else body=items.map(row).join('');
+    }else{
+      /* Dictation merged into one entry (Xi 2026-12-29): input
+         sentences first, then the dictation episodes for this level
+         (C 11 / D 14; SVA grund has none). All kept. */
+      const diktEps=EPS.filter(e=>e.domain===sfiLevel&&e.group==='听写');
+      body=`<h3 class="rwgroup">听写输入 · 打句子 (${items.length} 句)</h3>`+items.map(row).join('');
+      if(diktEps.length)body+=`<h3 class="rwgroup">听写集 · 听句子写下来，等待更长 (${diktEps.length} 集)</h3>`
+        +diktEps.map(e=>`<div class="ep"><div class="t" role="button" tabindex="0" data-diktep="${e.id}"><div class="title">${esc(e.title)}</div><div class="meta">${esc(e.domain_zh)} · 听写 · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}${practiced.has(e.id)?' · 已练 ✓':''}</div></div></div>`).join('');
+    }
     list.innerHTML=rwLevelSeg()+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel==='sva-g2'?'<p class="homehint">原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。</p>':'')+body;
     bindRWLevel(list);
     list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);render();scrollRWTop()});
+    list.querySelectorAll('[data-diktep]').forEach(el=>el.onclick=()=>{
+      const ep=EPS.find(x=>x.id===el.dataset.diktep);if(!ep)return;
+      skill='listen';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
     return;
   }
   if(rwView==='reading')renderReading(list,rwItem);
