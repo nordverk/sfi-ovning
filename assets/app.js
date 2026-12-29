@@ -1313,3 +1313,16 @@ function updVocabBtn(){let b=document.getElementById('vocabbtn');const v=vocabAl
 updVocabBtn();
 
 init();
+
+// Android shell download modal
+(function(){const b=$('#apkbtn'),m=$('#apkmodal');if(!b||!m)return;
+ b.textContent=T('⬇ 安卓APP下载','⬇ Android app','⬇ تطبيق أندرويد');
+ $('#apktitle').textContent=T('安卓APP下载','Download the Android app','تنزيل تطبيق أندرويد');
+ $('#apkbody').textContent=T('只适用于安卓手机。由于未上架谷歌商店，安装时可能提示风险，这是系统对商店外应用的统一提醒。可以安全安装：它只是打开本网站的外壳，不读通讯录、照片、位置，不发短信不打电话。网站更新后APP自动是新版，不用重装。','For Android phones only. Because it is not on Google Play, your phone may show a risk warning when you install it — that is the standard warning for apps from outside the store. It is safe to install: it is only a shell that opens this website. It does not read your contacts, photos or location, and it does not send texts or make calls. When the website updates, the app is automatically up to date — no need to reinstall.','للهواتف التي تعمل بنظام أندرويد فقط. لأنه غير منشور على متجر Google Play، قد يظهر تحذير عند التثبيت — وهذا تحذير عام للتطبيقات من خارج المتجر. التثبيت آمن: إنه مجرد غلاف يفتح هذا الموقع. لا يقرأ جهات الاتصال أو الصور أو الموقع، ولا يرسل رسائل ولا يجري مكالمات. عند تحديث الموقع يصبح التطبيق محدثًا تلقائيًا دون إعادة تثبيت.');
+ $('#apkdl').textContent=T('下载安装包（16.5 KB）','Download APK (16.5 KB)','تنزيل ملف التثبيت (16.5 KB)');
+ const close=()=>m.classList.remove('open');
+ b.onclick=()=>m.classList.add('open');
+ $('#apkclose').onclick=close;
+ m.onclick=e=>{if(e.target===m)close()};
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+})();
