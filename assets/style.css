@@ -276,3 +276,15 @@ html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
 #vocabbtn{bottom:calc(var(--minih,0px) + 14px + env(safe-area-inset-bottom));z-index:21}
 #topbtn{bottom:calc(var(--minih,0px) + 66px + env(safe-area-inset-bottom));z-index:21}
 body.mini-on{padding-bottom:calc(var(--minih,0px) + 120px)}
+.horaplayer{display:flex;align-items:center;gap:10px;margin:12px 0;flex-wrap:wrap}
+.horaplayer input[type=range]{min-width:120px}
+
+/*20261229-subseg: subtitle segmented control, no duplicate title*/
+.prow .subseg{display:flex;align-items:stretch;border:1px solid #ccc;border-radius:8px;overflow:hidden;height:36px;flex:none}
+.prow .subseglabel{display:flex;align-items:center;padding:0 8px;font-size:13px;color:#374151;white-space:nowrap;background:#f3f4f6}
+.prow .subseg button{border:0;border-inline-start:1px solid #ddd;border-radius:0;background:#fff;height:100%;padding:0 11px;font-size:13px;cursor:pointer;color:inherit;white-space:nowrap}
+.prow .subseg button.on{background:#14532d;color:#fff;font-weight:700}
+.prow #speed{margin-inline-start:auto;min-width:118px}
+:lang(en) .prow #speed{min-width:158px}:lang(ar) .prow #speed{min-width:140px}
+@media(max-width:400px){.prow .subseglabel{padding:0 6px}.prow .subseg button{padding:0 8px;font-size:12px}.prow #speed{min-width:108px;font-size:13px;padding:0 6px}}
+@media(prefers-color-scheme:dark){.prow .subseg{border-color:#4b5563}.prow .subseglabel{background:#111827;color:#d1d5db}.prow .subseg button{background:#1f2937;color:#e5e7eb;border-inline-start-color:#4b5563}.prow .subseg button.on{background:#14532d;color:#fff}}

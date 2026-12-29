@@ -454,7 +454,7 @@ async function openEp(ep,resume){
     const fi=$('#filter');if(fi)fi.value='all';
     buildToolbar();ensureExpanded(ep);
   }
-  $('#ptitle').textContent=shortTitle(ep.title);$('#ptitle').title=ep.title;syncMediaSession();$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
+  const _pt=$('#ptitle');if(_pt){_pt.textContent=shortTitle(ep.title);_pt.title=ep.title}syncMediaSession();$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
   if(ep.mode==='dictation'){if(!dictSnap)dictSnap={waitFactor,sentenceMode,autoSkip};sentenceMode=true;autoSkip=false;if(waitFactor<4)waitFactor=4}
   else restoreDictSnap();
   syncToggles();syncDone();render();
@@ -620,7 +620,7 @@ function bindPlayer(){
   syncSettings();
   const updEl=$('#updated');if(updEl&&CFG.updated)updEl.textContent='最后更新：'+CFG.updated;
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
-  $('#subbtn').onclick=()=>{subMode=subMode===2?1:subMode===1?0:2;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
+  document.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{subMode=+b.dataset.sub;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)});const _sb=$('#subbtn');if(_sb)_sb.onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(!(cur&&cur.mode==='dictation')){store.set('autoskip',autoSkip);store.set('sentence',sentenceMode)}syncToggles()};
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(!(cur&&cur.mode==='dictation')){store.set('sentence',sentenceMode);store.set('autoskip',autoSkip)}syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);
@@ -643,7 +643,7 @@ function setWait(f){waitFactor=Math.min(4,Math.max(0.4,Math.round(f*100)/100));i
 function syncToggles(){
   $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过等待','Auto-skip wait','تخطي الانتظار تلقائياً');$('#autoskip').setAttribute('aria-pressed',autoSkip);
   $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式','Sentence mode');$('#sentence').setAttribute('aria-pressed',sentenceMode);
-  $('#subbtn').classList.toggle('on',subMode>0);$('#subbtn').textContent=subMode?[CFG.sub1,CFG.sub2][subMode-1]:T('字幕关','Subs off','الترجمة متوقفة');$('#subbtn').title=T('字幕模式，点击切换','Subtitle mode, tap to change','وضع الترجمة، انقر للتبديل');$('#subbtn').setAttribute('aria-pressed',subMode>0);
+  document.querySelectorAll('[data-sub]').forEach(b=>{const m=+b.dataset.sub;b.classList.toggle('on',m===subMode);b.setAttribute('aria-pressed',m===subMode);b.textContent=m===2?T('双语','Both','كلاهما'):m===1?T('原文','Original','الأصل'):T('关','Off','إيقاف')});const _sl=document.querySelector('.subseglabel');if(_sl)_sl.textContent=T('字幕','Subtitles','الترجمة');const _sg=document.querySelector('.subseg');if(_sg)_sg.setAttribute('aria-label',T('字幕模式','Subtitle mode','وضع الترجمة'));const _sb2=$('#subbtn');if(_sb2){_sb2.classList.toggle('on',subMode>0);_sb2.textContent=subMode?[CFG.sub1,CFG.sub2][subMode-1]:T('字幕关','Subs off','الترجمة متوقفة');_sb2.title=T('字幕模式，点击切换','Subtitle mode, tap to change','وضع الترجمة، انقر للتبديل');_sb2.setAttribute('aria-pressed',subMode>0)}
   $('#waitlabel').textContent=T('等待 ×','Wait ×','الانتظار ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写）',' (dict.)',' (إملاء)'):'' );
   ['#wminus','#wplus'].forEach(sel=>{const b=$(sel);if(b){b.disabled=autoSkip;b.style.opacity=autoSkip?'.35':'';b.style.pointerEvents=autoSkip?'none':''}});const wl=$('#waitlabel');if(wl)wl.style.opacity=autoSkip?'.35':'';
 }
