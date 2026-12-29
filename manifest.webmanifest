@@ -1,0 +1,37 @@
+{
+ "name": "Svenska övning · 瑞典语练习",
+ "short_name": "瑞典语练习",
+ "description": "SFI C、D 与 SVA grund delkurs 2 听说读写练习",
+ "lang": "zh-CN",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#14532d",
+ "theme_color": "#14532d",
+ "icons": [
+  {
+   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-sfi-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-sfi-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-sfi-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}

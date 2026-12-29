@@ -1315,7 +1315,7 @@ updVocabBtn();
 init();
 
 // Android shell download modal
-(function(){const b=$('#apkbtn'),m=$('#apkmodal');if(!b||!m)return;
+(function(){const b=$('#apkbtn'),m=$('#apkmodal');if(!b||!m)return;if(!/android/i.test(navigator.userAgent)){b.style.display='none';return}
  b.textContent=T('⬇ 安卓APP下载','⬇ Android app','⬇ تطبيق أندرويد');
  $('#apktitle').textContent=T('安卓APP下载','Download the Android app','تنزيل تطبيق أندرويد');
  $('#apkbody').textContent=T('只适用于安卓手机。由于未上架谷歌商店，安装时可能提示风险，这是系统对商店外应用的统一提醒。可以安全安装：它只是打开本网站的外壳，不读通讯录、照片、位置，不发短信不打电话。网站更新后APP自动是新版，不用重装。','For Android phones only. Because it is not on Google Play, your phone may show a risk warning when you install it — that is the standard warning for apps from outside the store. It is safe to install: it is only a shell that opens this website. It does not read your contacts, photos or location, and it does not send texts or make calls. When the website updates, the app is automatically up to date — no need to reinstall.','للهواتف التي تعمل بنظام أندرويد فقط. لأنه غير منشور على متجر Google Play، قد يظهر تحذير عند التثبيت — وهذا تحذير عام للتطبيقات من خارج المتجر. التثبيت آمن: إنه مجرد غلاف يفتح هذا الموقع. لا يقرأ جهات الاتصال أو الصور أو الموقع، ولا يرسل رسائل ولا يجري مكالمات. عند تحديث الموقع يصبح التطبيق محدثًا تلقائيًا دون إعادة تثبيت.');
@@ -1323,6 +1323,27 @@ init();
  const close=()=>m.classList.remove('open');
  b.onclick=()=>m.classList.add('open');
  $('#apkclose').onclick=close;
+ m.onclick=e=>{if(e.target===m)close()};
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+})();
+
+// PWA install (add to home screen)
+(function(){
+ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+ const b=$('#pwabtn'),m=$('#pwamodal');if(!b||!m)return;
+ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){b.style.display='none';return}
+ b.textContent=T('＋ 添加到主屏','＋ Add to home screen','＋ إضافة إلى الشاشة الرئيسية');
+ $('#pwatitle').textContent=T('添加到主屏','Add to home screen','إضافة إلى الشاشة الرئيسية');
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+ $('#pwabody').textContent=ios
+  ?T('在 Safari 里点底部的分享按钮（方框加向上箭头），再选「添加到主屏幕」，桌面上就会出现图标，点开像APP一样用，还能在锁屏和下拉菜单里控制播放。','In Safari, tap the Share button at the bottom (square with an up arrow), then choose “Add to Home Screen”. An icon will appear on your home screen; it opens like an app, with lock-screen playback controls.','في Safari اضغط زر المشاركة في الأسفل (مربع مع سهم لأعلى)، ثم اختر «إضافة إلى الشاشة الرئيسية». ستظهر أيقونة على الشاشة الرئيسية، وتعمل مثل تطبيق مع عناصر تحكم في التشغيل على شاشة القفل.')
+  :T('点浏览器右上角菜单（⋮），选「安装应用」或「添加到主屏幕」，桌面上就会出现图标，点开像APP一样用，还能在锁屏和下拉菜单里控制播放。没有风险提示，不用重装，网站更新后自动是新版。','Tap the browser menu (⋮) at the top right and choose “Install app” or “Add to Home screen”. An icon will appear on your home screen; it opens like an app, with lock-screen playback controls. No risk warning, no reinstalling — it stays up to date automatically.','اضغط قائمة المتصفح (⋮) في الأعلى واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». ستظهر أيقونة على الشاشة الرئيسية، وتعمل مثل تطبيق مع عناصر تحكم في التشغيل على شاشة القفل. بدون تحذير وبدون إعادة تثبيت — ويبقى محدثًا تلقائيًا.');
+ let deferred=null;
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
+ addEventListener('appinstalled',()=>{b.style.display='none';deferred=null});
+ const close=()=>m.classList.remove('open');
+ b.onclick=async()=>{if(deferred){deferred.prompt();const r=await deferred.userChoice;if(r.outcome==='accepted')b.style.display='none';deferred=null}else m.classList.add('open')};
+ $('#pwaclose').onclick=close;
  m.onclick=e=>{if(e.target===m)close()};
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 })();
