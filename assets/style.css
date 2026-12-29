@@ -225,7 +225,7 @@ main{padding-bottom:96px}
 .controls.moderow{grid-template-columns:repeat(4,1fr)}
 #done,#nextep{grid-column:auto}
 @media(min-width:720px){.controls.waitrow{grid-template-columns:repeat(5,1fr)}.controls.moderow{grid-template-columns:repeat(4,1fr)}}
-.prow #speed{min-width:56px;height:36px;border:1px solid #ccc;background:#fff;border-radius:8px;cursor:pointer;font-size:14px}
+.prow #speed{min-width:92px;white-space:nowrap;height:36px;border:1px solid #ccc;background:#fff;border-radius:8px;cursor:pointer;font-size:14px}
 #closeplayer{min-width:40px;height:36px;font-size:16px}
 .prow #subbtn{flex:none;border:1px solid #ccc;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;font-size:13px;white-space:nowrap;color:inherit}
 .prow #subbtn.on{background:#14532d;color:#fff;border-color:#14532d}
@@ -239,7 +239,7 @@ html[dir=rtl] #vocabpop .vocabx{right:auto;left:6px}
 #miniplayer{flex-direction:column;align-items:stretch;gap:6px}
 .minirow1{display:flex;align-items:center;gap:8px}
 .minirow1 #minititle{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
-#minispeed{flex:none;min-width:56px;height:34px;font-variant-numeric:tabular-nums}
+#minispeed{flex:none;min-width:92px;white-space:nowrap;height:34px;font-variant-numeric:tabular-nums}
 .minirow2{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
 .minirow2 button{height:44px;padding:4px 2px;font-size:12px;line-height:1.15;white-space:normal;overflow:hidden;border-radius:10px}
 .minirow2 #mini2play{font-size:18px;background:#fff;color:#14532d;font-weight:700}
