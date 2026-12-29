@@ -424,7 +424,7 @@ function render(){
       <span class="accname">${esc(g.key)}</span>
       <span class="accmeta">${g.eps.length} ${T('集 · 已练','episodes · Done')} ${d}/${g.eps.length}</span>
       <span class="barwrap small"><span class="barfill" style="width:${pct(d,g.eps.length)}%"></span></span>
-      <span class="chev" aria-hidden="true">⌄</span></button>
+      <span class="chev" aria-hidden="true">▼</span></button>
     ${open?`<div class="accbody">${g.eps.slice(0,shown).map(epHTML).join('')}
       ${shown<g.eps.length?`<button class="loadmore" data-more="${esc(g.key)}">${T('加载更多（已显示','Load more (showing')} ${shown}/${g.eps.length}${T('）',')')}</button>`:''}
     </div>`:''}</section>`;
@@ -605,7 +605,7 @@ function syncSettings(){
   an.forEach(r=>r.checked=r.value===autoNextMode);if(am)am.checked=autoMark;document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.checked=r.value===bgMode);
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
   const _ps=$('#playersettings'),_open=!!(_ps&&_ps.open);
-  set('#settingssummary',_open?T('⚙ 收起设置 ⌃','⚙ Collapse settings ⌃','⚙ طيّ الإعدادات ⌃'):T('⚙ 设置 ⌄','⚙ Settings ⌄','⚙ الإعدادات ⌄'));
+  set('#settingssummary',_open?T('⚙ 收起设置 ▲','⚙ Collapse settings ▲','⚙ طيّ الإعدادات ▲'):T('⚙ 设置 ▼','⚙ Settings ▼','⚙ الإعدادات ▼'));
   set('#automarklabel',T('播完自动标记完成','Mark episode done when it finishes','وضع علامة إنجاز عند انتهاء الحلقة'));
   set('#autonextlabel',T('每集播完后','When each episode ends','عند انتهاء كل حلقة'));
   set('#autonextofflabel',T('不自动跳转','Don’t advance automatically','لا تنتقل تلقائيًا'));
