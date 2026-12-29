@@ -3,4 +3,4 @@
 # project path and points to the sitemap for manual submission.
 User-agent: *
 Allow: /
-Sitemap: https://nordverk.github.io/sfi-ovning/seo/sitemap.xml
+Sitemap: https://nordverk.github.io/svenska-ovning/seo/sitemap.xml
