@@ -586,7 +586,8 @@ function syncSettings(){
   const an=document.querySelectorAll('input[name="autonext"]'),am=$('#automark');
   an.forEach(r=>r.checked=r.value===autoNextMode);if(am)am.checked=autoMark;document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.checked=r.value===bgMode);
   const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
-  set('#settingssummary',T('⚙ 设置','⚙ Settings','⚙ الإعدادات'));
+  const _ps=$('#playersettings'),_open=!!(_ps&&_ps.open);
+  set('#settingssummary',_open?T('⚙ 收起设置 ⌃','⚙ Collapse settings ⌃','⚙ طيّ الإعدادات ⌃'):T('⚙ 设置 ⌄','⚙ Settings ⌄','⚙ الإعدادات ⌄'));
   set('#automarklabel',T('播完自动标记完成','Mark episode done when it finishes','وضع علامة إنجاز عند انتهاء الحلقة'));
   set('#autonextlabel',T('播完后（提示音后间隔2秒）','When episode ends (chime, then 2s gap)','عند انتهاء الحلقة (تنبيه ثم ثانيتان)'));
   set('#autonextofflabel',T('不自动跳转','Don’t advance automatically','لا تنتقل تلقائيًا'));
@@ -617,6 +618,8 @@ function bindPlayer(){
   document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;bgMode=e.target.value==='autostop'?'autostop':'background';bgAutoPaused=false;store.set('bgmode',bgMode);syncMediaSession()});
+  const _psEl=$('#playersettings');
+  if(_psEl&&!_psEl.dataset.toggleBound){_psEl.dataset.toggleBound='1';_psEl.addEventListener('toggle',syncSettings);document.addEventListener('click',e=>{if(_psEl.open&&!_psEl.contains(e.target)){_psEl.open=false;syncSettings()}})}
   syncSettings();
   const updEl=$('#updated');if(updEl&&CFG.updated)updEl.textContent='最后更新：'+CFG.updated;
   $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
