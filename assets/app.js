@@ -223,12 +223,22 @@ function groupedOrder(list){
 function renderAll(){buildToolbar();render()}
 const doneIn=eps=>eps.filter(e=>practiced.has(e.id)).length;
 const pct=(a,b)=>b?Math.round(a/b*100):0;
+function syncEpPlay(){
+  document.querySelectorAll('.epplay[data-play]').forEach(b=>{
+    const open=playerOpen&&cur&&cur.id===b.dataset.play;
+    const ep=EPS.find(e=>e.id===b.dataset.play);
+    const label=open?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل');
+    b.textContent=open?'✕':'▶';b.title=label;
+    b.setAttribute('aria-label',label+(ep?' '+ep.title:''));
+  });
+}
 function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id&&playerOpen?'playing':''}" data-ep="${e.id}">
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('标记完成','Mark done')}" aria-label="${T('标记完成','Mark done')}">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
     <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
     <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
     <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div>
+    <button class="epplay" data-play="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')} ${esc(e.title)}" title="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen?'✕':'▶'}</button>
     ${cur&&cur.id===e.id&&playerOpen?'<div class="inlineplayer" id="inlineplayer"></div>':''}</div>`}
 function cardHTML(title,desc,eps,attrs){
   const d=doneIn(eps);
@@ -431,6 +441,14 @@ function render(){
     el.onclick=ev=>{if(ev.target.dataset.tag)return;openEp(EPS.find(e=>e.id===el.dataset.open))};
     el.onkeydown=ev=>{if(ev.key==='Enter')openEp(EPS.find(e=>e.id===el.dataset.open))};
   });
+  document.querySelectorAll('[data-play]').forEach(el=>{
+    el.onclick=ev=>{ev.stopPropagation();const ep=EPS.find(e=>e.id===el.dataset.play);if(!ep)return;
+      // Big button (Xi 2026-12-29): ▶ opens/plays; on the open
+      // episode it shows ✕ and collapses/stops. Pause lives in
+      // the player bar, so no pause icon here.
+      if(playerOpen&&cur&&cur.id===ep.id){closePlayer();render()}
+      else openEp(ep)};
+  });
   document.querySelectorAll('.tag[data-tag]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();$('#search').value=el.dataset.tag;query=norm(el.dataset.tag);view='list';expandedGroup=null;shownByGroup={};$('#clear').style.display='';render()});
   document.querySelectorAll('input[type=checkbox][data-id]').forEach(c=>c.onchange=()=>{
     c.checked?practiced.add(c.dataset.id):practiced.delete(c.dataset.id);
@@ -589,7 +607,7 @@ function syncSettings(){
   const _ps=$('#playersettings'),_open=!!(_ps&&_ps.open);
   set('#settingssummary',_open?T('⚙ 收起设置 ⌃','⚙ Collapse settings ⌃','⚙ طيّ الإعدادات ⌃'):T('⚙ 设置 ⌄','⚙ Settings ⌄','⚙ الإعدادات ⌄'));
   set('#automarklabel',T('播完自动标记完成','Mark episode done when it finishes','وضع علامة إنجاز عند انتهاء الحلقة'));
-  set('#autonextlabel',T('播完后（提示音后间隔2秒）','When episode ends (chime, then 2s gap)','عند انتهاء الحلقة (تنبيه ثم ثانيتان)'));
+  set('#autonextlabel',T('每集播完后','When each episode ends','عند انتهاء كل حلقة'));
   set('#autonextofflabel',T('不自动跳转','Don’t advance automatically','لا تنتقل تلقائيًا'));
   set('#autonextnextlabel',T('自动跳转下一集','Automatically go to the next episode','الانتقال تلقائيًا إلى الحلقة التالية'));
   set('#autonexttodolabel',T('自动跳转下一集未完成','Automatically go to the next unfinished episode','الانتقال تلقائيًا إلى الحلقة التالية غير المنجزة'));
@@ -603,8 +621,8 @@ function bindPlayer(){
   ensurePlayerChrome();
   const play=$('#play');
   play.onclick=()=>{if(!cur)return;cancelAutoNext();if(audio.paused){clearExtend();audio.play().catch(()=>{})}else audio.pause()};
-  audio.onplay=()=>{wlOn();play.textContent=T('⏸ 暂停','⏸ Pause');const m=$('#mini2play');if(m)m.textContent='⏸';syncMediaSession();startRaf()};
-  audio.onpause=()=>{if(!extendTimer)wlOff();play.textContent=T('▶ 播放','▶ Play');const m=$('#mini2play');if(m)m.textContent='▶';syncMediaSession()};
+  audio.onplay=()=>{wlOn();syncEpPlay();play.textContent=T('⏸ 暂停','⏸ Pause');const m=$('#mini2play');if(m)m.textContent='⏸';syncMediaSession();startRaf()};
+  audio.onpause=()=>{syncEpPlay();if(!extendTimer)wlOff();play.textContent=T('▶ 播放','▶ Play');const m=$('#mini2play');if(m)m.textContent='▶';syncMediaSession()};
   $('#back').onclick=()=>seekTo(audio.currentTime-10);
   $('#fwd').onclick=()=>seekTo(audio.currentTime+10);
   if(!document.documentElement.dataset.speedBound){document.documentElement.dataset.speedBound='1';document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#speed,#minispeed')){speedIdx=(speedIdx+1)%SPEEDS.length;store.set('speed',speed());syncSpeed();audio.playbackRate=speed()}})}syncSpeed();
@@ -628,7 +646,6 @@ function bindPlayer(){
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(!(cur&&cur.mode==='dictation')){store.set('sentence',sentenceMode);store.set('autoskip',autoSkip)}syncToggles()};
   $('#wminus').onclick=()=>setWait(waitFactor/1.2);
   $('#wplus').onclick=()=>setWait(waitFactor*1.2);
-  $('#closeplayer').onclick=()=>{closePlayer();render()};
   audio.addEventListener('timeupdate',()=>tick());
   audio.addEventListener('seeked',()=>tick(true));
   audio.onended=onEpisodeEnded;
@@ -907,13 +924,17 @@ function renderRW(){
       const diktEps=EPS.filter(e=>e.domain===sfiLevel&&e.group==='听写');
       body=`<h3 class="rwgroup">听写输入 · 打句子 (${items.length} 句)</h3>`+items.map(row).join('');
       if(diktEps.length)body+=`<h3 class="rwgroup">听写集 · 听句子写下来，等待更长 (${diktEps.length} 集)</h3>`
-        +diktEps.map(e=>`<div class="ep"><div class="t" role="button" tabindex="0" data-diktep="${e.id}"><div class="title">${esc(e.title)}</div><div class="meta">${esc(e.domain_zh)} · 听写 · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}${practiced.has(e.id)?' · 已练 ✓':''}</div></div></div>`).join('');
+        +diktEps.map(e=>`<div class="ep ${cur&&cur.id===e.id&&playerOpen?'playing':''}"><div class="t" role="button" tabindex="0" data-diktep="${e.id}"><div class="title">${esc(e.title)}</div><div class="meta">${esc(e.domain_zh)} · 听写 · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}${practiced.has(e.id)?' · 已练 ✓':''}</div></div><button class="epplay" data-diktplay="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen?'收起':'播放'} ${esc(e.title)}" title="${cur&&cur.id===e.id&&playerOpen?'收起':'播放'}">${cur&&cur.id===e.id&&playerOpen?'✕':'▶'}</button></div>`).join('');
     }
     list.innerHTML=rwLevelSeg()+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel==='sva-g2'?'<p class="homehint">原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。</p>':'')+body;
     bindRWLevel(list);
     list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);render();scrollRWTop()});
     list.querySelectorAll('[data-diktep]').forEach(el=>el.onclick=()=>{
       const ep=EPS.find(x=>x.id===el.dataset.diktep);if(!ep)return;
+      skill='listen';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
+    list.querySelectorAll('[data-diktplay]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();
+      const ep=EPS.find(x=>x.id===el.dataset.diktplay);if(!ep)return;
+      if(playerOpen&&cur&&cur.id===ep.id){closePlayer();render();return}
       skill='listen';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
     return;
   }

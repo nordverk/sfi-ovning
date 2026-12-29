@@ -298,3 +298,9 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 120px)}
 .prow #closeplayer{flex:none;width:36px;height:36px;padding:0}
 @media(min-width:560px){.prow .subseg{flex:none}.prow .subseg button{flex:none;padding:0 11px;font-size:13px}.prow .subseglabel{padding:0 8px;font-size:13px}.prow #speed{margin-inline-start:auto;padding:0 10px;font-size:14px}}
 @media(max-width:380px){.prow .subseglabel{padding:0 4px}.prow .subseg button{padding:0 2px}.prow #speed{padding:0 6px}}
+
+/*20261229-epplay: large play/close button right of episode title (same as tolk-ovning)*/
+.epplay{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:#14532d;color:#fff;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;align-self:center;box-shadow:0 2px 8px rgba(20,83,45,.35)}
+.epplay:hover{background:#166534}.epplay:active{transform:scale(.95)}
+.ep.playing .epplay{background:#16a34a}
+@media(max-width:480px){.epplay{width:46px;height:46px;font-size:18px}}
