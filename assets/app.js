@@ -557,7 +557,7 @@ function syncMediaSession(){
       ['play','pause','previoustrack','nexttrack','seekbackward','seekforward','stop'].forEach(a=>{try{navigator.mediaSession.setActionHandler(a,null)}catch(e){}});
       return;
     }
-    navigator.mediaSession.metadata=new MediaMetadata({title:cur.title,artist:CFG.kind==='sfi'?'SFI 瑞典语练习':'瑞典语口译练习 · Kontakttolk',album:[cur.domain_zh,cur.group].filter(Boolean).join(' · ')});
+    navigator.mediaSession.metadata=new MediaMetadata({title:cur.title,artist:CFG.kind==='sfi'?'Svenska övning · 瑞典语练习':'瑞典语口译练习 · Kontakttolk',album:[cur.domain_zh,cur.group].filter(Boolean).join(' · ')});
     const set=(a,fn)=>{try{navigator.mediaSession.setActionHandler(a,fn)}catch(e){}};
     set('play',()=>{cancelAutoNext();audio.play().catch(()=>{})});
     set('pause',()=>audio.pause());
