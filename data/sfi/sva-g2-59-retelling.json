@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-59-retelling",
+ "episode": 59,
+ "mode": "retelling",
+ "title_zh": "文学复述：夏天的自行车",
+ "title_sv": "Sam och cykeln",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-59-retelling.mp3",
+ "duration": 418.19,
+ "turns": [
+  {
+   "prompt_sv": "Sam fick sin första riktiga cykel den sommaren han fyllde tolv år. Den var röd, begagnad och hade en ringklocka som lät som en fågel.",
+   "model_sv": "Sam fick en röd begagnad cykel när han fyllde tolv, med en ringklocka som en fågel.",
+   "zh": "Sam 十二岁得到红色二手自行车，铃声像鸟。"
+  },
+  {
+   "prompt_sv": "Med cykeln blev världen plötsligt större än gatan där han alltid hade lekt. Han kunde nå sjön, skogen och kompisarna i nästa by.",
+   "model_sv": "Med cykeln blev världen större och Sam nådde sjön, skogen och kompisarna i nästa by.",
+   "zh": "有了自行车世界变大，Sam 能到湖、森林和邻村朋友处。"
+  },
+  {
+   "prompt_sv": "Varje morgon packade han smörgåsar och cyklade iväg innan föräldrarna hade vaknat ordentligt på morgonen. Friheten smakade sommar, damm och varmt gräs.",
+   "model_sv": "Sam packade smörgåsar och cyklade iväg tidigt; friheten smakade sommar och varmt gräs.",
+   "zh": "Sam 带三明治清晨出发，自由有夏天和暖草味。"
+  },
+  {
+   "prompt_sv": "En dag punkterades däcket långt hemifrån, mitt på den tomma grusvägen i värmen. Sam satte sig i diket och visste inte vad han skulle göra.",
+   "model_sv": "En dag punkterades däcket långt hemifrån och Sam visste inte vad han skulle göra.",
+   "zh": "一天车胎在远离家处爆了，Sam 不知所措。"
+  },
+  {
+   "prompt_sv": "En äldre man på traktor stannade och hjälpte honom laga däcket med enkla verktyg. Han lärde Sam att alltid ha lappsaker med sig.",
+   "model_sv": "En man på traktor hjälpte Sam laga däcket och lärde honom ha lappsaker med sig.",
+   "zh": "拖拉机上的老人帮 Sam 补胎，教他带补胎工具。"
+  },
+  {
+   "prompt_sv": "Efteråt cyklade Sam långsammare och tittade mer på landskapet omkring sig på vägen. Han upptäckte blommor, fåglar och stigar han aldrig sett förut.",
+   "model_sv": "Sam cyklade långsammare efteråt och upptäckte blommor, fåglar och nya stigar längs vägen.",
+   "zh": "此后 Sam 骑得慢些，发现花鸟和新小径。"
+  },
+  {
+   "prompt_sv": "I slutet av sommaren cyklade han och Sara hela vägen till havet och tillbaka. De var trötta, solbrända och mycket stolta över bedriften.",
+   "model_sv": "Sam och Sara cyklade till havet och tillbaka, trötta, solbrända och stolta över bedriften.",
+   "zh": "Sam 和 Sara 骑到海边再回来，疲惫晒黑自豪。"
+  },
+  {
+   "prompt_sv": "När hösten kom ställdes cykeln i garaget, men Sam putsade den varje vecka ändå. Han drömde om nästa sommars längre resor.",
+   "model_sv": "På hösten putsade Sam cykeln i garaget varje vecka och drömde om nästa sommar.",
+   "zh": "秋天 Sam 每周擦车库里的车，梦想明年夏天。"
+  },
+  {
+   "prompt_sv": "Åren gick och cykeln blev för liten, så den gavs till en yngre kusin. Sam såg den rulla iväg med samma glada ringklocka.",
+   "model_sv": "Cykeln blev för liten och gavs till en kusin, med samma glada ringklocka kvar.",
+   "zh": "自行车太小给了表弟，铃声依旧欢快。"
+  },
+  {
+   "prompt_sv": "Som vuxen köpte Sam en ny cykel, men den röda förblev hans viktigaste. Den hade lärt honom att frihet börjar med ett första tramp.",
+   "model_sv": "Som vuxen köpte Sam en ny cykel, men den röda lärde honom att frihet börjar med ett tramp.",
+   "zh": "成年 Sam 买新车，但红车教他自由始于第一脚踏。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sam fick sin första riktiga cykel den sommaren han fyllde tolv år. Den var röd, begagnad och hade en ringklocka som lät som en fågel.",
+   "answer_start": 33.86,
+   "answer_lang": "sv",
+   "answer_text": "Sam fick en röd begagnad cykel när han fyllde tolv, med en ringklocka som en fågel.",
+   "zh": "Sam 十二岁得到红色二手自行车，铃声像鸟。",
+   "end": 40.22
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.72,
+   "orig_lang": "sv",
+   "orig_text": "Med cykeln blev världen plötsligt större än gatan där han alltid hade lekt. Han kunde nå sjön, skogen och kompisarna i nästa by.",
+   "answer_start": 74.68,
+   "answer_lang": "sv",
+   "answer_text": "Med cykeln blev världen större och Sam nådde sjön, skogen och kompisarna i nästa by.",
+   "zh": "有了自行车世界变大，Sam 能到湖、森林和邻村朋友处。",
+   "end": 81.19
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 82.69,
+   "orig_lang": "sv",
+   "orig_text": "Varje morgon packade han smörgåsar och cyklade iväg innan föräldrarna hade vaknat ordentligt på morgonen. Friheten smakade sommar, damm och varmt gräs.",
+   "answer_start": 119.3,
+   "answer_lang": "sv",
+   "answer_text": "Sam packade smörgåsar och cyklade iväg tidigt; friheten smakade sommar och varmt gräs.",
+   "zh": "Sam 带三明治清晨出发，自由有夏天和暖草味。",
+   "end": 126.81
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.31,
+   "orig_lang": "sv",
+   "orig_text": "En dag punkterades däcket långt hemifrån, mitt på den tomma grusvägen i värmen. Sam satte sig i diket och visste inte vad han skulle göra.",
+   "answer_start": 161.84,
+   "answer_lang": "sv",
+   "answer_text": "En dag punkterades däcket långt hemifrån och Sam visste inte vad han skulle göra.",
+   "zh": "一天车胎在远离家处爆了，Sam 不知所措。",
+   "end": 167.65
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 169.15,
+   "orig_lang": "sv",
+   "orig_text": "En äldre man på traktor stannade och hjälpte honom laga däcket med enkla verktyg. Han lärde Sam att alltid ha lappsaker med sig.",
+   "answer_start": 200.24,
+   "answer_lang": "sv",
+   "answer_text": "En man på traktor hjälpte Sam laga däcket och lärde honom ha lappsaker med sig.",
+   "zh": "拖拉机上的老人帮 Sam 补胎，教他带补胎工具。",
+   "end": 205.9
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 207.4,
+   "orig_lang": "sv",
+   "orig_text": "Efteråt cyklade Sam långsammare och tittade mer på landskapet omkring sig på vägen. Han upptäckte blommor, fåglar och stigar han aldrig sett förut.",
+   "answer_start": 243.58,
+   "answer_lang": "sv",
+   "answer_text": "Sam cyklade långsammare efteråt och upptäckte blommor, fåglar och nya stigar längs vägen.",
+   "zh": "此后 Sam 骑得慢些，发现花鸟和新小径。",
+   "end": 251.0
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 252.5,
+   "orig_lang": "sv",
+   "orig_text": "I slutet av sommaren cyklade han och Sara hela vägen till havet och tillbaka. De var trötta, solbrända och mycket stolta över bedriften.",
+   "answer_start": 287.42,
+   "answer_lang": "sv",
+   "answer_text": "Sam och Sara cyklade till havet och tillbaka, trötta, solbrända och stolta över bedriften.",
+   "zh": "Sam 和 Sara 骑到海边再回来，疲惫晒黑自豪。",
+   "end": 295.31
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 296.81,
+   "orig_lang": "sv",
+   "orig_text": "När hösten kom ställdes cykeln i garaget, men Sam putsade den varje vecka ändå. Han drömde om nästa sommars längre resor.",
+   "answer_start": 328.96,
+   "answer_lang": "sv",
+   "answer_text": "På hösten putsade Sam cykeln i garaget varje vecka och drömde om nästa sommar.",
+   "zh": "秋天 Sam 每周擦车库里的车，梦想明年夏天。",
+   "end": 334.84
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 336.34,
+   "orig_lang": "sv",
+   "orig_text": "Åren gick och cykeln blev för liten, så den gavs till en yngre kusin. Sam såg den rulla iväg med samma glada ringklocka.",
+   "answer_start": 368.0,
+   "answer_lang": "sv",
+   "answer_text": "Cykeln blev för liten och gavs till en kusin, med samma glada ringklocka kvar.",
+   "zh": "自行车太小给了表弟，铃声依旧欢快。",
+   "end": 374.26
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 375.76,
+   "orig_lang": "sv",
+   "orig_text": "Som vuxen köpte Sam en ny cykel, men den röda förblev hans viktigaste. Den hade lärt honom att frihet börjar med ett första tramp.",
+   "answer_start": 409.62,
+   "answer_lang": "sv",
+   "answer_text": "Som vuxen köpte Sam en ny cykel, men den röda lärde honom att frihet börjar med ett tramp.",
+   "zh": "成年 Sam 买新车，但红车教他自由始于第一脚踏。",
+   "end": 416.22
+  }
+ ]
+}

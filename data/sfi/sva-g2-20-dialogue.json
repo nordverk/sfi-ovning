@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-20-dialogue",
+ "episode": 20,
+ "mode": "dialogue",
+ "title_zh": "讨论：未来与价值观",
+ "title_sv": "Framtid och värderingar",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-20-dialogue.mp3",
+ "duration": 376.95,
+ "turns": [
+  {
+   "prompt_sv": "Sam frågar om arbete i framtiden verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
+   "model_sv": "Slutligen visar diskussionen om arbete i framtiden att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：如何看待未来工作的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Vad skulle hända om lycka och materiell standard helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
+   "model_sv": "När det gäller lycka och materiell standard finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：幸福与物质标准如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för ansvar för kommande generationer, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "model_sv": "Jag anser att ansvar för kommande generationer kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：对后代责任是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Är det rättvist att alla betalar lika mycket för frihet och trygghet i samhället, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "model_sv": "Trots att frihet och trygghet i samhället ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：社会自由与安全的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Vilken roll spelar medierna för bilden av kunskap i informationssamhället, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "model_sv": "Till exempel kan kunskap i informationssamhället påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：信息社会知识关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Om hopp inför klimatförändringar blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar hopp inför klimatförändringar, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：如何改善气候变化希望而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Hur kan vi diskutera gemenskap i digital tid med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "model_sv": "Å andra sidan kan gemenskap i digital tid leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：研究对数字时代社区有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Vad är det starkaste argumentet för meningsfull fritid för alla, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "model_sv": "Dessutom är det viktigt att fråga dem som berörs av meningsfull fritid för alla, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：有意义休闲如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "På vilket sätt hänger etik inom vetenskapen ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "model_sv": "Om vi förändrar etik inom vetenskapen för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：若你决定科学伦理会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller drömmar om ett bättre samhälle och andra viktiga behov?",
+   "model_sv": "Vissa menar att drömmar om ett bättre samhälle främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：为何更好社会梦想引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sam frågar om arbete i framtiden verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
+   "answer_start": 24.32,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen visar diskussionen om arbete i framtiden att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：如何看待未来工作的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 35.55
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.05,
+   "orig_lang": "sv",
+   "orig_text": "Vad skulle hända om lycka och materiell standard helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
+   "answer_start": 61.3,
+   "answer_lang": "sv",
+   "answer_text": "När det gäller lycka och materiell standard finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：幸福与物质标准如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 70.95
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.45,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan skolan och arbetslivet förbereda människor för ansvar för kommande generationer, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "answer_start": 98.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att ansvar för kommande generationer kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：对后代责任是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 109.02
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.52,
+   "orig_lang": "sv",
+   "orig_text": "Är det rättvist att alla betalar lika mycket för frihet och trygghet i samhället, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "answer_start": 137.23,
+   "answer_lang": "sv",
+   "answer_text": "Trots att frihet och trygghet i samhället ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：社会自由与安全的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 148.49
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 149.99,
+   "orig_lang": "sv",
+   "orig_text": "Vilken roll spelar medierna för bilden av kunskap i informationssamhället, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "answer_start": 174.37,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan kunskap i informationssamhället påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：信息社会知识关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 184.73
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 186.23,
+   "orig_lang": "sv",
+   "orig_text": "Om hopp inför klimatförändringar blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "answer_start": 213.47,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar hopp inför klimatförändringar, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：如何改善气候变化希望而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 226.26
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 227.76,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi diskutera gemenskap i digital tid med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "answer_start": 252.53,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan kan gemenskap i digital tid leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：研究对数字时代社区有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 263.18
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 264.68,
+   "orig_lang": "sv",
+   "orig_text": "Vad är det starkaste argumentet för meningsfull fritid för alla, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "answer_start": 289.71,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom är det viktigt att fråga dem som berörs av meningsfull fritid för alla, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：有意义休闲如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 300.56
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 302.06,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt hänger etik inom vetenskapen ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "answer_start": 326.89,
+   "answer_lang": "sv",
+   "answer_text": "Om vi förändrar etik inom vetenskapen för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：若你决定科学伦理会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 338.22
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 339.72,
+   "orig_lang": "sv",
+   "orig_text": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller drömmar om ett bättre samhälle och andra viktiga behov?",
+   "answer_start": 364.62,
+   "answer_lang": "sv",
+   "answer_text": "Vissa menar att drömmar om ett bättre samhälle främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：为何更好社会梦想引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 374.99
+  }
+ ]
+}

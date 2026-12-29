@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-48-retelling",
+ "episode": 48,
+ "mode": "retelling",
+ "title_zh": "新闻复述：本地戏剧节",
+ "title_sv": "Lokal teaterfestival lockar publik",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-48-retelling.mp3",
+ "duration": 457.35,
+ "turns": [
+  {
+   "prompt_sv": "Stadens teaterfestival öppnade på torsdagen med föreställningar på torg, skolor och små scener. Amatörer och professionella skådespelare uppträder sida vid sida under helgen.",
+   "model_sv": "Teaterfestivalen öppnade på torsdagen med amatörer och proffs på torg, skolor och små scener.",
+   "zh": "戏剧节周四开幕，业余与专业演员在广场学校小舞台演出。"
+  },
+  {
+   "prompt_sv": "Årets tema är hem och tillhörighet, vilket speglas i pjäser om migration, familj och barndom. Publiken får också delta i samtal efter föreställningarna.",
+   "model_sv": "Temat hem och tillhörighet syns i pjäser om migration och familj, med samtal efteråt.",
+   "zh": "主题是家与归属，剧目谈迁移家庭，演出后有讨论。"
+  },
+  {
+   "prompt_sv": "En ung regissör berättar att festivalen ger nya röster chans att nå en större publik. Utan festivalen hade hennes pjäs aldrig satts upp offentligt.",
+   "model_sv": "Festivalen ger nya röster publik, och en ung regissörs pjäs sätts upp offentligt tack vare den.",
+   "zh": "节日让新声音有观众，年轻导演的剧得以公演。"
+  },
+  {
+   "prompt_sv": "Biljetterna är billiga och flera föreställningar är gratis för att alla ska kunna delta. Kommunen stöder festivalen ekonomiskt tillsammans med lokala sponsorer.",
+   "model_sv": "Billiga och gratis föreställningar ska göra festivalen tillgänglig, med stöd från kommunen och sponsorer.",
+   "zh": "票价低且多场免费，市镇和赞助商支持。"
+  },
+  {
+   "prompt_sv": "Kritiker har berömt bredden men önskar bättre ljud på utomhusscenerna där vinden störde dialogen. Arrangörerna lovar förbättringar redan till nästa års festival.",
+   "model_sv": "Kritiker berömmer bredden men vill ha bättre ljud utomhus, vilket arrangörerna lovar förbättra.",
+   "zh": "评论家赞丰富性但希望户外音响更好，主办方承诺改进。"
+  },
+  {
+   "prompt_sv": "Barnteatern lockade fullsatta salonger, och efteråt fick barnen prova kostymer och smink. Föräldrarna uppskattade att föreställningarna var korta och engagerande.",
+   "model_sv": "Barnteatern var fullsatt, och barnen fick prova kostymer efter de korta föreställningarna.",
+   "zh": "儿童剧场满座，孩子演出后试服装。"
+  },
+  {
+   "prompt_sv": "Festivalen skapar också arbetstillfällen för tekniker, caféer och hotell under en intensiv helg. Handlare i centrum rapporterar betydligt fler kunder än vanligt.",
+   "model_sv": "Festivalen skapar jobb och fler kunder för tekniker, caféer, hotell och handlare i centrum.",
+   "zh": "节日为技术人员、咖啡馆、酒店和商家带来工作与顾客。"
+  },
+  {
+   "prompt_sv": "En pjäs på flera språk blev särskilt uppmärksammad eftersom publiken förstod handlingen genom musik och rörelser. Den visade att teater kan överbrygga språkbarriärer.",
+   "model_sv": "En flerspråkig pjäs visade genom musik och rörelser att teater kan överbrygga språkbarriärer.",
+   "zh": "多语言剧通过音乐动作跨越语言障碍。"
+  },
+  {
+   "prompt_sv": "Volontärer sköter biljetter, vägledning och kaffeservering och är festivalens osynliga hjältar enligt arrangören Sam. Utan dem skulle helgen vara omöjlig att genomföra.",
+   "model_sv": "Volontärerna sköter biljetter och servering och är enligt Sam festivalens osynliga hjältar.",
+   "zh": "志愿者负责票务餐饮，Sam 称他们是无名英雄。"
+  },
+  {
+   "prompt_sv": "På söndagen avslutas festivalen med en parad genom centrum och pris till bästa amatörgrupp. Redan nu planeras nästa års tema och nya samarbeten.",
+   "model_sv": "Festivalen avslutas med parad och pris till bästa amatörgrupp, och nästa år planeras redan.",
+   "zh": "节日以游行和最佳业余组奖结束，已计划明年。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Stadens teaterfestival öppnade på torsdagen med föreställningar på torg, skolor och små scener. Amatörer och professionella skådespelare uppträder sida vid sida under helgen.",
+   "answer_start": 37.69,
+   "answer_lang": "sv",
+   "answer_text": "Teaterfestivalen öppnade på torsdagen med amatörer och proffs på torg, skolor och små scener.",
+   "zh": "戏剧节周四开幕，业余与专业演员在广场学校小舞台演出。",
+   "end": 45.28
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.78,
+   "orig_lang": "sv",
+   "orig_text": "Årets tema är hem och tillhörighet, vilket speglas i pjäser om migration, familj och barndom. Publiken får också delta i samtal efter föreställningarna.",
+   "answer_start": 83.53,
+   "answer_lang": "sv",
+   "answer_text": "Temat hem och tillhörighet syns i pjäser om migration och familj, med samtal efteråt.",
+   "zh": "主题是家与归属，剧目谈迁移家庭，演出后有讨论。",
+   "end": 90.71
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.21,
+   "orig_lang": "sv",
+   "orig_text": "En ung regissör berättar att festivalen ger nya röster chans att nå en större publik. Utan festivalen hade hennes pjäs aldrig satts upp offentligt.",
+   "answer_start": 128.08,
+   "answer_lang": "sv",
+   "answer_text": "Festivalen ger nya röster publik, och en ung regissörs pjäs sätts upp offentligt tack vare den.",
+   "zh": "节日让新声音有观众，年轻导演的剧得以公演。",
+   "end": 135.71
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 137.21,
+   "orig_lang": "sv",
+   "orig_text": "Biljetterna är billiga och flera föreställningar är gratis för att alla ska kunna delta. Kommunen stöder festivalen ekonomiskt tillsammans med lokala sponsorer.",
+   "answer_start": 173.58,
+   "answer_lang": "sv",
+   "answer_text": "Billiga och gratis föreställningar ska göra festivalen tillgänglig, med stöd från kommunen och sponsorer.",
+   "zh": "票价低且多场免费，市镇和赞助商支持。",
+   "end": 181.55
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 183.05,
+   "orig_lang": "sv",
+   "orig_text": "Kritiker har berömt bredden men önskar bättre ljud på utomhusscenerna där vinden störde dialogen. Arrangörerna lovar förbättringar redan till nästa års festival.",
+   "answer_start": 219.92,
+   "answer_lang": "sv",
+   "answer_text": "Kritiker berömmer bredden men vill ha bättre ljud utomhus, vilket arrangörerna lovar förbättra.",
+   "zh": "评论家赞丰富性但希望户外音响更好，主办方承诺改进。",
+   "end": 227.51
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 229.01,
+   "orig_lang": "sv",
+   "orig_text": "Barnteatern lockade fullsatta salonger, och efteråt fick barnen prova kostymer och smink. Föräldrarna uppskattade att föreställningarna var korta och engagerande.",
+   "answer_start": 265.6,
+   "answer_lang": "sv",
+   "answer_text": "Barnteatern var fullsatt, och barnen fick prova kostymer efter de korta föreställningarna.",
+   "zh": "儿童剧场满座，孩子演出后试服装。",
+   "end": 272.44
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 273.94,
+   "orig_lang": "sv",
+   "orig_text": "Festivalen skapar också arbetstillfällen för tekniker, caféer och hotell under en intensiv helg. Handlare i centrum rapporterar betydligt fler kunder än vanligt.",
+   "answer_start": 310.79,
+   "answer_lang": "sv",
+   "answer_text": "Festivalen skapar jobb och fler kunder för tekniker, caféer, hotell och handlare i centrum.",
+   "zh": "节日为技术人员、咖啡馆、酒店和商家带来工作与顾客。",
+   "end": 318.78
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 320.28,
+   "orig_lang": "sv",
+   "orig_text": "En pjäs på flera språk blev särskilt uppmärksammad eftersom publiken förstod handlingen genom musik och rörelser. Den visade att teater kan överbrygga språkbarriärer.",
+   "answer_start": 357.28,
+   "answer_lang": "sv",
+   "answer_text": "En flerspråkig pjäs visade genom musik och rörelser att teater kan överbrygga språkbarriärer.",
+   "zh": "多语言剧通过音乐动作跨越语言障碍。",
+   "end": 364.48
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 365.98,
+   "orig_lang": "sv",
+   "orig_text": "Volontärer sköter biljetter, vägledning och kaffeservering och är festivalens osynliga hjältar enligt arrangören Sam. Utan dem skulle helgen vara omöjlig att genomföra.",
+   "answer_start": 403.38,
+   "answer_lang": "sv",
+   "answer_text": "Volontärerna sköter biljetter och servering och är enligt Sam festivalens osynliga hjältar.",
+   "zh": "志愿者负责票务餐饮，Sam 称他们是无名英雄。",
+   "end": 410.03
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 411.53,
+   "orig_lang": "sv",
+   "orig_text": "På söndagen avslutas festivalen med en parad genom centrum och pris till bästa amatörgrupp. Redan nu planeras nästa års tema och nya samarbeten.",
+   "answer_start": 447.73,
+   "answer_lang": "sv",
+   "answer_text": "Festivalen avslutas med parad och pris till bästa amatörgrupp, och nästa år planeras redan.",
+   "zh": "节日以游行和最佳业余组奖结束，已计划明年。",
+   "end": 455.39
+  }
+ ]
+}

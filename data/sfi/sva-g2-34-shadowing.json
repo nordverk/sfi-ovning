@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-34-shadowing",
+ "episode": 34,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：一次难忘的旅行",
+ "title_sv": "En resa jag minns",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-34-shadowing.mp3",
+ "duration": 241.07,
+ "turns": [
+  {
+   "prompt_sv": "För två år sedan reste jag med tåg genom landet tillsammans med Alex, och resan blev ett minne för livet.",
+   "model_sv": "För två år sedan reste jag med tåg genom landet tillsammans med Alex, och resan blev ett minne för livet.",
+   "zh": "两年前我和 Alex 坐火车穿越全国，成了终生回忆。"
+  },
+  {
+   "prompt_sv": "Vi började tidigt på morgonen med kaffe, kartor och en ryggsäck full av smörgåsar, frukt och varma kläder.",
+   "model_sv": "Vi började tidigt på morgonen med kaffe, kartor och en ryggsäck full av smörgåsar, frukt och varma kläder.",
+   "zh": "我们清晨出发，带咖啡、地图和装满食物衣物的背包。"
+  },
+  {
+   "prompt_sv": "Genom fönstret såg vi sjöar, röda stugor och ändlösa skogar som sakta förändrades när vi kom längre norrut.",
+   "model_sv": "Genom fönstret såg vi sjöar, röda stugor och ändlösa skogar som sakta förändrades när vi kom längre norrut.",
+   "zh": "透过车窗我们看到湖、红木屋和无尽森林，越往北越不同。"
+  },
+  {
+   "prompt_sv": "I en liten stad stannade vi över natten och åt middag på ett enkelt värdshus nära den gamla stationen.",
+   "model_sv": "I en liten stad stannade vi över natten och åt middag på ett enkelt värdshus nära den gamla stationen.",
+   "zh": "我们在小城过夜，在老车站旁的简朴旅店吃晚饭。"
+  },
+  {
+   "prompt_sv": "Där träffade vi en äldre kvinna som berättade historier om järnvägen och om människor som hade rest förr.",
+   "model_sv": "Där träffade vi en äldre kvinna som berättade historier om järnvägen och om människor som hade rest förr.",
+   "zh": "在那里一位老妇人讲了铁路和从前旅客的故事。"
+  },
+  {
+   "prompt_sv": "Nästa dag regnade det kraftigt, men vi skrattade ändå när vi sprang mellan museet, torget och det lilla caféet.",
+   "model_sv": "Nästa dag regnade det kraftigt, men vi skrattade ändå när vi sprang mellan museet, torget och det lilla caféet.",
+   "zh": "第二天下大雨，我们在博物馆、广场和小咖啡馆间奔跑大笑。"
+  },
+  {
+   "prompt_sv": "Det finaste ögonblicket var när solen gick ner över fjällen och hela himlen blev rosa, orange och guld.",
+   "model_sv": "Det finaste ögonblicket var när solen gick ner över fjällen och hela himlen blev rosa, orange och guld.",
+   "zh": "最美的时刻是夕阳落在山上，天空粉、橙、金。"
+  },
+  {
+   "prompt_sv": "Resan lärde mig att man inte behöver åka långt bort för att upptäcka nya platser och möta intressanta människor.",
+   "model_sv": "Resan lärde mig att man inte behöver åka långt bort för att upptäcka nya platser och möta intressanta människor.",
+   "zh": "旅行让我明白，不必远行也能发现新地方、遇见有趣的人。"
+  },
+  {
+   "prompt_sv": "Dessutom fick jag öva min svenska varje dag, eftersom vi pratade med personal, resenärer och nya bekanta överallt.",
+   "model_sv": "Dessutom fick jag öva min svenska varje dag, eftersom vi pratade med personal, resenärer och nya bekanta överallt.",
+   "zh": "而且我每天练瑞典语，和工作人员、旅客、新朋友交谈。"
+  },
+  {
+   "prompt_sv": "Om jag får chansen igen vill jag göra samma resa på vintern och se landskapet täckt av vit snö.",
+   "model_sv": "Om jag får chansen igen vill jag göra samma resa på vintern och se landskapet täckt av vit snö.",
+   "zh": "如果有机会，我想冬天再走一遍，看白雪覆盖的景色。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "För två år sedan reste jag med tåg genom landet tillsammans med Alex, och resan blev ett minne för livet.",
+   "answer_start": 14.52,
+   "answer_lang": "sv",
+   "answer_text": "För två år sedan reste jag med tåg genom landet tillsammans med Alex, och resan blev ett minne för livet.",
+   "zh": "两年前我和 Alex 坐火车穿越全国，成了终生回忆。",
+   "end": 21.76
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.26,
+   "orig_lang": "sv",
+   "orig_text": "Vi började tidigt på morgonen med kaffe, kartor och en ryggsäck full av smörgåsar, frukt och varma kläder.",
+   "answer_start": 39.19,
+   "answer_lang": "sv",
+   "answer_text": "Vi började tidigt på morgonen med kaffe, kartor och en ryggsäck full av smörgåsar, frukt och varma kläder.",
+   "zh": "我们清晨出发，带咖啡、地图和装满食物衣物的背包。",
+   "end": 47.47
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.97,
+   "orig_lang": "sv",
+   "orig_text": "Genom fönstret såg vi sjöar, röda stugor och ändlösa skogar som sakta förändrades när vi kom längre norrut.",
+   "answer_start": 65.35,
+   "answer_lang": "sv",
+   "answer_text": "Genom fönstret såg vi sjöar, röda stugor och ändlösa skogar som sakta förändrades när vi kom längre norrut.",
+   "zh": "透过车窗我们看到湖、红木屋和无尽森林，越往北越不同。",
+   "end": 73.7
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.2,
+   "orig_lang": "sv",
+   "orig_text": "I en liten stad stannade vi över natten och åt middag på ett enkelt värdshus nära den gamla stationen.",
+   "answer_start": 89.17,
+   "answer_lang": "sv",
+   "answer_text": "I en liten stad stannade vi över natten och åt middag på ett enkelt värdshus nära den gamla stationen.",
+   "zh": "我们在小城过夜，在老车站旁的简朴旅店吃晚饭。",
+   "end": 96.1
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 97.6,
+   "orig_lang": "sv",
+   "orig_text": "Där träffade vi en äldre kvinna som berättade historier om järnvägen och om människor som hade rest förr.",
+   "answer_start": 111.51,
+   "answer_lang": "sv",
+   "answer_text": "Där träffade vi en äldre kvinna som berättade historier om järnvägen och om människor som hade rest förr.",
+   "zh": "在那里一位老妇人讲了铁路和从前旅客的故事。",
+   "end": 118.55
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.05,
+   "orig_lang": "sv",
+   "orig_text": "Nästa dag regnade det kraftigt, men vi skrattade ändå när vi sprang mellan museet, torget och det lilla caféet.",
+   "answer_start": 136.22,
+   "answer_lang": "sv",
+   "answer_text": "Nästa dag regnade det kraftigt, men vi skrattade ändå när vi sprang mellan museet, torget och det lilla caféet.",
+   "zh": "第二天下大雨，我们在博物馆、广场和小咖啡馆间奔跑大笑。",
+   "end": 144.0
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 145.5,
+   "orig_lang": "sv",
+   "orig_text": "Det finaste ögonblicket var när solen gick ner över fjällen och hela himlen blev rosa, orange och guld.",
+   "answer_start": 160.22,
+   "answer_lang": "sv",
+   "answer_text": "Det finaste ögonblicket var när solen gick ner över fjällen och hela himlen blev rosa, orange och guld.",
+   "zh": "最美的时刻是夕阳落在山上，天空粉、橙、金。",
+   "end": 167.85
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 169.35,
+   "orig_lang": "sv",
+   "orig_text": "Resan lärde mig att man inte behöver åka långt bort för att upptäcka nya platser och möta intressanta människor.",
+   "answer_start": 183.87,
+   "answer_lang": "sv",
+   "answer_text": "Resan lärde mig att man inte behöver åka långt bort för att upptäcka nya platser och möta intressanta människor.",
+   "zh": "旅行让我明白，不必远行也能发现新地方、遇见有趣的人。",
+   "end": 190.9
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 192.4,
+   "orig_lang": "sv",
+   "orig_text": "Dessutom fick jag öva min svenska varje dag, eftersom vi pratade med personal, resenärer och nya bekanta överallt.",
+   "answer_start": 208.98,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom fick jag öva min svenska varje dag, eftersom vi pratade med personal, resenärer och nya bekanta överallt.",
+   "zh": "而且我每天练瑞典语，和工作人员、旅客、新朋友交谈。",
+   "end": 217.52
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 219.02,
+   "orig_lang": "sv",
+   "orig_text": "Om jag får chansen igen vill jag göra samma resa på vintern och se landskapet täckt av vit snö.",
+   "answer_start": 232.53,
+   "answer_lang": "sv",
+   "answer_text": "Om jag får chansen igen vill jag göra samma resa på vintern och se landskapet täckt av vit snö.",
+   "zh": "如果有机会，我想冬天再走一遍，看白雪覆盖的景色。",
+   "end": 239.11
+  }
+ ]
+}

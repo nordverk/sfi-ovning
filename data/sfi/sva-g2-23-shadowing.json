@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-23-shadowing",
+ "episode": 23,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：选择职业",
+ "title_sv": "Att välja yrke",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-23-shadowing.mp3",
+ "duration": 290.63,
+ "turns": [
+  {
+   "prompt_sv": "En annan viktig punkt är att intressen och styrkor kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
+   "model_sv": "En annan viktig punkt är att intressen och styrkor kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
+   "zh": "今天我将介绍兴趣优势，并说明它为何对我和许多人重要。"
+  },
+  {
+   "prompt_sv": "Genom att förstå utbildning och praktik bättre kan vi fatta klokare beslut hemma, på arbetet och i de samhällen där vi lever tillsammans.",
+   "model_sv": "Genom att förstå utbildning och praktik bättre kan vi fatta klokare beslut hemma, på arbetet och i de samhällen där vi lever tillsammans.",
+   "zh": "想到教育实习时，我意识到日常小改变对未来和社区意义重大。"
+  },
+  {
+   "prompt_sv": "I slutet av min presentation vill jag sammanfatta varför arbetsmarknadens behov förtjänar vår uppmärksamhet och hur vi kan gå vidare med frågan.",
+   "model_sv": "I slutet av min presentation vill jag sammanfatta varför arbetsmarknadens behov förtjänar vår uppmärksamhet och hur vi kan gå vidare med frågan.",
+   "zh": "首先我用简单例子描述就业市场需求，让听众能跟上演讲。"
+  },
+  {
+   "prompt_sv": "Tack för att ni lyssnar när jag berättar om lön och arbetstider, ett ämne som jag hoppas väcker både tankar och samtal efteråt.",
+   "model_sv": "Tack för att ni lyssnar när jag berättar om lön och arbetstider, ett ämne som jag hoppas väcker både tankar och samtal efteråt.",
+   "zh": "我选择工资工时的重要原因是它影响我们的选择、习惯和关系。"
+  },
+  {
+   "prompt_sv": "Personligen har möjlighet att utvecklas lärt mig att nyfikenhet och respekt ofta öppnar dörrar som rädsla och fördomar annars skulle hålla stängda för oss.",
+   "model_sv": "Personligen har möjlighet att utvecklas lärt mig att nyfikenhet och respekt ofta öppnar dörrar som rädsla och fördomar annars skulle hålla stängda för oss.",
+   "zh": "仔细看发展机会，会看到需要知识、耐心与合作的机会和挑战。"
+  },
+  {
+   "prompt_sv": "Slutligen vill jag säga att balans i livet påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
+   "model_sv": "Slutligen vill jag säga att balans i livet påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
+   "zh": "日常生活中我多方面感受到生活平衡，尤其与不同背景的人相遇时。"
+  },
+  {
+   "prompt_sv": "Alex brukar säga att samarbete med andra börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
+   "model_sv": "Alex brukar säga att samarbete med andra börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
+   "zh": "此外与人合作能教会我们责任，因为决定常影响他人。"
+  },
+  {
+   "prompt_sv": "Sam och Sara diskuterade ansvar i yrket under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "model_sv": "Sam och Sara diskuterade ansvar i yrket under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "zh": "一个普通日子的例子说明职业责任的重要性，小选择带来大不同。"
+  },
+  {
+   "prompt_sv": "När solen går ner över staden tänker jag på nya yrken i framtiden och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "model_sv": "När solen går ner över staden tänker jag på nya yrken i framtiden och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "zh": "同时要记住未来新职业各地不同，受地点、文化和条件影响。"
+  },
+  {
+   "prompt_sv": "I skolan, på arbetet och hemma möter vi mod att byta bana i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "model_sv": "I skolan, på arbetet och hemma möter vi mod att byta bana i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "zh": "因此在决定对勇于转行的看法前，应倾听不同声音。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "En annan viktig punkt är att intressen och styrkor kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
+   "answer_start": 20.31,
+   "answer_lang": "sv",
+   "answer_text": "En annan viktig punkt är att intressen och styrkor kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
+   "zh": "今天我将介绍兴趣优势，并说明它为何对我和许多人重要。",
+   "end": 30.78
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 32.28,
+   "orig_lang": "sv",
+   "orig_text": "Genom att förstå utbildning och praktik bättre kan vi fatta klokare beslut hemma, på arbetet och i de samhällen där vi lever tillsammans.",
+   "answer_start": 50.07,
+   "answer_lang": "sv",
+   "answer_text": "Genom att förstå utbildning och praktik bättre kan vi fatta klokare beslut hemma, på arbetet och i de samhällen där vi lever tillsammans.",
+   "zh": "想到教育实习时，我意识到日常小改变对未来和社区意义重大。",
+   "end": 59.31
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.81,
+   "orig_lang": "sv",
+   "orig_text": "I slutet av min presentation vill jag sammanfatta varför arbetsmarknadens behov förtjänar vår uppmärksamhet och hur vi kan gå vidare med frågan.",
+   "answer_start": 79.31,
+   "answer_lang": "sv",
+   "answer_text": "I slutet av min presentation vill jag sammanfatta varför arbetsmarknadens behov förtjänar vår uppmärksamhet och hur vi kan gå vidare med frågan.",
+   "zh": "首先我用简单例子描述就业市场需求，让听众能跟上演讲。",
+   "end": 88.47
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.97,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att ni lyssnar när jag berättar om lön och arbetstider, ett ämne som jag hoppas väcker både tankar och samtal efteråt.",
+   "answer_start": 106.61,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att ni lyssnar när jag berättar om lön och arbetstider, ett ämne som jag hoppas väcker både tankar och samtal efteråt.",
+   "zh": "我选择工资工时的重要原因是它影响我们的选择、习惯和关系。",
+   "end": 115.1
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.6,
+   "orig_lang": "sv",
+   "orig_text": "Personligen har möjlighet att utvecklas lärt mig att nyfikenhet och respekt ofta öppnar dörrar som rädsla och fördomar annars skulle hålla stängda för oss.",
+   "answer_start": 136.56,
+   "answer_lang": "sv",
+   "answer_text": "Personligen har möjlighet att utvecklas lärt mig att nyfikenhet och respekt ofta öppnar dörrar som rädsla och fördomar annars skulle hålla stängda för oss.",
+   "zh": "仔细看发展机会，会看到需要知识、耐心与合作的机会和挑战。",
+   "end": 146.57
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.07,
+   "orig_lang": "sv",
+   "orig_text": "Slutligen vill jag säga att balans i livet påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
+   "answer_start": 166.47,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen vill jag säga att balans i livet påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
+   "zh": "日常生活中我多方面感受到生活平衡，尤其与不同背景的人相遇时。",
+   "end": 175.3
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 176.8,
+   "orig_lang": "sv",
+   "orig_text": "Alex brukar säga att samarbete med andra börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
+   "answer_start": 192.07,
+   "answer_lang": "sv",
+   "answer_text": "Alex brukar säga att samarbete med andra börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
+   "zh": "此外与人合作能教会我们责任，因为决定常影响他人。",
+   "end": 199.29
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 200.79,
+   "orig_lang": "sv",
+   "orig_text": "Sam och Sara diskuterade ansvar i yrket under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "answer_start": 220.3,
+   "answer_lang": "sv",
+   "answer_text": "Sam och Sara diskuterade ansvar i yrket under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "zh": "一个普通日子的例子说明职业责任的重要性，小选择带来大不同。",
+   "end": 230.19
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 231.69,
+   "orig_lang": "sv",
+   "orig_text": "När solen går ner över staden tänker jag på nya yrken i framtiden och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "answer_start": 249.28,
+   "answer_lang": "sv",
+   "answer_text": "När solen går ner över staden tänker jag på nya yrken i framtiden och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "zh": "同时要记住未来新职业各地不同，受地点、文化和条件影响。",
+   "end": 257.92
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 259.42,
+   "orig_lang": "sv",
+   "orig_text": "I skolan, på arbetet och hemma möter vi mod att byta bana i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "answer_start": 278.92,
+   "answer_lang": "sv",
+   "answer_text": "I skolan, på arbetet och hemma möter vi mod att byta bana i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "zh": "因此在决定对勇于转行的看法前，应倾听不同声音。",
+   "end": 288.67
+  }
+ ]
+}

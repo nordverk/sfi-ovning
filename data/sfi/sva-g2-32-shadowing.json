@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-32-shadowing",
+ "episode": 32,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：我敬佩的人",
+ "title_sv": "En person jag beundrar",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-32-shadowing.mp3",
+ "duration": 228.28,
+ "turns": [
+  {
+   "prompt_sv": "I min presentation ska jag prata om min mormor, eftersom hon är en av de starkaste människor jag känner.",
+   "model_sv": "I min presentation ska jag prata om min mormor, eftersom hon är en av de starkaste människor jag känner.",
+   "zh": "我的演讲讲外婆，因为她是我认识的最坚强的人之一。"
+  },
+  {
+   "prompt_sv": "Hon växte upp i en liten by där familjen hade ont om pengar, men hon slutade aldrig att drömma stort.",
+   "model_sv": "Hon växte upp i en liten by där familjen hade ont om pengar, men hon slutade aldrig att drömma stort.",
+   "zh": "她在小村长大，家里缺钱，但她从未放弃梦想。"
+  },
+  {
+   "prompt_sv": "Som ung arbetade hon på dagen och läste böcker på kvällen, trots att hon ofta var mycket trött.",
+   "model_sv": "Som ung arbetade hon på dagen och läste böcker på kvällen, trots att hon ofta var mycket trött.",
+   "zh": "年轻时她白天工作、晚上读书，尽管常常很累。"
+  },
+  {
+   "prompt_sv": "Senare blev hon lärare och hjälpte många barn att tro på sig själva och våga fortsätta i skolan.",
+   "model_sv": "Senare blev hon lärare och hjälpte många barn att tro på sig själva och våga fortsätta i skolan.",
+   "zh": "后来她成了老师，帮助许多孩子相信自己、继续上学。"
+  },
+  {
+   "prompt_sv": "Det jag beundrar mest är hennes tålamod, för hon lyssnar alltid noga innan hon ger ett råd till någon.",
+   "model_sv": "Det jag beundrar mest är hennes tålamod, för hon lyssnar alltid noga innan hon ger ett råd till någon.",
+   "zh": "我最敬佩她的耐心，她给建议前总是认真倾听。"
+  },
+  {
+   "prompt_sv": "När något går fel för mig brukar hon säga att misstag visar vägen, om man bara lär sig av dem.",
+   "model_sv": "När något går fel för mig brukar hon säga att misstag visar vägen, om man bara lär sig av dem.",
+   "zh": "我出错时她常说，只要吸取教训，错误能指路。"
+  },
+  {
+   "prompt_sv": "Hon lagar också fantastisk mat och samlar hela familjen runt bordet varje gång vi firar något tillsammans hemma.",
+   "model_sv": "Hon lagar också fantastisk mat och samlar hela familjen runt bordet varje gång vi firar något tillsammans hemma.",
+   "zh": "她做饭也很好，每次庆祝都把全家聚到桌边。"
+  },
+  {
+   "prompt_sv": "Även nu, när hon är gammal, promenerar hon varje morgon och läser tidningen för att följa vad som händer.",
+   "model_sv": "Även nu, när hon är gammal, promenerar hon varje morgon och läser tidningen för att följa vad som händer.",
+   "zh": "如今她年纪大了，仍每天晨走、读报了解时事。"
+  },
+  {
+   "prompt_sv": "Genom henne har jag lärt mig att utbildning, vänlighet och envishet kan förändra både ett liv och ett samhälle.",
+   "model_sv": "Genom henne har jag lärt mig att utbildning, vänlighet och envishet kan förändra både ett liv och ett samhälle.",
+   "zh": "从她身上我学到教育、善良和坚持能改变人生与社会。"
+  },
+  {
+   "prompt_sv": "Därför är min mormor min förebild, och jag hoppas att jag en dag blir lika klok och generös som hon.",
+   "model_sv": "Därför är min mormor min förebild, och jag hoppas att jag en dag blir lika klok och generös som hon.",
+   "zh": "所以外婆是我的榜样，我希望将来像她一样智慧慷慨。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I min presentation ska jag prata om min mormor, eftersom hon är en av de starkaste människor jag känner.",
+   "answer_start": 13.91,
+   "answer_lang": "sv",
+   "answer_text": "I min presentation ska jag prata om min mormor, eftersom hon är en av de starkaste människor jag känner.",
+   "zh": "我的演讲讲外婆，因为她是我认识的最坚强的人之一。",
+   "end": 20.78
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 22.28,
+   "orig_lang": "sv",
+   "orig_text": "Hon växte upp i en liten by där familjen hade ont om pengar, men hon slutade aldrig att drömma stort.",
+   "answer_start": 36.89,
+   "answer_lang": "sv",
+   "answer_text": "Hon växte upp i en liten by där familjen hade ont om pengar, men hon slutade aldrig att drömma stort.",
+   "zh": "她在小村长大，家里缺钱，但她从未放弃梦想。",
+   "end": 43.88
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.38,
+   "orig_lang": "sv",
+   "orig_text": "Som ung arbetade hon på dagen och läste böcker på kvällen, trots att hon ofta var mycket trött.",
+   "answer_start": 58.43,
+   "answer_lang": "sv",
+   "answer_text": "Som ung arbetade hon på dagen och läste böcker på kvällen, trots att hon ofta var mycket trött.",
+   "zh": "年轻时她白天工作、晚上读书，尽管常常很累。",
+   "end": 64.93
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.43,
+   "orig_lang": "sv",
+   "orig_text": "Senare blev hon lärare och hjälpte många barn att tro på sig själva och våga fortsätta i skolan.",
+   "answer_start": 80.25,
+   "answer_lang": "sv",
+   "answer_text": "Senare blev hon lärare och hjälpte många barn att tro på sig själva och våga fortsätta i skolan.",
+   "zh": "后来她成了老师，帮助许多孩子相信自己、继续上学。",
+   "end": 86.73
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.23,
+   "orig_lang": "sv",
+   "orig_text": "Det jag beundrar mest är hennes tålamod, för hon lyssnar alltid noga innan hon ger ett råd till någon.",
+   "answer_start": 102.34,
+   "answer_lang": "sv",
+   "answer_text": "Det jag beundrar mest är hennes tålamod, för hon lyssnar alltid noga innan hon ger ett råd till någon.",
+   "zh": "我最敬佩她的耐心，她给建议前总是认真倾听。",
+   "end": 109.2
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.7,
+   "orig_lang": "sv",
+   "orig_text": "När något går fel för mig brukar hon säga att misstag visar vägen, om man bara lär sig av dem.",
+   "answer_start": 124.21,
+   "answer_lang": "sv",
+   "answer_text": "När något går fel för mig brukar hon säga att misstag visar vägen, om man bara lär sig av dem.",
+   "zh": "我出错时她常说，只要吸取教训，错误能指路。",
+   "end": 130.71
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.21,
+   "orig_lang": "sv",
+   "orig_text": "Hon lagar också fantastisk mat och samlar hela familjen runt bordet varje gång vi firar något tillsammans hemma.",
+   "answer_start": 147.59,
+   "answer_lang": "sv",
+   "answer_text": "Hon lagar också fantastisk mat och samlar hela familjen runt bordet varje gång vi firar något tillsammans hemma.",
+   "zh": "她做饭也很好，每次庆祝都把全家聚到桌边。",
+   "end": 154.98
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 156.48,
+   "orig_lang": "sv",
+   "orig_text": "Även nu, när hon är gammal, promenerar hon varje morgon och läser tidningen för att följa vad som händer.",
+   "answer_start": 171.65,
+   "answer_lang": "sv",
+   "answer_text": "Även nu, när hon är gammal, promenerar hon varje morgon och läser tidningen för att följa vad som händer.",
+   "zh": "如今她年纪大了，仍每天晨走、读报了解时事。",
+   "end": 178.87
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 180.37,
+   "orig_lang": "sv",
+   "orig_text": "Genom henne har jag lärt mig att utbildning, vänlighet och envishet kan förändra både ett liv och ett samhälle.",
+   "answer_start": 196.15,
+   "answer_lang": "sv",
+   "answer_text": "Genom henne har jag lärt mig att utbildning, vänlighet och envishet kan förändra både ett liv och ett samhälle.",
+   "zh": "从她身上我学到教育、善良和坚持能改变人生与社会。",
+   "end": 204.09
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 205.59,
+   "orig_lang": "sv",
+   "orig_text": "Därför är min mormor min förebild, och jag hoppas att jag en dag blir lika klok och generös som hon.",
+   "answer_start": 219.46,
+   "answer_lang": "sv",
+   "answer_text": "Därför är min mormor min förebild, och jag hoppas att jag en dag blir lika klok och generös som hon.",
+   "zh": "所以外婆是我的榜样，我希望将来像她一样智慧慷慨。",
+   "end": 226.32
+  }
+ ]
+}

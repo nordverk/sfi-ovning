@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-56-retelling",
+ "episode": 56,
+ "mode": "retelling",
+ "title_zh": "文学复述：小船与岛屿",
+ "title_sv": "Sam och båten till ön",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-56-retelling.mp3",
+ "duration": 425.45,
+ "turns": [
+  {
+   "prompt_sv": "Sam hade sparat i två år för att köpa den gamla träbåten som låg vid bryggan. Färgen var sliten, men skrovet var starkt och vackert.",
+   "model_sv": "Sam sparade i två år och köpte den gamla träbåten med sliten färg men starkt skrov.",
+   "zh": "Sam 存钱两年买下旧木船，漆旧但船体坚固美丽。"
+  },
+  {
+   "prompt_sv": "Varje helg slipade och målade han båten medan måsarna skrek över hamnen. Grannarna skämtade om att han älskade båten mer än människor.",
+   "model_sv": "Sam målade båten varje helg, och grannarna skämtade att han älskade den mest.",
+   "zh": "Sam 每周末刷船，邻居笑他最爱船。"
+  },
+  {
+   "prompt_sv": "En morgon i juli seglade han äntligen ut mot ön där han tillbringat barndomens somrar. Vinden var svag och havet låg nästan spegelblankt.",
+   "model_sv": "En julimorgon seglade Sam mot barndomens ö över ett nästan spegelblankt hav.",
+   "zh": "七月清晨 Sam 航向童年岛屿，海面如镜。"
+  },
+  {
+   "prompt_sv": "På ön stod sommarstugan kvar, men trädgården hade vuxit igen under åren av frånvaro. Sam öppnade dörren och möttes av doften av trä och minnen.",
+   "model_sv": "Sommarstugan stod kvar med igenvuxen trädgård, och doften av trä väckte Sams minnen.",
+   "zh": "夏屋还在花园荒芜，木香唤起 Sam 的回忆。"
+  },
+  {
+   "prompt_sv": "Han hittade sin gamla fiskespö i boden och en anteckningsbok med barndomens teckningar. På sista sidan hade han skrivit: jag kommer tillbaka.",
+   "model_sv": "Sam hittade sitt gamla fiskespö och en bok där han skrivit att han skulle återvända.",
+   "zh": "Sam 找到旧钓竿和本子，写着他会回来。"
+  },
+  {
+   "prompt_sv": "Under veckan lagade han taket, rensade stigen och badade varje morgon från klipporna. Ensamheten kändes inte tom, utan lugn och nödvändig.",
+   "model_sv": "Sam lagade taket och badade varje morgon; ensamheten kändes lugn och nödvändig.",
+   "zh": "Sam 修屋顶每天晨泳，孤独平静而必要。"
+  },
+  {
+   "prompt_sv": "En kväll kom grannen Sara roende med nybakat bröd och stannade för att prata vid elden. De mindes somrarna när de var barn tillsammans.",
+   "model_sv": "Sara kom roende med bröd, och de mindes barndomens somrar vid elden tillsammans.",
+   "zh": "Sara 划船带面包来，他们在火边回忆童年夏天。"
+  },
+  {
+   "prompt_sv": "Sara berättade att ön förändrats, med nya hus och färre fiskare än förr. Ändå kände Sam att platsen fortfarande bar hans historia.",
+   "model_sv": "Ön hade förändrats med nya hus, men Sam kände att den fortfarande bar hans historia.",
+   "zh": "岛变了有新房，Sam 仍感到它承载他的历史。"
+  },
+  {
+   "prompt_sv": "När han seglade hem i augusti visste han att han skulle återvända varje sommar. Båten bar honom tryggt över vattnet i kvällsljuset.",
+   "model_sv": "Sam seglade hem i augusti och visste att han skulle återvända varje sommar med båten.",
+   "zh": "Sam 八月航行回家，知道每年夏天都会回来。"
+  },
+  {
+   "prompt_sv": "I hamnen målade han båtens namn på nytt med vita bokstäver på det blå skrovet. Namnet var detsamma som stugan på ön: Återkomst.",
+   "model_sv": "Sam målade båtens namn Återkomst med vita bokstäver, samma namn som stugan på ön.",
+   "zh": "Sam 用白字重描船名“归来”，与岛上小屋同名。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sam hade sparat i två år för att köpa den gamla träbåten som låg vid bryggan. Färgen var sliten, men skrovet var starkt och vackert.",
+   "answer_start": 34.43,
+   "answer_lang": "sv",
+   "answer_text": "Sam sparade i två år och köpte den gamla träbåten med sliten färg men starkt skrov.",
+   "zh": "Sam 存钱两年买下旧木船，漆旧但船体坚固美丽。",
+   "end": 41.03
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.53,
+   "orig_lang": "sv",
+   "orig_text": "Varje helg slipade och målade han båten medan måsarna skrek över hamnen. Grannarna skämtade om att han älskade båten mer än människor.",
+   "answer_start": 77.7,
+   "answer_lang": "sv",
+   "answer_text": "Sam målade båten varje helg, och grannarna skämtade att han älskade den mest.",
+   "zh": "Sam 每周末刷船，邻居笑他最爱船。",
+   "end": 84.1
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.6,
+   "orig_lang": "sv",
+   "orig_text": "En morgon i juli seglade han äntligen ut mot ön där han tillbringat barndomens somrar. Vinden var svag och havet låg nästan spegelblankt.",
+   "answer_start": 119.95,
+   "answer_lang": "sv",
+   "answer_text": "En julimorgon seglade Sam mot barndomens ö över ett nästan spegelblankt hav.",
+   "zh": "七月清晨 Sam 航向童年岛屿，海面如镜。",
+   "end": 126.22
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 127.72,
+   "orig_lang": "sv",
+   "orig_text": "På ön stod sommarstugan kvar, men trädgården hade vuxit igen under åren av frånvaro. Sam öppnade dörren och möttes av doften av trä och minnen.",
+   "answer_start": 164.21,
+   "answer_lang": "sv",
+   "answer_text": "Sommarstugan stod kvar med igenvuxen trädgård, och doften av trä väckte Sams minnen.",
+   "zh": "夏屋还在花园荒芜，木香唤起 Sam 的回忆。",
+   "end": 170.98
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 172.48,
+   "orig_lang": "sv",
+   "orig_text": "Han hittade sin gamla fiskespö i boden och en anteckningsbok med barndomens teckningar. På sista sidan hade han skrivit: jag kommer tillbaka.",
+   "answer_start": 206.34,
+   "answer_lang": "sv",
+   "answer_text": "Sam hittade sitt gamla fiskespö och en bok där han skrivit att han skulle återvända.",
+   "zh": "Sam 找到旧钓竿和本子，写着他会回来。",
+   "end": 212.19
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 213.69,
+   "orig_lang": "sv",
+   "orig_text": "Under veckan lagade han taket, rensade stigen och badade varje morgon från klipporna. Ensamheten kändes inte tom, utan lugn och nödvändig.",
+   "answer_start": 249.56,
+   "answer_lang": "sv",
+   "answer_text": "Sam lagade taket och badade varje morgon; ensamheten kändes lugn och nödvändig.",
+   "zh": "Sam 修屋顶每天晨泳，孤独平静而必要。",
+   "end": 256.71
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 258.21,
+   "orig_lang": "sv",
+   "orig_text": "En kväll kom grannen Sara roende med nybakat bröd och stannade för att prata vid elden. De mindes somrarna när de var barn tillsammans.",
+   "answer_start": 290.28,
+   "answer_lang": "sv",
+   "answer_text": "Sara kom roende med bröd, och de mindes barndomens somrar vid elden tillsammans.",
+   "zh": "Sara 划船带面包来，他们在火边回忆童年夏天。",
+   "end": 296.88
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 298.38,
+   "orig_lang": "sv",
+   "orig_text": "Sara berättade att ön förändrats, med nya hus och färre fiskare än förr. Ändå kände Sam att platsen fortfarande bar hans historia.",
+   "answer_start": 332.4,
+   "answer_lang": "sv",
+   "answer_text": "Ön hade förändrats med nya hus, men Sam kände att den fortfarande bar hans historia.",
+   "zh": "岛变了有新房，Sam 仍感到它承载他的历史。",
+   "end": 339.08
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 340.58,
+   "orig_lang": "sv",
+   "orig_text": "När han seglade hem i augusti visste han att han skulle återvända varje sommar. Båten bar honom tryggt över vattnet i kvällsljuset.",
+   "answer_start": 374.35,
+   "answer_lang": "sv",
+   "answer_text": "Sam seglade hem i augusti och visste att han skulle återvända varje sommar med båten.",
+   "zh": "Sam 八月航行回家，知道每年夏天都会回来。",
+   "end": 380.5
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 382.0,
+   "orig_lang": "sv",
+   "orig_text": "I hamnen målade han båtens namn på nytt med vita bokstäver på det blå skrovet. Namnet var detsamma som stugan på ön: Återkomst.",
+   "answer_start": 416.43,
+   "answer_lang": "sv",
+   "answer_text": "Sam målade båtens namn Återkomst med vita bokstäver, samma namn som stugan på ön.",
+   "zh": "Sam 用白字重描船名“归来”，与岛上小屋同名。",
+   "end": 423.48
+  }
+ ]
+}

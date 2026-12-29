@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-53-retelling",
+ "episode": 53,
+ "mode": "retelling",
+ "title_zh": "文学复述：停下来的火车",
+ "title_sv": "Sam och tåget som stannade",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-53-retelling.mp3",
+ "duration": 410.92,
+ "turns": [
+  {
+   "prompt_sv": "Tåget stannade plötsligt mitt på slätten, långt från närmaste station eller stad. Passagerarna såg frågande på varandra medan konduktören försvann mot loket.",
+   "model_sv": "Tåget stannade mitt på slätten och passagerarna undrade vad som hade hänt.",
+   "zh": "火车突然停在平原中央，乘客疑惑发生了什么。"
+  },
+  {
+   "prompt_sv": "Sam satt bredvid en äldre kvinna som höll en korg med äpplen i knät. Hon log lugnt och sade att tåg förr stannade oftare.",
+   "model_sv": "Sam satt bredvid en lugn äldre kvinna med en korg äpplen i knät.",
+   "zh": "Sam 坐在一位抱着苹果篮的平静老妇人旁。"
+  },
+  {
+   "prompt_sv": "Genom fönstret såg de kor beta på ängen och en ensam ek mitt i landskapet. Ingen visste hur länge de skulle behöva vänta där.",
+   "model_sv": "Utanför betade kor på ängen, och ingen visste hur länge väntan skulle bli.",
+   "zh": "窗外牛在草地吃草，没人知道要等多久。"
+  },
+  {
+   "prompt_sv": "Efter en stund började passagerarna prata med varandra, vilket sällan händer på vanliga resor. En man spelade gitarr och barnen sjöng med.",
+   "model_sv": "Passagerarna började prata, en man spelade gitarr och barnen sjöng med under väntan.",
+   "zh": "乘客开始聊天，一人弹吉他，孩子跟唱。"
+  },
+  {
+   "prompt_sv": "Kvinnan delade ut sina äpplen till alla i vagnen och berättade om sin barndoms resor. Sam lyssnade och glömde helt sin brådska.",
+   "model_sv": "Kvinnan delade äpplen och berättade om barndomens resor, och Sam glömde sin brådska.",
+   "zh": "老妇人分苹果讲童年旅行，Sam 忘了匆忙。"
+  },
+  {
+   "prompt_sv": "Han hade varit på väg till ett viktigt möte och känt sig stressad hela morgonen. Nu verkade mötet plötsligt mindre viktigt än stunden här.",
+   "model_sv": "Sam hade stressat till ett viktigt möte, men nu kändes stunden i tåget viktigare.",
+   "zh": "Sam 本赶重要会议，现在火车上的时光更重要。"
+  },
+  {
+   "prompt_sv": "När tåget äntligen rullade igen applåderade några passagerare, men andra såg nästan besvikna ut. Gemenskapen i vagnen skulle snart upplösas vid stationen.",
+   "model_sv": "När tåget rullade igen var några glada, andra besvikna över att gemenskapen skulle upplösas.",
+   "zh": "火车再开时有人高兴，有人失望共同体将散。"
+  },
+  {
+   "prompt_sv": "Kvinnan reste sig vid sin station och tryckte Sams hand innan hon gick. Hon bad honom minnas att pauser också hör till livet.",
+   "model_sv": "Kvinnan tog Sams hand och bad honom minnas att pauser också hör till livet.",
+   "zh": "老妇人握 Sam 的手，请他记住停顿也是生活一部分。"
+  },
+  {
+   "prompt_sv": "Sam kom för sent till mötet, men chefen lyssnade förvånat på hans berättelse om tåget. Mötet gick bra ändå, kanske bättre än väntat.",
+   "model_sv": "Sam kom sent till mötet, men berättelsen om tåget gjorde att det ändå gick bra.",
+   "zh": "Sam 开会迟到，但火车故事让会议仍顺利。"
+  },
+  {
+   "prompt_sv": "Efter den dagen slutade Sam att alltid ha bråttom och började se människor omkring sig. Ibland är omvägen den viktigaste delen av resan.",
+   "model_sv": "Efteråt slutade Sam ha så bråttom; ibland är omvägen resans viktigaste del.",
+   "zh": "此后 Sam 不再总匆忙；有时绕路是旅程最重要部分。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tåget stannade plötsligt mitt på slätten, långt från närmaste station eller stad. Passagerarna såg frågande på varandra medan konduktören försvann mot loket.",
+   "answer_start": 36.35,
+   "answer_lang": "sv",
+   "answer_text": "Tåget stannade mitt på slätten och passagerarna undrade vad som hade hänt.",
+   "zh": "火车突然停在平原中央，乘客疑惑发生了什么。",
+   "end": 42.01
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.51,
+   "orig_lang": "sv",
+   "orig_text": "Sam satt bredvid en äldre kvinna som höll en korg med äpplen i knät. Hon log lugnt och sade att tåg förr stannade oftare.",
+   "answer_start": 74.35,
+   "answer_lang": "sv",
+   "answer_text": "Sam satt bredvid en lugn äldre kvinna med en korg äpplen i knät.",
+   "zh": "Sam 坐在一位抱着苹果篮的平静老妇人旁。",
+   "end": 79.63
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.13,
+   "orig_lang": "sv",
+   "orig_text": "Genom fönstret såg de kor beta på ängen och en ensam ek mitt i landskapet. Ingen visste hur länge de skulle behöva vänta där.",
+   "answer_start": 112.87,
+   "answer_lang": "sv",
+   "answer_text": "Utanför betade kor på ängen, och ingen visste hur länge väntan skulle bli.",
+   "zh": "窗外牛在草地吃草，没人知道要等多久。",
+   "end": 118.3
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.8,
+   "orig_lang": "sv",
+   "orig_text": "Efter en stund började passagerarna prata med varandra, vilket sällan händer på vanliga resor. En man spelade gitarr och barnen sjöng med.",
+   "answer_start": 152.92,
+   "answer_lang": "sv",
+   "answer_text": "Passagerarna började prata, en man spelade gitarr och barnen sjöng med under väntan.",
+   "zh": "乘客开始聊天，一人弹吉他，孩子跟唱。",
+   "end": 159.57
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 161.07,
+   "orig_lang": "sv",
+   "orig_text": "Kvinnan delade ut sina äpplen till alla i vagnen och berättade om sin barndoms resor. Sam lyssnade och glömde helt sin brådska.",
+   "answer_start": 193.79,
+   "answer_lang": "sv",
+   "answer_text": "Kvinnan delade äpplen och berättade om barndomens resor, och Sam glömde sin brådska.",
+   "zh": "老妇人分苹果讲童年旅行，Sam 忘了匆忙。",
+   "end": 200.51
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 202.01,
+   "orig_lang": "sv",
+   "orig_text": "Han hade varit på väg till ett viktigt möte och känt sig stressad hela morgonen. Nu verkade mötet plötsligt mindre viktigt än stunden här.",
+   "answer_start": 234.32,
+   "answer_lang": "sv",
+   "answer_text": "Sam hade stressat till ett viktigt möte, men nu kändes stunden i tåget viktigare.",
+   "zh": "Sam 本赶重要会议，现在火车上的时光更重要。",
+   "end": 240.6
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 242.1,
+   "orig_lang": "sv",
+   "orig_text": "När tåget äntligen rullade igen applåderade några passagerare, men andra såg nästan besvikna ut. Gemenskapen i vagnen skulle snart upplösas vid stationen.",
+   "answer_start": 278.79,
+   "answer_lang": "sv",
+   "answer_text": "När tåget rullade igen var några glada, andra besvikna över att gemenskapen skulle upplösas.",
+   "zh": "火车再开时有人高兴，有人失望共同体将散。",
+   "end": 286.04
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 287.54,
+   "orig_lang": "sv",
+   "orig_text": "Kvinnan reste sig vid sin station och tryckte Sams hand innan hon gick. Hon bad honom minnas att pauser också hör till livet.",
+   "answer_start": 318.54,
+   "answer_lang": "sv",
+   "answer_text": "Kvinnan tog Sams hand och bad honom minnas att pauser också hör till livet.",
+   "zh": "老妇人握 Sam 的手，请他记住停顿也是生活一部分。",
+   "end": 324.42
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 325.92,
+   "orig_lang": "sv",
+   "orig_text": "Sam kom för sent till mötet, men chefen lyssnade förvånat på hans berättelse om tåget. Mötet gick bra ändå, kanske bättre än väntat.",
+   "answer_start": 361.74,
+   "answer_lang": "sv",
+   "answer_text": "Sam kom sent till mötet, men berättelsen om tåget gjorde att det ändå gick bra.",
+   "zh": "Sam 开会迟到，但火车故事让会议仍顺利。",
+   "end": 367.57
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 369.07,
+   "orig_lang": "sv",
+   "orig_text": "Efter den dagen slutade Sam att alltid ha bråttom och började se människor omkring sig. Ibland är omvägen den viktigaste delen av resan.",
+   "answer_start": 402.77,
+   "answer_lang": "sv",
+   "answer_text": "Efteråt slutade Sam ha så bråttom; ibland är omvägen resans viktigaste del.",
+   "zh": "此后 Sam 不再总匆忙；有时绕路是旅程最重要部分。",
+   "end": 408.96
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-28-shadowing",
+ "episode": 28,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：文化凝聚",
+ "title_sv": "Kultur som förenar",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-28-shadowing.mp3",
+ "duration": 293.74,
+ "turns": [
+  {
+   "prompt_sv": "Slutligen vill jag säga att musik från olika länder påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
+   "model_sv": "Slutligen vill jag säga att musik från olika länder påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
+   "zh": "今天我将介绍各国音乐，并说明它为何对我和许多人重要。"
+  },
+  {
+   "prompt_sv": "Alex brukar säga att mattraditioner vid högtider börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
+   "model_sv": "Alex brukar säga att mattraditioner vid högtider börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
+   "zh": "想到节日饮食传统时，我意识到日常小改变对未来和社区意义重大。"
+  },
+  {
+   "prompt_sv": "Sam och Sara diskuterade berättelser från äldre generationer under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "model_sv": "Sam och Sara diskuterade berättelser från äldre generationer under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "zh": "首先我用简单例子描述老一辈故事，让听众能跟上演讲。"
+  },
+  {
+   "prompt_sv": "När solen går ner över staden tänker jag på teater för barn och vuxna och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "model_sv": "När solen går ner över staden tänker jag på teater för barn och vuxna och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "zh": "我选择儿童成人戏剧的重要原因是它影响我们的选择、习惯和关系。"
+  },
+  {
+   "prompt_sv": "I skolan, på arbetet och hemma möter vi bibliotek som mötesplats i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "model_sv": "I skolan, på arbetet och hemma möter vi bibliotek som mötesplats i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "zh": "仔细看图书馆相聚地，会看到需要知识、耐心与合作的机会和挑战。"
+  },
+  {
+   "prompt_sv": "Det mest intressanta med dans och gemenskap är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
+   "model_sv": "Det mest intressanta med dans och gemenskap är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
+   "zh": "日常生活中我多方面感受到舞蹈社区，尤其与不同背景的人相遇时。"
+  },
+  {
+   "prompt_sv": "Om jag fick önska en förändring kring konst på gatorna skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
+   "model_sv": "Om jag fick önska en förändring kring konst på gatorna skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
+   "zh": "此外街道艺术能教会我们责任，因为决定常影响他人。"
+  },
+  {
+   "prompt_sv": "Varje generation möter språk och identitet på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "model_sv": "Varje generation möter språk och identitet på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "zh": "一个普通日子的例子说明语言身份的重要性，小选择带来大不同。"
+  },
+  {
+   "prompt_sv": "Genom berättelser om festivaler i staden kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "model_sv": "Genom berättelser om festivaler i staden kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "zh": "同时要记住城市节庆各地不同，受地点、文化和条件影响。"
+  },
+  {
+   "prompt_sv": "Därför avslutar jag med en fråga om böcker som öppnar världar som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "model_sv": "Därför avslutar jag med en fråga om böcker som öppnar världar som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "zh": "因此在决定对打开世界书籍的看法前，应倾听不同声音。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Slutligen vill jag säga att musik från olika länder påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
+   "answer_start": 19.56,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen vill jag säga att musik från olika länder påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
+   "zh": "今天我将介绍各国音乐，并说明它为何对我和许多人重要。",
+   "end": 28.94
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.44,
+   "orig_lang": "sv",
+   "orig_text": "Alex brukar säga att mattraditioner vid högtider börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
+   "answer_start": 47.12,
+   "answer_lang": "sv",
+   "answer_text": "Alex brukar säga att mattraditioner vid högtider börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
+   "zh": "想到节日饮食传统时，我意识到日常小改变对未来和社区意义重大。",
+   "end": 54.83
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 56.33,
+   "orig_lang": "sv",
+   "orig_text": "Sam och Sara diskuterade berättelser från äldre generationer under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "answer_start": 77.55,
+   "answer_lang": "sv",
+   "answer_text": "Sam och Sara diskuterade berättelser från äldre generationer under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "zh": "首先我用简单例子描述老一辈故事，让听众能跟上演讲。",
+   "end": 88.35
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.85,
+   "orig_lang": "sv",
+   "orig_text": "När solen går ner över staden tänker jag på teater för barn och vuxna och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "answer_start": 107.44,
+   "answer_lang": "sv",
+   "answer_text": "När solen går ner över staden tänker jag på teater för barn och vuxna och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "zh": "我选择儿童成人戏剧的重要原因是它影响我们的选择、习惯和关系。",
+   "end": 116.37
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.87,
+   "orig_lang": "sv",
+   "orig_text": "I skolan, på arbetet och hemma möter vi bibliotek som mötesplats i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "answer_start": 138.43,
+   "answer_lang": "sv",
+   "answer_text": "I skolan, på arbetet och hemma möter vi bibliotek som mötesplats i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "zh": "仔细看图书馆相聚地，会看到需要知识、耐心与合作的机会和挑战。",
+   "end": 148.99
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 150.49,
+   "orig_lang": "sv",
+   "orig_text": "Det mest intressanta med dans och gemenskap är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
+   "answer_start": 167.93,
+   "answer_lang": "sv",
+   "answer_text": "Det mest intressanta med dans och gemenskap är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
+   "zh": "日常生活中我多方面感受到舞蹈社区，尤其与不同背景的人相遇时。",
+   "end": 176.81
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 178.31,
+   "orig_lang": "sv",
+   "orig_text": "Om jag fick önska en förändring kring konst på gatorna skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
+   "answer_start": 196.45,
+   "answer_lang": "sv",
+   "answer_text": "Om jag fick önska en förändring kring konst på gatorna skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
+   "zh": "此外街道艺术能教会我们责任，因为决定常影响他人。",
+   "end": 205.48
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 206.98,
+   "orig_lang": "sv",
+   "orig_text": "Varje generation möter språk och identitet på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "answer_start": 227.74,
+   "answer_lang": "sv",
+   "answer_text": "Varje generation möter språk och identitet på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "zh": "一个普通日子的例子说明语言身份的重要性，小选择带来大不同。",
+   "end": 238.26
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 239.76,
+   "orig_lang": "sv",
+   "orig_text": "Genom berättelser om festivaler i staden kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "answer_start": 258.2,
+   "answer_lang": "sv",
+   "answer_text": "Genom berättelser om festivaler i staden kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "zh": "同时要记住城市节庆各地不同，受地点、文化和条件影响。",
+   "end": 267.13
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 268.63,
+   "orig_lang": "sv",
+   "orig_text": "Därför avslutar jag med en fråga om böcker som öppnar världar som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "answer_start": 284.05,
+   "answer_lang": "sv",
+   "answer_text": "Därför avslutar jag med en fråga om böcker som öppnar världar som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "zh": "因此在决定对打开世界书籍的看法前，应倾听不同声音。",
+   "end": 291.78
+  }
+ ]
+}

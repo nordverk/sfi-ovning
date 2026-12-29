@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-21-shadowing",
+ "episode": 21,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：我学习新语言之路",
+ "title_sv": "Min väg till ett nytt språk",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-21-shadowing.mp3",
+ "duration": 282.03,
+ "turns": [
+  {
+   "prompt_sv": "I dag ska jag berätta om första mötet med svenska och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "model_sv": "I dag ska jag berätta om första mötet med svenska och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "zh": "今天我将介绍初遇瑞典语，并说明它为何对我和许多人重要。"
+  },
+  {
+   "prompt_sv": "När jag tänker på ord i vardagen minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
+   "model_sv": "När jag tänker på ord i vardagen minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
+   "zh": "想到日常词汇时，我意识到日常小改变对未来和社区意义重大。"
+  },
+  {
+   "prompt_sv": "För det första vill jag beskriva samtal med grannar med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
+   "model_sv": "För det första vill jag beskriva samtal med grannar med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
+   "zh": "首先我用简单例子描述与邻居交谈，让听众能跟上演讲。"
+  },
+  {
+   "prompt_sv": "En viktig anledning till att jag valt misstag som lärdomar är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
+   "model_sv": "En viktig anledning till att jag valt misstag som lärdomar är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
+   "zh": "我选择错误教训的重要原因是它影响我们的选择、习惯和关系。"
+  },
+  {
+   "prompt_sv": "Om vi tittar närmare på böcker på biblioteket ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
+   "model_sv": "Om vi tittar närmare på böcker på biblioteket ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
+   "zh": "仔细看图书馆书籍，会看到需要知识、耐心与合作的机会和挑战。"
+  },
+  {
+   "prompt_sv": "I min vardag märker jag filmer med svensk text på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
+   "model_sv": "I min vardag märker jag filmer med svensk text på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
+   "zh": "日常生活中我多方面感受到瑞典字幕电影，尤其与不同背景的人相遇时。"
+  },
+  {
+   "prompt_sv": "Dessutom kan mod att fråga lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
+   "model_sv": "Dessutom kan mod att fråga lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
+   "zh": "此外勇于提问能教会我们责任，因为决定常影响他人。"
+  },
+  {
+   "prompt_sv": "Ett exempel som visar betydelsen av små framsteg varje vecka kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
+   "model_sv": "Ett exempel som visar betydelsen av små framsteg varje vecka kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
+   "zh": "一个普通日子的例子说明每周小进步的重要性，小选择带来大不同。"
+  },
+  {
+   "prompt_sv": "Samtidigt måste vi komma ihåg att vänner som stöttar inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
+   "model_sv": "Samtidigt måste vi komma ihåg att vänner som stöttar inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
+   "zh": "同时要记住朋友支持各地不同，受地点、文化和条件影响。"
+  },
+  {
+   "prompt_sv": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om drömmen om flytande svenska i framtiden.",
+   "model_sv": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om drömmen om flytande svenska i framtiden.",
+   "zh": "因此在决定对流利瑞典语梦想的看法前，应倾听不同声音。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska jag berätta om första mötet med svenska och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "answer_start": 16.03,
+   "answer_lang": "sv",
+   "answer_text": "I dag ska jag berätta om första mötet med svenska och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "zh": "今天我将介绍初遇瑞典语，并说明它为何对我和许多人重要。",
+   "end": 23.95
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.45,
+   "orig_lang": "sv",
+   "orig_text": "När jag tänker på ord i vardagen minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
+   "answer_start": 42.58,
+   "answer_lang": "sv",
+   "answer_text": "När jag tänker på ord i vardagen minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
+   "zh": "想到日常词汇时，我意识到日常小改变对未来和社区意义重大。",
+   "end": 46.78
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.28,
+   "orig_lang": "sv",
+   "orig_text": "För det första vill jag beskriva samtal med grannar med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
+   "answer_start": 64.26,
+   "answer_lang": "sv",
+   "answer_text": "För det första vill jag beskriva samtal med grannar med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
+   "zh": "首先我用简单例子描述与邻居交谈，让听众能跟上演讲。",
+   "end": 72.33
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.83,
+   "orig_lang": "sv",
+   "orig_text": "En viktig anledning till att jag valt misstag som lärdomar är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
+   "answer_start": 91.62,
+   "answer_lang": "sv",
+   "answer_text": "En viktig anledning till att jag valt misstag som lärdomar är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
+   "zh": "我选择错误教训的重要原因是它影响我们的选择、习惯和关系。",
+   "end": 100.69
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.19,
+   "orig_lang": "sv",
+   "orig_text": "Om vi tittar närmare på böcker på biblioteket ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
+   "answer_start": 122.15,
+   "answer_lang": "sv",
+   "answer_text": "Om vi tittar närmare på böcker på biblioteket ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
+   "zh": "仔细看图书馆书籍，会看到需要知识、耐心与合作的机会和挑战。",
+   "end": 132.21
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.71,
+   "orig_lang": "sv",
+   "orig_text": "I min vardag märker jag filmer med svensk text på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
+   "answer_start": 154.07,
+   "answer_lang": "sv",
+   "answer_text": "I min vardag märker jag filmer med svensk text på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
+   "zh": "日常生活中我多方面感受到瑞典字幕电影，尤其与不同背景的人相遇时。",
+   "end": 164.46
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 165.96,
+   "orig_lang": "sv",
+   "orig_text": "Dessutom kan mod att fråga lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
+   "answer_start": 183.5,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom kan mod att fråga lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
+   "zh": "此外勇于提问能教会我们责任，因为决定常影响他人。",
+   "end": 192.52
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 194.02,
+   "orig_lang": "sv",
+   "orig_text": "Ett exempel som visar betydelsen av små framsteg varje vecka kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
+   "answer_start": 212.12,
+   "answer_lang": "sv",
+   "answer_text": "Ett exempel som visar betydelsen av små framsteg varje vecka kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
+   "zh": "一个普通日子的例子说明每周小进步的重要性，小选择带来大不同。",
+   "end": 221.24
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 222.74,
+   "orig_lang": "sv",
+   "orig_text": "Samtidigt måste vi komma ihåg att vänner som stöttar inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
+   "answer_start": 243.0,
+   "answer_lang": "sv",
+   "answer_text": "Samtidigt måste vi komma ihåg att vänner som stöttar inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
+   "zh": "同时要记住朋友支持各地不同，受地点、文化和条件影响。",
+   "end": 253.46
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 254.96,
+   "orig_lang": "sv",
+   "orig_text": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om drömmen om flytande svenska i framtiden.",
+   "answer_start": 271.95,
+   "answer_lang": "sv",
+   "answer_text": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om drömmen om flytande svenska i framtiden.",
+   "zh": "因此在决定对流利瑞典语梦想的看法前，应倾听不同声音。",
+   "end": 280.06
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-10-dialogue",
+ "episode": 10,
+ "mode": "dialogue",
+ "title_zh": "讨论：经济与消费",
+ "title_sv": "Ekonomi och konsumtion",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-10-dialogue.mp3",
+ "duration": 360.23,
+ "turns": [
+  {
+   "prompt_sv": "Vilka konsekvenser kan sparande för framtiden få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "model_sv": "Slutligen bör vi komma ihåg att sparande för framtiden handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：如何看待未来储蓄的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Är lån och räntor en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för lån och räntor och överskattar hur snabbt människor kan ändra sina vanor.",
+   "zh": "问：贷款利息如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Hur kan konsumtion och lycka förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "model_sv": "Eftersom konsumtion och lycka berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
+   "zh": "问：消费与幸福是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Vad säger forskningen om begagnade varor på nätet, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "model_sv": "Till exempel visar erfarenheter från mindre orter att begagnade varor på nätet fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
+   "zh": "问：二手网购的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "På vilket sätt förändrar skatter och välfärd relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "model_sv": "Trots att tekniken kan hjälpa till med skatter och välfärd, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
+   "zh": "问：税收与福利关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Om du fick bestämma om inflation och matpriser under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "model_sv": "Sammanfattningsvis är inflation och matpriser varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
+   "zh": "问：如何改善通胀与食品价格而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Varför väcker delningsekonomi mellan grannar så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
+   "model_sv": "Däremot bör vi inte låta rädsla styra debatten om delningsekonomi mellan grannar, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
+   "zh": "问：研究对邻里共享经济有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Alex hävdar att reklam och köpbeslut kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
+   "model_sv": "Därför föreslår jag att vi börjar med små försök kring reklam och köpbeslut, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
+   "zh": "问：广告与购买决定如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Hur skiljer sig synen på privatekonomi i skolan mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
+   "model_sv": "Å andra sidan har individen ett eget ansvar för privatekonomi i skolan, men samhället måste göra det lätt att välja rätt i vardagen.",
+   "zh": "问：若你决定学校个人理财会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Vilka grupper vinner på global handel och jobb i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
+   "model_sv": "Dessutom kan global handel och jobb stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
+   "zh": "问：为何全球贸易与就业引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vilka konsekvenser kan sparande för framtiden få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "answer_start": 22.24,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen bör vi komma ihåg att sparande för framtiden handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：如何看待未来储蓄的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 32.66
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 34.16,
+   "orig_lang": "sv",
+   "orig_text": "Är lån och räntor en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "answer_start": 55.56,
+   "answer_lang": "sv",
+   "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för lån och räntor och överskattar hur snabbt människor kan ändra sina vanor.",
+   "zh": "问：贷款利息如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 65.2
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.7,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan konsumtion och lycka förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "answer_start": 89.14,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom konsumtion och lycka berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
+   "zh": "问：消费与幸福是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 99.53
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.03,
+   "orig_lang": "sv",
+   "orig_text": "Vad säger forskningen om begagnade varor på nätet, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "answer_start": 123.6,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel visar erfarenheter från mindre orter att begagnade varor på nätet fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
+   "zh": "问：二手网购的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 134.06
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.56,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt förändrar skatter och välfärd relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "answer_start": 162.34,
+   "answer_lang": "sv",
+   "answer_text": "Trots att tekniken kan hjälpa till med skatter och välfärd, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
+   "zh": "问：税收与福利关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 172.73
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 174.23,
+   "orig_lang": "sv",
+   "orig_text": "Om du fick bestämma om inflation och matpriser under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "answer_start": 197.25,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är inflation och matpriser varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
+   "zh": "问：如何改善通胀与食品价格而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 210.0
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 211.5,
+   "orig_lang": "sv",
+   "orig_text": "Varför väcker delningsekonomi mellan grannar så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
+   "answer_start": 236.07,
+   "answer_lang": "sv",
+   "answer_text": "Däremot bör vi inte låta rädsla styra debatten om delningsekonomi mellan grannar, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
+   "zh": "问：研究对邻里共享经济有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 246.34
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 247.84,
+   "orig_lang": "sv",
+   "orig_text": "Alex hävdar att reklam och köpbeslut kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
+   "answer_start": 275.79,
+   "answer_lang": "sv",
+   "answer_text": "Därför föreslår jag att vi börjar med små försök kring reklam och köpbeslut, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
+   "zh": "问：广告与购买决定如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 286.42
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 287.92,
+   "orig_lang": "sv",
+   "orig_text": "Hur skiljer sig synen på privatekonomi i skolan mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
+   "answer_start": 311.97,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan har individen ett eget ansvar för privatekonomi i skolan, men samhället måste göra det lätt att välja rätt i vardagen.",
+   "zh": "问：若你决定学校个人理财会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 321.29
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 322.79,
+   "orig_lang": "sv",
+   "orig_text": "Vilka grupper vinner på global handel och jobb i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
+   "answer_start": 346.84,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom kan global handel och jobb stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
+   "zh": "问：为何全球贸易与就业引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 358.27
+  }
+ ]
+}

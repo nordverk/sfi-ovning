@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-36-retelling",
+ "episode": 36,
+ "mode": "retelling",
+ "title_zh": "新闻复述：新图书馆开馆",
+ "title_sv": "Nytt bibliotek öppnar",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-36-retelling.mp3",
+ "duration": 465.1,
+ "turns": [
+  {
+   "prompt_sv": "Kommunens nya bibliotek öppnade på lördagen med musik, tal och gratis fika för besökarna. Hundratals invånare kom för att se de ljusa lokalerna och låna böcker.",
+   "model_sv": "Det nya biblioteket öppnade i lördags och lockade hundratals besökare som tittade på lokalerna och lånade böcker.",
+   "zh": "新图书馆周六开馆，吸引数百人参观借书。"
+  },
+  {
+   "prompt_sv": "Biblioteket har särskilda rum för barn, studenter och föreningar som behöver en lugn plats att mötas. Personalen hoppas att huset ska bli ett centrum för hela området.",
+   "model_sv": "Biblioteket erbjuder rum för barn, studenter och föreningar och ska bli en mötesplats för hela området.",
+   "zh": "图书馆为儿童、学生和社团提供空间，将成社区中心。"
+  },
+  {
+   "prompt_sv": "Enligt chefen Sara har efterfrågan på studieplatser ökat kraftigt under de senaste åren. Därför finns det nu fler bord, bättre belysning och längre öppettider på kvällarna.",
+   "model_sv": "Chefen Sara säger att fler studieplatser behövs, så biblioteket har fler bord och längre kvällsöppet.",
+   "zh": "负责人 Sara 说学习座位需求增加，所以桌子更多、晚间更久。"
+  },
+  {
+   "prompt_sv": "Barnen fick lyssna på sagor och måla bilder medan föräldrarna lärde sig hur man lånar e-böcker. Många familjer stannade kvar i flera timmar trots det fina vädret ute.",
+   "model_sv": "Barn lyssnade på sagor och målade, medan föräldrar lärde sig låna e-böcker under öppningsdagen.",
+   "zh": "孩子听故事画画，家长学习借电子书。"
+  },
+  {
+   "prompt_sv": "Kommunen har satsat pengar på biblioteket eftersom läsning anses viktig för både utbildning och demokrati. Oppositionen tycker ändå att bygget blev dyrare än vad man först lovade väljarna.",
+   "model_sv": "Kommunen satsade på läsning och demokrati, men oppositionen kritiserar att bygget blev dyrare än planerat.",
+   "zh": "市镇为阅读和民主投资，但反对派批评造价超支。"
+  },
+  {
+   "prompt_sv": "En besökare berättade att hon tidigare åkte långt för att hitta en tyst plats att studera. Nu kan hon promenera till biblioteket och samtidigt träffa grannar från området.",
+   "model_sv": "En besökare slipper nu åka långt för att studera, eftersom biblioteket ligger nära hennes hem.",
+   "zh": "一位访客现在不用远行学习，图书馆离家近。"
+  },
+  {
+   "prompt_sv": "Under hösten ska biblioteket ordna författarbesök, språkcaféer och kurser i digital teknik för äldre invånare. Programmet är gratis, men till vissa aktiviteter måste man anmäla sig i förväg.",
+   "model_sv": "I höst ordnas författarbesök, språkcaféer och digitala kurser för äldre, ibland med föranmälan.",
+   "zh": "秋季有作家见面、语言咖啡和老年人数字课程，部分需报名。"
+  },
+  {
+   "prompt_sv": "Bibliotekarierna betonar att alla är välkomna, även den som bara vill läsa tidningen eller värma sig en stund. Man behöver inte låna något för att använda de gemensamma ytorna.",
+   "model_sv": "Alla är välkomna till biblioteket, även utan att låna, för att läsa eller bara sitta en stund.",
+   "zh": "所有人都欢迎来，即使不借书也可看报休息。"
+  },
+  {
+   "prompt_sv": "Vissa grannar oroar sig för att parkeringen utanför huset ska bli full på helgerna. Kommunen lovar att följa situationen och vid behov skapa fler platser för cyklar och bilar.",
+   "model_sv": "Grannar oroar sig för full parkering, och kommunen lovar fler platser om det behövs.",
+   "zh": "邻居担心停车位满，市镇承诺需要时增加。"
+  },
+  {
+   "prompt_sv": "Efter första veckan visar statistiken att utlåningen har ökat med trettio procent jämfört med det gamla biblioteket. Sara tror att intresset kommer att fortsätta när fler upptäcker verksamheten.",
+   "model_sv": "Utlåningen ökade med trettio procent första veckan, och Sara tror att intresset fortsätter växa.",
+   "zh": "第一周借阅量增加三成，Sara 相信兴趣会继续增长。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Kommunens nya bibliotek öppnade på lördagen med musik, tal och gratis fika för besökarna. Hundratals invånare kom för att se de ljusa lokalerna och låna böcker.",
+   "answer_start": 37.04,
+   "answer_lang": "sv",
+   "answer_text": "Det nya biblioteket öppnade i lördags och lockade hundratals besökare som tittade på lokalerna och lånade böcker.",
+   "zh": "新图书馆周六开馆，吸引数百人参观借书。",
+   "end": 44.89
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.39,
+   "orig_lang": "sv",
+   "orig_text": "Biblioteket har särskilda rum för barn, studenter och föreningar som behöver en lugn plats att mötas. Personalen hoppas att huset ska bli ett centrum för hela området.",
+   "answer_start": 83.51,
+   "answer_lang": "sv",
+   "answer_text": "Biblioteket erbjuder rum för barn, studenter och föreningar och ska bli en mötesplats för hela området.",
+   "zh": "图书馆为儿童、学生和社团提供空间，将成社区中心。",
+   "end": 91.19
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.69,
+   "orig_lang": "sv",
+   "orig_text": "Enligt chefen Sara har efterfrågan på studieplatser ökat kraftigt under de senaste åren. Därför finns det nu fler bord, bättre belysning och längre öppettider på kvällarna.",
+   "answer_start": 129.68,
+   "answer_lang": "sv",
+   "answer_text": "Chefen Sara säger att fler studieplatser behövs, så biblioteket har fler bord och längre kvällsöppet.",
+   "zh": "负责人 Sara 说学习座位需求增加，所以桌子更多、晚间更久。",
+   "end": 137.53
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.03,
+   "orig_lang": "sv",
+   "orig_text": "Barnen fick lyssna på sagor och måla bilder medan föräldrarna lärde sig hur man lånar e-böcker. Många familjer stannade kvar i flera timmar trots det fina vädret ute.",
+   "answer_start": 175.69,
+   "answer_lang": "sv",
+   "answer_text": "Barn lyssnade på sagor och målade, medan föräldrar lärde sig låna e-böcker under öppningsdagen.",
+   "zh": "孩子听故事画画，家长学习借电子书。",
+   "end": 183.04
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 184.54,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen har satsat pengar på biblioteket eftersom läsning anses viktig för både utbildning och demokrati. Oppositionen tycker ändå att bygget blev dyrare än vad man först lovade väljarna.",
+   "answer_start": 222.4,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen satsade på läsning och demokrati, men oppositionen kritiserar att bygget blev dyrare än planerat.",
+   "zh": "市镇为阅读和民主投资，但反对派批评造价超支。",
+   "end": 230.58
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 232.08,
+   "orig_lang": "sv",
+   "orig_text": "En besökare berättade att hon tidigare åkte långt för att hitta en tyst plats att studera. Nu kan hon promenera till biblioteket och samtidigt träffa grannar från området.",
+   "answer_start": 269.08,
+   "answer_lang": "sv",
+   "answer_text": "En besökare slipper nu åka långt för att studera, eftersom biblioteket ligger nära hennes hem.",
+   "zh": "一位访客现在不用远行学习，图书馆离家近。",
+   "end": 276.18
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 277.68,
+   "orig_lang": "sv",
+   "orig_text": "Under hösten ska biblioteket ordna författarbesök, språkcaféer och kurser i digital teknik för äldre invånare. Programmet är gratis, men till vissa aktiviteter måste man anmäla sig i förväg.",
+   "answer_start": 316.84,
+   "answer_lang": "sv",
+   "answer_text": "I höst ordnas författarbesök, språkcaféer och digitala kurser för äldre, ibland med föranmälan.",
+   "zh": "秋季有作家见面、语言咖啡和老年人数字课程，部分需报名。",
+   "end": 325.04
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 326.54,
+   "orig_lang": "sv",
+   "orig_text": "Bibliotekarierna betonar att alla är välkomna, även den som bara vill läsa tidningen eller värma sig en stund. Man behöver inte låna något för att använda de gemensamma ytorna.",
+   "answer_start": 363.8,
+   "answer_lang": "sv",
+   "answer_text": "Alla är välkomna till biblioteket, även utan att låna, för att läsa eller bara sitta en stund.",
+   "zh": "所有人都欢迎来，即使不借书也可看报休息。",
+   "end": 371.03
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 372.53,
+   "orig_lang": "sv",
+   "orig_text": "Vissa grannar oroar sig för att parkeringen utanför huset ska bli full på helgerna. Kommunen lovar att följa situationen och vid behov skapa fler platser för cyklar och bilar.",
+   "answer_start": 409.48,
+   "answer_lang": "sv",
+   "answer_text": "Grannar oroar sig för full parkering, och kommunen lovar fler platser om det behövs.",
+   "zh": "邻居担心停车位满，市镇承诺需要时增加。",
+   "end": 416.22
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 417.72,
+   "orig_lang": "sv",
+   "orig_text": "Efter första veckan visar statistiken att utlåningen har ökat med trettio procent jämfört med det gamla biblioteket. Sara tror att intresset kommer att fortsätta när fler upptäcker verksamheten.",
+   "answer_start": 455.94,
+   "answer_lang": "sv",
+   "answer_text": "Utlåningen ökade med trettio procent första veckan, och Sara tror att intresset fortsätter växa.",
+   "zh": "第一周借阅量增加三成，Sara 相信兴趣会继续增长。",
+   "end": 463.14
+  }
+ ]
+}

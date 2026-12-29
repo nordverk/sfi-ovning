@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-17-dialogue",
+ "episode": 17,
+ "mode": "dialogue",
+ "title_zh": "讨论：老龄与照护",
+ "title_sv": "Åldrande och omsorg",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-17-dialogue.mp3",
+ "duration": 375.73,
+ "turns": [
+  {
+   "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller äldreboenden i kommunen och andra viktiga behov?",
+   "model_sv": "Trots att förändringar kring äldreboenden i kommunen kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：如何看待市镇养老院的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå hemtjänst för äldre bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "model_sv": "Till exempel kan samarbete mellan skolor, företag och föreningar göra hemtjänst för äldre till en gemensam styrka i stället för en källa till konflikt.",
+   "zh": "问：老年居家服务如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Är pensioner och levnadskostnader mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
+   "model_sv": "Å andra sidan måste vi erkänna att pensioner och levnadskostnader kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：养老金与生活成本是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Hur kan unga människor påverka utvecklingen kring digitala tjänster för seniorer, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
+   "model_sv": "Slutligen visar diskussionen om digitala tjänster för seniorer att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：老年数字服务的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Vad betyder ensamhet efter pensionering för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
+   "model_sv": "När det gäller ensamhet efter pensionering finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：退休孤独关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Om vi jämför dagens situation med för tjugo år sedan, hur har anhöriga som vårdar närstående förändrats och vilka lärdomar bör vi ta med oss?",
+   "model_sv": "Jag anser att anhöriga som vårdar närstående kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：如何改善家属照护而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Vilka kompromisser är möjliga kring aktivitet och hälsa hos äldre, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
+   "model_sv": "Trots att aktivitet och hälsa hos äldre ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：研究对老年活动健康有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Hur kan vi mäta om insatser för bostäder anpassade för äldre verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
+   "model_sv": "Till exempel kan bostäder anpassade för äldre påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：适老住房如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Vad tycker du om respekt för äldres erfarenheter, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar respekt för äldres erfarenheter, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：若你决定尊重老年经验会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Hur påverkar frivilligarbete bland pensionärer människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "model_sv": "Å andra sidan kan frivilligarbete bland pensionärer leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：为何退休志愿者引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller äldreboenden i kommunen och andra viktiga behov?",
+   "answer_start": 24.7,
+   "answer_lang": "sv",
+   "answer_text": "Trots att förändringar kring äldreboenden i kommunen kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：如何看待市镇养老院的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 35.43
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.93,
+   "orig_lang": "sv",
+   "orig_text": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå hemtjänst för äldre bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "answer_start": 61.83,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan samarbete mellan skolor, företag och föreningar göra hemtjänst för äldre till en gemensam styrka i stället för en källa till konflikt.",
+   "zh": "问：老年居家服务如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 72.17
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.67,
+   "orig_lang": "sv",
+   "orig_text": "Är pensioner och levnadskostnader mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
+   "answer_start": 100.84,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan måste vi erkänna att pensioner och levnadskostnader kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：养老金与生活成本是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 110.66
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.16,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan unga människor påverka utvecklingen kring digitala tjänster för seniorer, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
+   "answer_start": 139.0,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen visar diskussionen om digitala tjänster för seniorer att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：老年数字服务的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 150.86
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 152.36,
+   "orig_lang": "sv",
+   "orig_text": "Vad betyder ensamhet efter pensionering för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
+   "answer_start": 177.32,
+   "answer_lang": "sv",
+   "answer_text": "När det gäller ensamhet efter pensionering finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：退休孤独关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 187.09
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 188.59,
+   "orig_lang": "sv",
+   "orig_text": "Om vi jämför dagens situation med för tjugo år sedan, hur har anhöriga som vårdar närstående förändrats och vilka lärdomar bör vi ta med oss?",
+   "answer_start": 211.41,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att anhöriga som vårdar närstående kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：如何改善家属照护而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 221.42
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 222.92,
+   "orig_lang": "sv",
+   "orig_text": "Vilka kompromisser är möjliga kring aktivitet och hälsa hos äldre, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
+   "answer_start": 248.27,
+   "answer_lang": "sv",
+   "answer_text": "Trots att aktivitet och hälsa hos äldre ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：研究对老年活动健康有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 259.55
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 261.05,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi mäta om insatser för bostäder anpassade för äldre verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
+   "answer_start": 286.08,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan bostäder anpassade för äldre påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：适老住房如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 296.4
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 297.9,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om respekt för äldres erfarenheter, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "answer_start": 322.54,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar respekt för äldres erfarenheter, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：若你决定尊重老年经验会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 335.67
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 337.17,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar frivilligarbete bland pensionärer människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "answer_start": 363.04,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan kan frivilligarbete bland pensionärer leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：为何退休志愿者引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 373.77
+  }
+ ]
+}

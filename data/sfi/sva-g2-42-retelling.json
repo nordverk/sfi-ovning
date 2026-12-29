@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-42-retelling",
+ "episode": 42,
+ "mode": "retelling",
+ "title_zh": "新闻复述：学校手机讨论",
+ "title_sv": "Mobiltelefoner i skolan",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-42-retelling.mp3",
+ "duration": 467.79,
+ "turns": [
+  {
+   "prompt_sv": "Allt fler skolor inför mobilförbud under lektionerna för att eleverna ska koncentrera sig på undervisningen. Telefonerna samlas in på morgonen och lämnas tillbaka när skoldagen är slut.",
+   "model_sv": "Fler skolor förbjuder mobiler under lektionerna och samlar in dem på morgonen.",
+   "zh": "更多学校禁止上课用手机，早晨收走。"
+  },
+  {
+   "prompt_sv": "Lärare som intervjuats säger att klassrummen har blivit lugnare och att eleverna pratar mer med varandra. Särskilt under raster märks en förändring i hur barnen umgås tillsammans.",
+   "model_sv": "Lärare upplever lugnare klassrum och att eleverna pratar mer med varandra på rasterna.",
+   "zh": "老师感到课堂更安静，学生课间交流更多。"
+  },
+  {
+   "prompt_sv": "Vissa elever tycker däremot att förbudet känns orättvist eftersom telefonen används för musik och översättning. De menar att vuxna borde lita mer på deras förmåga att ta ansvar.",
+   "model_sv": "Vissa elever tycker förbudet är orättvist och vill att vuxna litar mer på deras ansvar.",
+   "zh": "一些学生觉得禁令不公平，希望大人更信任他们。"
+  },
+  {
+   "prompt_sv": "Föräldrar är delade i frågan, eftersom många vill kunna nå sina barn direkt under dagen. Skolorna svarar att kansliet alltid kan förmedla viktiga meddelanden vid akuta händelser.",
+   "model_sv": "Föräldrar är delade, men skolorna säger att kansliet kan förmedla viktiga meddelanden akut.",
+   "zh": "家长意见不一，学校称办公室可转达紧急消息。"
+  },
+  {
+   "prompt_sv": "Forskningen om mobilförbud visar blandade resultat beroende på ålder, regler och hur förbudet genomförs. En gemensam slutsats är att tydliga rutiner fungerar bättre än ständiga konflikter om telefonerna.",
+   "model_sv": "Forskningen visar blandade resultat, men tydliga rutiner fungerar bättre än ständiga konflikter.",
+   "zh": "研究结果不一，但明确规则比不断冲突更好。"
+  },
+  {
+   "prompt_sv": "En rektor berättar att skolan först diskuterade reglerna med elevrådet innan beslutet fattades. Det gjorde att de flesta elever accepterade förändringen trots att några först var mycket kritiska.",
+   "model_sv": "En rektor diskuterade reglerna med elevrådet först, vilket gjorde att de flesta accepterade förbudet.",
+   "zh": "一位校长先与学生会讨论，多数人因此接受禁令。"
+  },
+  {
+   "prompt_sv": "Samtidigt används digitala verktyg fortfarande i undervisningen när läraren planerar det för en särskild uppgift. Skillnaden är att tekniken ska tjäna lärandet och inte styra elevernas uppmärksamhet hela tiden.",
+   "model_sv": "Digitala verktyg används fortfarande planerat i undervisningen, men ska tjäna lärandet i klassrummet.",
+   "zh": "数字工具仍按计划用于教学，但应服务于学习。"
+  },
+  {
+   "prompt_sv": "Kritiker varnar för att förbud kan skapa en falsk trygghet om problemen med sociala medier fortsätter hemma. De efterlyser undervisning om källkritik, näthat och hur algoritmer påverkar ungas mående.",
+   "model_sv": "Kritiker efterlyser undervisning om källkritik och sociala medier i stället för bara förbud.",
+   "zh": "批评者要求教授信息辨别和社交媒体，而非仅靠禁令。"
+  },
+  {
+   "prompt_sv": "Efter en termin ska skolorna utvärdera resultaten genom enkäter till elever, lärare och föräldrar. Om studieron inte förbättras kan reglerna ändras eller tas bort nästa läsår.",
+   "model_sv": "Efter en termin utvärderas förbudet med enkäter, och reglerna kan ändras nästa läsår.",
+   "zh": "一学期后用问卷评估，规则下学年可能改变。"
+  },
+  {
+   "prompt_sv": "Debatten visar att frågan handlar om mer än telefoner, nämligen om tillit, ansvar och barns vardag. Oavsett beslut behöver vuxna föra samtal med unga i stället för att förbjuda.",
+   "model_sv": "Debatten handlar om tillit och ansvar, och vuxna behöver samtala med unga, inte bara förbjuda.",
+   "zh": "讨论关乎信任与责任，大人需与年轻人对话而非只禁止。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Allt fler skolor inför mobilförbud under lektionerna för att eleverna ska koncentrera sig på undervisningen. Telefonerna samlas in på morgonen och lämnas tillbaka när skoldagen är slut.",
+   "answer_start": 37.64,
+   "answer_lang": "sv",
+   "answer_text": "Fler skolor förbjuder mobiler under lektionerna och samlar in dem på morgonen.",
+   "zh": "更多学校禁止上课用手机，早晨收走。",
+   "end": 43.48
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.98,
+   "orig_lang": "sv",
+   "orig_text": "Lärare som intervjuats säger att klassrummen har blivit lugnare och att eleverna pratar mer med varandra. Särskilt under raster märks en förändring i hur barnen umgås tillsammans.",
+   "answer_start": 82.12,
+   "answer_lang": "sv",
+   "answer_text": "Lärare upplever lugnare klassrum och att eleverna pratar mer med varandra på rasterna.",
+   "zh": "老师感到课堂更安静，学生课间交流更多。",
+   "end": 88.31
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.81,
+   "orig_lang": "sv",
+   "orig_text": "Vissa elever tycker däremot att förbudet känns orättvist eftersom telefonen används för musik och översättning. De menar att vuxna borde lita mer på deras förmåga att ta ansvar.",
+   "answer_start": 127.55,
+   "answer_lang": "sv",
+   "answer_text": "Vissa elever tycker förbudet är orättvist och vill att vuxna litar mer på deras ansvar.",
+   "zh": "一些学生觉得禁令不公平，希望大人更信任他们。",
+   "end": 134.03
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.53,
+   "orig_lang": "sv",
+   "orig_text": "Föräldrar är delade i frågan, eftersom många vill kunna nå sina barn direkt under dagen. Skolorna svarar att kansliet alltid kan förmedla viktiga meddelanden vid akuta händelser.",
+   "answer_start": 173.34,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrar är delade, men skolorna säger att kansliet kan förmedla viktiga meddelanden akut.",
+   "zh": "家长意见不一，学校称办公室可转达紧急消息。",
+   "end": 180.52
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 182.02,
+   "orig_lang": "sv",
+   "orig_text": "Forskningen om mobilförbud visar blandade resultat beroende på ålder, regler och hur förbudet genomförs. En gemensam slutsats är att tydliga rutiner fungerar bättre än ständiga konflikter om telefonerna.",
+   "answer_start": 221.46,
+   "answer_lang": "sv",
+   "answer_text": "Forskningen visar blandade resultat, men tydliga rutiner fungerar bättre än ständiga konflikter.",
+   "zh": "研究结果不一，但明确规则比不断冲突更好。",
+   "end": 229.19
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 230.69,
+   "orig_lang": "sv",
+   "orig_text": "En rektor berättar att skolan först diskuterade reglerna med elevrådet innan beslutet fattades. Det gjorde att de flesta elever accepterade förändringen trots att några först var mycket kritiska.",
+   "answer_start": 268.67,
+   "answer_lang": "sv",
+   "answer_text": "En rektor diskuterade reglerna med elevrådet först, vilket gjorde att de flesta accepterade förbudet.",
+   "zh": "一位校长先与学生会讨论，多数人因此接受禁令。",
+   "end": 276.25
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 277.75,
+   "orig_lang": "sv",
+   "orig_text": "Samtidigt används digitala verktyg fortfarande i undervisningen när läraren planerar det för en särskild uppgift. Skillnaden är att tekniken ska tjäna lärandet och inte styra elevernas uppmärksamhet hela tiden.",
+   "answer_start": 316.88,
+   "answer_lang": "sv",
+   "answer_text": "Digitala verktyg används fortfarande planerat i undervisningen, men ska tjäna lärandet i klassrummet.",
+   "zh": "数字工具仍按计划用于教学，但应服务于学习。",
+   "end": 324.83
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 326.33,
+   "orig_lang": "sv",
+   "orig_text": "Kritiker varnar för att förbud kan skapa en falsk trygghet om problemen med sociala medier fortsätter hemma. De efterlyser undervisning om källkritik, näthat och hur algoritmer påverkar ungas mående.",
+   "answer_start": 365.29,
+   "answer_lang": "sv",
+   "answer_text": "Kritiker efterlyser undervisning om källkritik och sociala medier i stället för bara förbud.",
+   "zh": "批评者要求教授信息辨别和社交媒体，而非仅靠禁令。",
+   "end": 372.3
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 373.8,
+   "orig_lang": "sv",
+   "orig_text": "Efter en termin ska skolorna utvärdera resultaten genom enkäter till elever, lärare och föräldrar. Om studieron inte förbättras kan reglerna ändras eller tas bort nästa läsår.",
+   "answer_start": 411.54,
+   "answer_lang": "sv",
+   "answer_text": "Efter en termin utvärderas förbudet med enkäter, och reglerna kan ändras nästa läsår.",
+   "zh": "一学期后用问卷评估，规则下学年可能改变。",
+   "end": 418.55
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 420.05,
+   "orig_lang": "sv",
+   "orig_text": "Debatten visar att frågan handlar om mer än telefoner, nämligen om tillit, ansvar och barns vardag. Oavsett beslut behöver vuxna föra samtal med unga i stället för att förbjuda.",
+   "answer_start": 458.2,
+   "answer_lang": "sv",
+   "answer_text": "Debatten handlar om tillit och ansvar, och vuxna behöver samtala med unga, inte bara förbjuda.",
+   "zh": "讨论关乎信任与责任，大人需与年轻人对话而非只禁止。",
+   "end": 465.83
+  }
+ ]
+}

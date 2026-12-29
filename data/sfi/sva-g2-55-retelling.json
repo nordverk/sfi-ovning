@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-55-retelling",
+ "episode": 55,
+ "mode": "retelling",
+ "title_zh": "文学复述：钟表匠的礼物",
+ "title_sv": "Alex och klockmakaren",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-55-retelling.mp3",
+ "duration": 429.62,
+ "turns": [
+  {
+   "prompt_sv": "I den lilla verkstaden vid torget reparerade den gamle klockmakaren klockor från hela staden. Alex brukade stanna utanför fönstret och titta på alla visarna.",
+   "model_sv": "Den gamle klockmakaren reparerade stadens klockor, och Alex brukade titta in genom fönstret.",
+   "zh": "老钟表匠修理全城的钟，Alex 常在窗外看。"
+  },
+  {
+   "prompt_sv": "En dag vinkade klockmakaren in honom och frågade om han ville lära sig hantverket. Alex nickade förvånat och fick en liten skruvmejsel i handen.",
+   "model_sv": "Klockmakaren bjöd in Alex att lära sig hantverket och gav honom en liten skruvmejsel.",
+   "zh": "钟表匠邀 Alex 学手艺，给他小螺丝刀。"
+  },
+  {
+   "prompt_sv": "Första veckan fick Alex bara sortera skruvar och lyssna på klockornas olika tickande ljud. Klockmakaren sade att tålamod var det viktigaste verktyget av alla.",
+   "model_sv": "Första veckan sorterade Alex skruvar och lärde sig att tålamod var viktigaste verktyget.",
+   "zh": "第一周 Alex 分拣螺丝，学到耐心是最重要工具。"
+  },
+  {
+   "prompt_sv": "Sakta lärde han sig hur kugghjul, fjädrar och visare samarbetade inuti de små uren. Varje klocka hade sin egen historia och sitt eget ljud.",
+   "model_sv": "Alex lärde sig hur kugghjul och fjädrar samarbetar, och varje klocka hade sin historia.",
+   "zh": "Alex 学会齿轮弹簧如何配合，每座钟都有故事。"
+  },
+  {
+   "prompt_sv": "En kvinna lämnade in sin fars fickur, som stannat samma dag som han dog. Hon grät när klockmakaren lovade att försöka laga det.",
+   "model_sv": "En kvinna lämnade sin döde fars stannade fickur och grät när reparation lovades.",
+   "zh": "一位女子送来去世父亲停走的怀表，哭着听承诺修理。"
+  },
+  {
+   "prompt_sv": "Alex arbetade försiktigt i flera dagar under klockmakarens vakande ögon och lugna råd. Till slut började fickuret ticka igen, svagt men stadigt.",
+   "model_sv": "Alex arbetade försiktigt i flera dagar tills fickuret började ticka igen, svagt men stadigt.",
+   "zh": "Alex 小心工作数日，怀表终于微弱而稳定地走动。"
+  },
+  {
+   "prompt_sv": "När kvinnan hämtade uret höll hon det mot örat och log genom tårarna. Hon sade att det lät som hennes fars hjärta.",
+   "model_sv": "Kvinnan höll uret mot örat, log genom tårar och sade att det lät som faderns hjärta.",
+   "zh": "女子把表贴耳，含泪笑说像父亲的心跳。"
+  },
+  {
+   "prompt_sv": "Klockmakaren blev äldre och händerna började darra när han arbetade med de minsta delarna. Alex tog över allt fler uppgifter i verkstaden.",
+   "model_sv": "Klockmakarens händer darrade alltmer, så Alex tog över fler uppgifter i verkstaden.",
+   "zh": "钟表匠手越来越抖，Alex 接手更多工作。"
+  },
+  {
+   "prompt_sv": "När klockmakaren dog lämnade han verkstaden till Alex i sitt testamente med en kort hälsning. På lappen stod det bara: fortsätt lyssna.",
+   "model_sv": "Klockmakaren lämnade verkstaden till Alex med hälsningen: fortsätt lyssna, på en liten lapp.",
+   "zh": "钟表匠把作坊留给 Alex，纸条写着：继续倾听。"
+  },
+  {
+   "prompt_sv": "Alex hängde lappen över arbetsbänken och öppnade verkstaden varje morgon som förr. Klockorna tickade vidare, och tiden fick fortsätta sin långsamma vandring.",
+   "model_sv": "Alex hängde lappen över bänken och öppnade verkstaden varje morgon medan klockorna tickade.",
+   "zh": "Alex 把纸条挂在工作台上，每天开门，钟声继续。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I den lilla verkstaden vid torget reparerade den gamle klockmakaren klockor från hela staden. Alex brukade stanna utanför fönstret och titta på alla visarna.",
+   "answer_start": 36.49,
+   "answer_lang": "sv",
+   "answer_text": "Den gamle klockmakaren reparerade stadens klockor, och Alex brukade titta in genom fönstret.",
+   "zh": "老钟表匠修理全城的钟，Alex 常在窗外看。",
+   "end": 43.93
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.43,
+   "orig_lang": "sv",
+   "orig_text": "En dag vinkade klockmakaren in honom och frågade om han ville lära sig hantverket. Alex nickade förvånat och fick en liten skruvmejsel i handen.",
+   "answer_start": 80.11,
+   "answer_lang": "sv",
+   "answer_text": "Klockmakaren bjöd in Alex att lära sig hantverket och gav honom en liten skruvmejsel.",
+   "zh": "钟表匠邀 Alex 学手艺，给他小螺丝刀。",
+   "end": 86.83
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.33,
+   "orig_lang": "sv",
+   "orig_text": "Första veckan fick Alex bara sortera skruvar och lyssna på klockornas olika tickande ljud. Klockmakaren sade att tålamod var det viktigaste verktyget av alla.",
+   "answer_start": 124.53,
+   "answer_lang": "sv",
+   "answer_text": "Första veckan sorterade Alex skruvar och lärde sig att tålamod var viktigaste verktyget.",
+   "zh": "第一周 Alex 分拣螺丝，学到耐心是最重要工具。",
+   "end": 131.28
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.78,
+   "orig_lang": "sv",
+   "orig_text": "Sakta lärde han sig hur kugghjul, fjädrar och visare samarbetade inuti de små uren. Varje klocka hade sin egen historia och sitt eget ljud.",
+   "answer_start": 169.08,
+   "answer_lang": "sv",
+   "answer_text": "Alex lärde sig hur kugghjul och fjädrar samarbetar, och varje klocka hade sin historia.",
+   "zh": "Alex 学会齿轮弹簧如何配合，每座钟都有故事。",
+   "end": 176.04
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 177.54,
+   "orig_lang": "sv",
+   "orig_text": "En kvinna lämnade in sin fars fickur, som stannat samma dag som han dog. Hon grät när klockmakaren lovade att försöka laga det.",
+   "answer_start": 209.6,
+   "answer_lang": "sv",
+   "answer_text": "En kvinna lämnade sin döde fars stannade fickur och grät när reparation lovades.",
+   "zh": "一位女子送来去世父亲停走的怀表，哭着听承诺修理。",
+   "end": 216.08
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 217.58,
+   "orig_lang": "sv",
+   "orig_text": "Alex arbetade försiktigt i flera dagar under klockmakarens vakande ögon och lugna råd. Till slut började fickuret ticka igen, svagt men stadigt.",
+   "answer_start": 254.24,
+   "answer_lang": "sv",
+   "answer_text": "Alex arbetade försiktigt i flera dagar tills fickuret började ticka igen, svagt men stadigt.",
+   "zh": "Alex 小心工作数日，怀表终于微弱而稳定地走动。",
+   "end": 261.87
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 263.37,
+   "orig_lang": "sv",
+   "orig_text": "När kvinnan hämtade uret höll hon det mot örat och log genom tårarna. Hon sade att det lät som hennes fars hjärta.",
+   "answer_start": 292.5,
+   "answer_lang": "sv",
+   "answer_text": "Kvinnan höll uret mot örat, log genom tårar och sade att det lät som faderns hjärta.",
+   "zh": "女子把表贴耳，含泪笑说像父亲的心跳。",
+   "end": 299.0
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 300.5,
+   "orig_lang": "sv",
+   "orig_text": "Klockmakaren blev äldre och händerna började darra när han arbetade med de minsta delarna. Alex tog över allt fler uppgifter i verkstaden.",
+   "answer_start": 334.53,
+   "answer_lang": "sv",
+   "answer_text": "Klockmakarens händer darrade alltmer, så Alex tog över fler uppgifter i verkstaden.",
+   "zh": "钟表匠手越来越抖，Alex 接手更多工作。",
+   "end": 341.13
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 342.63,
+   "orig_lang": "sv",
+   "orig_text": "När klockmakaren dog lämnade han verkstaden till Alex i sitt testamente med en kort hälsning. På lappen stod det bara: fortsätt lyssna.",
+   "answer_start": 375.92,
+   "answer_lang": "sv",
+   "answer_text": "Klockmakaren lämnade verkstaden till Alex med hälsningen: fortsätt lyssna, på en liten lapp.",
+   "zh": "钟表匠把作坊留给 Alex，纸条写着：继续倾听。",
+   "end": 383.24
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 384.74,
+   "orig_lang": "sv",
+   "orig_text": "Alex hängde lappen över arbetsbänken och öppnade verkstaden varje morgon som förr. Klockorna tickade vidare, och tiden fick fortsätta sin långsamma vandring.",
+   "answer_start": 421.23,
+   "answer_lang": "sv",
+   "answer_text": "Alex hängde lappen över bänken och öppnade verkstaden varje morgon medan klockorna tickade.",
+   "zh": "Alex 把纸条挂在工作台上，每天开门，钟声继续。",
+   "end": 427.66
+  }
+ ]
+}

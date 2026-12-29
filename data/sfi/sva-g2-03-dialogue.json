@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-03-dialogue",
+ "episode": 3,
+ "mode": "dialogue",
+ "title_zh": "讨论：环境与气候",
+ "title_sv": "Miljö och klimat",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-03-dialogue.mp3",
+ "duration": 369.11,
+ "turns": [
+  {
+   "prompt_sv": "Vad skulle hända om elbilar i städerna helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
+   "model_sv": "Eftersom resurserna är begränsade måste vi prioritera elbilar i städerna där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：如何看待城市电动车的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för flyg för semesterresor, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "model_sv": "Jag tycker att flyg för semesterresor ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：度假飞行如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Är det rättvist att alla betalar lika mycket för återvinning av plast, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "model_sv": "Däremot är det farligt att tro att en enda lösning passar för återvinning av plast överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：塑料回收是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Vilken roll spelar medierna för bilden av köttkonsumtion och klimat, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "model_sv": "Därför är utbildning en viktig del av svaret på köttkonsumtion och klimat, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
+   "zh": "问：肉类消费与气候的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Om förnybar energi från vind blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "model_sv": "Trots att förändringar kring förnybar energi från vind kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：风能关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Hur kan vi diskutera skydd av skogar och sjöar med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "model_sv": "Till exempel kan samarbete mellan skolor, företag och föreningar göra skydd av skogar och sjöar till en gemensam styrka i stället för en källa till konflikt.",
+   "zh": "问：如何改善森林湖泊保护而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Vad är det starkaste argumentet för matsvinn i hemmen, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "model_sv": "Å andra sidan måste vi erkänna att matsvinn i hemmen kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：研究对家庭食物浪费有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "På vilket sätt hänger kollektivtrafik på landsbygden ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "model_sv": "Slutligen visar diskussionen om kollektivtrafik på landsbygden att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：农村公共交通如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller fast fashion och klädindustrin och andra viktiga behov?",
+   "model_sv": "När det gäller fast fashion och klädindustrin finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：若你决定快时尚服装业会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå klimatanpassning i kommuner bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "model_sv": "Jag anser att klimatanpassning i kommuner kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：为何市镇气候适应引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad skulle hända om elbilar i städerna helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
+   "answer_start": 23.41,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom resurserna är begränsade måste vi prioritera elbilar i städerna där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：如何看待城市电动车的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 33.61
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.11,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan skolan och arbetslivet förbereda människor för flyg för semesterresor, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "answer_start": 60.59,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att flyg för semesterresor ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：度假飞行如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 71.22
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.72,
+   "orig_lang": "sv",
+   "orig_text": "Är det rättvist att alla betalar lika mycket för återvinning av plast, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "answer_start": 97.36,
+   "answer_lang": "sv",
+   "answer_text": "Däremot är det farligt att tro att en enda lösning passar för återvinning av plast överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：塑料回收是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 106.82
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.32,
+   "orig_lang": "sv",
+   "orig_text": "Vilken roll spelar medierna för bilden av köttkonsumtion och klimat, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "answer_start": 131.85,
+   "answer_lang": "sv",
+   "answer_text": "Därför är utbildning en viktig del av svaret på köttkonsumtion och klimat, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
+   "zh": "问：肉类消费与气候的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 143.45
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 144.95,
+   "orig_lang": "sv",
+   "orig_text": "Om förnybar energi från vind blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "answer_start": 172.44,
+   "answer_lang": "sv",
+   "answer_text": "Trots att förändringar kring förnybar energi från vind kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：风能关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 183.41
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 184.91,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi diskutera skydd av skogar och sjöar med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "answer_start": 209.29,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan samarbete mellan skolor, företag och föreningar göra skydd av skogar och sjöar till en gemensam styrka i stället för en källa till konflikt.",
+   "zh": "问：如何改善森林湖泊保护而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 219.97
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 221.47,
+   "orig_lang": "sv",
+   "orig_text": "Vad är det starkaste argumentet för matsvinn i hemmen, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "answer_start": 244.61,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan måste vi erkänna att matsvinn i hemmen kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：研究对家庭食物浪费有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 253.64
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 255.14,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt hänger kollektivtrafik på landsbygden ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "answer_start": 280.62,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen visar diskussionen om kollektivtrafik på landsbygden att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：农村公共交通如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 292.57
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 294.07,
+   "orig_lang": "sv",
+   "orig_text": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller fast fashion och klädindustrin och andra viktiga behov?",
+   "answer_start": 319.55,
+   "answer_lang": "sv",
+   "answer_text": "När det gäller fast fashion och klädindustrin finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：若你决定快时尚服装业会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 329.49
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 330.99,
+   "orig_lang": "sv",
+   "orig_text": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå klimatanpassning i kommuner bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "answer_start": 357.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att klimatanpassning i kommuner kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：为何市镇气候适应引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 367.14
+  }
+ ]
+}

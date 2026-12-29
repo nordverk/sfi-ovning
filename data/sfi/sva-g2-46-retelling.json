@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-46-retelling",
+ "episode": 46,
+ "mode": "retelling",
+ "title_zh": "新闻复述：海滩清理行动",
+ "title_sv": "Strandstädning längs kusten",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-46-retelling.mp3",
+ "duration": 442.19,
+ "turns": [
+  {
+   "prompt_sv": "Hundratals volontärer samlades på lördagen för att städa stränderna längs kusten från plast och skräp. Tillsammans samlade de in flera ton avfall på en dag.",
+   "model_sv": "Hundratals volontärer städade stränderna på lördagen och samlade in flera ton skräp.",
+   "zh": "数百志愿者周六清理海滩，收集数吨垃圾。"
+  },
+  {
+   "prompt_sv": "Bland fynden fanns flaskor, fiskenät, gamla däck och små plastbitar som hotar djurlivet i havet. Särskilt nät kan skada sälar och fåglar allvarligt.",
+   "model_sv": "Volontärerna hittade flaskor, nät och däck, och särskilt nät hotar sälar och fåglar.",
+   "zh": "发现瓶子、渔网和轮胎，渔网尤其威胁海豹和鸟。"
+  },
+  {
+   "prompt_sv": "Skolklasser deltog i städningen och lärde sig samtidigt hur plast bryts ner mycket långsamt i naturen. Lärarna kopplade dagen till undervisningen om miljö och hållbarhet.",
+   "model_sv": "Skolklasser deltog och lärde sig att plast bryts ner långsamt i naturen.",
+   "zh": "学校班级参加并学到塑料在自然中分解很慢。"
+  },
+  {
+   "prompt_sv": "Arrangören Alex betonar att städning bara är en tillfällig lösning på ett större problem. Produktionen och användningen av engångsplast måste minska kraftigt.",
+   "model_sv": "Alex menar att städning är tillfällig och att engångsplast måste minska kraftigt.",
+   "zh": "Alex 认为清理只是临时办法，一次性塑料须大减。"
+  },
+  {
+   "prompt_sv": "Kommunen ställde upp containrar och bjöd deltagarna på lunch som tack för insatsen. Lokala företag sponsrade handskar, påsar och transporter av avfallet.",
+   "model_sv": "Kommunen och lokala företag stödde städningen med containrar, lunch, handskar och transporter.",
+   "zh": "市镇和本地企业提供集装箱、午餐、手套和运输。"
+  },
+  {
+   "prompt_sv": "En fiskare berättade att han allt oftare får upp plast i stället för fisk i näten. Det påverkar både hans inkomst och havets ekosystem negativt.",
+   "model_sv": "En fiskare får allt oftare plast i näten, vilket skadar inkomsten och ekosystemet.",
+   "zh": "一位渔民网中塑料越来越多，损害收入和生态。"
+  },
+  {
+   "prompt_sv": "Forskare ska analysera skräpet för att ta reda på varifrån det kommer och vilka produkter som dominerar. Resultaten kan påverka framtida regler om förpackningar.",
+   "model_sv": "Forskare analyserar skräpets ursprung, och resultaten kan påverka framtida förpackningsregler i samhället.",
+   "zh": "研究者分析垃圾来源，结果可能影响包装法规。"
+  },
+  {
+   "prompt_sv": "Många deltagare sade att dagen gav gemenskap och hopp trots de dystra fynden på stranden. Flera familjer lovade att återvända nästa år igen.",
+   "model_sv": "Deltagarna kände gemenskap och hopp och många familjer vill återvända nästa år.",
+   "zh": "参与者感到团结和希望，许多家庭明年再来。"
+  },
+  {
+   "prompt_sv": "Samtidigt uppmanas besökare att ta med sitt skräp hem och sortera det på rätt sätt. Små vanor hos många gör stor skillnad för havet.",
+   "model_sv": "Besökare uppmanas att ta med skräpet hem och sortera det för havets skull.",
+   "zh": "呼吁访客带走垃圾并分类，保护海洋。"
+  },
+  {
+   "prompt_sv": "Nästa städning planeras till hösten, och då ska även hamnen och klipporna rensas noggrant. Målet är att hela kusten ska vara ren före vintern.",
+   "model_sv": "Nästa städning i höst omfattar även hamnen och klipporna längs hela kusten.",
+   "zh": "秋季下次清理包括港口和岩石，赶在冬天前。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hundratals volontärer samlades på lördagen för att städa stränderna längs kusten från plast och skräp. Tillsammans samlade de in flera ton avfall på en dag.",
+   "answer_start": 36.25,
+   "answer_lang": "sv",
+   "answer_text": "Hundratals volontärer städade stränderna på lördagen och samlade in flera ton skräp.",
+   "zh": "数百志愿者周六清理海滩，收集数吨垃圾。",
+   "end": 42.85
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.35,
+   "orig_lang": "sv",
+   "orig_text": "Bland fynden fanns flaskor, fiskenät, gamla däck och små plastbitar som hotar djurlivet i havet. Särskilt nät kan skada sälar och fåglar allvarligt.",
+   "answer_start": 81.49,
+   "answer_lang": "sv",
+   "answer_text": "Volontärerna hittade flaskor, nät och däck, och särskilt nät hotar sälar och fåglar.",
+   "zh": "发现瓶子、渔网和轮胎，渔网尤其威胁海豹和鸟。",
+   "end": 88.93
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.43,
+   "orig_lang": "sv",
+   "orig_text": "Skolklasser deltog i städningen och lärde sig samtidigt hur plast bryts ner mycket långsamt i naturen. Lärarna kopplade dagen till undervisningen om miljö och hållbarhet.",
+   "answer_start": 127.48,
+   "answer_lang": "sv",
+   "answer_text": "Skolklasser deltog och lärde sig att plast bryts ner långsamt i naturen.",
+   "zh": "学校班级参加并学到塑料在自然中分解很慢。",
+   "end": 133.48
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 134.98,
+   "orig_lang": "sv",
+   "orig_text": "Arrangören Alex betonar att städning bara är en tillfällig lösning på ett större problem. Produktionen och användningen av engångsplast måste minska kraftigt.",
+   "answer_start": 171.16,
+   "answer_lang": "sv",
+   "answer_text": "Alex menar att städning är tillfällig och att engångsplast måste minska kraftigt.",
+   "zh": "Alex 认为清理只是临时办法，一次性塑料须大减。",
+   "end": 177.25
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 178.75,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ställde upp containrar och bjöd deltagarna på lunch som tack för insatsen. Lokala företag sponsrade handskar, påsar och transporter av avfallet.",
+   "answer_start": 215.46,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen och lokala företag stödde städningen med containrar, lunch, handskar och transporter.",
+   "zh": "市镇和本地企业提供集装箱、午餐、手套和运输。",
+   "end": 223.62
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 225.12,
+   "orig_lang": "sv",
+   "orig_text": "En fiskare berättade att han allt oftare får upp plast i stället för fisk i näten. Det påverkar både hans inkomst och havets ekosystem negativt.",
+   "answer_start": 260.53,
+   "answer_lang": "sv",
+   "answer_text": "En fiskare får allt oftare plast i näten, vilket skadar inkomsten och ekosystemet.",
+   "zh": "一位渔民网中塑料越来越多，损害收入和生态。",
+   "end": 267.56
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 269.06,
+   "orig_lang": "sv",
+   "orig_text": "Forskare ska analysera skräpet för att ta reda på varifrån det kommer och vilka produkter som dominerar. Resultaten kan påverka framtida regler om förpackningar.",
+   "answer_start": 305.53,
+   "answer_lang": "sv",
+   "answer_text": "Forskare analyserar skräpets ursprung, och resultaten kan påverka framtida förpackningsregler i samhället.",
+   "zh": "研究者分析垃圾来源，结果可能影响包装法规。",
+   "end": 313.88
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 315.38,
+   "orig_lang": "sv",
+   "orig_text": "Många deltagare sade att dagen gav gemenskap och hopp trots de dystra fynden på stranden. Flera familjer lovade att återvända nästa år igen.",
+   "answer_start": 351.12,
+   "answer_lang": "sv",
+   "answer_text": "Deltagarna kände gemenskap och hopp och många familjer vill återvända nästa år.",
+   "zh": "参与者感到团结和希望，许多家庭明年再来。",
+   "end": 357.17
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 358.67,
+   "orig_lang": "sv",
+   "orig_text": "Samtidigt uppmanas besökare att ta med sitt skräp hem och sortera det på rätt sätt. Små vanor hos många gör stor skillnad för havet.",
+   "answer_start": 391.55,
+   "answer_lang": "sv",
+   "answer_text": "Besökare uppmanas att ta med skräpet hem och sortera det för havets skull.",
+   "zh": "呼吁访客带走垃圾并分类，保护海洋。",
+   "end": 397.24
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 398.74,
+   "orig_lang": "sv",
+   "orig_text": "Nästa städning planeras till hösten, och då ska även hamnen och klipporna rensas noggrant. Målet är att hela kusten ska vara ren före vintern.",
+   "answer_start": 434.39,
+   "answer_lang": "sv",
+   "answer_text": "Nästa städning i höst omfattar även hamnen och klipporna längs hela kusten.",
+   "zh": "秋季下次清理包括港口和岩石，赶在冬天前。",
+   "end": 440.22
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-40-retelling",
+ "episode": 40,
+ "mode": "retelling",
+ "title_zh": "新闻复述：新游泳馆与运动",
+ "title_sv": "Ny simhall invigd",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-40-retelling.mp3",
+ "duration": 461.48,
+ "turns": [
+  {
+   "prompt_sv": "Stadens nya simhall invigdes på fredagen efter flera års diskussioner om kostnader och placering. Hallen har en stor bassäng, en barnpool och rum för träning och rehabilitering.",
+   "model_sv": "Den nya simhallen invigdes efter långa diskussioner och har bassänger samt träningsrum.",
+   "zh": "新游泳馆经多年讨论后开馆，有泳池和训练室。"
+  },
+  {
+   "prompt_sv": "Barnfamiljer strömmade till under helgen och kön ringlade sig lång redan före öppningstiden. Personalen fick begränsa antalet besökare för att säkerheten i bassängerna skulle kunna upprätthållas.",
+   "model_sv": "Många barnfamiljer kom i helgen, och personalen begränsade antalet besökare för säkerheten.",
+   "zh": "周末许多家庭来，工作人员限制人数保安全。"
+  },
+  {
+   "prompt_sv": "Simklubben Sam hoppas att fler ungdomar ska börja träna när det äntligen finns tillräckligt med tider. Tidigare fick klubben dela bassängen med flera skolor och hade svårt att växa.",
+   "model_sv": "Simklubben Sam hoppas växa nu när det finns fler träningstider än tidigare.",
+   "zh": "Sam 游泳俱乐部希望因训练时间增多而壮大。"
+  },
+  {
+   "prompt_sv": "Kommunen betonar att simkunnighet är en livsviktig kunskap i ett land med många sjöar och kuster. Därför ska alla elever i årskurs tre få gratis simundervisning under skoltid.",
+   "model_sv": "Kommunen ger gratis simundervisning till tredjeklassare eftersom simkunnighet kan rädda liv i vattnet.",
+   "zh": "市镇给三年级学生免费游泳课，因为会游泳能救命。"
+  },
+  {
+   "prompt_sv": "Kritiker menar att hallen blev för dyr och att pengarna hade behövts till skolor och äldreomsorg. Majoriteten svarar att investeringen används av alla åldrar under många årtionden framöver.",
+   "model_sv": "Kritiker tycker hallen var för dyr, men majoriteten menar att den gynnar alla åldrar länge.",
+   "zh": "批评者认为太贵，多数派称它长期惠及各年龄。"
+  },
+  {
+   "prompt_sv": "För äldre besökare erbjuds vattengymnastik på förmiddagarna när hallen är lugnare och vattnet varmare. Flera deltagare säger att träningen hjälper mot värk och gör det lättare att röra sig.",
+   "model_sv": "Äldre erbjuds vattengymnastik på förmiddagarna, vilket hjälper mot värk och förbättrar rörligheten.",
+   "zh": "上午为老人提供水中体操，缓解疼痛、改善活动。"
+  },
+  {
+   "prompt_sv": "Energiförbrukningen har varit en viktig fråga eftersom simhallar kräver mycket värme och ventilation året runt. Den nya byggnaden återanvänder värme från duschvattnet och har solceller på taket.",
+   "model_sv": "Simhallen sparar energi genom att återanvända värme från duschvatten och använda solceller.",
+   "zh": "游泳馆回收淋浴水热量并用太阳能节能。"
+  },
+  {
+   "prompt_sv": "En anställd berättar att livräddare utbildas regelbundet och att kameror hjälper personalen att upptäcka faror. Ändå uppmanas föräldrar att alltid hålla uppsikt över sina barn vid bassängkanten.",
+   "model_sv": "Livräddare utbildas regelbundet, men föräldrar uppmanas ändå att alltid vakta sina barn.",
+   "zh": "救生员定期培训，但家长仍须时刻看护孩子。"
+  },
+  {
+   "prompt_sv": "Under hösten ska hallen även erbjuda kurser för vuxna som inte kan simma. Intresset är stort bland nyanlända, och undervisningen ska ske i små grupper med tolk vid behov.",
+   "model_sv": "I höst erbjuds simkurser för vuxna nybörjare i små grupper, med tolk vid behov.",
+   "zh": "秋季为成人初学者开小班游泳课，需要时有翻译。"
+  },
+  {
+   "prompt_sv": "Efter invigningen återstår frågan om biljettpriserna kan hållas låga för familjer med små inkomster. Kommunen lovar rabatter på vardagar och gratis inträde för barn under vissa lov.",
+   "model_sv": "Kommunen lovar rabatter och gratis inträde för barn under vissa lov för att hålla priserna låga.",
+   "zh": "市镇承诺折扣和假期儿童免费，以保持低价。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Stadens nya simhall invigdes på fredagen efter flera års diskussioner om kostnader och placering. Hallen har en stor bassäng, en barnpool och rum för träning och rehabilitering.",
+   "answer_start": 37.93,
+   "answer_lang": "sv",
+   "answer_text": "Den nya simhallen invigdes efter långa diskussioner och har bassänger samt träningsrum.",
+   "zh": "新游泳馆经多年讨论后开馆，有泳池和训练室。",
+   "end": 44.7
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.2,
+   "orig_lang": "sv",
+   "orig_text": "Barnfamiljer strömmade till under helgen och kön ringlade sig lång redan före öppningstiden. Personalen fick begränsa antalet besökare för att säkerheten i bassängerna skulle kunna upprätthållas.",
+   "answer_start": 84.08,
+   "answer_lang": "sv",
+   "answer_text": "Många barnfamiljer kom i helgen, och personalen begränsade antalet besökare för säkerheten.",
+   "zh": "周末许多家庭来，工作人员限制人数保安全。",
+   "end": 91.19
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.69,
+   "orig_lang": "sv",
+   "orig_text": "Simklubben Sam hoppas att fler ungdomar ska börja träna när det äntligen finns tillräckligt med tider. Tidigare fick klubben dela bassängen med flera skolor och hade svårt att växa.",
+   "answer_start": 129.35,
+   "answer_lang": "sv",
+   "answer_text": "Simklubben Sam hoppas växa nu när det finns fler träningstider än tidigare.",
+   "zh": "Sam 游泳俱乐部希望因训练时间增多而壮大。",
+   "end": 135.16
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.66,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen betonar att simkunnighet är en livsviktig kunskap i ett land med många sjöar och kuster. Därför ska alla elever i årskurs tre få gratis simundervisning under skoltid.",
+   "answer_start": 174.35,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen ger gratis simundervisning till tredjeklassare eftersom simkunnighet kan rädda liv i vattnet.",
+   "zh": "市镇给三年级学生免费游泳课，因为会游泳能救命。",
+   "end": 181.72
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 183.22,
+   "orig_lang": "sv",
+   "orig_text": "Kritiker menar att hallen blev för dyr och att pengarna hade behövts till skolor och äldreomsorg. Majoriteten svarar att investeringen används av alla åldrar under många årtionden framöver.",
+   "answer_start": 220.98,
+   "answer_lang": "sv",
+   "answer_text": "Kritiker tycker hallen var för dyr, men majoriteten menar att den gynnar alla åldrar länge.",
+   "zh": "批评者认为太贵，多数派称它长期惠及各年龄。",
+   "end": 227.72
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 229.22,
+   "orig_lang": "sv",
+   "orig_text": "För äldre besökare erbjuds vattengymnastik på förmiddagarna när hallen är lugnare och vattnet varmare. Flera deltagare säger att träningen hjälper mot värk och gör det lättare att röra sig.",
+   "answer_start": 266.8,
+   "answer_lang": "sv",
+   "answer_text": "Äldre erbjuds vattengymnastik på förmiddagarna, vilket hjälper mot värk och förbättrar rörligheten.",
+   "zh": "上午为老人提供水中体操，缓解疼痛、改善活动。",
+   "end": 274.26
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 275.76,
+   "orig_lang": "sv",
+   "orig_text": "Energiförbrukningen har varit en viktig fråga eftersom simhallar kräver mycket värme och ventilation året runt. Den nya byggnaden återanvänder värme från duschvattnet och har solceller på taket.",
+   "answer_start": 314.0,
+   "answer_lang": "sv",
+   "answer_text": "Simhallen sparar energi genom att återanvända värme från duschvatten och använda solceller.",
+   "zh": "游泳馆回收淋浴水热量并用太阳能节能。",
+   "end": 321.11
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 322.61,
+   "orig_lang": "sv",
+   "orig_text": "En anställd berättar att livräddare utbildas regelbundet och att kameror hjälper personalen att upptäcka faror. Ändå uppmanas föräldrar att alltid hålla uppsikt över sina barn vid bassängkanten.",
+   "answer_start": 360.64,
+   "answer_lang": "sv",
+   "answer_text": "Livräddare utbildas regelbundet, men föräldrar uppmanas ändå att alltid vakta sina barn.",
+   "zh": "救生员定期培训，但家长仍须时刻看护孩子。",
+   "end": 368.1
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 369.6,
+   "orig_lang": "sv",
+   "orig_text": "Under hösten ska hallen även erbjuda kurser för vuxna som inte kan simma. Intresset är stort bland nyanlända, och undervisningen ska ske i små grupper med tolk vid behov.",
+   "answer_start": 406.57,
+   "answer_lang": "sv",
+   "answer_text": "I höst erbjuds simkurser för vuxna nybörjare i små grupper, med tolk vid behov.",
+   "zh": "秋季为成人初学者开小班游泳课，需要时有翻译。",
+   "end": 413.51
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 415.01,
+   "orig_lang": "sv",
+   "orig_text": "Efter invigningen återstår frågan om biljettpriserna kan hållas låga för familjer med små inkomster. Kommunen lovar rabatter på vardagar och gratis inträde för barn under vissa lov.",
+   "answer_start": 452.8,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen lovar rabatter och gratis inträde för barn under vissa lov för att hålla priserna låga.",
+   "zh": "市镇承诺折扣和假期儿童免费，以保持低价。",
+   "end": 459.52
+  }
+ ]
+}

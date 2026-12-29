@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-47-retelling",
+ "episode": 47,
+ "mode": "retelling",
+ "title_zh": "新闻复述：睡眠与健康研究",
+ "title_sv": "Forskning om sömn och hälsa",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-47-retelling.mp3",
+ "duration": 444.28,
+ "turns": [
+  {
+   "prompt_sv": "En ny studie visar att vuxna som sover mindre än sex timmar oftare blir sjuka. Sömnbrist påverkar immunförsvaret, minnet och förmågan att fatta beslut.",
+   "model_sv": "En studie visar att mindre än sex timmars sömn ökar sjukdom och försämrar minnet.",
+   "zh": "研究显示睡眠少于六小时更易生病、记忆变差。"
+  },
+  {
+   "prompt_sv": "Forskarna följde tusentals personer under tio år och jämförde deras sömnvanor med hälsan. Sambandet var tydligast bland dem med oregelbundna arbetstider.",
+   "model_sv": "Forskarna följde tusentals personer i tio år, och sambandet var tydligast vid oregelbundna arbetstider.",
+   "zh": "研究者跟踪数千人十年，不规律工作者关联最明显。"
+  },
+  {
+   "prompt_sv": "Många deltagare sade att stress och skärmar på kvällen gjorde det svårt att somna. Särskilt nyheter och sociala medier höll hjärnan aktiv länge.",
+   "model_sv": "Stress och skärmar på kvällen, särskilt nyheter och sociala medier, försvårar insomningen för många.",
+   "zh": "晚间压力和屏幕，尤其新闻社交媒体，让人难入睡。"
+  },
+  {
+   "prompt_sv": "Läkaren Sara råder patienter att ha fasta tider, svalt sovrum och lugna rutiner före läggdags. Kaffe sent på dagen bör också undvikas.",
+   "model_sv": "Sara råder till fasta tider, svalt sovrum, lugna rutiner och ingen sen kaffe.",
+   "zh": "Sara 建议固定时间、凉爽卧室、平静作息、晚间不喝咖啡。"
+  },
+  {
+   "prompt_sv": "Arbetsgivare uppmanas att se över scheman för personal som arbetar natt eller tidiga morgnar. Utvilade anställda gör färre misstag och mår bättre.",
+   "model_sv": "Arbetsgivare bör se över natt- och morgonscheman, eftersom utvilad personal gör färre misstag.",
+   "zh": "雇主应审查夜班早班表，休息好的人少犯错。"
+  },
+  {
+   "prompt_sv": "Studien visar också att korta tupplurar på dagen kan hjälpa, om de inte blir för långa. Mer än en timme kan störa nattsömnen.",
+   "model_sv": "Korta tupplurar kan hjälpa, men mer än en timme riskerar att störa nattsömnen.",
+   "zh": "短午睡有帮助，超过一小时可能扰乱夜眠。"
+  },
+  {
+   "prompt_sv": "Ungdomar sover i genomsnitt mindre än rekommenderat, vilket påverkar skolan och humöret negativt. Experter vill att skolstarten flyttas senare för tonåringar.",
+   "model_sv": "Ungdomar sover för lite, och experter vill flytta skolstarten senare för tonåringar.",
+   "zh": "青少年睡眠不足，专家想推迟上学时间。"
+  },
+  {
+   "prompt_sv": "Samtidigt varnar forskarna för att sömnproblem kan bero på sjukdomar som behöver behandling. Den som ofta vaknar trött bör söka vård och utredas.",
+   "model_sv": "Sömnproblem kan bero på sjukdomar, så den som ofta vaknar trött bör söka vård.",
+   "zh": "睡眠问题可能源于疾病，常疲倦醒来应就医。"
+  },
+  {
+   "prompt_sv": "Sömntabletter kan hjälpa tillfälligt men löser sällan orsaken till problemet på lång sikt. I stället rekommenderas samtalsterapi och förändrade vanor först.",
+   "model_sv": "Sömntabletter hjälper bara tillfälligt; terapi och ändrade vanor rekommenderas i stället på sikt.",
+   "zh": "安眠药只暂时有效，长期推荐治疗和改变习惯。"
+  },
+  {
+   "prompt_sv": "Forskarna hoppas att resultaten får samhället att värdera sömn lika högt som motion och mat. Hälsa byggs nämligen av alla tre delarna tillsammans.",
+   "model_sv": "Forskarna vill att sömn värderas lika högt som motion och mat för hälsan.",
+   "zh": "研究者希望睡眠与运动饮食同等受重视。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "En ny studie visar att vuxna som sover mindre än sex timmar oftare blir sjuka. Sömnbrist påverkar immunförsvaret, minnet och förmågan att fatta beslut.",
+   "answer_start": 36.83,
+   "answer_lang": "sv",
+   "answer_text": "En studie visar att mindre än sex timmars sömn ökar sjukdom och försämrar minnet.",
+   "zh": "研究显示睡眠少于六小时更易生病、记忆变差。",
+   "end": 43.45
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.95,
+   "orig_lang": "sv",
+   "orig_text": "Forskarna följde tusentals personer under tio år och jämförde deras sömnvanor med hälsan. Sambandet var tydligast bland dem med oregelbundna arbetstider.",
+   "answer_start": 81.56,
+   "answer_lang": "sv",
+   "answer_text": "Forskarna följde tusentals personer i tio år, och sambandet var tydligast vid oregelbundna arbetstider.",
+   "zh": "研究者跟踪数千人十年，不规律工作者关联最明显。",
+   "end": 89.77
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.27,
+   "orig_lang": "sv",
+   "orig_text": "Många deltagare sade att stress och skärmar på kvällen gjorde det svårt att somna. Särskilt nyheter och sociala medier höll hjärnan aktiv länge.",
+   "answer_start": 126.93,
+   "answer_lang": "sv",
+   "answer_text": "Stress och skärmar på kvällen, särskilt nyheter och sociala medier, försvårar insomningen för många.",
+   "zh": "晚间压力和屏幕，尤其新闻社交媒体，让人难入睡。",
+   "end": 135.06
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.56,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren Sara råder patienter att ha fasta tider, svalt sovrum och lugna rutiner före läggdags. Kaffe sent på dagen bör också undvikas.",
+   "answer_start": 172.38,
+   "answer_lang": "sv",
+   "answer_text": "Sara råder till fasta tider, svalt sovrum, lugna rutiner och ingen sen kaffe.",
+   "zh": "Sara 建议固定时间、凉爽卧室、平静作息、晚间不喝咖啡。",
+   "end": 179.63
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 181.13,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsgivare uppmanas att se över scheman för personal som arbetar natt eller tidiga morgnar. Utvilade anställda gör färre misstag och mår bättre.",
+   "answer_start": 217.05,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivare bör se över natt- och morgonscheman, eftersom utvilad personal gör färre misstag.",
+   "zh": "雇主应审查夜班早班表，休息好的人少犯错。",
+   "end": 224.68
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 226.18,
+   "orig_lang": "sv",
+   "orig_text": "Studien visar också att korta tupplurar på dagen kan hjälpa, om de inte blir för långa. Mer än en timme kan störa nattsömnen.",
+   "answer_start": 258.32,
+   "answer_lang": "sv",
+   "answer_text": "Korta tupplurar kan hjälpa, men mer än en timme riskerar att störa nattsömnen.",
+   "zh": "短午睡有帮助，超过一小时可能扰乱夜眠。",
+   "end": 264.54
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 266.04,
+   "orig_lang": "sv",
+   "orig_text": "Ungdomar sover i genomsnitt mindre än rekommenderat, vilket påverkar skolan och humöret negativt. Experter vill att skolstarten flyttas senare för tonåringar.",
+   "answer_start": 303.06,
+   "answer_lang": "sv",
+   "answer_text": "Ungdomar sover för lite, och experter vill flytta skolstarten senare för tonåringar.",
+   "zh": "青少年睡眠不足，专家想推迟上学时间。",
+   "end": 309.8
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 311.3,
+   "orig_lang": "sv",
+   "orig_text": "Samtidigt varnar forskarna för att sömnproblem kan bero på sjukdomar som behöver behandling. Den som ofta vaknar trött bör söka vård och utredas.",
+   "answer_start": 346.8,
+   "answer_lang": "sv",
+   "answer_text": "Sömnproblem kan bero på sjukdomar, så den som ofta vaknar trött bör söka vård.",
+   "zh": "睡眠问题可能源于疾病，常疲倦醒来应就医。",
+   "end": 353.23
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 354.73,
+   "orig_lang": "sv",
+   "orig_text": "Sömntabletter kan hjälpa tillfälligt men löser sällan orsaken till problemet på lång sikt. I stället rekommenderas samtalsterapi och förändrade vanor först.",
+   "answer_start": 391.56,
+   "answer_lang": "sv",
+   "answer_text": "Sömntabletter hjälper bara tillfälligt; terapi och ändrade vanor rekommenderas i stället på sikt.",
+   "zh": "安眠药只暂时有效，长期推荐治疗和改变习惯。",
+   "end": 399.21
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 400.71,
+   "orig_lang": "sv",
+   "orig_text": "Forskarna hoppas att resultaten får samhället att värdera sömn lika högt som motion och mat. Hälsa byggs nämligen av alla tre delarna tillsammans.",
+   "answer_start": 436.53,
+   "answer_lang": "sv",
+   "answer_text": "Forskarna vill att sömn värderas lika högt som motion och mat för hälsan.",
+   "zh": "研究者希望睡眠与运动饮食同等受重视。",
+   "end": 442.32
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-50-retelling",
+ "episode": 50,
+ "mode": "retelling",
+ "title_zh": "新闻复述：老年人数字帮助",
+ "title_sv": "Digital hjälp för äldre",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-50-retelling.mp3",
+ "duration": 444.79,
+ "turns": [
+  {
+   "prompt_sv": "På biblioteket hjälper unga handledare äldre invånare att använda mobil, dator och banktjänster. Kurserna är gratis och hålls i små grupper varje vecka.",
+   "model_sv": "Unga handledare lär äldre använda mobil, dator och banktjänster gratis i små grupper.",
+   "zh": "年轻指导员免费小班教老人用手机电脑银行服务。"
+  },
+  {
+   "prompt_sv": "Många deltagare vill kunna betala räkningar, boka läkartider och prata med barnbarn via videosamtal. Osäkerheten handlar ofta om lösenord och rädsla för bedrägerier.",
+   "model_sv": "Deltagarna vill betala räkningar och videosamtala, men oroar sig för lösenord och bedrägerier.",
+   "zh": "学员想付账单视频通话，但担心密码和诈骗。"
+  },
+  {
+   "prompt_sv": "Handledaren Alex betonar att ingen fråga är för enkel och att tempot anpassas efter deltagarna. Upprepning och tålamod är viktigare än snabba resultat.",
+   "model_sv": "Alex betonar tålamod och anpassat tempo, eftersom ingen fråga är för enkel.",
+   "zh": "Alex 强调耐心和适应节奏，没有问题太简单。"
+  },
+  {
+   "prompt_sv": "En deltagare berättar att hon nu läser tidningen digitalt och skickar bilder till familjen. Tidigare bad hon alltid grannen om hjälp med tekniken.",
+   "model_sv": "En deltagare läser nu digital tidning och skickar bilder utan att be grannen om hjälp.",
+   "zh": "一位学员现在看电子报发照片，不用求邻居。"
+  },
+  {
+   "prompt_sv": "Bankerna stänger kontor på mindre orter, vilket gör digitala tjänster nödvändiga för många äldre. Samtidigt kräver organisationer att alternativ på papper ska finnas kvar.",
+   "model_sv": "Bankkontor stängs, så digitala tjänster behövs, men pappersalternativ bör finnas kvar enligt organisationer.",
+   "zh": "银行网点关闭需数字服务，但组织要求保留纸质选择。"
+  },
+  {
+   "prompt_sv": "Polisen deltar ibland och varnar för falska meddelanden som försöker stjäla pengar och uppgifter. Rådet är att aldrig lämna koder till okända personer.",
+   "model_sv": "Polisen varnar för falska meddelanden och råder att aldrig lämna koder till okända.",
+   "zh": "警方警告假消息，建议永不把代码给陌生人。"
+  },
+  {
+   "prompt_sv": "Kommunen finansierar kurserna eftersom digital delaktighet ses som en fråga om demokrati och självständighet. Utan kunskap riskerar äldre att hamna utanför samhället.",
+   "model_sv": "Kommunen finansierar kurserna för demokrati och självständighet, så äldre inte hamnar utanför.",
+   "zh": "市镇资助课程促进民主独立，避免老人被排除。"
+  },
+  {
+   "prompt_sv": "Deltagarna hjälper också varandra och delar tips mellan lektionerna över en kopp kaffe. Den sociala delen är minst lika viktig som tekniken.",
+   "model_sv": "Deltagarna delar tips över kaffe, och den sociala delen är lika viktig som tekniken.",
+   "zh": "学员喝咖啡分享技巧，社交与技术同样重要。"
+  },
+  {
+   "prompt_sv": "Efter kursen får var och en en enkel manual med stora bokstäver och bilder att ta hem. Den gör det lättare att öva på egen hand.",
+   "model_sv": "Deltagarna får en manual med stora bokstäver och bilder för att öva hemma.",
+   "zh": "学员获得大字图文手册在家练习。"
+  },
+  {
+   "prompt_sv": "Intresset är så stort att biblioteket planerar fler kurser och även hembesök för dem som har svårt att ta sig dit. Målet är att ingen ska lämnas ensam med tekniken.",
+   "model_sv": "Biblioteket planerar fler kurser och hembesök så att ingen lämnas ensam med tekniken.",
+   "zh": "图书馆计划更多课程和上门服务，不让任何人独自面对技术。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "På biblioteket hjälper unga handledare äldre invånare att använda mobil, dator och banktjänster. Kurserna är gratis och hålls i små grupper varje vecka.",
+   "answer_start": 36.42,
+   "answer_lang": "sv",
+   "answer_text": "Unga handledare lär äldre använda mobil, dator och banktjänster gratis i små grupper.",
+   "zh": "年轻指导员免费小班教老人用手机电脑银行服务。",
+   "end": 43.81
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.31,
+   "orig_lang": "sv",
+   "orig_text": "Många deltagare vill kunna betala räkningar, boka läkartider och prata med barnbarn via videosamtal. Osäkerheten handlar ofta om lösenord och rädsla för bedrägerier.",
+   "answer_start": 82.55,
+   "answer_lang": "sv",
+   "answer_text": "Deltagarna vill betala räkningar och videosamtala, men oroar sig för lösenord och bedrägerier.",
+   "zh": "学员想付账单视频通话，但担心密码和诈骗。",
+   "end": 90.42
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.92,
+   "orig_lang": "sv",
+   "orig_text": "Handledaren Alex betonar att ingen fråga är för enkel och att tempot anpassas efter deltagarna. Upprepning och tålamod är viktigare än snabba resultat.",
+   "answer_start": 128.12,
+   "answer_lang": "sv",
+   "answer_text": "Alex betonar tålamod och anpassat tempo, eftersom ingen fråga är för enkel.",
+   "zh": "Alex 强调耐心和适应节奏，没有问题太简单。",
+   "end": 134.53
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.03,
+   "orig_lang": "sv",
+   "orig_text": "En deltagare berättar att hon nu läser tidningen digitalt och skickar bilder till familjen. Tidigare bad hon alltid grannen om hjälp med tekniken.",
+   "answer_start": 170.79,
+   "answer_lang": "sv",
+   "answer_text": "En deltagare läser nu digital tidning och skickar bilder utan att be grannen om hjälp.",
+   "zh": "一位学员现在看电子报发照片，不用求邻居。",
+   "end": 177.34
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 178.84,
+   "orig_lang": "sv",
+   "orig_text": "Bankerna stänger kontor på mindre orter, vilket gör digitala tjänster nödvändiga för många äldre. Samtidigt kräver organisationer att alternativ på papper ska finnas kvar.",
+   "answer_start": 216.34,
+   "answer_lang": "sv",
+   "answer_text": "Bankkontor stängs, så digitala tjänster behövs, men pappersalternativ bör finnas kvar enligt organisationer.",
+   "zh": "银行网点关闭需数字服务，但组织要求保留纸质选择。",
+   "end": 225.17
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 226.67,
+   "orig_lang": "sv",
+   "orig_text": "Polisen deltar ibland och varnar för falska meddelanden som försöker stjäla pengar och uppgifter. Rådet är att aldrig lämna koder till okända personer.",
+   "answer_start": 262.66,
+   "answer_lang": "sv",
+   "answer_text": "Polisen varnar för falska meddelanden och råder att aldrig lämna koder till okända.",
+   "zh": "警方警告假消息，建议永不把代码给陌生人。",
+   "end": 269.05
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 270.55,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen finansierar kurserna eftersom digital delaktighet ses som en fråga om demokrati och självständighet. Utan kunskap riskerar äldre att hamna utanför samhället.",
+   "answer_start": 308.41,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen finansierar kurserna för demokrati och självständighet, så äldre inte hamnar utanför.",
+   "zh": "市镇资助课程促进民主独立，避免老人被排除。",
+   "end": 315.82
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 317.32,
+   "orig_lang": "sv",
+   "orig_text": "Deltagarna hjälper också varandra och delar tips mellan lektionerna över en kopp kaffe. Den sociala delen är minst lika viktig som tekniken.",
+   "answer_start": 350.77,
+   "answer_lang": "sv",
+   "answer_text": "Deltagarna delar tips över kaffe, och den sociala delen är lika viktig som tekniken.",
+   "zh": "学员喝咖啡分享技巧，社交与技术同样重要。",
+   "end": 357.71
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 359.21,
+   "orig_lang": "sv",
+   "orig_text": "Efter kursen får var och en en enkel manual med stora bokstäver och bilder att ta hem. Den gör det lättare att öva på egen hand.",
+   "answer_start": 392.09,
+   "answer_lang": "sv",
+   "answer_text": "Deltagarna får en manual med stora bokstäver och bilder för att öva hemma.",
+   "zh": "学员获得大字图文手册在家练习。",
+   "end": 398.04
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 399.54,
+   "orig_lang": "sv",
+   "orig_text": "Intresset är så stort att biblioteket planerar fler kurser och även hembesök för dem som har svårt att ta sig dit. Målet är att ingen ska lämnas ensam med tekniken.",
+   "answer_start": 436.35,
+   "answer_lang": "sv",
+   "answer_text": "Biblioteket planerar fler kurser och hembesök så att ingen lämnas ensam med tekniken.",
+   "zh": "图书馆计划更多课程和上门服务，不让任何人独自面对技术。",
+   "end": 442.83
+  }
+ ]
+}

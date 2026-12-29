@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-31-shadowing",
+ "episode": 31,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：我最喜欢的地方",
+ "title_sv": "En plats jag tycker om",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-31-shadowing.mp3",
+ "duration": 236.01,
+ "turns": [
+  {
+   "prompt_sv": "I dag ska jag berätta om en plats som betyder mycket för mig, nämligen den lilla sjön utanför min hemstad.",
+   "model_sv": "I dag ska jag berätta om en plats som betyder mycket för mig, nämligen den lilla sjön utanför min hemstad.",
+   "zh": "今天我讲一个对我很重要的地方：家乡外的小湖。"
+  },
+  {
+   "prompt_sv": "När jag var barn cyklade jag dit nästan varje helg tillsammans med mina syskon och några nära vänner från skolan.",
+   "model_sv": "När jag var barn cyklade jag dit nästan varje helg tillsammans med mina syskon och några nära vänner från skolan.",
+   "zh": "小时候我几乎每个周末和兄弟姐妹、朋友骑车去那里。"
+  },
+  {
+   "prompt_sv": "På sommaren badade vi i det kalla vattnet, och på vintern åkte vi skridskor när isen var tillräckligt tjock och säker.",
+   "model_sv": "På sommaren badade vi i det kalla vattnet, och på vintern åkte vi skridskor när isen var tillräckligt tjock och säker.",
+   "zh": "夏天我们在冷水里游泳，冬天冰够厚时滑冰。"
+  },
+  {
+   "prompt_sv": "Det bästa med platsen är lugnet, eftersom man nästan bara hör fåglarna, vinden och vågorna mot den lilla bryggan.",
+   "model_sv": "Det bästa med platsen är lugnet, eftersom man nästan bara hör fåglarna, vinden och vågorna mot den lilla bryggan.",
+   "zh": "那里最好的是安静，只听见鸟、风和浪拍小码头。"
+  },
+  {
+   "prompt_sv": "Ibland tar jag med mig en bok och sitter under ett stort träd tills solen börjar gå ner bakom skogen.",
+   "model_sv": "Ibland tar jag med mig en bok och sitter under ett stort träd tills solen börjar gå ner bakom skogen.",
+   "zh": "有时我带本书坐在大树下，直到太阳落到森林后。"
+  },
+  {
+   "prompt_sv": "Platsen har förändrats genom åren, men stigen runt sjön och de gamla stenarna vid stranden ser fortfarande likadana ut.",
+   "model_sv": "Platsen har förändrats genom åren, men stigen runt sjön och de gamla stenarna vid stranden ser fortfarande likadana ut.",
+   "zh": "这些年那里变了，但环湖小路和岸边老石头没变。"
+  },
+  {
+   "prompt_sv": "För mig är sjön inte bara vacker, utan den påminner mig också om frihet, vänskap och en trygg barndom.",
+   "model_sv": "För mig är sjön inte bara vacker, utan den påminner mig också om frihet, vänskap och en trygg barndom.",
+   "zh": "对我来说湖不只是美，还让我想起自由、友谊和安稳的童年。"
+  },
+  {
+   "prompt_sv": "Om ni någon gång besöker min hemstad tycker jag verkligen att ni ska promenera runt sjön en tidig morgon.",
+   "model_sv": "Om ni någon gång besöker min hemstad tycker jag verkligen att ni ska promenera runt sjön en tidig morgon.",
+   "zh": "如果你们去我的家乡，一定要清晨绕湖散步。"
+  },
+  {
+   "prompt_sv": "Då är luften klar, dimman ligger över vattnet och hela landskapet känns nästan som en målning i mjuka färger.",
+   "model_sv": "Då är luften klar, dimman ligger över vattnet och hela landskapet känns nästan som en målning i mjuka färger.",
+   "zh": "那时空气清新，水面有雾，景色像柔和的画。"
+  },
+  {
+   "prompt_sv": "Till slut vill jag säga att en enkel plats kan bli viktig när den fylls av minnen och människor man älskar.",
+   "model_sv": "Till slut vill jag säga att en enkel plats kan bli viktig när den fylls av minnen och människor man älskar.",
+   "zh": "最后，一个简单的地方因回忆和所爱的人而重要。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska jag berätta om en plats som betyder mycket för mig, nämligen den lilla sjön utanför min hemstad.",
+   "answer_start": 14.92,
+   "answer_lang": "sv",
+   "answer_text": "I dag ska jag berätta om en plats som betyder mycket för mig, nämligen den lilla sjön utanför min hemstad.",
+   "zh": "今天我讲一个对我很重要的地方：家乡外的小湖。",
+   "end": 22.26
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.76,
+   "orig_lang": "sv",
+   "orig_text": "När jag var barn cyklade jag dit nästan varje helg tillsammans med mina syskon och några nära vänner från skolan.",
+   "answer_start": 38.33,
+   "answer_lang": "sv",
+   "answer_text": "När jag var barn cyklade jag dit nästan varje helg tillsammans med mina syskon och några nära vänner från skolan.",
+   "zh": "小时候我几乎每个周末和兄弟姐妹、朋友骑车去那里。",
+   "end": 40.73
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.23,
+   "orig_lang": "sv",
+   "orig_text": "På sommaren badade vi i det kalla vattnet, och på vintern åkte vi skridskor när isen var tillräckligt tjock och säker.",
+   "answer_start": 57.55,
+   "answer_lang": "sv",
+   "answer_text": "På sommaren badade vi i det kalla vattnet, och på vintern åkte vi skridskor när isen var tillräckligt tjock och säker.",
+   "zh": "夏天我们在冷水里游泳，冬天冰够厚时滑冰。",
+   "end": 65.09
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.59,
+   "orig_lang": "sv",
+   "orig_text": "Det bästa med platsen är lugnet, eftersom man nästan bara hör fåglarna, vinden och vågorna mot den lilla bryggan.",
+   "answer_start": 82.11,
+   "answer_lang": "sv",
+   "answer_text": "Det bästa med platsen är lugnet, eftersom man nästan bara hör fåglarna, vinden och vågorna mot den lilla bryggan.",
+   "zh": "那里最好的是安静，只听见鸟、风和浪拍小码头。",
+   "end": 89.62
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.12,
+   "orig_lang": "sv",
+   "orig_text": "Ibland tar jag med mig en bok och sitter under ett stort träd tills solen börjar gå ner bakom skogen.",
+   "answer_start": 104.63,
+   "answer_lang": "sv",
+   "answer_text": "Ibland tar jag med mig en bok och sitter under ett stort träd tills solen börjar gå ner bakom skogen.",
+   "zh": "有时我带本书坐在大树下，直到太阳落到森林后。",
+   "end": 111.33
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.83,
+   "orig_lang": "sv",
+   "orig_text": "Platsen har förändrats genom åren, men stigen runt sjön och de gamla stenarna vid stranden ser fortfarande likadana ut.",
+   "answer_start": 129.46,
+   "answer_lang": "sv",
+   "answer_text": "Platsen har förändrats genom åren, men stigen runt sjön och de gamla stenarna vid stranden ser fortfarande likadana ut.",
+   "zh": "这些年那里变了，但环湖小路和岸边老石头没变。",
+   "end": 137.98
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.48,
+   "orig_lang": "sv",
+   "orig_text": "För mig är sjön inte bara vacker, utan den påminner mig också om frihet, vänskap och en trygg barndom.",
+   "answer_start": 155.36,
+   "answer_lang": "sv",
+   "answer_text": "För mig är sjön inte bara vacker, utan den påminner mig också om frihet, vänskap och en trygg barndom.",
+   "zh": "对我来说湖不只是美，还让我想起自由、友谊和安稳的童年。",
+   "end": 163.33
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 164.83,
+   "orig_lang": "sv",
+   "orig_text": "Om ni någon gång besöker min hemstad tycker jag verkligen att ni ska promenera runt sjön en tidig morgon.",
+   "answer_start": 179.09,
+   "answer_lang": "sv",
+   "answer_text": "Om ni någon gång besöker min hemstad tycker jag verkligen att ni ska promenera runt sjön en tidig morgon.",
+   "zh": "如果你们去我的家乡，一定要清晨绕湖散步。",
+   "end": 185.86
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 187.36,
+   "orig_lang": "sv",
+   "orig_text": "Då är luften klar, dimman ligger över vattnet och hela landskapet känns nästan som en målning i mjuka färger.",
+   "answer_start": 203.24,
+   "answer_lang": "sv",
+   "answer_text": "Då är luften klar, dimman ligger över vattnet och hela landskapet känns nästan som en målning i mjuka färger.",
+   "zh": "那时空气清新，水面有雾，景色像柔和的画。",
+   "end": 211.28
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 212.78,
+   "orig_lang": "sv",
+   "orig_text": "Till slut vill jag säga att en enkel plats kan bli viktig när den fylls av minnen och människor man älskar.",
+   "answer_start": 227.14,
+   "answer_lang": "sv",
+   "answer_text": "Till slut vill jag säga att en enkel plats kan bli viktig när den fylls av minnen och människor man älskar.",
+   "zh": "最后，一个简单的地方因回忆和所爱的人而重要。",
+   "end": 234.05
+  }
+ ]
+}

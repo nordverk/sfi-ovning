@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-09-dialogue",
+ "episode": 9,
+ "mode": "dialogue",
+ "title_zh": "讨论：家庭与关系",
+ "title_sv": "Familj och relationer",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-09-dialogue.mp3",
+ "duration": 369.23,
+ "turns": [
+  {
+   "prompt_sv": "Vad betyder föräldraledighet för båda föräldrarna för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
+   "model_sv": "Å andra sidan måste vi erkänna att föräldraledighet för båda föräldrarna kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：如何看待父母育儿假的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Om vi jämför dagens situation med för tjugo år sedan, hur har barnuppfostran med skärmtid förändrats och vilka lärdomar bör vi ta med oss?",
+   "model_sv": "Slutligen visar diskussionen om barnuppfostran med skärmtid att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：屏幕时间育儿如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Vilka kompromisser är möjliga kring vård av äldre föräldrar, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
+   "model_sv": "När det gäller vård av äldre föräldrar finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：照顾年迈父母是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Hur kan vi mäta om insatser för jämställdhet i hemmet verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
+   "model_sv": "Jag anser att jämställdhet i hemmet kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：家庭平等的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Vad tycker du om ensamstående föräldrar i vardagen, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "model_sv": "Trots att ensamstående föräldrar i vardagen ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：单亲日常关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Hur påverkar relationer över internet människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "model_sv": "Till exempel kan relationer över internet påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：如何改善网络关系而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Vissa menar att generationer som bor tillsammans främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar generationer som bor tillsammans, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：研究对多代同住有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Vilka konsekvenser kan vänskap i vuxen ålder få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "model_sv": "Å andra sidan kan vänskap i vuxen ålder leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：成年友谊如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Är skilsmässor och barnens trygghet en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "model_sv": "Dessutom är det viktigt att fråga dem som berörs av skilsmässor och barnens trygghet, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：若你决定离婚与儿童安全会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Hur kan traditioner i familjen förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "model_sv": "Om vi förändrar traditioner i familjen för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：为何家庭传统引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad betyder föräldraledighet för båda föräldrarna för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
+   "answer_start": 26.26,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan måste vi erkänna att föräldraledighet för båda föräldrarna kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：如何看待父母育儿假的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 36.48
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.98,
+   "orig_lang": "sv",
+   "orig_text": "Om vi jämför dagens situation med för tjugo år sedan, hur har barnuppfostran med skärmtid förändrats och vilka lärdomar bör vi ta med oss?",
+   "answer_start": 60.35,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen visar diskussionen om barnuppfostran med skärmtid att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：屏幕时间育儿如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 71.99
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.49,
+   "orig_lang": "sv",
+   "orig_text": "Vilka kompromisser är möjliga kring vård av äldre föräldrar, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
+   "answer_start": 97.55,
+   "answer_lang": "sv",
+   "answer_text": "När det gäller vård av äldre föräldrar finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：照顾年迈父母是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 106.96
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.46,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi mäta om insatser för jämställdhet i hemmet verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
+   "answer_start": 132.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att jämställdhet i hemmet kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：家庭平等的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 142.49
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 143.99,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om ensamstående föräldrar i vardagen, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "answer_start": 168.57,
+   "answer_lang": "sv",
+   "answer_text": "Trots att ensamstående föräldrar i vardagen ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：单亲日常关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 180.11
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 181.61,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar relationer över internet människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "answer_start": 206.25,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan relationer över internet påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：如何改善网络关系而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 216.09
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 217.59,
+   "orig_lang": "sv",
+   "orig_text": "Vissa menar att generationer som bor tillsammans främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "answer_start": 248.13,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar generationer som bor tillsammans, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：研究对多代同住有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 260.92
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 262.42,
+   "orig_lang": "sv",
+   "orig_text": "Vilka konsekvenser kan vänskap i vuxen ålder få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "answer_start": 285.44,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan kan vänskap i vuxen ålder leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：成年友谊如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 295.74
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 297.24,
+   "orig_lang": "sv",
+   "orig_text": "Är skilsmässor och barnens trygghet en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "answer_start": 321.16,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom är det viktigt att fråga dem som berörs av skilsmässor och barnens trygghet, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：若你决定离婚与儿童安全会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 332.2
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 333.7,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan traditioner i familjen förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "answer_start": 356.4,
+   "answer_lang": "sv",
+   "answer_text": "Om vi förändrar traditioner i familjen för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：为何家庭传统引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 367.27
+  }
+ ]
+}

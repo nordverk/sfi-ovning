@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-05-dialogue",
+ "episode": 5,
+ "mode": "dialogue",
+ "title_zh": "讨论：住房与城市",
+ "title_sv": "Bostäder och städer",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-05-dialogue.mp3",
+ "duration": 371.9,
+ "turns": [
+  {
+   "prompt_sv": "Vilka kompromisser är möjliga kring hyresrätter i storstäder, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
+   "model_sv": "Sammanfattningsvis är hyresrätter i storstäder varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
+   "zh": "问：如何看待大城市租房的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Hur kan vi mäta om insatser för bostadsbrist för unga verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
+   "model_sv": "Däremot bör vi inte låta rädsla styra debatten om bostadsbrist för unga, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
+   "zh": "问：青年住房短缺如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Vad tycker du om förtätning av bostadsområden, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "model_sv": "Därför föreslår jag att vi börjar med små försök kring förtätning av bostadsområden, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
+   "zh": "问：居住区加密是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Hur påverkar grönområden nära hemmet människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "model_sv": "Å andra sidan har individen ett eget ansvar för grönområden nära hemmet, men samhället måste göra det lätt att välja rätt i vardagen.",
+   "zh": "问：家附近绿地的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Vissa menar att renovering av gamla hus främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "model_sv": "Dessutom kan renovering av gamla hus stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
+   "zh": "问：老房翻新关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Vilka konsekvenser kan segregation mellan stadsdelar få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "model_sv": "Trots att alla inte kan få exakt vad de önskar kring segregation mellan stadsdelar, kan processen ändå upplevas som rättvis om den är öppen.",
+   "zh": "问：如何改善城区隔离而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Är små lägenheter för ensamstående en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "model_sv": "Till exempel kan tydlig information om små lägenheter för ensamstående minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
+   "zh": "问：研究对单身小户型有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Hur kan trygghet på gator och torg förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "model_sv": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att trygghet på gator och torg ska utvecklas på ett hållbart och mänskligt sätt framöver.",
+   "zh": "问：街道广场安全如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Vad säger forskningen om hyror och marknadskrafter, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "model_sv": "Eftersom resurserna är begränsade måste vi prioritera hyror och marknadskrafter där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：若你决定房租与市场会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "På vilket sätt förändrar boende på landsbygden relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "model_sv": "Jag tycker att boende på landsbygden ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：为何农村居住引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vilka kompromisser är möjliga kring hyresrätter i storstäder, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
+   "answer_start": 24.77,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är hyresrätter i storstäder varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
+   "zh": "问：如何看待大城市租房的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 37.37
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.87,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi mäta om insatser för bostadsbrist för unga verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
+   "answer_start": 63.38,
+   "answer_lang": "sv",
+   "answer_text": "Däremot bör vi inte låta rädsla styra debatten om bostadsbrist för unga, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
+   "zh": "问：青年住房短缺如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 73.15
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.65,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om förtätning av bostadsområden, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "answer_start": 99.09,
+   "answer_lang": "sv",
+   "answer_text": "Därför föreslår jag att vi börjar med små försök kring förtätning av bostadsområden, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
+   "zh": "问：居住区加密是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 109.94
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.44,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar grönområden nära hemmet människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "answer_start": 136.53,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan har individen ett eget ansvar för grönområden nära hemmet, men samhället måste göra det lätt att välja rätt i vardagen.",
+   "zh": "问：家附近绿地的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 145.84
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.34,
+   "orig_lang": "sv",
+   "orig_text": "Vissa menar att renovering av gamla hus främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "answer_start": 177.3,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom kan renovering av gamla hus stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
+   "zh": "问：老房翻新关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 188.87
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 190.37,
+   "orig_lang": "sv",
+   "orig_text": "Vilka konsekvenser kan segregation mellan stadsdelar få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "answer_start": 213.84,
+   "answer_lang": "sv",
+   "answer_text": "Trots att alla inte kan få exakt vad de önskar kring segregation mellan stadsdelar, kan processen ändå upplevas som rättvis om den är öppen.",
+   "zh": "问：如何改善城区隔离而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 223.34
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 224.84,
+   "orig_lang": "sv",
+   "orig_text": "Är små lägenheter för ensamstående en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "answer_start": 249.22,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan tydlig information om små lägenheter för ensamstående minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
+   "zh": "问：研究对单身小户型有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 261.03
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 262.53,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan trygghet på gator och torg förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "answer_start": 285.48,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att trygghet på gator och torg ska utvecklas på ett hållbart och mänskligt sätt framöver.",
+   "zh": "问：街道广场安全如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 296.07
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 297.57,
+   "orig_lang": "sv",
+   "orig_text": "Vad säger forskningen om hyror och marknadskrafter, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "answer_start": 320.46,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom resurserna är begränsade måste vi prioritera hyror och marknadskrafter där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：若你决定房租与市场会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 331.16
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 332.66,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt förändrar boende på landsbygden relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "answer_start": 359.57,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att boende på landsbygden ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：为何农村居住引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 369.94
+  }
+ ]
+}

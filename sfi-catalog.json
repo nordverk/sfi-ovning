@@ -3779,6 +3779,1146 @@
    "priority": 110,
    "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-110-dialogue.mp3",
    "data": "data/sfi/sfi-d-110-dialogue.json"
+  },
+  {
+   "id": "sva-g2-01-dialogue",
+   "title": "讨论：学校教育",
+   "title_sv": "Utbildning och skola",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Utbildning och skola"
+   ],
+   "duration": 366,
+   "priority": 1001,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-01-dialogue.mp3",
+   "data": "data/sfi/sva-g2-01-dialogue.json"
+  },
+  {
+   "id": "sva-g2-02-dialogue",
+   "title": "讨论：工作生活",
+   "title_sv": "Arbetsliv",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Arbetsliv"
+   ],
+   "duration": 375,
+   "priority": 1002,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-02-dialogue.mp3",
+   "data": "data/sfi/sva-g2-02-dialogue.json"
+  },
+  {
+   "id": "sva-g2-03-dialogue",
+   "title": "讨论：环境与气候",
+   "title_sv": "Miljö och klimat",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Miljö och klimat"
+   ],
+   "duration": 369,
+   "priority": 1003,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-03-dialogue.mp3",
+   "data": "data/sfi/sva-g2-03-dialogue.json"
+  },
+  {
+   "id": "sva-g2-04-dialogue",
+   "title": "讨论：媒体与信息辨别",
+   "title_sv": "Medier och källkritik",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Medier och källkritik"
+   ],
+   "duration": 373,
+   "priority": 1004,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-04-dialogue.mp3",
+   "data": "data/sfi/sva-g2-04-dialogue.json"
+  },
+  {
+   "id": "sva-g2-05-dialogue",
+   "title": "讨论：住房与城市",
+   "title_sv": "Bostäder och städer",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Bostäder och städer"
+   ],
+   "duration": 372,
+   "priority": 1005,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-05-dialogue.mp3",
+   "data": "data/sfi/sva-g2-05-dialogue.json"
+  },
+  {
+   "id": "sva-g2-06-dialogue",
+   "title": "讨论：健康与生活方式",
+   "title_sv": "Hälsa och livsstil",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Hälsa och livsstil"
+   ],
+   "duration": 365,
+   "priority": 1006,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-06-dialogue.mp3",
+   "data": "data/sfi/sva-g2-06-dialogue.json"
+  },
+  {
+   "id": "sva-g2-07-dialogue",
+   "title": "讨论：民主与社会",
+   "title_sv": "Demokrati och samhälle",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Demokrati och samhälle"
+   ],
+   "duration": 378,
+   "priority": 1007,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-07-dialogue.mp3",
+   "data": "data/sfi/sva-g2-07-dialogue.json"
+  },
+  {
+   "id": "sva-g2-08-dialogue",
+   "title": "讨论：科技与未来",
+   "title_sv": "Teknik och framtid",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Teknik och framtid"
+   ],
+   "duration": 372,
+   "priority": 1008,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-08-dialogue.mp3",
+   "data": "data/sfi/sva-g2-08-dialogue.json"
+  },
+  {
+   "id": "sva-g2-09-dialogue",
+   "title": "讨论：家庭与关系",
+   "title_sv": "Familj och relationer",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Familj och relationer"
+   ],
+   "duration": 369,
+   "priority": 1009,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-09-dialogue.mp3",
+   "data": "data/sfi/sva-g2-09-dialogue.json"
+  },
+  {
+   "id": "sva-g2-10-dialogue",
+   "title": "讨论：经济与消费",
+   "title_sv": "Ekonomi och konsumtion",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Ekonomi och konsumtion"
+   ],
+   "duration": 360,
+   "priority": 1010,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-10-dialogue.mp3",
+   "data": "data/sfi/sva-g2-10-dialogue.json"
+  },
+  {
+   "id": "sva-g2-11-dialogue",
+   "title": "讨论：融合与语言",
+   "title_sv": "Integration och språk",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Integration och språk"
+   ],
+   "duration": 378,
+   "priority": 1011,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-11-dialogue.mp3",
+   "data": "data/sfi/sva-g2-11-dialogue.json"
+  },
+  {
+   "id": "sva-g2-12-dialogue",
+   "title": "讨论：文化与休闲",
+   "title_sv": "Kultur och fritid",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Kultur och fritid"
+   ],
+   "duration": 371,
+   "priority": 1012,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-12-dialogue.mp3",
+   "data": "data/sfi/sva-g2-12-dialogue.json"
+  },
+  {
+   "id": "sva-g2-13-dialogue",
+   "title": "讨论：犯罪与安全",
+   "title_sv": "Brott och trygghet",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Brott och trygghet"
+   ],
+   "duration": 376,
+   "priority": 1013,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-13-dialogue.mp3",
+   "data": "data/sfi/sva-g2-13-dialogue.json"
+  },
+  {
+   "id": "sva-g2-14-dialogue",
+   "title": "讨论：食物与农业",
+   "title_sv": "Mat och jordbruk",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Mat och jordbruk"
+   ],
+   "duration": 377,
+   "priority": 1014,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-14-dialogue.mp3",
+   "data": "data/sfi/sva-g2-14-dialogue.json"
+  },
+  {
+   "id": "sva-g2-15-dialogue",
+   "title": "讨论：交通与旅行",
+   "title_sv": "Transport och resor",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Transport och resor"
+   ],
+   "duration": 370,
+   "priority": 1015,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-15-dialogue.mp3",
+   "data": "data/sfi/sva-g2-15-dialogue.json"
+  },
+  {
+   "id": "sva-g2-16-dialogue",
+   "title": "讨论：性别平等与公正",
+   "title_sv": "Jämställdhet och rättvisa",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Jämställdhet och rättvisa"
+   ],
+   "duration": 368,
+   "priority": 1016,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-16-dialogue.mp3",
+   "data": "data/sfi/sva-g2-16-dialogue.json"
+  },
+  {
+   "id": "sva-g2-17-dialogue",
+   "title": "讨论：老龄与照护",
+   "title_sv": "Åldrande och omsorg",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Åldrande och omsorg"
+   ],
+   "duration": 376,
+   "priority": 1017,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-17-dialogue.mp3",
+   "data": "data/sfi/sva-g2-17-dialogue.json"
+  },
+  {
+   "id": "sva-g2-18-dialogue",
+   "title": "讨论：全球化",
+   "title_sv": "Globalisering",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Globalisering"
+   ],
+   "duration": 371,
+   "priority": 1018,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-18-dialogue.mp3",
+   "data": "data/sfi/sva-g2-18-dialogue.json"
+  },
+  {
+   "id": "sva-g2-19-dialogue",
+   "title": "讨论：福利与公共部门",
+   "title_sv": "Välfärd och offentlig sektor",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Välfärd och offentlig sektor"
+   ],
+   "duration": 380,
+   "priority": 1019,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-19-dialogue.mp3",
+   "data": "data/sfi/sva-g2-19-dialogue.json"
+  },
+  {
+   "id": "sva-g2-20-dialogue",
+   "title": "讨论：未来与价值观",
+   "title_sv": "Framtid och värderingar",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "情景问答",
+   "mode": "dialogue",
+   "tags": [
+    "情景问答",
+    "SVA grund",
+    "delkurs 2",
+    "Framtid och värderingar"
+   ],
+   "duration": 377,
+   "priority": 1020,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-20-dialogue.mp3",
+   "data": "data/sfi/sva-g2-20-dialogue.json"
+  },
+  {
+   "id": "sva-g2-21-shadowing",
+   "title": "演讲跟读：我学习新语言之路",
+   "title_sv": "Min väg till ett nytt språk",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Min väg till ett nytt språk"
+   ],
+   "duration": 282,
+   "priority": 1021,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-21-shadowing.mp3",
+   "data": "data/sfi/sva-g2-21-shadowing.json"
+  },
+  {
+   "id": "sva-g2-22-shadowing",
+   "title": "演讲跟读：可持续城市",
+   "title_sv": "En hållbar stad",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "En hållbar stad"
+   ],
+   "duration": 294,
+   "priority": 1022,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-22-shadowing.mp3",
+   "data": "data/sfi/sva-g2-22-shadowing.json"
+  },
+  {
+   "id": "sva-g2-23-shadowing",
+   "title": "演讲跟读：选择职业",
+   "title_sv": "Att välja yrke",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Att välja yrke"
+   ],
+   "duration": 291,
+   "priority": 1023,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-23-shadowing.mp3",
+   "data": "data/sfi/sva-g2-23-shadowing.json"
+  },
+  {
+   "id": "sva-g2-24-shadowing",
+   "title": "演讲跟读：瑞典自然",
+   "title_sv": "Sveriges natur",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Sveriges natur"
+   ],
+   "duration": 285,
+   "priority": 1024,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-24-shadowing.mp3",
+   "data": "data/sfi/sva-g2-24-shadowing.json"
+  },
+  {
+   "id": "sva-g2-25-shadowing",
+   "title": "演讲跟读：日常健康",
+   "title_sv": "Hälsa i vardagen",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Hälsa i vardagen"
+   ],
+   "duration": 282,
+   "priority": 1025,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-25-shadowing.mp3",
+   "data": "data/sfi/sva-g2-25-shadowing.json"
+  },
+  {
+   "id": "sva-g2-26-shadowing",
+   "title": "演讲跟读：民主实践",
+   "title_sv": "Demokrati i praktiken",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Demokrati i praktiken"
+   ],
+   "duration": 301,
+   "priority": 1026,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-26-shadowing.mp3",
+   "data": "data/sfi/sva-g2-26-shadowing.json"
+  },
+  {
+   "id": "sva-g2-27-shadowing",
+   "title": "演讲跟读：帮助人的技术",
+   "title_sv": "Teknik som hjälper människor",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Teknik som hjälper människor"
+   ],
+   "duration": 293,
+   "priority": 1027,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-27-shadowing.mp3",
+   "data": "data/sfi/sva-g2-27-shadowing.json"
+  },
+  {
+   "id": "sva-g2-28-shadowing",
+   "title": "演讲跟读：文化凝聚",
+   "title_sv": "Kultur som förenar",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Kultur som förenar"
+   ],
+   "duration": 294,
+   "priority": 1028,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-28-shadowing.mp3",
+   "data": "data/sfi/sva-g2-28-shadowing.json"
+  },
+  {
+   "id": "sva-g2-29-shadowing",
+   "title": "演讲跟读：未来经济",
+   "title_sv": "Ekonomi för framtiden",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Ekonomi för framtiden"
+   ],
+   "duration": 291,
+   "priority": 1029,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-29-shadowing.mp3",
+   "data": "data/sfi/sva-g2-29-shadowing.json"
+  },
+  {
+   "id": "sva-g2-30-shadowing",
+   "title": "演讲跟读：我的理想社会",
+   "title_sv": "Mitt drömsamhälle",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Mitt drömsamhälle"
+   ],
+   "duration": 299,
+   "priority": 1030,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-30-shadowing.mp3",
+   "data": "data/sfi/sva-g2-30-shadowing.json"
+  },
+  {
+   "id": "sva-g2-31-shadowing",
+   "title": "演讲跟读：我最喜欢的地方",
+   "title_sv": "En plats jag tycker om",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "En plats jag tycker om"
+   ],
+   "duration": 236,
+   "priority": 1031,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-31-shadowing.mp3",
+   "data": "data/sfi/sva-g2-31-shadowing.json"
+  },
+  {
+   "id": "sva-g2-32-shadowing",
+   "title": "演讲跟读：我敬佩的人",
+   "title_sv": "En person jag beundrar",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "En person jag beundrar"
+   ],
+   "duration": 228,
+   "priority": 1032,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-32-shadowing.mp3",
+   "data": "data/sfi/sva-g2-32-shadowing.json"
+  },
+  {
+   "id": "sva-g2-33-shadowing",
+   "title": "演讲跟读：我的未来职业",
+   "title_sv": "Mitt framtida yrke",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Mitt framtida yrke"
+   ],
+   "duration": 241,
+   "priority": 1033,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-33-shadowing.mp3",
+   "data": "data/sfi/sva-g2-33-shadowing.json"
+  },
+  {
+   "id": "sva-g2-34-shadowing",
+   "title": "演讲跟读：一次难忘的旅行",
+   "title_sv": "En resa jag minns",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "En resa jag minns"
+   ],
+   "duration": 241,
+   "priority": 1034,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-34-shadowing.mp3",
+   "data": "data/sfi/sva-g2-34-shadowing.json"
+  },
+  {
+   "id": "sva-g2-35-shadowing",
+   "title": "演讲跟读：日常生活与环境",
+   "title_sv": "Miljön i vardagen",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "跟读",
+   "mode": "shadowing",
+   "tags": [
+    "跟读",
+    "SVA grund",
+    "delkurs 2",
+    "Miljön i vardagen"
+   ],
+   "duration": 253,
+   "priority": 1035,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-35-shadowing.mp3",
+   "data": "data/sfi/sva-g2-35-shadowing.json"
+  },
+  {
+   "id": "sva-g2-36-retelling",
+   "title": "新闻复述：新图书馆开馆",
+   "title_sv": "Nytt bibliotek öppnar",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Nytt bibliotek öppnar"
+   ],
+   "duration": 465,
+   "priority": 1036,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-36-retelling.mp3",
+   "data": "data/sfi/sva-g2-36-retelling.json"
+  },
+  {
+   "id": "sva-g2-37-retelling",
+   "title": "新闻复述：电动公交车投入使用",
+   "title_sv": "Eldrivna bussar i staden",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Eldrivna bussar i staden"
+   ],
+   "duration": 465,
+   "priority": 1037,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-37-retelling.mp3",
+   "data": "data/sfi/sva-g2-37-retelling.json"
+  },
+  {
+   "id": "sva-g2-38-retelling",
+   "title": "新闻复述：年轻人读书俱乐部",
+   "title_sv": "Unga läser tillsammans",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Unga läser tillsammans"
+   ],
+   "duration": 457,
+   "priority": 1038,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-38-retelling.mp3",
+   "data": "data/sfi/sva-g2-38-retelling.json"
+  },
+  {
+   "id": "sva-g2-39-retelling",
+   "title": "新闻复述：本地食品市场",
+   "title_sv": "Marknad med lokal mat",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Marknad med lokal mat"
+   ],
+   "duration": 462,
+   "priority": 1039,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-39-retelling.mp3",
+   "data": "data/sfi/sva-g2-39-retelling.json"
+  },
+  {
+   "id": "sva-g2-40-retelling",
+   "title": "新闻复述：新游泳馆与运动",
+   "title_sv": "Ny simhall invigd",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Ny simhall invigd"
+   ],
+   "duration": 461,
+   "priority": 1040,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-40-retelling.mp3",
+   "data": "data/sfi/sva-g2-40-retelling.json"
+  },
+  {
+   "id": "sva-g2-41-retelling",
+   "title": "新闻复述：炎热天气与用水",
+   "title_sv": "Värme och vattenbrist",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Värme och vattenbrist"
+   ],
+   "duration": 462,
+   "priority": 1041,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-41-retelling.mp3",
+   "data": "data/sfi/sva-g2-41-retelling.json"
+  },
+  {
+   "id": "sva-g2-42-retelling",
+   "title": "新闻复述：学校手机讨论",
+   "title_sv": "Mobiltelefoner i skolan",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Mobiltelefoner i skolan"
+   ],
+   "duration": 468,
+   "priority": 1042,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-42-retelling.mp3",
+   "data": "data/sfi/sva-g2-42-retelling.json"
+  },
+  {
+   "id": "sva-g2-43-retelling",
+   "title": "新闻复述：老年志愿者",
+   "title_sv": "Äldre volontärer hjälper till",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Äldre volontärer hjälper till"
+   ],
+   "duration": 466,
+   "priority": 1043,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-43-retelling.mp3",
+   "data": "data/sfi/sva-g2-43-retelling.json"
+  },
+  {
+   "id": "sva-g2-44-retelling",
+   "title": "新闻复述：新自行车道",
+   "title_sv": "Säkrare cykelvägar byggs",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Säkrare cykelvägar byggs"
+   ],
+   "duration": 450,
+   "priority": 1044,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-44-retelling.mp3",
+   "data": "data/sfi/sva-g2-44-retelling.json"
+  },
+  {
+   "id": "sva-g2-45-retelling",
+   "title": "新闻复述：年轻人住房",
+   "title_sv": "Bostäder för unga byggs",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Bostäder för unga byggs"
+   ],
+   "duration": 441,
+   "priority": 1045,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-45-retelling.mp3",
+   "data": "data/sfi/sva-g2-45-retelling.json"
+  },
+  {
+   "id": "sva-g2-46-retelling",
+   "title": "新闻复述：海滩清理行动",
+   "title_sv": "Strandstädning längs kusten",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Strandstädning längs kusten"
+   ],
+   "duration": 442,
+   "priority": 1046,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-46-retelling.mp3",
+   "data": "data/sfi/sva-g2-46-retelling.json"
+  },
+  {
+   "id": "sva-g2-47-retelling",
+   "title": "新闻复述：睡眠与健康研究",
+   "title_sv": "Forskning om sömn och hälsa",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Forskning om sömn och hälsa"
+   ],
+   "duration": 444,
+   "priority": 1047,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-47-retelling.mp3",
+   "data": "data/sfi/sva-g2-47-retelling.json"
+  },
+  {
+   "id": "sva-g2-48-retelling",
+   "title": "新闻复述：本地戏剧节",
+   "title_sv": "Lokal teaterfestival lockar publik",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Lokal teaterfestival lockar publik"
+   ],
+   "duration": 457,
+   "priority": 1048,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-48-retelling.mp3",
+   "data": "data/sfi/sva-g2-48-retelling.json"
+  },
+  {
+   "id": "sva-g2-49-retelling",
+   "title": "新闻复述：流浪动物收容所",
+   "title_sv": "Djurhemmet behöver hjälp",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Djurhemmet behöver hjälp"
+   ],
+   "duration": 435,
+   "priority": 1049,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-49-retelling.mp3",
+   "data": "data/sfi/sva-g2-49-retelling.json"
+  },
+  {
+   "id": "sva-g2-50-retelling",
+   "title": "新闻复述：老年人数字帮助",
+   "title_sv": "Digital hjälp för äldre",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Digital hjälp för äldre"
+   ],
+   "duration": 445,
+   "priority": 1050,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-50-retelling.mp3",
+   "data": "data/sfi/sva-g2-50-retelling.json"
+  },
+  {
+   "id": "sva-g2-51-retelling",
+   "title": "文学复述：灯塔与暴风雨",
+   "title_sv": "Sara och fyren",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Sara och fyren"
+   ],
+   "duration": 422,
+   "priority": 1051,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-51-retelling.mp3",
+   "data": "data/sfi/sva-g2-51-retelling.json"
+  },
+  {
+   "id": "sva-g2-52-retelling",
+   "title": "文学复述：阁楼里的旧信",
+   "title_sv": "Alex och det gamla brevet",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Alex och det gamla brevet"
+   ],
+   "duration": 418,
+   "priority": 1052,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-52-retelling.mp3",
+   "data": "data/sfi/sva-g2-52-retelling.json"
+  },
+  {
+   "id": "sva-g2-53-retelling",
+   "title": "文学复述：停下来的火车",
+   "title_sv": "Sam och tåget som stannade",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Sam och tåget som stannade"
+   ],
+   "duration": 411,
+   "priority": 1053,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-53-retelling.mp3",
+   "data": "data/sfi/sva-g2-53-retelling.json"
+  },
+  {
+   "id": "sva-g2-54-retelling",
+   "title": "文学复述：墙后的花园",
+   "title_sv": "Sara och trädgården bakom muren",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Sara och trädgården bakom muren"
+   ],
+   "duration": 421,
+   "priority": 1054,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-54-retelling.mp3",
+   "data": "data/sfi/sva-g2-54-retelling.json"
+  },
+  {
+   "id": "sva-g2-55-retelling",
+   "title": "文学复述：钟表匠的礼物",
+   "title_sv": "Alex och klockmakaren",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Alex och klockmakaren"
+   ],
+   "duration": 430,
+   "priority": 1055,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-55-retelling.mp3",
+   "data": "data/sfi/sva-g2-55-retelling.json"
+  },
+  {
+   "id": "sva-g2-56-retelling",
+   "title": "文学复述：小船与岛屿",
+   "title_sv": "Sam och båten till ön",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Sam och båten till ön"
+   ],
+   "duration": 425,
+   "priority": 1056,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-56-retelling.mp3",
+   "data": "data/sfi/sva-g2-56-retelling.json"
+  },
+  {
+   "id": "sva-g2-57-retelling",
+   "title": "文学复述：夜晚的图书馆",
+   "title_sv": "Sara och biblioteket på natten",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Sara och biblioteket på natten"
+   ],
+   "duration": 410,
+   "priority": 1057,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-57-retelling.mp3",
+   "data": "data/sfi/sva-g2-57-retelling.json"
+  },
+  {
+   "id": "sva-g2-58-retelling",
+   "title": "文学复述：雪暴中的小屋",
+   "title_sv": "Alex och snöstormen",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Alex och snöstormen"
+   ],
+   "duration": 422,
+   "priority": 1058,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-58-retelling.mp3",
+   "data": "data/sfi/sva-g2-58-retelling.json"
+  },
+  {
+   "id": "sva-g2-59-retelling",
+   "title": "文学复述：夏天的自行车",
+   "title_sv": "Sam och cykeln",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Sam och cykeln"
+   ],
+   "duration": 418,
+   "priority": 1059,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-59-retelling.mp3",
+   "data": "data/sfi/sva-g2-59-retelling.json"
+  },
+  {
+   "id": "sva-g2-60-retelling",
+   "title": "文学复述：星空与望远镜",
+   "title_sv": "Sara och stjärnorna",
+   "domain": "sva-g2",
+   "domain_zh": "SVA grund delkurs 2",
+   "group": "复述",
+   "mode": "retelling",
+   "tags": [
+    "复述",
+    "SVA grund",
+    "delkurs 2",
+    "Sara och stjärnorna"
+   ],
+   "duration": 427,
+   "priority": 1060,
+   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-60-retelling.mp3",
+   "data": "data/sfi/sva-g2-60-retelling.json"
   }
  ]
 }

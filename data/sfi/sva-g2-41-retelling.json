@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-41-retelling",
+ "episode": 41,
+ "mode": "retelling",
+ "title_zh": "新闻复述：炎热天气与用水",
+ "title_sv": "Värme och vattenbrist",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-41-retelling.mp3",
+ "duration": 462.49,
+ "turns": [
+  {
+   "prompt_sv": "Efter tre veckor utan regn har grundvattennivåerna sjunkit ovanligt lågt i flera delar av regionen. Myndigheterna uppmanar invånarna att spara vatten och undvika att vattna gräsmattor i onödan.",
+   "model_sv": "Efter tre torra veckor är grundvattnet lågt, och invånarna uppmanas att spara vatten.",
+   "zh": "三周无雨后地下水低，居民被敦促节水。"
+  },
+  {
+   "prompt_sv": "Temperaturerna har samtidigt legat över trettio grader under flera dagar i rad på många orter. Sjukhusen rapporterar fler patienter med vätskebrist, särskilt bland äldre som bor ensamma hemma.",
+   "model_sv": "Värmen över trettio grader har gett fler patienter med vätskebrist, särskilt äldre som bor ensamma.",
+   "zh": "三十多度高温使脱水病人增多，尤其独居老人。"
+  },
+  {
+   "prompt_sv": "Kommunen har öppnat svala lokaler på bibliotek och fritidsgårdar där människor kan vila och dricka vatten. Volontärer ringer också till äldre för att kontrollera att de mår bra.",
+   "model_sv": "Kommunen öppnade svala lokaler med vatten, och volontärer ringer äldre för att kontrollera läget.",
+   "zh": "市镇开放凉爽场所供水，志愿者致电老人确认情况。"
+  },
+  {
+   "prompt_sv": "Bönderna oroar sig för skördarna eftersom marken är torr och bevattningen kostar mycket pengar. Om regnet uteblir kan priserna på grönsaker och spannmål stiga under hösten.",
+   "model_sv": "Bönder oroar sig för torra skördar, och matpriserna kan stiga om regnet uteblir.",
+   "zh": "农民担心干旱收成，若不下雨食品价可能上涨。"
+  },
+  {
+   "prompt_sv": "Meteorologerna väntar regn i slutet av veckan, men mängderna räcker troligen inte för att fylla magasinen. Det behövs flera veckor med jämnt regn för att situationen ska normaliseras.",
+   "model_sv": "Regn väntas i veckan, men det räcker troligen inte för att fylla vattenmagasinen.",
+   "zh": "本周预计有雨，但可能不足以补满水库。"
+  },
+  {
+   "prompt_sv": "I staden har fontäner stängts av och gatorna sopas i stället för att spolas med vatten. Invånare som fyller privata pooler riskerar böter om förbudet mot slöseri överträds.",
+   "model_sv": "Fontäner har stängts, och den som slösar vatten på privata pooler riskerar böter.",
+   "zh": "喷泉已关，浪费水填私人泳池可能被罚款。"
+  },
+  {
+   "prompt_sv": "Forskare påpekar att varma och torra somrar blir vanligare i takt med klimatförändringarna. Därför måste städer planera för skugga, träd och bättre lagring av regnvatten i framtiden.",
+   "model_sv": "Forskare varnar för vanligare torra somrar och kräver mer skugga, träd och regnvattenlagring.",
+   "zh": "研究者警告干热夏季更常见，要求更多树荫和雨水储存。"
+  },
+  {
+   "prompt_sv": "En trädgårdsägare berättar att hon samlar regnvatten i tunnor och vattnar bara tidigt på morgonen. Hon väljer också växter som tål torka bättre än traditionella blommor och gräsmattor.",
+   "model_sv": "En trädgårdsägare samlar regnvatten och väljer växter som tål torka bättre i trädgården.",
+   "zh": "一位园主收集雨水，选更耐旱的植物。"
+  },
+  {
+   "prompt_sv": "Brandrisken i skogarna är mycket hög, och eldningsförbud gäller i hela länet tills vidare. Räddningstjänsten ber allmänheten att omedelbart ringa om de ser rök eller eld.",
+   "model_sv": "Brandrisken är mycket hög med eldningsförbud, och allmänheten ska ringa vid rök eller eld.",
+   "zh": "森林火灾风险极高，禁止生火，见烟火请报警。"
+  },
+  {
+   "prompt_sv": "Myndigheterna lovar att informera varje dag om vattenläget och om nya restriktioner införs. Samtidigt tackar de invånarna för att förbrukningen redan har minskat med femton procent.",
+   "model_sv": "Myndigheterna informerar dagligen och tackar invånarna för att vattenförbrukningen minskat med femton procent.",
+   "zh": "当局每日通报，并感谢居民用水减少百分之十五。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Efter tre veckor utan regn har grundvattennivåerna sjunkit ovanligt lågt i flera delar av regionen. Myndigheterna uppmanar invånarna att spara vatten och undvika att vattna gräsmattor i onödan.",
+   "answer_start": 38.51,
+   "answer_lang": "sv",
+   "answer_text": "Efter tre torra veckor är grundvattnet lågt, och invånarna uppmanas att spara vatten.",
+   "zh": "三周无雨后地下水低，居民被敦促节水。",
+   "end": 45.3
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.8,
+   "orig_lang": "sv",
+   "orig_text": "Temperaturerna har samtidigt legat över trettio grader under flera dagar i rad på många orter. Sjukhusen rapporterar fler patienter med vätskebrist, särskilt bland äldre som bor ensamma hemma.",
+   "answer_start": 84.97,
+   "answer_lang": "sv",
+   "answer_text": "Värmen över trettio grader har gett fler patienter med vätskebrist, särskilt äldre som bor ensamma.",
+   "zh": "三十多度高温使脱水病人增多，尤其独居老人。",
+   "end": 92.46
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 93.96,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen har öppnat svala lokaler på bibliotek och fritidsgårdar där människor kan vila och dricka vatten. Volontärer ringer också till äldre för att kontrollera att de mår bra.",
+   "answer_start": 131.08,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen öppnade svala lokaler med vatten, och volontärer ringer äldre för att kontrollera läget.",
+   "zh": "市镇开放凉爽场所供水，志愿者致电老人确认情况。",
+   "end": 138.3
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.8,
+   "orig_lang": "sv",
+   "orig_text": "Bönderna oroar sig för skördarna eftersom marken är torr och bevattningen kostar mycket pengar. Om regnet uteblir kan priserna på grönsaker och spannmål stiga under hösten.",
+   "answer_start": 177.04,
+   "answer_lang": "sv",
+   "answer_text": "Bönder oroar sig för torra skördar, och matpriserna kan stiga om regnet uteblir.",
+   "zh": "农民担心干旱收成，若不下雨食品价可能上涨。",
+   "end": 183.95
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 185.45,
+   "orig_lang": "sv",
+   "orig_text": "Meteorologerna väntar regn i slutet av veckan, men mängderna räcker troligen inte för att fylla magasinen. Det behövs flera veckor med jämnt regn för att situationen ska normaliseras.",
+   "answer_start": 222.95,
+   "answer_lang": "sv",
+   "answer_text": "Regn väntas i veckan, men det räcker troligen inte för att fylla vattenmagasinen.",
+   "zh": "本周预计有雨，但可能不足以补满水库。",
+   "end": 229.26
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 230.76,
+   "orig_lang": "sv",
+   "orig_text": "I staden har fontäner stängts av och gatorna sopas i stället för att spolas med vatten. Invånare som fyller privata pooler riskerar böter om förbudet mot slöseri överträds.",
+   "answer_start": 268.33,
+   "answer_lang": "sv",
+   "answer_text": "Fontäner har stängts, och den som slösar vatten på privata pooler riskerar böter.",
+   "zh": "喷泉已关，浪费水填私人泳池可能被罚款。",
+   "end": 274.98
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 276.48,
+   "orig_lang": "sv",
+   "orig_text": "Forskare påpekar att varma och torra somrar blir vanligare i takt med klimatförändringarna. Därför måste städer planera för skugga, träd och bättre lagring av regnvatten i framtiden.",
+   "answer_start": 314.36,
+   "answer_lang": "sv",
+   "answer_text": "Forskare varnar för vanligare torra somrar och kräver mer skugga, träd och regnvattenlagring.",
+   "zh": "研究者警告干热夏季更常见，要求更多树荫和雨水储存。",
+   "end": 321.83
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 323.33,
+   "orig_lang": "sv",
+   "orig_text": "En trädgårdsägare berättar att hon samlar regnvatten i tunnor och vattnar bara tidigt på morgonen. Hon väljer också växter som tål torka bättre än traditionella blommor och gräsmattor.",
+   "answer_start": 360.83,
+   "answer_lang": "sv",
+   "answer_text": "En trädgårdsägare samlar regnvatten och väljer växter som tål torka bättre i trädgården.",
+   "zh": "一位园主收集雨水，选更耐旱的植物。",
+   "end": 367.36
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 368.86,
+   "orig_lang": "sv",
+   "orig_text": "Brandrisken i skogarna är mycket hög, och eldningsförbud gäller i hela länet tills vidare. Räddningstjänsten ber allmänheten att omedelbart ringa om de ser rök eller eld.",
+   "answer_start": 406.45,
+   "answer_lang": "sv",
+   "answer_text": "Brandrisken är mycket hög med eldningsförbud, och allmänheten ska ringa vid rök eller eld.",
+   "zh": "森林火灾风险极高，禁止生火，见烟火请报警。",
+   "end": 413.63
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 415.13,
+   "orig_lang": "sv",
+   "orig_text": "Myndigheterna lovar att informera varje dag om vattenläget och om nya restriktioner införs. Samtidigt tackar de invånarna för att förbrukningen redan har minskat med femton procent.",
+   "answer_start": 452.63,
+   "answer_lang": "sv",
+   "answer_text": "Myndigheterna informerar dagligen och tackar invånarna för att vattenförbrukningen minskat med femton procent.",
+   "zh": "当局每日通报，并感谢居民用水减少百分之十五。",
+   "end": 460.52
+  }
+ ]
+}

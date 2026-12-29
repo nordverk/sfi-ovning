@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-39-retelling",
+ "episode": 39,
+ "mode": "retelling",
+ "title_zh": "新闻复述：本地食品市场",
+ "title_sv": "Marknad med lokal mat",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-39-retelling.mp3",
+ "duration": 461.91,
+ "turns": [
+  {
+   "prompt_sv": "På torget öppnade en marknad där lokala bönder säljer grönsaker, ägg, honung och bröd. Arrangörerna vill göra det lättare för invånarna att köpa mat som producerats nära hemmet.",
+   "model_sv": "En ny marknad på torget säljer lokal mat för att invånarna lättare ska köpa närproducerat.",
+   "zh": "广场新市场卖本地食品，让居民更容易买近产食物。"
+  },
+  {
+   "prompt_sv": "Många besökare uppskattade att de kunde fråga producenterna hur maten odlas och vilka metoder som används. Den personliga kontakten skapade förtroende som vanliga butiker sällan kan erbjuda sina kunder.",
+   "model_sv": "Besökarna gillade att kunna fråga bönderna direkt, vilket skapade förtroende för maten.",
+   "zh": "访客喜欢直接问农民，这建立了对食物的信任。"
+  },
+  {
+   "prompt_sv": "Priserna var ibland högre än i stormarknaden, särskilt för kött och vissa ekologiska grönsaker. Ändå menade flera kunder att kvaliteten och smaken motiverade kostnaden vid inköpen.",
+   "model_sv": "Priserna var ibland högre, men många kunder tyckte att kvaliteten motiverade kostnaden.",
+   "zh": "价格有时更高，但许多顾客认为质量值得。"
+  },
+  {
+   "prompt_sv": "En bonde berättade att marknaden ger honom en stabil inkomst utan mellanhänder som tar vinsten. Han kan också planera odlingen bättre när han känner kundernas önskemål.",
+   "model_sv": "En bonde får stabilare inkomst utan mellanhänder och kan planera odlingen efter kundernas önskemål.",
+   "zh": "一位农民无中间商收入更稳，也能按需求计划种植。"
+  },
+  {
+   "prompt_sv": "Kommunen stöder marknaden genom att låna ut torget gratis under det första året. Politikerna hoppas att verksamheten ska stärka landsbygden och minska långa transporter av livsmedel.",
+   "model_sv": "Kommunen lånar ut torget gratis första året för att stärka landsbygden och minska transporter.",
+   "zh": "市镇第一年免费提供广场，以支持乡村、减少运输。"
+  },
+  {
+   "prompt_sv": "Vissa butiksägare i centrum oroar sig för att marknaden ska ta deras kunder på lördagarna. Arrangörerna svarar att fler besökare i centrum gynnar caféer och affärer runt torget.",
+   "model_sv": "Butiksägare oroar sig för konkurrens, men arrangörerna tror att fler besökare gynnar hela centrum.",
+   "zh": "店主担心竞争，主办方认为更多访客惠及整个中心。"
+  },
+  {
+   "prompt_sv": "Under dagen ordnades matlagning för barn där de fick smaka nya grönsaker och lära sig enkla recept. Föräldrarna fick samtidigt tips om hur man minskar matsvinnet hemma i köket.",
+   "model_sv": "Barn fick laga mat och smaka grönsaker, medan föräldrar fick tips mot matsvinn.",
+   "zh": "孩子学做菜尝蔬菜，家长学减少食物浪费。"
+  },
+  {
+   "prompt_sv": "Marknaden ska hållas varje lördag fram till hösten, om vädret och försäljningen fortsätter att vara bra. Vid regn flyttar stånden in i den gamla saluhallen bredvid torget.",
+   "model_sv": "Marknaden hålls varje lördag till hösten och flyttar inomhus till saluhallen vid regn.",
+   "zh": "市场每周六办到秋天，下雨移入室内。"
+  },
+  {
+   "prompt_sv": "En undersökning bland besökarna visade att de flesta ville se fler vegetariska alternativ och billigare basvaror. Arrangörerna lovar att bjuda in fler producenter från närliggande byar under sommaren.",
+   "model_sv": "Besökarna önskar fler vegetariska alternativ och billigare basvaror, och fler producenter ska bjudas in.",
+   "zh": "访客希望更多素食和便宜主食，将邀请更多生产者。"
+  },
+  {
+   "prompt_sv": "Om marknaden lyckas kan den bli ett föredöme för andra kommuner som vill stödja lokal produktion. Avgörande blir om invånarna fortsätter att handla där när nyhetens behag har försvunnit.",
+   "model_sv": "Lyckas marknaden kan den bli föredöme för andra kommuner som vill stödja lokal produktion.",
+   "zh": "若成功，市场可成为其他市镇支持本地生产的榜样。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "På torget öppnade en marknad där lokala bönder säljer grönsaker, ägg, honung och bröd. Arrangörerna vill göra det lättare för invånarna att köpa mat som producerats nära hemmet.",
+   "answer_start": 37.91,
+   "answer_lang": "sv",
+   "answer_text": "En ny marknad på torget säljer lokal mat för att invånarna lättare ska köpa närproducerat.",
+   "zh": "广场新市场卖本地食品，让居民更容易买近产食物。",
+   "end": 44.65
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.15,
+   "orig_lang": "sv",
+   "orig_text": "Många besökare uppskattade att de kunde fråga producenterna hur maten odlas och vilka metoder som används. Den personliga kontakten skapade förtroende som vanliga butiker sällan kan erbjuda sina kunder.",
+   "answer_start": 84.92,
+   "answer_lang": "sv",
+   "answer_text": "Besökarna gillade att kunna fråga bönderna direkt, vilket skapade förtroende för maten.",
+   "zh": "访客喜欢直接问农民，这建立了对食物的信任。",
+   "end": 91.4
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.9,
+   "orig_lang": "sv",
+   "orig_text": "Priserna var ibland högre än i stormarknaden, särskilt för kött och vissa ekologiska grönsaker. Ändå menade flera kunder att kvaliteten och smaken motiverade kostnaden vid inköpen.",
+   "answer_start": 130.96,
+   "answer_lang": "sv",
+   "answer_text": "Priserna var ibland högre, men många kunder tyckte att kvaliteten motiverade kostnaden.",
+   "zh": "价格有时更高，但许多顾客认为质量值得。",
+   "end": 137.53
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.03,
+   "orig_lang": "sv",
+   "orig_text": "En bonde berättade att marknaden ger honom en stabil inkomst utan mellanhänder som tar vinsten. Han kan också planera odlingen bättre när han känner kundernas önskemål.",
+   "answer_start": 175.5,
+   "answer_lang": "sv",
+   "answer_text": "En bonde får stabilare inkomst utan mellanhänder och kan planera odlingen efter kundernas önskemål.",
+   "zh": "一位农民无中间商收入更稳，也能按需求计划种植。",
+   "end": 183.11
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 184.61,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen stöder marknaden genom att låna ut torget gratis under det första året. Politikerna hoppas att verksamheten ska stärka landsbygden och minska långa transporter av livsmedel.",
+   "answer_start": 222.01,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen lånar ut torget gratis första året för att stärka landsbygden och minska transporter.",
+   "zh": "市镇第一年免费提供广场，以支持乡村、减少运输。",
+   "end": 229.0
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 230.5,
+   "orig_lang": "sv",
+   "orig_text": "Vissa butiksägare i centrum oroar sig för att marknaden ska ta deras kunder på lördagarna. Arrangörerna svarar att fler besökare i centrum gynnar caféer och affärer runt torget.",
+   "answer_start": 267.88,
+   "answer_lang": "sv",
+   "answer_text": "Butiksägare oroar sig för konkurrens, men arrangörerna tror att fler besökare gynnar hela centrum.",
+   "zh": "店主担心竞争，主办方认为更多访客惠及整个中心。",
+   "end": 275.75
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 277.25,
+   "orig_lang": "sv",
+   "orig_text": "Under dagen ordnades matlagning för barn där de fick smaka nya grönsaker och lära sig enkla recept. Föräldrarna fick samtidigt tips om hur man minskar matsvinnet hemma i köket.",
+   "answer_start": 314.75,
+   "answer_lang": "sv",
+   "answer_text": "Barn fick laga mat och smaka grönsaker, medan föräldrar fick tips mot matsvinn.",
+   "zh": "孩子学做菜尝蔬菜，家长学减少食物浪费。",
+   "end": 321.52
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 323.02,
+   "orig_lang": "sv",
+   "orig_text": "Marknaden ska hållas varje lördag fram till hösten, om vädret och försäljningen fortsätter att vara bra. Vid regn flyttar stånden in i den gamla saluhallen bredvid torget.",
+   "answer_start": 359.99,
+   "answer_lang": "sv",
+   "answer_text": "Marknaden hålls varje lördag till hösten och flyttar inomhus till saluhallen vid regn.",
+   "zh": "市场每周六办到秋天，下雨移入室内。",
+   "end": 366.16
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 367.66,
+   "orig_lang": "sv",
+   "orig_text": "En undersökning bland besökarna visade att de flesta ville se fler vegetariska alternativ och billigare basvaror. Arrangörerna lovar att bjuda in fler producenter från närliggande byar under sommaren.",
+   "answer_start": 406.16,
+   "answer_lang": "sv",
+   "answer_text": "Besökarna önskar fler vegetariska alternativ och billigare basvaror, och fler producenter ska bjudas in.",
+   "zh": "访客希望更多素食和便宜主食，将邀请更多生产者。",
+   "end": 414.42
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 415.92,
+   "orig_lang": "sv",
+   "orig_text": "Om marknaden lyckas kan den bli ett föredöme för andra kommuner som vill stödja lokal produktion. Avgörande blir om invånarna fortsätter att handla där när nyhetens behag har försvunnit.",
+   "answer_start": 453.64,
+   "answer_lang": "sv",
+   "answer_text": "Lyckas marknaden kan den bli föredöme för andra kommuner som vill stödja lokal produktion.",
+   "zh": "若成功，市场可成为其他市镇支持本地生产的榜样。",
+   "end": 459.95
+  }
+ ]
+}

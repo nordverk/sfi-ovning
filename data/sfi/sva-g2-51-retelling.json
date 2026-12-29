@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-51-retelling",
+ "episode": 51,
+ "mode": "retelling",
+ "title_zh": "文学复述：灯塔与暴风雨",
+ "title_sv": "Sara och fyren",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-51-retelling.mp3",
+ "duration": 422.2,
+ "turns": [
+  {
+   "prompt_sv": "Sara bodde med sin far i det vita fyrhuset längst ut på den steniga ön. Varje kväll tände de lampan så att båtarna skulle hitta hem.",
+   "model_sv": "Sara bodde med sin far i fyrhuset och tände lampan varje kväll för båtarna.",
+   "zh": "Sara 与父亲住在灯塔房，每晚点灯为船只引路。"
+  },
+  {
+   "prompt_sv": "En höstkväll blåste vinden hårdare än vanligt och vågorna slog mot klipporna under huset. Fadern hostade och orkade knappt gå uppför den långa trappan.",
+   "model_sv": "En stormig höstkväll var fadern sjuk och orkade knappt gå uppför fyrens trappa.",
+   "zh": "一个暴风雨秋夜，父亲生病，几乎爬不上灯塔楼梯。"
+  },
+  {
+   "prompt_sv": "Sara tog lyktan, oljekannan och den tunga nyckeln och började klättra ensam i mörkret. Trappstegen var kalla och hennes hjärta slog hårt av rädsla.",
+   "model_sv": "Sara klättrade ensam i mörkret med lyktan och nyckeln, rädd men beslutsam att nå toppen.",
+   "zh": "Sara 独自在黑暗中拿着灯和钥匙攀登，害怕却坚定。"
+  },
+  {
+   "prompt_sv": "Halvvägs upp slocknade hennes lykta, och hon fick känna sig fram längs den fuktiga väggen. Utanför dånade havet som ett stort, ilsket djur.",
+   "model_sv": "Hennes lykta slocknade halvvägs, så Sara kände sig fram längs väggen medan havet dånade.",
+   "zh": "灯半路熄灭，Sara 摸着墙前进，海浪咆哮。"
+  },
+  {
+   "prompt_sv": "När hon äntligen nådde toppen såg hon en liten båt kämpa bland vågorna långt borta. Hon tände fyrlampan med darrande händer och höll andan.",
+   "model_sv": "På toppen såg Sara en båt i vågorna och tände fyrlampan med darrande händer.",
+   "zh": "到顶后 Sara 看见浪中的船，颤抖着点亮灯塔。"
+  },
+  {
+   "prompt_sv": "Ljuset svepte över vattnet, varv efter varv, och båten ändrade långsamt riktning mot den säkra hamnen. Sara stod kvar och vaktade lampan hela natten.",
+   "model_sv": "Fyrens ljus ledde båten mot hamnen, och Sara vaktade lampan hela natten.",
+   "zh": "灯光引导船向港口，Sara 整夜守灯。"
+  },
+  {
+   "prompt_sv": "Vid gryningen hade stormen lagt sig och havet låg blankt och stilla under en rosa himmel. Båten låg tryggt förtöjd vid bryggan nedanför fyren.",
+   "model_sv": "Vid gryningen var stormen över och båten låg tryggt vid bryggan under rosa himmel.",
+   "zh": "黎明风暴停息，船安全停在码头，粉色天空。"
+  },
+  {
+   "prompt_sv": "Fiskaren kom upp till huset med bröd och tackade Sara för att hon räddat hans liv. Fadern log stolt från sängen där han vilade.",
+   "model_sv": "Fiskaren tackade Sara för att hon räddat hans liv, och fadern log stolt.",
+   "zh": "渔民感谢 Sara 救命，父亲自豪地微笑。"
+  },
+  {
+   "prompt_sv": "Från den dagen var Sara inte längre rädd för mörkret eller för trappan i fyren. Hon visste att mod ibland bara är att fortsätta gå.",
+   "model_sv": "Efteråt var Sara inte rädd för mörkret; mod är ibland bara att fortsätta gå.",
+   "zh": "此后 Sara 不怕黑暗；勇气有时只是继续走。"
+  },
+  {
+   "prompt_sv": "Många år senare berättade hon historien för sina egna barn vid samma köksbord i fyrhuset. Lampan brann fortfarande varje kväll över det mörka havet.",
+   "model_sv": "Många år senare berättade Sara historien för sina barn, och lampan brann fortfarande varje kväll.",
+   "zh": "多年后 Sara 给孩子讲这个故事，灯仍每晚亮着。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sara bodde med sin far i det vita fyrhuset längst ut på den steniga ön. Varje kväll tände de lampan så att båtarna skulle hitta hem.",
+   "answer_start": 33.62,
+   "answer_lang": "sv",
+   "answer_text": "Sara bodde med sin far i fyrhuset och tände lampan varje kväll för båtarna.",
+   "zh": "Sara 与父亲住在灯塔房，每晚点灯为船只引路。",
+   "end": 39.28
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.78,
+   "orig_lang": "sv",
+   "orig_text": "En höstkväll blåste vinden hårdare än vanligt och vågorna slog mot klipporna under huset. Fadern hostade och orkade knappt gå uppför den långa trappan.",
+   "answer_start": 76.19,
+   "answer_lang": "sv",
+   "answer_text": "En stormig höstkväll var fadern sjuk och orkade knappt gå uppför fyrens trappa.",
+   "zh": "一个暴风雨秋夜，父亲生病，几乎爬不上灯塔楼梯。",
+   "end": 82.33
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.83,
+   "orig_lang": "sv",
+   "orig_text": "Sara tog lyktan, oljekannan och den tunga nyckeln och började klättra ensam i mörkret. Trappstegen var kalla och hennes hjärta slog hårt av rädsla.",
+   "answer_start": 120.04,
+   "answer_lang": "sv",
+   "answer_text": "Sara klättrade ensam i mörkret med lyktan och nyckeln, rädd men beslutsam att nå toppen.",
+   "zh": "Sara 独自在黑暗中拿着灯和钥匙攀登，害怕却坚定。",
+   "end": 127.02
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.52,
+   "orig_lang": "sv",
+   "orig_text": "Halvvägs upp slocknade hennes lykta, och hon fick känna sig fram längs den fuktiga väggen. Utanför dånade havet som ett stort, ilsket djur.",
+   "answer_start": 162.79,
+   "answer_lang": "sv",
+   "answer_text": "Hennes lykta slocknade halvvägs, så Sara kände sig fram längs väggen medan havet dånade.",
+   "zh": "灯半路熄灭，Sara 摸着墙前进，海浪咆哮。",
+   "end": 169.92
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 171.42,
+   "orig_lang": "sv",
+   "orig_text": "När hon äntligen nådde toppen såg hon en liten båt kämpa bland vågorna långt borta. Hon tände fyrlampan med darrande händer och höll andan.",
+   "answer_start": 205.2,
+   "answer_lang": "sv",
+   "answer_text": "På toppen såg Sara en båt i vågorna och tände fyrlampan med darrande händer.",
+   "zh": "到顶后 Sara 看见浪中的船，颤抖着点亮灯塔。",
+   "end": 211.05
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 212.55,
+   "orig_lang": "sv",
+   "orig_text": "Ljuset svepte över vattnet, varv efter varv, och båten ändrade långsamt riktning mot den säkra hamnen. Sara stod kvar och vaktade lampan hela natten.",
+   "answer_start": 249.04,
+   "answer_lang": "sv",
+   "answer_text": "Fyrens ljus ledde båten mot hamnen, och Sara vaktade lampan hela natten.",
+   "zh": "灯光引导船向港口，Sara 整夜守灯。",
+   "end": 255.16
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 256.66,
+   "orig_lang": "sv",
+   "orig_text": "Vid gryningen hade stormen lagt sig och havet låg blankt och stilla under en rosa himmel. Båten låg tryggt förtöjd vid bryggan nedanför fyren.",
+   "answer_start": 291.59,
+   "answer_lang": "sv",
+   "answer_text": "Vid gryningen var stormen över och båten låg tryggt vid bryggan under rosa himmel.",
+   "zh": "黎明风暴停息，船安全停在码头，粉色天空。",
+   "end": 297.68
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 299.18,
+   "orig_lang": "sv",
+   "orig_text": "Fiskaren kom upp till huset med bröd och tackade Sara för att hon räddat hans liv. Fadern log stolt från sängen där han vilade.",
+   "answer_start": 330.27,
+   "answer_lang": "sv",
+   "answer_text": "Fiskaren tackade Sara för att hon räddat hans liv, och fadern log stolt.",
+   "zh": "渔民感谢 Sara 救命，父亲自豪地微笑。",
+   "end": 336.05
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 337.55,
+   "orig_lang": "sv",
+   "orig_text": "Från den dagen var Sara inte längre rädd för mörkret eller för trappan i fyren. Hon visste att mod ibland bara är att fortsätta gå.",
+   "answer_start": 369.86,
+   "answer_lang": "sv",
+   "answer_text": "Efteråt var Sara inte rädd för mörkret; mod är ibland bara att fortsätta gå.",
+   "zh": "此后 Sara 不怕黑暗；勇气有时只是继续走。",
+   "end": 375.74
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 377.24,
+   "orig_lang": "sv",
+   "orig_text": "Många år senare berättade hon historien för sina egna barn vid samma köksbord i fyrhuset. Lampan brann fortfarande varje kväll över det mörka havet.",
+   "answer_start": 413.3,
+   "answer_lang": "sv",
+   "answer_text": "Många år senare berättade Sara historien för sina barn, och lampan brann fortfarande varje kväll.",
+   "zh": "多年后 Sara 给孩子讲这个故事，灯仍每晚亮着。",
+   "end": 420.24
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-24-shadowing",
+ "episode": 24,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：瑞典自然",
+ "title_sv": "Sveriges natur",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-24-shadowing.mp3",
+ "duration": 284.77,
+ "turns": [
+  {
+   "prompt_sv": "Sam och Sara diskuterade skogar i norr under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "model_sv": "Sam och Sara diskuterade skogar i norr under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "zh": "今天我将介绍北部森林，并说明它为何对我和许多人重要。"
+  },
+  {
+   "prompt_sv": "När solen går ner över staden tänker jag på sjöar och öar och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "model_sv": "När solen går ner över staden tänker jag på sjöar och öar och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "zh": "想到湖泊岛屿时，我意识到日常小改变对未来和社区意义重大。"
+  },
+  {
+   "prompt_sv": "I skolan, på arbetet och hemma möter vi fjäll i väster i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "model_sv": "I skolan, på arbetet och hemma möter vi fjäll i väster i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "zh": "首先我用简单例子描述西部山地，让听众能跟上演讲。"
+  },
+  {
+   "prompt_sv": "Det mest intressanta med årstidernas växlingar är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
+   "model_sv": "Det mest intressanta med årstidernas växlingar är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
+   "zh": "我选择四季变化的重要原因是它影响我们的选择、习惯和关系。"
+  },
+  {
+   "prompt_sv": "Om jag fick önska en förändring kring djur i skogen skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
+   "model_sv": "Om jag fick önska en förändring kring djur i skogen skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
+   "zh": "仔细看森林动物，会看到需要知识、耐心与合作的机会和挑战。"
+  },
+  {
+   "prompt_sv": "Varje generation möter allemansrätten i naturen på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "model_sv": "Varje generation möter allemansrätten i naturen på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "zh": "日常生活中我多方面感受到自然公共通行权，尤其与不同背景的人相遇时。"
+  },
+  {
+   "prompt_sv": "Genom berättelser om kust och hav kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "model_sv": "Genom berättelser om kust och hav kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "zh": "此外海岸海洋能教会我们责任，因为决定常影响他人。"
+  },
+  {
+   "prompt_sv": "Därför avslutar jag med en fråga om midnattssol på sommaren som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "model_sv": "Därför avslutar jag med en fråga om midnattssol på sommaren som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "zh": "一个普通日子的例子说明夏日午夜太阳的重要性，小选择带来大不同。"
+  },
+  {
+   "prompt_sv": "Med kunskap, mod och omtanke kan snö och mörker på vintern bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
+   "model_sv": "Med kunskap, mod och omtanke kan snö och mörker på vintern bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
+   "zh": "同时要记住冬季雪与黑暗各地不同，受地点、文化和条件影响。"
+  },
+  {
+   "prompt_sv": "I dag ska jag berätta om skydd av miljön och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "model_sv": "I dag ska jag berätta om skydd av miljön och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "zh": "因此在决定对环境保护的看法前，应倾听不同声音。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sam och Sara diskuterade skogar i norr under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "answer_start": 18.95,
+   "answer_lang": "sv",
+   "answer_text": "Sam och Sara diskuterade skogar i norr under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
+   "zh": "今天我将介绍北部森林，并说明它为何对我和许多人重要。",
+   "end": 28.72
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.22,
+   "orig_lang": "sv",
+   "orig_text": "När solen går ner över staden tänker jag på sjöar och öar och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "answer_start": 46.95,
+   "answer_lang": "sv",
+   "answer_text": "När solen går ner över staden tänker jag på sjöar och öar och på alla människor som arbetar för en bättre morgondag tillsammans.",
+   "zh": "想到湖泊岛屿时，我意识到日常小改变对未来和社区意义重大。",
+   "end": 55.54
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.04,
+   "orig_lang": "sv",
+   "orig_text": "I skolan, på arbetet och hemma möter vi fjäll i väster i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "answer_start": 76.15,
+   "answer_lang": "sv",
+   "answer_text": "I skolan, på arbetet och hemma möter vi fjäll i väster i situationer som kräver både kunskap och förståelse för andra människors behov.",
+   "zh": "首先我用简单例子描述西部山地，让听众能跟上演讲。",
+   "end": 85.8
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.3,
+   "orig_lang": "sv",
+   "orig_text": "Det mest intressanta med årstidernas växlingar är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
+   "answer_start": 104.73,
+   "answer_lang": "sv",
+   "answer_text": "Det mest intressanta med årstidernas växlingar är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
+   "zh": "我选择四季变化的重要原因是它影响我们的选择、习惯和关系。",
+   "end": 113.59
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 115.09,
+   "orig_lang": "sv",
+   "orig_text": "Om jag fick önska en förändring kring djur i skogen skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
+   "answer_start": 132.98,
+   "answer_lang": "sv",
+   "answer_text": "Om jag fick önska en förändring kring djur i skogen skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
+   "zh": "仔细看森林动物，会看到需要知识、耐心与合作的机会和挑战。",
+   "end": 141.82
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 143.32,
+   "orig_lang": "sv",
+   "orig_text": "Varje generation möter allemansrätten i naturen på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "answer_start": 164.79,
+   "answer_lang": "sv",
+   "answer_text": "Varje generation möter allemansrätten i naturen på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "zh": "日常生活中我多方面感受到自然公共通行权，尤其与不同背景的人相遇时。",
+   "end": 175.51
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 177.01,
+   "orig_lang": "sv",
+   "orig_text": "Genom berättelser om kust och hav kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "answer_start": 194.4,
+   "answer_lang": "sv",
+   "answer_text": "Genom berättelser om kust och hav kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "zh": "此外海岸海洋能教会我们责任，因为决定常影响他人。",
+   "end": 203.04
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 204.54,
+   "orig_lang": "sv",
+   "orig_text": "Därför avslutar jag med en fråga om midnattssol på sommaren som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "answer_start": 219.97,
+   "answer_lang": "sv",
+   "answer_text": "Därför avslutar jag med en fråga om midnattssol på sommaren som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "zh": "一个普通日子的例子说明夏日午夜太阳的重要性，小选择带来大不同。",
+   "end": 227.67
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 229.17,
+   "orig_lang": "sv",
+   "orig_text": "Med kunskap, mod och omtanke kan snö och mörker på vintern bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
+   "answer_start": 248.58,
+   "answer_lang": "sv",
+   "answer_text": "Med kunskap, mod och omtanke kan snö och mörker på vintern bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
+   "zh": "同时要记住冬季雪与黑暗各地不同，受地点、文化和条件影响。",
+   "end": 258.54
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 260.04,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska jag berätta om skydd av miljön och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "answer_start": 275.11,
+   "answer_lang": "sv",
+   "answer_text": "I dag ska jag berätta om skydd av miljön och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "zh": "因此在决定对环境保护的看法前，应倾听不同声音。",
+   "end": 282.81
+  }
+ ]
+}

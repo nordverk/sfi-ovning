@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-14-dialogue",
+ "episode": 14,
+ "mode": "dialogue",
+ "title_zh": "讨论：食物与农业",
+ "title_sv": "Mat och jordbruk",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-14-dialogue.mp3",
+ "duration": 377.42,
+ "turns": [
+  {
+   "prompt_sv": "Hur påverkar ekologisk mat i butiker människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "model_sv": "Jag tycker att ekologisk mat i butiker ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：如何看待商店有机食品的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Vissa menar att lokalt producerade livsmedel främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "model_sv": "Däremot är det farligt att tro att en enda lösning passar för lokalt producerade livsmedel överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：本地食品如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Vilka konsekvenser kan vegetarisk mat i skolan få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "model_sv": "Därför är utbildning en viktig del av svaret på vegetarisk mat i skolan, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
+   "zh": "问：学校素食是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Är självförsörjning av livsmedel en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "model_sv": "Trots att förändringar kring självförsörjning av livsmedel kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：食品自给的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Hur kan djurskydd i lantbruket förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "model_sv": "Till exempel kan samarbete mellan skolor, företag och föreningar göra djurskydd i lantbruket till en gemensam styrka i stället för en källa till konflikt.",
+   "zh": "问：农业动物保护关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Vad säger forskningen om matpriser och böndernas inkomster, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "model_sv": "Å andra sidan måste vi erkänna att matpriser och böndernas inkomster kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：如何改善食品价格与农民收入而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "På vilket sätt förändrar importerad mat från fjärran länder relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "model_sv": "Slutligen visar diskussionen om importerad mat från fjärran länder att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：研究对远方进口食品有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Om du fick bestämma om stadsodling på balkonger under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "model_sv": "När det gäller stadsodling på balkonger finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：阳台城市种植如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Varför väcker genmodifierade grödor i jordbruket så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
+   "model_sv": "Jag anser att genmodifierade grödor i jordbruket kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：若你决定转基因作物会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Alex hävdar att matkultur och traditioner kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
+   "model_sv": "Trots att matkultur och traditioner ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：为何饮食文化传统引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar ekologisk mat i butiker människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "answer_start": 25.42,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att ekologisk mat i butiker ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：如何看待商店有机食品的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 36.26
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.76,
+   "orig_lang": "sv",
+   "orig_text": "Vissa menar att lokalt producerade livsmedel främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "answer_start": 68.43,
+   "answer_lang": "sv",
+   "answer_text": "Däremot är det farligt att tro att en enda lösning passar för lokalt producerade livsmedel överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：本地食品如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 78.53
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 80.03,
+   "orig_lang": "sv",
+   "orig_text": "Vilka konsekvenser kan vegetarisk mat i skolan få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "answer_start": 103.05,
+   "answer_lang": "sv",
+   "answer_text": "Därför är utbildning en viktig del av svaret på vegetarisk mat i skolan, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
+   "zh": "问：学校素食是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 114.67
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.17,
+   "orig_lang": "sv",
+   "orig_text": "Är självförsörjning av livsmedel en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "answer_start": 139.84,
+   "answer_lang": "sv",
+   "answer_text": "Trots att förändringar kring självförsörjning av livsmedel kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：食品自给的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 150.66
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 152.16,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan djurskydd i lantbruket förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "answer_start": 174.66,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan samarbete mellan skolor, företag och föreningar göra djurskydd i lantbruket till en gemensam styrka i stället för en källa till konflikt.",
+   "zh": "问：农业动物保护关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 185.34
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 186.84,
+   "orig_lang": "sv",
+   "orig_text": "Vad säger forskningen om matpriser och böndernas inkomster, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "answer_start": 210.7,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan måste vi erkänna att matpriser och böndernas inkomster kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：如何改善食品价格与农民收入而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 220.88
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 222.38,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt förändrar importerad mat från fjärran länder relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "answer_start": 250.84,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen visar diskussionen om importerad mat från fjärran länder att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：研究对远方进口食品有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 262.77
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 264.27,
+   "orig_lang": "sv",
+   "orig_text": "Om du fick bestämma om stadsodling på balkonger under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "answer_start": 287.1,
+   "answer_lang": "sv",
+   "answer_text": "När det gäller stadsodling på balkonger finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：阳台城市种植如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 296.62
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 298.12,
+   "orig_lang": "sv",
+   "orig_text": "Varför väcker genmodifierade grödor i jordbruket så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
+   "answer_start": 323.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att genmodifierade grödor i jordbruket kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：若你决定转基因作物会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 334.49
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 335.99,
+   "orig_lang": "sv",
+   "orig_text": "Alex hävdar att matkultur och traditioner kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
+   "answer_start": 364.51,
+   "answer_lang": "sv",
+   "answer_text": "Trots att matkultur och traditioner ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：为何饮食文化传统引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 375.46
+  }
+ ]
+}

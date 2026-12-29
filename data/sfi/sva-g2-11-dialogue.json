@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-11-dialogue",
+ "episode": 11,
+ "mode": "dialogue",
+ "title_zh": "讨论：融合与语言",
+ "title_sv": "Integration och språk",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-11-dialogue.mp3",
+ "duration": 377.87,
+ "turns": [
+  {
+   "prompt_sv": "Alex hävdar att språkkrav för medborgarskap kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
+   "model_sv": "Till exempel kan tydlig information om språkkrav för medborgarskap minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
+   "zh": "问：如何看待入籍语言要求的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Hur skiljer sig synen på modersmål i skolan mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
+   "model_sv": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att modersmål i skolan ska utvecklas på ett hållbart och mänskligt sätt framöver.",
+   "zh": "问：学校母语如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Vilka grupper vinner på möten mellan kulturer i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
+   "model_sv": "Eftersom resurserna är begränsade måste vi prioritera möten mellan kulturer där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：文化相遇是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Sam frågar om diskriminering på arbetsmarknaden verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
+   "model_sv": "Jag tycker att diskriminering på arbetsmarknaden ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：就业歧视的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Vad skulle hända om tolkning inom vården helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
+   "model_sv": "Däremot är det farligt att tro att en enda lösning passar för tolkning inom vården överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：医疗口译关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för föreningar för nyanlända, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "model_sv": "Därför är utbildning en viktig del av svaret på föreningar för nyanlända, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
+   "zh": "问：如何改善新移民社团而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Är det rättvist att alla betalar lika mycket för svenska traditioner och högtider, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "model_sv": "Trots att förändringar kring svenska traditioner och högtider kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：研究对瑞典传统节日有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Vilken roll spelar medierna för bilden av bostadsområden med blandad befolkning, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "model_sv": "Till exempel kan samarbete mellan skolor, företag och föreningar göra bostadsområden med blandad befolkning till en gemensam styrka i stället för en källa till konflikt.",
+   "zh": "问：混合人口社区如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Om utbildning för nyanlända vuxna blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "model_sv": "Å andra sidan måste vi erkänna att utbildning för nyanlända vuxna kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：若你决定新移民成人教育会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Hur kan vi diskutera fördomar i vardagen med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "model_sv": "Slutligen visar diskussionen om fördomar i vardagen att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：为何日常偏见引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Alex hävdar att språkkrav för medborgarskap kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
+   "answer_start": 28.92,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan tydlig information om språkkrav för medborgarskap minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
+   "zh": "问：如何看待入籍语言要求的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 40.24
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.74,
+   "orig_lang": "sv",
+   "orig_text": "Hur skiljer sig synen på modersmål i skolan mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
+   "answer_start": 65.09,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att modersmål i skolan ska utvecklas på ett hållbart och mänskligt sätt framöver.",
+   "zh": "问：学校母语如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 75.53
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 77.03,
+   "orig_lang": "sv",
+   "orig_text": "Vilka grupper vinner på möten mellan kulturer i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
+   "answer_start": 100.95,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom resurserna är begränsade måste vi prioritera möten mellan kulturer där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：文化相遇是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 111.27
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.77,
+   "orig_lang": "sv",
+   "orig_text": "Sam frågar om diskriminering på arbetsmarknaden verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
+   "answer_start": 139.49,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att diskriminering på arbetsmarknaden ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：就业歧视的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 150.6
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 152.1,
+   "orig_lang": "sv",
+   "orig_text": "Vad skulle hända om tolkning inom vården helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
+   "answer_start": 175.57,
+   "answer_lang": "sv",
+   "answer_text": "Däremot är det farligt att tro att en enda lösning passar för tolkning inom vården överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：医疗口译关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 185.17
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 186.67,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan skolan och arbetslivet förbereda människor för föreningar för nyanlända, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "answer_start": 212.22,
+   "answer_lang": "sv",
+   "answer_text": "Därför är utbildning en viktig del av svaret på föreningar för nyanlända, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
+   "zh": "问：如何改善新移民社团而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 223.59
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 225.09,
+   "orig_lang": "sv",
+   "orig_text": "Är det rättvist att alla betalar lika mycket för svenska traditioner och högtider, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "answer_start": 251.81,
+   "answer_lang": "sv",
+   "answer_text": "Trots att förändringar kring svenska traditioner och högtider kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：研究对瑞典传统节日有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 262.92
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 264.42,
+   "orig_lang": "sv",
+   "orig_text": "Vilken roll spelar medierna för bilden av bostadsområden med blandad befolkning, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "answer_start": 289.77,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan samarbete mellan skolor, företag och föreningar göra bostadsområden med blandad befolkning till en gemensam styrka i stället för en källa till konflikt.",
+   "zh": "问：混合人口社区如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 301.08
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 302.58,
+   "orig_lang": "sv",
+   "orig_text": "Om utbildning för nyanlända vuxna blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "answer_start": 330.2,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan måste vi erkänna att utbildning för nyanlända vuxna kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
+   "zh": "问：若你决定新移民成人教育会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 340.04
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 341.54,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi diskutera fördomar i vardagen med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "answer_start": 364.75,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen visar diskussionen om fördomar i vardagen att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
+   "zh": "问：为何日常偏见引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 375.91
+  }
+ ]
+}

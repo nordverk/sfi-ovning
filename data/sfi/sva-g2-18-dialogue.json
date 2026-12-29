@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-18-dialogue",
+ "episode": 18,
+ "mode": "dialogue",
+ "title_zh": "讨论：全球化",
+ "title_sv": "Globalisering",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-18-dialogue.mp3",
+ "duration": 370.57,
+ "turns": [
+  {
+   "prompt_sv": "Hur kan vi mäta om insatser för handel mellan länder verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
+   "model_sv": "Om vi förändrar handel mellan länder för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：如何看待国家贸易的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Vad tycker du om migration över gränser, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "model_sv": "Vissa menar att migration över gränser främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：跨境移民如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Hur påverkar internationellt bistånd till fattiga länder människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "model_sv": "Slutligen bör vi komma ihåg att internationellt bistånd till fattiga länder handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：国际援助是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Vissa menar att globala företag och lokala jobb främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för globala företag och lokala jobb och överskattar hur snabbt människor kan ändra sina vanor.",
+   "zh": "问：全球企业与本地就业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Vilka konsekvenser kan pandemier och samarbete få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "model_sv": "Eftersom pandemier och samarbete berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
+   "zh": "问：疫情合作关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Är klimatavtal mellan länder en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "model_sv": "Till exempel visar erfarenheter från mindre orter att klimatavtal mellan länder fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
+   "zh": "问：如何改善国家气候协议而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Hur kan språk som försvinner i världen förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "model_sv": "Trots att tekniken kan hjälpa till med språk som försvinner i världen, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
+   "zh": "问：研究对濒危语言有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Vad säger forskningen om turism och kulturell påverkan, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "model_sv": "Sammanfattningsvis är turism och kulturell påverkan varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
+   "zh": "问：旅游文化影响如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "På vilket sätt förändrar mat från hela världen relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "model_sv": "Däremot bör vi inte låta rädsla styra debatten om mat från hela världen, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
+   "zh": "问：若你决定全球美食会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Om du fick bestämma om studier utomlands för unga under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "model_sv": "Därför föreslår jag att vi börjar med små försök kring studier utomlands för unga, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
+   "zh": "问：为何青年出国留学引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi mäta om insatser för handel mellan länder verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
+   "answer_start": 23.67,
+   "answer_lang": "sv",
+   "answer_text": "Om vi förändrar handel mellan länder för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：如何看待国家贸易的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 34.44
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.94,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om migration över gränser, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "answer_start": 59.35,
+   "answer_lang": "sv",
+   "answer_text": "Vissa menar att migration över gränser främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：跨境移民如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 69.74
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 71.24,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar internationellt bistånd till fattiga länder människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "answer_start": 97.89,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen bör vi komma ihåg att internationellt bistånd till fattiga länder handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：国际援助是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 109.36
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.86,
+   "orig_lang": "sv",
+   "orig_text": "Vissa menar att globala företag och lokala jobb främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "answer_start": 141.98,
+   "answer_lang": "sv",
+   "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för globala företag och lokala jobb och överskattar hur snabbt människor kan ändra sina vanor.",
+   "zh": "问：全球企业与本地就业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 152.66
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 154.16,
+   "orig_lang": "sv",
+   "orig_text": "Vilka konsekvenser kan pandemier och samarbete få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "answer_start": 177.18,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom pandemier och samarbete berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
+   "zh": "问：疫情合作关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 187.72
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 189.22,
+   "orig_lang": "sv",
+   "orig_text": "Är klimatavtal mellan länder en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "answer_start": 211.98,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel visar erfarenheter från mindre orter att klimatavtal mellan länder fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
+   "zh": "问：如何改善国家气候协议而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 222.49
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 223.99,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan språk som försvinner i världen förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "answer_start": 247.01,
+   "answer_lang": "sv",
+   "answer_text": "Trots att tekniken kan hjälpa till med språk som försvinner i världen, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
+   "zh": "问：研究对濒危语言有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 257.86
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 259.36,
+   "orig_lang": "sv",
+   "orig_text": "Vad säger forskningen om turism och kulturell påverkan, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "answer_start": 282.7,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är turism och kulturell påverkan varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
+   "zh": "问：旅游文化影响如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 295.66
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 297.16,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt förändrar mat från hela världen relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "answer_start": 323.87,
+   "answer_lang": "sv",
+   "answer_text": "Däremot bör vi inte låta rädsla styra debatten om mat från hela världen, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
+   "zh": "问：若你决定全球美食会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 333.52
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 335.02,
+   "orig_lang": "sv",
+   "orig_text": "Om du fick bestämma om studier utomlands för unga under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "answer_start": 357.98,
+   "answer_lang": "sv",
+   "answer_text": "Därför föreslår jag att vi börjar med små försök kring studier utomlands för unga, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
+   "zh": "问：为何青年出国留学引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 368.61
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-45-retelling",
+ "episode": 45,
+ "mode": "retelling",
+ "title_zh": "新闻复述：年轻人住房",
+ "title_sv": "Bostäder för unga byggs",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-45-retelling.mp3",
+ "duration": 441.07,
+ "turns": [
+  {
+   "prompt_sv": "Ett nytt bostadsområde med små lägenheter för unga byggs nära stationen och högskolan. Hyrorna ska hållas låga genom att lägenheterna är enkla och yteffektiva.",
+   "model_sv": "Små, billiga lägenheter för unga byggs nära stationen och högskolan med enkla, yteffektiva planlösningar.",
+   "zh": "车站和高校附近建小户型青年公寓，租金低。"
+  },
+  {
+   "prompt_sv": "Kön till studentbostäder har vuxit kraftigt, och många tvingas bo långt från sin utbildning. Det skapar stress och långa resor varje dag.",
+   "model_sv": "Långa köer till studentbostäder tvingar många att bo långt från utbildningen med stressiga resor.",
+   "zh": "学生住房排队长，许多人被迫远住、通勤压力大。"
+  },
+  {
+   "prompt_sv": "Byggbolaget lovar gemensamma kök, tvättstugor och studierum för att minska kostnaderna för de boende. Samtidigt ska varje lägenhet ha eget badrum och kokvrå.",
+   "model_sv": "Gemensamma kök och studierum ska minska kostnaderna, medan varje lägenhet har eget badrum.",
+   "zh": "共用厨房学习室降成本，每户有独立浴室。"
+  },
+  {
+   "prompt_sv": "Grannar i området oroar sig för buller och för att parkeringen inte ska räcka till. Kommunen svarar att de flesta unga reser kollektivt eller cyklar.",
+   "model_sv": "Grannar oroar sig för buller och parkering, men kommunen tror att unga mest cyklar.",
+   "zh": "邻居担心噪音停车，市镇认为年轻人多骑车。"
+  },
+  {
+   "prompt_sv": "En student berättar att hon delar rum med en okänd person för att ha råd att studera. Hon hoppas få en egen lägenhet nästa termin.",
+   "model_sv": "En student delar rum med en okänd för att ha råd och hoppas på egen lägenhet.",
+   "zh": "一名学生与陌生人合住以负担学业，希望下学期有自己的房。"
+  },
+  {
+   "prompt_sv": "Politikerna är överens om att fler bostäder behövs, men oense om hur mycket hyran får kosta. Oppositionen kräver ett tak för hyrorna i projektet.",
+   "model_sv": "Politikerna vill ha fler bostäder men är oense om hyran, och oppositionen kräver hyrestak.",
+   "zh": "政界同意需更多住房，但租金有分歧，反对派要求上限。"
+  },
+  {
+   "prompt_sv": "Byggnaderna ska värmas med bergvärme och ha solceller för att hålla energikostnaderna nere. Materialen väljs för att kunna återanvändas i framtiden.",
+   "model_sv": "Bergvärme, solceller och återanvändbara material ska hålla energikostnaderna nere i byggnaderna på lång sikt.",
+   "zh": "地热、太阳能和可回收材料降低能耗成本。"
+  },
+  {
+   "prompt_sv": "Forskare varnar för att bostadsbrist gör det svårare för unga att flytta hemifrån och bilda familj. Det påverkar i längden hela samhällets utveckling.",
+   "model_sv": "Forskare varnar för att bostadsbrist hindrar unga att flytta hemifrån och bilda familj.",
+   "zh": "研究者警告住房短缺阻碍年轻人离家成家。"
+  },
+  {
+   "prompt_sv": "Ansökningarna öppnar i vår, och förtur ges till studenter och unga med arbete i kommunen. Urvalet ska ske genom en öppen och rättvis kö.",
+   "model_sv": "Ansökningarna öppnar i vår med förtur för studenter och unga som arbetar i kommunen.",
+   "zh": "春季开放申请，学生和本地工作青年优先。"
+  },
+  {
+   "prompt_sv": "Om projektet lyckas planeras liknande hus i andra delar av staden inom fem år. Avgörande blir om hyrorna verkligen förblir låga över tid.",
+   "model_sv": "Lyckas projektet byggs liknande hus på fler platser, om hyrorna förblir låga.",
+   "zh": "若成功且租金保持低，将在更多地方建类似房屋。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ett nytt bostadsområde med små lägenheter för unga byggs nära stationen och högskolan. Hyrorna ska hållas låga genom att lägenheterna är enkla och yteffektiva.",
+   "answer_start": 36.78,
+   "answer_lang": "sv",
+   "answer_text": "Små, billiga lägenheter för unga byggs nära stationen och högskolan med enkla, yteffektiva planlösningar.",
+   "zh": "车站和高校附近建小户型青年公寓，租金低。",
+   "end": 45.52
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 47.02,
+   "orig_lang": "sv",
+   "orig_text": "Kön till studentbostäder har vuxit kraftigt, och många tvingas bo långt från sin utbildning. Det skapar stress och långa resor varje dag.",
+   "answer_start": 81.04,
+   "answer_lang": "sv",
+   "answer_text": "Långa köer till studentbostäder tvingar många att bo långt från utbildningen med stressiga resor.",
+   "zh": "学生住房排队长，许多人被迫远住、通勤压力大。",
+   "end": 88.05
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.55,
+   "orig_lang": "sv",
+   "orig_text": "Byggbolaget lovar gemensamma kök, tvättstugor och studierum för att minska kostnaderna för de boende. Samtidigt ska varje lägenhet ha eget badrum och kokvrå.",
+   "answer_start": 126.57,
+   "answer_lang": "sv",
+   "answer_text": "Gemensamma kök och studierum ska minska kostnaderna, medan varje lägenhet har eget badrum.",
+   "zh": "共用厨房学习室降成本，每户有独立浴室。",
+   "end": 133.96
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.46,
+   "orig_lang": "sv",
+   "orig_text": "Grannar i området oroar sig för buller och för att parkeringen inte ska räcka till. Kommunen svarar att de flesta unga reser kollektivt eller cyklar.",
+   "answer_start": 171.03,
+   "answer_lang": "sv",
+   "answer_text": "Grannar oroar sig för buller och parkering, men kommunen tror att unga mest cyklar.",
+   "zh": "邻居担心噪音停车，市镇认为年轻人多骑车。",
+   "end": 177.87
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 179.37,
+   "orig_lang": "sv",
+   "orig_text": "En student berättar att hon delar rum med en okänd person för att ha råd att studera. Hon hoppas få en egen lägenhet nästa termin.",
+   "answer_start": 211.19,
+   "answer_lang": "sv",
+   "answer_text": "En student delar rum med en okänd för att ha råd och hoppas på egen lägenhet.",
+   "zh": "一名学生与陌生人合住以负担学业，希望下学期有自己的房。",
+   "end": 217.48
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 218.98,
+   "orig_lang": "sv",
+   "orig_text": "Politikerna är överens om att fler bostäder behövs, men oense om hur mycket hyran får kosta. Oppositionen kräver ett tak för hyrorna i projektet.",
+   "answer_start": 255.21,
+   "answer_lang": "sv",
+   "answer_text": "Politikerna vill ha fler bostäder men är oense om hyran, och oppositionen kräver hyrestak.",
+   "zh": "政界同意需更多住房，但租金有分歧，反对派要求上限。",
+   "end": 262.39
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 263.89,
+   "orig_lang": "sv",
+   "orig_text": "Byggnaderna ska värmas med bergvärme och ha solceller för att hålla energikostnaderna nere. Materialen väljs för att kunna återanvändas i framtiden.",
+   "answer_start": 298.64,
+   "answer_lang": "sv",
+   "answer_text": "Bergvärme, solceller och återanvändbara material ska hålla energikostnaderna nere i byggnaderna på lång sikt.",
+   "zh": "地热、太阳能和可回收材料降低能耗成本。",
+   "end": 306.99
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 308.49,
+   "orig_lang": "sv",
+   "orig_text": "Forskare varnar för att bostadsbrist gör det svårare för unga att flytta hemifrån och bilda familj. Det påverkar i längden hela samhällets utveckling.",
+   "answer_start": 344.34,
+   "answer_lang": "sv",
+   "answer_text": "Forskare varnar för att bostadsbrist hindrar unga att flytta hemifrån och bilda familj.",
+   "zh": "研究者警告住房短缺阻碍年轻人离家成家。",
+   "end": 350.87
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 352.37,
+   "orig_lang": "sv",
+   "orig_text": "Ansökningarna öppnar i vår, och förtur ges till studenter och unga med arbete i kommunen. Urvalet ska ske genom en öppen och rättvis kö.",
+   "answer_start": 388.1,
+   "answer_lang": "sv",
+   "answer_text": "Ansökningarna öppnar i vår med förtur för studenter och unga som arbetar i kommunen.",
+   "zh": "春季开放申请，学生和本地工作青年优先。",
+   "end": 394.73
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 396.23,
+   "orig_lang": "sv",
+   "orig_text": "Om projektet lyckas planeras liknande hus i andra delar av staden inom fem år. Avgörande blir om hyrorna verkligen förblir låga över tid.",
+   "answer_start": 432.36,
+   "answer_lang": "sv",
+   "answer_text": "Lyckas projektet byggs liknande hus på fler platser, om hyrorna förblir låga.",
+   "zh": "若成功且租金保持低，将在更多地方建类似房屋。",
+   "end": 439.1
+  }
+ ]
+}

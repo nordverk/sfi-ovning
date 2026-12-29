@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-08-dialogue",
+ "episode": 8,
+ "mode": "dialogue",
+ "title_zh": "讨论：科技与未来",
+ "title_sv": "Teknik och framtid",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-08-dialogue.mp3",
+ "duration": 371.92,
+ "turns": [
+  {
+   "prompt_sv": "Hur kan vi diskutera artificiell intelligens i skolan med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "model_sv": "Å andra sidan har individen ett eget ansvar för artificiell intelligens i skolan, men samhället måste göra det lätt att välja rätt i vardagen.",
+   "zh": "问：如何看待学校人工智能的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Vad är det starkaste argumentet för robotar inom vården, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "model_sv": "Dessutom kan robotar inom vården stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
+   "zh": "问：医疗机器人如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "På vilket sätt hänger självstyrande bilar på vägarna ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "model_sv": "Trots att alla inte kan få exakt vad de önskar kring självstyrande bilar på vägarna, kan processen ändå upplevas som rättvis om den är öppen.",
+   "zh": "问：自动驾驶汽车是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller digitala betalningar utan kontanter och andra viktiga behov?",
+   "model_sv": "Till exempel kan tydlig information om digitala betalningar utan kontanter minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
+   "zh": "问：无现金支付的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå övervakning med kameror bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "model_sv": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att övervakning med kameror ska utvecklas på ett hållbart och mänskligt sätt framöver.",
+   "zh": "问：摄像头监控关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Är distansarbete med ny teknik mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
+   "model_sv": "Eftersom resurserna är begränsade måste vi prioritera distansarbete med ny teknik där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：如何改善新技术远程办公而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Hur kan unga människor påverka utvecklingen kring dataspel och lärande, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
+   "model_sv": "Jag tycker att dataspel och lärande ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：研究对游戏学习有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Vad betyder rymdresor för turister för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
+   "model_sv": "Däremot är det farligt att tro att en enda lösning passar för rymdresor för turister överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：太空旅游如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Om vi jämför dagens situation med för tjugo år sedan, hur har smarta hem och integritet förändrats och vilka lärdomar bör vi ta med oss?",
+   "model_sv": "Därför är utbildning en viktig del av svaret på smarta hem och integritet, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
+   "zh": "问：若你决定智能家居隐私会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Vilka kompromisser är möjliga kring teknik för äldre personer, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
+   "model_sv": "Trots att förändringar kring teknik för äldre personer kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：为何老年人技术引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi diskutera artificiell intelligens i skolan med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "answer_start": 25.09,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan har individen ett eget ansvar för artificiell intelligens i skolan, men samhället måste göra det lätt att välja rätt i vardagen.",
+   "zh": "问：如何看待学校人工智能的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 34.84
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.34,
+   "orig_lang": "sv",
+   "orig_text": "Vad är det starkaste argumentet för robotar inom vården, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "answer_start": 60.33,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom kan robotar inom vården stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
+   "zh": "问：医疗机器人如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 71.39
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.89,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt hänger självstyrande bilar på vägarna ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "answer_start": 97.92,
+   "answer_lang": "sv",
+   "answer_text": "Trots att alla inte kan få exakt vad de önskar kring självstyrande bilar på vägarna, kan processen ändå upplevas som rättvis om den är öppen.",
+   "zh": "问：自动驾驶汽车是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 107.38
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.88,
+   "orig_lang": "sv",
+   "orig_text": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller digitala betalningar utan kontanter och andra viktiga behov?",
+   "answer_start": 135.2,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan tydlig information om digitala betalningar utan kontanter minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
+   "zh": "问：无现金支付的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 147.2
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.7,
+   "orig_lang": "sv",
+   "orig_text": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå övervakning med kameror bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "answer_start": 174.12,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att övervakning med kameror ska utvecklas på ett hållbart och mänskligt sätt framöver.",
+   "zh": "问：摄像头监控关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 184.68
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 186.18,
+   "orig_lang": "sv",
+   "orig_text": "Är distansarbete med ny teknik mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
+   "answer_start": 213.8,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom resurserna är begränsade måste vi prioritera distansarbete med ny teknik där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：如何改善新技术远程办公而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 224.57
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 226.07,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan unga människor påverka utvecklingen kring dataspel och lärande, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
+   "answer_start": 251.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att dataspel och lärande ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：研究对游戏学习有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 262.26
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 263.76,
+   "orig_lang": "sv",
+   "orig_text": "Vad betyder rymdresor för turister för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
+   "answer_start": 288.14,
+   "answer_lang": "sv",
+   "answer_text": "Däremot är det farligt att tro att en enda lösning passar för rymdresor för turister överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：太空旅游如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 297.86
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 299.36,
+   "orig_lang": "sv",
+   "orig_text": "Om vi jämför dagens situation med för tjugo år sedan, hur har smarta hem och integritet förändrats och vilka lärdomar bör vi ta med oss?",
+   "answer_start": 321.67,
+   "answer_lang": "sv",
+   "answer_text": "Därför är utbildning en viktig del av svaret på smarta hem och integritet, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
+   "zh": "问：若你决定智能家居隐私会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 333.21
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 334.71,
+   "orig_lang": "sv",
+   "orig_text": "Vilka kompromisser är möjliga kring teknik för äldre personer, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
+   "answer_start": 359.15,
+   "answer_lang": "sv",
+   "answer_text": "Trots att förändringar kring teknik för äldre personer kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
+   "zh": "问：为何老年人技术引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 369.95
+  }
+ ]
+}

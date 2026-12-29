@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-12-dialogue",
+ "episode": 12,
+ "mode": "dialogue",
+ "title_zh": "讨论：文化与休闲",
+ "title_sv": "Kultur och fritid",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-12-dialogue.mp3",
+ "duration": 370.69,
+ "turns": [
+  {
+   "prompt_sv": "Vilken roll spelar medierna för bilden av bibliotek i små orter, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "model_sv": "Jag anser att bibliotek i små orter kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：如何看待小地方图书馆的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Om musikundervisning för barn blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "model_sv": "Trots att musikundervisning för barn ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：儿童音乐教育如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Hur kan vi diskutera museer med fri entré med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "model_sv": "Till exempel kan museer med fri entré påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：免费博物馆是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Vad är det starkaste argumentet för idrott för alla åldrar, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar idrott för alla åldrar, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：全龄体育的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "På vilket sätt hänger film och streamingtjänster ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "model_sv": "Å andra sidan kan film och streamingtjänster leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：电影流媒体关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller läsning av böcker och andra viktiga behov?",
+   "model_sv": "Dessutom är det viktigt att fråga dem som berörs av läsning av böcker, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：如何改善读书而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå lokala festivaler och gemenskap bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "model_sv": "Om vi förändrar lokala festivaler och gemenskap för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：研究对本地节庆与社区有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Är konst i offentliga rum mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
+   "model_sv": "Vissa menar att konst i offentliga rum främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：公共空间艺术如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Hur kan unga människor påverka utvecklingen kring föreningsliv på fritiden, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
+   "model_sv": "Slutligen bör vi komma ihåg att föreningsliv på fritiden handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：若你决定休闲社团会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Vad betyder spel och e-sport för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
+   "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för spel och e-sport och överskattar hur snabbt människor kan ändra sina vanor.",
+   "zh": "问：为何游戏电竞引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vilken roll spelar medierna för bilden av bibliotek i små orter, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "answer_start": 23.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att bibliotek i små orter kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：如何看待小地方图书馆的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 33.71
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.21,
+   "orig_lang": "sv",
+   "orig_text": "Om musikundervisning för barn blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "answer_start": 62.18,
+   "answer_lang": "sv",
+   "answer_text": "Trots att musikundervisning för barn ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：儿童音乐教育如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 73.17
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.67,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi diskutera museer med fri entré med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "answer_start": 98.92,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan museer med fri entré påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：免费博物馆是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 108.74
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.24,
+   "orig_lang": "sv",
+   "orig_text": "Vad är det starkaste argumentet för idrott för alla åldrar, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "answer_start": 134.42,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar idrott för alla åldrar, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：全龄体育的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 146.81
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.31,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt hänger film och streamingtjänster ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "answer_start": 172.49,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan kan film och streamingtjänster leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：电影流媒体关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 182.74
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 184.24,
+   "orig_lang": "sv",
+   "orig_text": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller läsning av böcker och andra viktiga behov?",
+   "answer_start": 207.58,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom är det viktigt att fråga dem som berörs av läsning av böcker, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：如何改善读书而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 217.81
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 219.31,
+   "orig_lang": "sv",
+   "orig_text": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå lokala festivaler och gemenskap bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "answer_start": 246.47,
+   "answer_lang": "sv",
+   "answer_text": "Om vi förändrar lokala festivaler och gemenskap för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：研究对本地节庆与社区有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 258.21
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 259.71,
+   "orig_lang": "sv",
+   "orig_text": "Är konst i offentliga rum mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
+   "answer_start": 285.9,
+   "answer_lang": "sv",
+   "answer_text": "Vissa menar att konst i offentliga rum främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：公共空间艺术如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 296.22
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 297.72,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan unga människor påverka utvecklingen kring föreningsliv på fritiden, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
+   "answer_start": 323.79,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen bör vi komma ihåg att föreningsliv på fritiden handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：若你决定休闲社团会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 334.33
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 335.83,
+   "orig_lang": "sv",
+   "orig_text": "Vad betyder spel och e-sport för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
+   "answer_start": 358.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för spel och e-sport och överskattar hur snabbt människor kan ändra sina vanor.",
+   "zh": "问：为何游戏电竞引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 368.73
+  }
+ ]
+}

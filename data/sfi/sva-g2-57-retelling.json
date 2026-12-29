@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-57-retelling",
+ "episode": 57,
+ "mode": "retelling",
+ "title_zh": "文学复述：夜晚的图书馆",
+ "title_sv": "Sara och biblioteket på natten",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-57-retelling.mp3",
+ "duration": 409.59,
+ "turns": [
+  {
+   "prompt_sv": "Sara arbetade extra på biblioteket och brukade stänga lokalerna sent på fredagskvällarna. När besökarna gått blev det tyst bland hyllorna.",
+   "model_sv": "Sara stängde biblioteket sent på fredagar, och det blev tyst bland hyllorna efteråt.",
+   "zh": "Sara 周五晚关图书馆，书架间安静下来。"
+  },
+  {
+   "prompt_sv": "En kväll hörde hon ett svagt ljud från avdelningen för gamla böcker längst inne. Hon tog ficklampan och gick försiktigt mellan de höga hyllorna.",
+   "model_sv": "En kväll hörde Sara ett ljud bland gamla böcker och gick dit med ficklampan.",
+   "zh": "一晚 Sara 听见旧书区有声音，拿手电走去。"
+  },
+  {
+   "prompt_sv": "På golvet låg en öppen bok som hon var säker på att hon ställt tillbaka. Sidorna rörde sig långsamt, som om någon osynlig bläddrade.",
+   "model_sv": "En öppen bok låg på golvet och sidorna rörde sig som om någon osynlig bläddrade.",
+   "zh": "地上有本打开的书，书页像被无形的手翻动。"
+  },
+  {
+   "prompt_sv": "Sara läste första raden och kände igen berättelsen från sin egen barndom. Det var sagan hennes farmor brukade läsa vid köksbordet.",
+   "model_sv": "Sara kände igen sagan från barndomen, som farmodern brukade läsa vid köksbordet.",
+   "zh": "Sara 认出童年故事，祖母常在餐桌旁读。"
+  },
+  {
+   "prompt_sv": "Hon satte sig på golvet och läste hela sagan högt för det tomma biblioteket. Rösten ekade mjukt mellan hyllorna i kvällsljuset.",
+   "model_sv": "Sara satte sig på golvet och läste sagan högt för det tomma biblioteket.",
+   "zh": "Sara 坐在地上为空图书馆朗读故事。"
+  },
+  {
+   "prompt_sv": "När hon slutat kändes rummet varmare, trots att elementen var avstängda för natten. Kanske hade berättelserna bara väntat på att bli hörda igen.",
+   "model_sv": "Rummet kändes varmare efteråt, som om berättelserna väntat på att bli hörda igen.",
+   "zh": "之后房间更温暖，仿佛故事在等被再次听见。"
+  },
+  {
+   "prompt_sv": "Nästa fredag tog Sara med sig te och läste en ny saga efter stängning. Det blev hennes hemliga ritual under den långa vintern.",
+   "model_sv": "Nästa fredag läste Sara en ny saga med te, och det blev hennes vinterritual.",
+   "zh": "下周五 Sara 喝茶读新故事，成了冬季仪式。"
+  },
+  {
+   "prompt_sv": "En kollega Alex upptäckte henne en kväll och bad att få lyssna en stund. Snart satt de två bland hyllorna varje fredag.",
+   "model_sv": "Alex upptäckte Sara och började lyssna; snart satt de bland hyllorna varje fredag.",
+   "zh": "Alex 发现 Sara 并开始倾听，他们每周五坐在书架间。"
+  },
+  {
+   "prompt_sv": "De började bjuda in ensamma grannar till sagostund efter bibliotekets ordinarie stängningstid på fredagar. Gruppen växte långsamt under våren och sommaren.",
+   "model_sv": "De bjöd in ensamma grannar till sagostund efter stängning, och gruppen växte långsamt.",
+   "zh": "他们邀孤单邻居闭馆后听故事，小组慢慢壮大。"
+  },
+  {
+   "prompt_sv": "Sara förstod att böcker inte bara ska lånas, utan också delas mellan människor. Biblioteket på natten blev stadens varmaste rum.",
+   "model_sv": "Sara förstod att böcker ska delas mellan människor; nattbiblioteket blev stadens varmaste rum.",
+   "zh": "Sara 明白书应分享，夜间图书馆成城里最温暖房间。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sara arbetade extra på biblioteket och brukade stänga lokalerna sent på fredagskvällarna. När besökarna gått blev det tyst bland hyllorna.",
+   "answer_start": 33.94,
+   "answer_lang": "sv",
+   "answer_text": "Sara stängde biblioteket sent på fredagar, och det blev tyst bland hyllorna efteråt.",
+   "zh": "Sara 周五晚关图书馆，书架间安静下来。",
+   "end": 40.45
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.95,
+   "orig_lang": "sv",
+   "orig_text": "En kväll hörde hon ett svagt ljud från avdelningen för gamla böcker längst inne. Hon tog ficklampan och gick försiktigt mellan de höga hyllorna.",
+   "answer_start": 74.5,
+   "answer_lang": "sv",
+   "answer_text": "En kväll hörde Sara ett ljud bland gamla böcker och gick dit med ficklampan.",
+   "zh": "一晚 Sara 听见旧书区有声音，拿手电走去。",
+   "end": 80.12
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.62,
+   "orig_lang": "sv",
+   "orig_text": "På golvet låg en öppen bok som hon var säker på att hon ställt tillbaka. Sidorna rörde sig långsamt, som om någon osynlig bläddrade.",
+   "answer_start": 115.64,
+   "answer_lang": "sv",
+   "answer_text": "En öppen bok låg på golvet och sidorna rörde sig som om någon osynlig bläddrade.",
+   "zh": "地上有本打开的书，书页像被无形的手翻动。",
+   "end": 121.93
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.43,
+   "orig_lang": "sv",
+   "orig_text": "Sara läste första raden och kände igen berättelsen från sin egen barndom. Det var sagan hennes farmor brukade läsa vid köksbordet.",
+   "answer_start": 156.31,
+   "answer_lang": "sv",
+   "answer_text": "Sara kände igen sagan från barndomen, som farmodern brukade läsa vid köksbordet.",
+   "zh": "Sara 认出童年故事，祖母常在餐桌旁读。",
+   "end": 163.0
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 164.5,
+   "orig_lang": "sv",
+   "orig_text": "Hon satte sig på golvet och läste hela sagan högt för det tomma biblioteket. Rösten ekade mjukt mellan hyllorna i kvällsljuset.",
+   "answer_start": 197.47,
+   "answer_lang": "sv",
+   "answer_text": "Sara satte sig på golvet och läste sagan högt för det tomma biblioteket.",
+   "zh": "Sara 坐在地上为空图书馆朗读故事。",
+   "end": 203.06
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 204.56,
+   "orig_lang": "sv",
+   "orig_text": "När hon slutat kändes rummet varmare, trots att elementen var avstängda för natten. Kanske hade berättelserna bara väntat på att bli hörda igen.",
+   "answer_start": 239.32,
+   "answer_lang": "sv",
+   "answer_text": "Rummet kändes varmare efteråt, som om berättelserna väntat på att bli hörda igen.",
+   "zh": "之后房间更温暖，仿佛故事在等被再次听见。",
+   "end": 245.51
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 247.01,
+   "orig_lang": "sv",
+   "orig_text": "Nästa fredag tog Sara med sig te och läste en ny saga efter stängning. Det blev hennes hemliga ritual under den långa vintern.",
+   "answer_start": 277.11,
+   "answer_lang": "sv",
+   "answer_text": "Nästa fredag läste Sara en ny saga med te, och det blev hennes vinterritual.",
+   "zh": "下周五 Sara 喝茶读新故事，成了冬季仪式。",
+   "end": 283.09
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 284.59,
+   "orig_lang": "sv",
+   "orig_text": "En kollega Alex upptäckte henne en kväll och bad att få lyssna en stund. Snart satt de två bland hyllorna varje fredag.",
+   "answer_start": 314.13,
+   "answer_lang": "sv",
+   "answer_text": "Alex upptäckte Sara och började lyssna; snart satt de bland hyllorna varje fredag.",
+   "zh": "Alex 发现 Sara 并开始倾听，他们每周五坐在书架间。",
+   "end": 320.46
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 321.96,
+   "orig_lang": "sv",
+   "orig_text": "De började bjuda in ensamma grannar till sagostund efter bibliotekets ordinarie stängningstid på fredagar. Gruppen växte långsamt under våren och sommaren.",
+   "answer_start": 358.36,
+   "answer_lang": "sv",
+   "answer_text": "De bjöd in ensamma grannar till sagostund efter stängning, och gruppen växte långsamt.",
+   "zh": "他们邀孤单邻居闭馆后听故事，小组慢慢壮大。",
+   "end": 365.37
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 366.87,
+   "orig_lang": "sv",
+   "orig_text": "Sara förstod att böcker inte bara ska lånas, utan också delas mellan människor. Biblioteket på natten blev stadens varmaste rum.",
+   "answer_start": 400.24,
+   "answer_lang": "sv",
+   "answer_text": "Sara förstod att böcker ska delas mellan människor; nattbiblioteket blev stadens varmaste rum.",
+   "zh": "Sara 明白书应分享，夜间图书馆成城里最温暖房间。",
+   "end": 407.63
+  }
+ ]
+}

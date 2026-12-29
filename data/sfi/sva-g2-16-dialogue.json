@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-16-dialogue",
+ "episode": 16,
+ "mode": "dialogue",
+ "title_zh": "讨论：性别平等与公正",
+ "title_sv": "Jämställdhet och rättvisa",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-16-dialogue.mp3",
+ "duration": 368.2,
+ "turns": [
+  {
+   "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för kvinnor i ledande positioner, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "model_sv": "Däremot bör vi inte låta rädsla styra debatten om kvinnor i ledande positioner, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
+   "zh": "问：如何看待女性领导的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Är det rättvist att alla betalar lika mycket för män i vårdyrken, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "model_sv": "Därför föreslår jag att vi börjar med små försök kring män i vårdyrken, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
+   "zh": "问：男性护理职业如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Vilken roll spelar medierna för bilden av lönegap mellan könen, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "model_sv": "Å andra sidan har individen ett eget ansvar för lönegap mellan könen, men samhället måste göra det lätt att välja rätt i vardagen.",
+   "zh": "问：性别工资差是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Om föräldraledighet och karriär blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "model_sv": "Dessutom kan föräldraledighet och karriär stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
+   "zh": "问：育儿假与职业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Hur kan vi diskutera representation i medier med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "model_sv": "Trots att alla inte kan få exakt vad de önskar kring representation i medier, kan processen ändå upplevas som rättvis om den är öppen.",
+   "zh": "问：媒体代表关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Vad är det starkaste argumentet för idrott och jämställdhet, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "model_sv": "Till exempel kan tydlig information om idrott och jämställdhet minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
+   "zh": "问：如何改善体育平等而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "På vilket sätt hänger våld mot kvinnor ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "model_sv": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att våld mot kvinnor ska utvecklas på ett hållbart och mänskligt sätt framöver.",
+   "zh": "问：研究对针对女性暴力有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller utbildning för flickor globalt och andra viktiga behov?",
+   "model_sv": "Eftersom resurserna är begränsade måste vi prioritera utbildning för flickor globalt där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：全球女孩教育如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå könsroller i reklam bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "model_sv": "Jag tycker att könsroller i reklam ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：若你决定广告性别角色会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Är rättvisa i domstolar mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
+   "model_sv": "Däremot är det farligt att tro att en enda lösning passar för rättvisa i domstolar överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：为何法院公正引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan skolan och arbetslivet förbereda människor för kvinnor i ledande positioner, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "answer_start": 26.13,
+   "answer_lang": "sv",
+   "answer_text": "Däremot bör vi inte låta rädsla styra debatten om kvinnor i ledande positioner, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
+   "zh": "问：如何看待女性领导的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 36.23
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.73,
+   "orig_lang": "sv",
+   "orig_text": "Är det rättvist att alla betalar lika mycket för män i vårdyrken, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "answer_start": 61.98,
+   "answer_lang": "sv",
+   "answer_text": "Därför föreslår jag att vi börjar med små försök kring män i vårdyrken, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
+   "zh": "问：男性护理职业如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 72.33
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.83,
+   "orig_lang": "sv",
+   "orig_text": "Vilken roll spelar medierna för bilden av lönegap mellan könen, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "answer_start": 97.11,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan har individen ett eget ansvar för lönegap mellan könen, men samhället måste göra det lätt att välja rätt i vardagen.",
+   "zh": "问：性别工资差是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 106.25
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.75,
+   "orig_lang": "sv",
+   "orig_text": "Om föräldraledighet och karriär blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
+   "answer_start": 135.24,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom kan föräldraledighet och karriär stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
+   "zh": "问：育儿假与职业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 147.12
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.62,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi diskutera representation i medier med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
+   "answer_start": 172.74,
+   "answer_lang": "sv",
+   "answer_text": "Trots att alla inte kan få exakt vad de önskar kring representation i medier, kan processen ändå upplevas som rättvis om den är öppen.",
+   "zh": "问：媒体代表关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 181.96
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 183.46,
+   "orig_lang": "sv",
+   "orig_text": "Vad är det starkaste argumentet för idrott och jämställdhet, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
+   "answer_start": 207.9,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan tydlig information om idrott och jämställdhet minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
+   "zh": "问：如何改善体育平等而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 218.97
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 220.47,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt hänger våld mot kvinnor ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
+   "answer_start": 243.36,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att våld mot kvinnor ska utvecklas på ett hållbart och mänskligt sätt framöver.",
+   "zh": "问：研究对针对女性暴力有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 253.48
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 254.98,
+   "orig_lang": "sv",
+   "orig_text": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller utbildning för flickor globalt och andra viktiga behov?",
+   "answer_start": 280.21,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom resurserna är begränsade måste vi prioritera utbildning för flickor globalt där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
+   "zh": "问：全球女孩教育如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 291.06
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 292.56,
+   "orig_lang": "sv",
+   "orig_text": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå könsroller i reklam bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
+   "answer_start": 317.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att könsroller i reklam ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
+   "zh": "问：若你决定广告性别角色会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 328.37
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 329.87,
+   "orig_lang": "sv",
+   "orig_text": "Är rättvisa i domstolar mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
+   "answer_start": 356.52,
+   "answer_lang": "sv",
+   "answer_text": "Däremot är det farligt att tro att en enda lösning passar för rättvisa i domstolar överallt, eftersom platser och människor skiljer sig mycket åt.",
+   "zh": "问：为何法院公正引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 366.24
+  }
+ ]
+}

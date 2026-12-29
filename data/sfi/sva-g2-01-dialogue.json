@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-01-dialogue",
+ "episode": 1,
+ "mode": "dialogue",
+ "title_zh": "讨论：学校教育",
+ "title_sv": "Utbildning och skola",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-01-dialogue.mp3",
+ "duration": 366.29,
+ "turns": [
+  {
+   "prompt_sv": "Vad tycker du om läxor efter skolan, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "model_sv": "När det gäller läxor efter skolan finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：如何看待课后作业的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Hur påverkar betyg i tidig ålder människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "model_sv": "Jag anser att betyg i tidig ålder kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：低龄成绩如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Vissa menar att mobiltelefoner i klassrummet främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "model_sv": "Trots att mobiltelefoner i klassrummet ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：课堂手机是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Vilka konsekvenser kan gratis skolmat för alla få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "model_sv": "Till exempel kan gratis skolmat för alla påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：全免费校餐的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Är distansundervisning på gymnasiet en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar distansundervisning på gymnasiet, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：高中远程教学关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Hur kan stöd till elever med svårigheter förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "model_sv": "Å andra sidan kan stöd till elever med svårigheter leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：如何改善困难学生支持而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Vad säger forskningen om lärare med olika bakgrund, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "model_sv": "Dessutom är det viktigt att fråga dem som berörs av lärare med olika bakgrund, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：研究对不同背景教师有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "På vilket sätt förändrar praktiska ämnen i skolan relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "model_sv": "Om vi förändrar praktiska ämnen i skolan för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：学校实践科目如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Om du fick bestämma om skolval och segregation under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "model_sv": "Vissa menar att skolval och segregation främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：若你决定择校与隔离会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Varför väcker livslångt lärande för vuxna så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
+   "model_sv": "Slutligen bör vi komma ihåg att livslångt lärande för vuxna handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：为何成人终身学习引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om läxor efter skolan, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
+   "answer_start": 22.63,
+   "answer_lang": "sv",
+   "answer_text": "När det gäller läxor efter skolan finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
+   "zh": "问：如何看待课后作业的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 31.68
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.18,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar betyg i tidig ålder människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
+   "answer_start": 57.43,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att betyg i tidig ålder kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
+   "zh": "问：低龄成绩如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 67.2
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.7,
+   "orig_lang": "sv",
+   "orig_text": "Vissa menar att mobiltelefoner i klassrummet främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
+   "answer_start": 99.17,
+   "answer_lang": "sv",
+   "answer_text": "Trots att mobiltelefoner i klassrummet ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
+   "zh": "问：课堂手机是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 110.26
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.76,
+   "orig_lang": "sv",
+   "orig_text": "Vilka konsekvenser kan gratis skolmat för alla få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
+   "answer_start": 134.45,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel kan gratis skolmat för alla påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
+   "zh": "问：全免费校餐的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 144.46
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 145.96,
+   "orig_lang": "sv",
+   "orig_text": "Är distansundervisning på gymnasiet en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
+   "answer_start": 170.47,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar distansundervisning på gymnasiet, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：高中远程教学关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 183.45
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 184.95,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan stöd till elever med svårigheter förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
+   "answer_start": 207.97,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan kan stöd till elever med svårigheter leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：如何改善困难学生支持而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 218.44
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 219.94,
+   "orig_lang": "sv",
+   "orig_text": "Vad säger forskningen om lärare med olika bakgrund, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
+   "answer_start": 242.57,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom är det viktigt att fråga dem som berörs av lärare med olika bakgrund, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：研究对不同背景教师有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 253.25
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 254.75,
+   "orig_lang": "sv",
+   "orig_text": "På vilket sätt förändrar praktiska ämnen i skolan relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
+   "answer_start": 281.91,
+   "answer_lang": "sv",
+   "answer_text": "Om vi förändrar praktiska ämnen i skolan för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：学校实践科目如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 292.93
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 294.43,
+   "orig_lang": "sv",
+   "orig_text": "Om du fick bestämma om skolval och segregation under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "answer_start": 317.45,
+   "answer_lang": "sv",
+   "answer_text": "Vissa menar att skolval och segregation främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：若你决定择校与隔离会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 327.98
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 329.48,
+   "orig_lang": "sv",
+   "orig_text": "Varför väcker livslångt lärande för vuxna så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
+   "answer_start": 353.41,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen bör vi komma ihåg att livslångt lärande för vuxna handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：为何成人终身学习引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 364.33
+  }
+ ]
+}

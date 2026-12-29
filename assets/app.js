@@ -14,7 +14,7 @@ let practiced=new Set(store.get('practiced',[]));
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
 let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
-let RW=null,rwView=null,rwItem=null,skill='listen',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':'D';
+let RW=null,rwView=null,rwItem=null,skill='listen',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':sfiLevel==='sva-g2'?'G2':'D';const levelName=()=>sfiLevel==='sva-g2'?'SVA grund delkurs 2':'SFI '+levelLetter();const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning'};
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
@@ -252,7 +252,7 @@ function renderHome(){
        tabs above (Xi 2026-12-25) — no entries at the bottom of the
        听力口语 list. */
     const L=levelLetter();
-    h+=`<p class="homehint">先选级别（SFI C / D），再用上方页签选听说读写。当前级别：SFI ${L}，所有练习都只显示这一级。也可以直接在上方搜索主题。</p>`;
+    h+=`<p class="homehint">先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听说读写。当前级别：${levelName()}，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。也可以直接在上方搜索主题。</p>`;
   }else{
     const cards=LANG==='en'?[['universal','General','Greetings, confidentiality, first person — openings and closings for every assignment'],
       ['social','Social services','Financial assistance, children and family, elderly care, LSS, work and insurance'],
@@ -787,14 +787,14 @@ function syncSkillBar(){
   }
   const due=vocabDue(vocabAll()).length;
   bar.innerHTML='<div class="levelrow" role="group" aria-label="级别">'
-    +[['sfi-c','SFI C'],['sfi-d','SFI D']].map(([d,z])=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}">${z}</button>`).join('')
+    +[['sfi-c','SFI C'],['sfi-d','SFI D'],['sva-g2','SVA grund 2']].map(([d,z])=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}">${z}</button>`).join('')
     +'</div><div class="skillrow" role="tablist" aria-label="技能">'
     +SKILLS.map(([k,z])=>`<button role="tab" data-skill="${k}" class="${skill===k?'on':''}">${z}${k==='vocab'&&due?' ('+due+' 待复习)':''}</button>`).join('')
     +'</div>';
   bar.querySelectorAll('[data-skilllevel]').forEach(b=>b.onclick=()=>{
     sfiLevel=b.dataset.skilllevel;store.set('level',sfiLevel);
     if(rwItem&&rwItem.sfi_level!==levelLetter())rwItem=null;
-    if(domain==='sfi-c'||domain==='sfi-d')domain=sfiLevel;
+    if(['sfi-c','sfi-d','sva-g2'].includes(domain))domain=sfiLevel;
     syncSkillBar();buildToolbar();render()});
   bar.querySelectorAll('[data-skill]').forEach(b=>b.onclick=()=>{
     skill=b.dataset.skill;query='';deptTag='';const si=$('#search');if(si)si.value='';
@@ -873,21 +873,21 @@ function renderRW(){
   $('#backbtn').style.display='';$('#backbtn').textContent=rwItem?'← 返回列表':'← 返回分类';
   const names={reading:'阅读',writing:'写作',dict:'听写输入'};
   const items=rwItems(),L=levelLetter();
-  $('#count').textContent=`SFI ${L} · ${names[rwView]} · 共 ${items.length} ${rwView==='reading'?'篇':rwView==='writing'?'题':'句'}`;
+  $('#count').textContent=`${levelName()} · ${names[rwView]} · 共 ${items.length} ${rwView==='reading'?'篇':rwView==='writing'?'题':'句'}`;
   const list=$('#list');
   if(!RW){list.innerHTML='<p>阅读/写作数据加载失败，请刷新。</p>';return}
   if(!rwItem){
     const row=x=>{
       const title=rwView==='dict'?('听写句 '+(items.indexOf(x)+1)):esc(x.title_zh)+' · '+esc(x.title_sv);
       const meta=rwView==='reading'?`${esc(x.genre_sv)} · 约 ${x.estimated_minutes} 分钟 · ${x.questions.length} 题`
-        :rwView==='writing'?`${x.kind==='formal'?'正式信':'非正式信'} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟`
+        :rwView==='writing'?`${KIND_LABEL[x.kind]||x.kind} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟`
         :'听音频，把句子打出来';
       const best=store.get('rwbest:'+x.id,null);
       const bestTxt=best!=null?(rwView==='dict'?' · 最佳 '+best+'%':' · 最佳 '+best+' 分'):'';
       return `<div class="ep"><div class="t" data-rwopen="${x.id}" role="button" tabindex="0"><div class="title">${title}</div><div class="meta">SFI ${L} · ${meta}${bestTxt}</div></div></div>`};
     let body='';
     if(rwView==='writing'){
-      for(const [kind,label] of [['informal','非正式信'],['formal','正式信']]){
+      for(const kind of [...new Set(items.map(x=>x.kind))]){const label=KIND_LABEL[kind]||kind;
         const g=items.filter(x=>x.kind===kind);
         if(g.length)body+=`<h3 class="rwgroup">${label} (${g.length})</h3>`+g.map(row).join('');
       }
@@ -896,7 +896,7 @@ function renderRW(){
       for(const gn of genres){const g=items.filter(x=>x.genre_sv===gn);
         body+=`<h3 class="rwgroup">${esc(gn)} (${g.length})</h3>`+g.map(row).join('')}
     }else body=items.map(row).join('');
-    list.innerHTML=rwLevelSeg()+`<h2 class="skillhead">SFI ${L} ${names[rwView]}</h2>`+body;
+    list.innerHTML=rwLevelSeg()+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel==='sva-g2'?'<p class="homehint">原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。</p>':'')+body;
     bindRWLevel(list);
     list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);render();scrollRWTop()});
     return;
@@ -909,7 +909,7 @@ function renderReading(list,x){
   if(examTimer){clearInterval(examTimer);examTimer=null}
   let exam=false,left=x.estimated_minutes*60,confirmGrade=false;
   const textHTML=()=>wrapW(esc(x.text_sv).replace(/\n/g,'<br>'));
-  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · SFI ${levelLetter()} · 约 ${x.estimated_minutes} 分钟</p>
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · ${levelName()} · 约 ${x.estimated_minutes} 分钟</p>
   <p class="btnrow"><button class="loadmore" id="rwexam" style="width:auto">考试模式（计时 ${x.estimated_minutes} 分钟，隐藏生词提示）</button>
   <span id="rwtimer" class="rwtimer" style="display:none"></span></p>
   <p id="rwinstr">${esc(x.instruction_zh)}</p><div class="rwtext" id="rwtext">${textHTML()}</div>
@@ -989,7 +989,7 @@ function renderReading(list,x){
 function renderWriting(list,x){
   const draft=store.get('rwdraft:'+x.id,'');
   const rubricDims=RW.writing_rubric_zh?Object.entries(RW.writing_rubric_zh).filter(([k])=>k!=='sjalvbedomning').slice(0,4):[];
-  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · SFI ${levelLetter()} · ${x.kind==='formal'?'正式信':'非正式信'} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟</p>
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · ${levelName()} · ${KIND_LABEL[x.kind]||x.kind} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟</p>
   <p>${esc(x.instruction_zh)}</p><div class="rwtext">${wrapW(esc(x.prompt_sv))}</div>
   <ol>${x.bullet_points_sv.map((b,i)=>`<li>${wrapW(esc(b))}<br><small>${esc(x.bullet_points_zh[i]||'')}</small></li>`).join('')}</ol>
   <p>${x.useful_phrases_sv.map((ph,i)=>`<button class="tag" data-phrase="${i}" title="点插入到作文" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(ph)} ⤵</button>`).join(' ')}</p>
@@ -1008,10 +1008,10 @@ function renderWriting(list,x){
   const words=()=>(ta.value.trim().match(/\S+/g)||[]).length;
   const upd=()=>{const n=words();
     wc.textContent=`${n} 词（目标 ${x.word_target.min}–${x.word_target.max}）`;
-    const unlocked=n>=80;
+    const unlockAt=x.word_target.min>=200?120:80;const unlocked=n>=unlockAt;
     mb.disabled=!unlocked;
     if(!unlocked){list.querySelector('#rwmodel').style.display='none';
-      mb.textContent=`🔒 范文锁定：写满 80 词解锁（还差 ${80-n} 词）`}
+      mb.textContent=`🔒 范文锁定：写满 ${unlockAt} 词解锁（还差 ${unlockAt-n} 词）`}
     else if(list.querySelector('#rwmodel').style.display==='none')mb.textContent='看范文对照';
     store.set('rwdraft:'+x.id,ta.value)};
   ta.oninput=upd;upd();
@@ -1042,12 +1042,12 @@ function renderWriting(list,x){
     const [di,n]=b.dataset.rubric.split(':').map(Number);
     const r=store.get('rwrubric:'+x.id,{});r[di]=n;store.set('rwrubric:'+x.id,r);rubricShow()});
   rubricShow();
-  mb.onclick=()=>{if(words()<80)return;const m=list.querySelector('#rwmodel');const open=m.style.display==='none';m.style.display=open?'block':'none';mb.textContent=open?'收起范文':'看范文对照'};
+  mb.onclick=()=>{if(words()<(x.word_target.min>=200?120:80))return;const m=list.querySelector('#rwmodel');const open=m.style.display==='none';m.style.display=open?'block':'none';mb.textContent=open?'收起范文':'看范文对照'};
 }
 function renderDictInput(list,x){
   const items=rwItems(),idx=items.findIndex(y=>y.id===x.id);
   const best=store.get('rwbest:'+x.id,null);
-  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>SFI ${levelLetter()} 听写输入 · 第 ${idx+1}/${items.length} 句</h2>
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${levelName()} 听写输入 · 第 ${idx+1}/${items.length} 句</h2>
   <p>点播放听句子，把听到的瑞典语打出来，再检查。${best!=null?' 本句最佳 <b>'+best+'%</b>':''}</p>
   <p class="btnrow"><label>选句 <select id="diktselect" aria-label="选择听写句">${items.map((y,i)=>`<option value="${y.id}" ${y.id===x.id?'selected':''}>第 ${i+1} 句</option>`).join('')}</select></label></p>
   <p class="btnrow"><button class="loadmore" id="diktprev" style="width:auto">◀ 上一句</button>

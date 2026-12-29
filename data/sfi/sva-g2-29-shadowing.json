@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-29-shadowing",
+ "episode": 29,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：未来经济",
+ "title_sv": "Ekonomi för framtiden",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-29-shadowing.mp3",
+ "duration": 290.57,
+ "turns": [
+  {
+   "prompt_sv": "Varje generation möter sparande varje månad på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "model_sv": "Varje generation möter sparande varje månad på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "zh": "今天我将介绍每月储蓄，并说明它为何对我和许多人重要。"
+  },
+  {
+   "prompt_sv": "Genom berättelser om budget för hushållet kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "model_sv": "Genom berättelser om budget för hushållet kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "zh": "想到家庭预算时，我意识到日常小改变对未来和社区意义重大。"
+  },
+  {
+   "prompt_sv": "Därför avslutar jag med en fråga om lån med eftertanke som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "model_sv": "Därför avslutar jag med en fråga om lån med eftertanke som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "zh": "首先我用简单例子描述谨慎贷款，让听众能跟上演讲。"
+  },
+  {
+   "prompt_sv": "Med kunskap, mod och omtanke kan försäkringar för trygghet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
+   "model_sv": "Med kunskap, mod och omtanke kan försäkringar för trygghet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
+   "zh": "我选择安全保险的重要原因是它影响我们的选择、习惯和关系。"
+  },
+  {
+   "prompt_sv": "I dag ska jag berätta om pension under många år och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "model_sv": "I dag ska jag berätta om pension under många år och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "zh": "仔细看多年养老金，会看到需要知识、耐心与合作的机会和挑战。"
+  },
+  {
+   "prompt_sv": "När jag tänker på konsumtion med ansvar minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
+   "model_sv": "När jag tänker på konsumtion med ansvar minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
+   "zh": "日常生活中我多方面感受到负责任消费，尤其与不同背景的人相遇时。"
+  },
+  {
+   "prompt_sv": "För det första vill jag beskriva investeringar med kunskap med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
+   "model_sv": "För det första vill jag beskriva investeringar med kunskap med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
+   "zh": "此外知识投资能教会我们责任，因为决定常影响他人。"
+  },
+  {
+   "prompt_sv": "En viktig anledning till att jag valt priser som stiger är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
+   "model_sv": "En viktig anledning till att jag valt priser som stiger är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
+   "zh": "一个普通日子的例子说明上涨价格的重要性，小选择带来大不同。"
+  },
+  {
+   "prompt_sv": "Om vi tittar närmare på arbete och inkomst ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
+   "model_sv": "Om vi tittar närmare på arbete och inkomst ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
+   "zh": "同时要记住工作收入各地不同，受地点、文化和条件影响。"
+  },
+  {
+   "prompt_sv": "I min vardag märker jag ekonomisk frihet i framtiden på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
+   "model_sv": "I min vardag märker jag ekonomisk frihet i framtiden på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
+   "zh": "因此在决定对未来经济自由的看法前，应倾听不同声音。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Varje generation möter sparande varje månad på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "answer_start": 20.56,
+   "answer_lang": "sv",
+   "answer_text": "Varje generation möter sparande varje månad på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
+   "zh": "今天我将介绍每月储蓄，并说明它为何对我和许多人重要。",
+   "end": 31.1
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 32.6,
+   "orig_lang": "sv",
+   "orig_text": "Genom berättelser om budget för hushållet kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "answer_start": 50.85,
+   "answer_lang": "sv",
+   "answer_text": "Genom berättelser om budget för hushållet kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
+   "zh": "想到家庭预算时，我意识到日常小改变对未来和社区意义重大。",
+   "end": 59.75
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.25,
+   "orig_lang": "sv",
+   "orig_text": "Därför avslutar jag med en fråga om lån med eftertanke som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "answer_start": 76.02,
+   "answer_lang": "sv",
+   "answer_text": "Därför avslutar jag med en fråga om lån med eftertanke som jag hoppas att ni tar med er hem och diskuterar med andra.",
+   "zh": "首先我用简单例子描述谨慎贷款，让听众能跟上演讲。",
+   "end": 83.43
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.93,
+   "orig_lang": "sv",
+   "orig_text": "Med kunskap, mod och omtanke kan försäkringar för trygghet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
+   "answer_start": 104.54,
+   "answer_lang": "sv",
+   "answer_text": "Med kunskap, mod och omtanke kan försäkringar för trygghet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
+   "zh": "我选择安全保险的重要原因是它影响我们的选择、习惯和关系。",
+   "end": 114.57
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.07,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska jag berätta om pension under många år och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "answer_start": 132.35,
+   "answer_lang": "sv",
+   "answer_text": "I dag ska jag berätta om pension under många år och förklara varför ämnet är viktigt för både mig och många andra människor.",
+   "zh": "仔细看多年养老金，会看到需要知识、耐心与合作的机会和挑战。",
+   "end": 140.34
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 141.84,
+   "orig_lang": "sv",
+   "orig_text": "När jag tänker på konsumtion med ansvar minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
+   "answer_start": 159.84,
+   "answer_lang": "sv",
+   "answer_text": "När jag tänker på konsumtion med ansvar minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
+   "zh": "日常生活中我多方面感受到负责任消费，尤其与不同背景的人相遇时。",
+   "end": 168.74
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 170.24,
+   "orig_lang": "sv",
+   "orig_text": "För det första vill jag beskriva investeringar med kunskap med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
+   "answer_start": 187.13,
+   "answer_lang": "sv",
+   "answer_text": "För det första vill jag beskriva investeringar med kunskap med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
+   "zh": "此外知识投资能教会我们责任，因为决定常影响他人。",
+   "end": 195.77
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 197.27,
+   "orig_lang": "sv",
+   "orig_text": "En viktig anledning till att jag valt priser som stiger är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
+   "answer_start": 214.5,
+   "answer_lang": "sv",
+   "answer_text": "En viktig anledning till att jag valt priser som stiger är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
+   "zh": "一个普通日子的例子说明上涨价格的重要性，小选择带来大不同。",
+   "end": 223.41
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 224.91,
+   "orig_lang": "sv",
+   "orig_text": "Om vi tittar närmare på arbete och inkomst ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
+   "answer_start": 244.52,
+   "answer_lang": "sv",
+   "answer_text": "Om vi tittar närmare på arbete och inkomst ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
+   "zh": "同时要记住工作收入各地不同，受地点、文化和条件影响。",
+   "end": 254.55
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 256.05,
+   "orig_lang": "sv",
+   "orig_text": "I min vardag märker jag ekonomisk frihet i framtiden på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
+   "answer_start": 277.57,
+   "answer_lang": "sv",
+   "answer_text": "I min vardag märker jag ekonomisk frihet i framtiden på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
+   "zh": "因此在决定对未来经济自由的看法前，应倾听不同声音。",
+   "end": 288.61
+  }
+ ]
+}

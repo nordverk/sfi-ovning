@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-44-retelling",
+ "episode": 44,
+ "mode": "retelling",
+ "title_zh": "新闻复述：新自行车道",
+ "title_sv": "Säkrare cykelvägar byggs",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-44-retelling.mp3",
+ "duration": 450.41,
+ "turns": [
+  {
+   "prompt_sv": "Kommunen bygger nya cykelvägar längs huvudgatan för att fler ska våga cykla till arbetet. Arbetet pågår under sommaren och påverkar trafiken i centrum.",
+   "model_sv": "Kommunen bygger cykelvägar längs huvudgatan så att fler vågar cykla till arbetet i sommar.",
+   "zh": "市镇沿主街建自行车道，让更多人敢骑车上班。"
+  },
+  {
+   "prompt_sv": "Tidigare delade cyklisterna körfält med bilar, vilket många upplevde som otryggt och stressande. Nu separeras trafiken med kantstenar och tydliga markeringar.",
+   "model_sv": "Tidigare delade cyklister körfält med bilar, men nu separeras trafiken med kantstenar och markeringar.",
+   "zh": "以前骑行者与汽车同道，现在用路缘和标线分隔。"
+  },
+  {
+   "prompt_sv": "Butiksägare oroar sig för att parkeringsplatser försvinner och att kunderna därför väljer andra områden. Kommunen lovar nya platser på sidogatorna nära affärerna.",
+   "model_sv": "Butiksägare oroar sig för färre parkeringar, men kommunen lovar nya platser på sidogatorna.",
+   "zh": "店主担心停车位减少，市镇承诺在侧街新增。"
+  },
+  {
+   "prompt_sv": "En undersökning visar att hälften av invånarna skulle cykla oftare om vägarna kändes säkrare. Särskilt föräldrar efterfrågar trygga sträckor till skolorna.",
+   "model_sv": "Hälften av invånarna skulle cykla oftare om vägarna var säkrare, särskilt till skolorna.",
+   "zh": "一半居民表示道路更安全就会多骑车，尤其去学校。"
+  },
+  {
+   "prompt_sv": "Under byggtiden leds bussar om och vissa hållplatser flyttas tillfälligt till andra gator. Resenärer uppmanas att kontrollera tidtabellen innan de reser.",
+   "model_sv": "Under byggtiden leds bussar om, så resenärer bör kontrollera tidtabellen före resan.",
+   "zh": "施工期间公交改道，乘客应提前查时刻表。"
+  },
+  {
+   "prompt_sv": "Cyklisterna välkomnar satsningen men påpekar att snöröjningen vintertid måste fungera lika bra. Annars riskerar de nya vägarna att stå tomma halva året.",
+   "model_sv": "Cyklisterna kräver bra snöröjning vintertid, annars riskerar vägarna att stå tomma halva året.",
+   "zh": "骑行者要求冬季清雪良好，否则道路半年闲置。"
+  },
+  {
+   "prompt_sv": "Staden räknar med att utsläppen minskar om fler korta bilresor ersätts av cykel. Samtidigt förbättras hälsan när invånarna rör sig mer i vardagen.",
+   "model_sv": "Fler cykelresor ska minska utsläppen och förbättra invånarnas hälsa i vardagen på sikt.",
+   "zh": "更多骑行将减排并改善居民日常健康。"
+  },
+  {
+   "prompt_sv": "Kritiker menar att projektet är dyrt och att pengarna borde gå till kollektivtrafiken i stället. Majoriteten svarar att båda trafikslagen behöver utvecklas samtidigt.",
+   "model_sv": "Kritiker vill satsa på kollektivtrafik i stället, men majoriteten vill utveckla båda trafikslagen.",
+   "zh": "批评者想投资公交，多数派想两者都发展。"
+  },
+  {
+   "prompt_sv": "Vid skolorna byggs säkra cykelparkeringar med tak och låsbara ställ för elevernas cyklar. Förhoppningen är att färre föräldrar ska skjutsa barnen med bil.",
+   "model_sv": "Säkra cykelparkeringar vid skolorna ska få färre föräldrar att skjutsa barnen med bil.",
+   "zh": "学校安全停车棚希望减少家长开车接送。"
+  },
+  {
+   "prompt_sv": "När arbetet är klart i höst ska kommunen mäta hur många som cyklar längs gatan. Resultatet avgör om liknande vägar byggs i andra stadsdelar.",
+   "model_sv": "I höst mäts cyklandet längs gatan, och resultatet avgör om fler vägar byggs.",
+   "zh": "秋季测量骑行量，结果决定是否建更多道路。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen bygger nya cykelvägar längs huvudgatan för att fler ska våga cykla till arbetet. Arbetet pågår under sommaren och påverkar trafiken i centrum.",
+   "answer_start": 36.52,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen bygger cykelvägar längs huvudgatan så att fler vågar cykla till arbetet i sommar.",
+   "zh": "市镇沿主街建自行车道，让更多人敢骑车上班。",
+   "end": 43.07
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.57,
+   "orig_lang": "sv",
+   "orig_text": "Tidigare delade cyklisterna körfält med bilar, vilket många upplevde som otryggt och stressande. Nu separeras trafiken med kantstenar och tydliga markeringar.",
+   "answer_start": 81.18,
+   "answer_lang": "sv",
+   "answer_text": "Tidigare delade cyklister körfält med bilar, men nu separeras trafiken med kantstenar och markeringar.",
+   "zh": "以前骑行者与汽车同道，现在用路缘和标线分隔。",
+   "end": 89.32
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.82,
+   "orig_lang": "sv",
+   "orig_text": "Butiksägare oroar sig för att parkeringsplatser försvinner och att kunderna därför väljer andra områden. Kommunen lovar nya platser på sidogatorna nära affärerna.",
+   "answer_start": 127.52,
+   "answer_lang": "sv",
+   "answer_text": "Butiksägare oroar sig för färre parkeringar, men kommunen lovar nya platser på sidogatorna.",
+   "zh": "店主担心停车位减少，市镇承诺在侧街新增。",
+   "end": 135.01
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.51,
+   "orig_lang": "sv",
+   "orig_text": "En undersökning visar att hälften av invånarna skulle cykla oftare om vägarna kändes säkrare. Särskilt föräldrar efterfrågar trygga sträckor till skolorna.",
+   "answer_start": 172.69,
+   "answer_lang": "sv",
+   "answer_text": "Hälften av invånarna skulle cykla oftare om vägarna var säkrare, särskilt till skolorna.",
+   "zh": "一半居民表示道路更安全就会多骑车，尤其去学校。",
+   "end": 179.68
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 181.18,
+   "orig_lang": "sv",
+   "orig_text": "Under byggtiden leds bussar om och vissa hållplatser flyttas tillfälligt till andra gator. Resenärer uppmanas att kontrollera tidtabellen innan de reser.",
+   "answer_start": 217.31,
+   "answer_lang": "sv",
+   "answer_text": "Under byggtiden leds bussar om, så resenärer bör kontrollera tidtabellen före resan.",
+   "zh": "施工期间公交改道，乘客应提前查时刻表。",
+   "end": 224.39
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 225.89,
+   "orig_lang": "sv",
+   "orig_text": "Cyklisterna välkomnar satsningen men påpekar att snöröjningen vintertid måste fungera lika bra. Annars riskerar de nya vägarna att stå tomma halva året.",
+   "answer_start": 262.48,
+   "answer_lang": "sv",
+   "answer_text": "Cyklisterna kräver bra snöröjning vintertid, annars riskerar vägarna att stå tomma halva året.",
+   "zh": "骑行者要求冬季清雪良好，否则道路半年闲置。",
+   "end": 270.01
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 271.51,
+   "orig_lang": "sv",
+   "orig_text": "Staden räknar med att utsläppen minskar om fler korta bilresor ersätts av cykel. Samtidigt förbättras hälsan när invånarna rör sig mer i vardagen.",
+   "answer_start": 308.03,
+   "answer_lang": "sv",
+   "answer_text": "Fler cykelresor ska minska utsläppen och förbättra invånarnas hälsa i vardagen på sikt.",
+   "zh": "更多骑行将减排并改善居民日常健康。",
+   "end": 314.77
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 316.27,
+   "orig_lang": "sv",
+   "orig_text": "Kritiker menar att projektet är dyrt och att pengarna borde gå till kollektivtrafiken i stället. Majoriteten svarar att båda trafikslagen behöver utvecklas samtidigt.",
+   "answer_start": 353.32,
+   "answer_lang": "sv",
+   "answer_text": "Kritiker vill satsa på kollektivtrafik i stället, men majoriteten vill utveckla båda trafikslagen.",
+   "zh": "批评者想投资公交，多数派想两者都发展。",
+   "end": 361.14
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 362.64,
+   "orig_lang": "sv",
+   "orig_text": "Vid skolorna byggs säkra cykelparkeringar med tak och låsbara ställ för elevernas cyklar. Förhoppningen är att färre föräldrar ska skjutsa barnen med bil.",
+   "answer_start": 397.64,
+   "answer_lang": "sv",
+   "answer_text": "Säkra cykelparkeringar vid skolorna ska få färre föräldrar att skjutsa barnen med bil.",
+   "zh": "学校安全停车棚希望减少家长开车接送。",
+   "end": 403.84
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 405.34,
+   "orig_lang": "sv",
+   "orig_text": "När arbetet är klart i höst ska kommunen mäta hur många som cyklar längs gatan. Resultatet avgör om liknande vägar byggs i andra stadsdelar.",
+   "answer_start": 441.52,
+   "answer_lang": "sv",
+   "answer_text": "I höst mäts cyklandet längs gatan, och resultatet avgör om fler vägar byggs.",
+   "zh": "秋季测量骑行量，结果决定是否建更多道路。",
+   "end": 448.45
+  }
+ ]
+}

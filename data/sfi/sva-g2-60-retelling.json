@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-60-retelling",
+ "episode": 60,
+ "mode": "retelling",
+ "title_zh": "文学复述：星空与望远镜",
+ "title_sv": "Sara och stjärnorna",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-60-retelling.mp3",
+ "duration": 427.04,
+ "turns": [
+  {
+   "prompt_sv": "Sara älskade stjärnhimlen och brukade ligga på gräsmattan och leta efter stjärnbilder om kvällarna. Hon kände igen Karlavagnen och den ljusa Polstjärnan.",
+   "model_sv": "Sara älskade stjärnhimlen och letade efter stjärnbilder som Karlavagnen på gräsmattan om kvällarna.",
+   "zh": "Sara 爱星空，晚间躺草坪找北斗七星等星座。"
+  },
+  {
+   "prompt_sv": "Till födelsedagen fick hon ett litet teleskop av sin farfar, som själv varit sjöman. Han sade att stjärnorna en gång visat honom vägen hem.",
+   "model_sv": "Sara fick ett teleskop av farfar, som sade att stjärnorna visat honom vägen hem.",
+   "zh": "Sara 生日收到祖父的望远镜，他说星星曾指引回家。"
+  },
+  {
+   "prompt_sv": "Första natten med teleskopet såg hon månens kratrar så tydligt att hon tappade andan. Månen var inte längre platt, utan en verklig värld.",
+   "model_sv": "Första natten såg Sara månens kratrar tydligt och förstod att månen var en verklig värld.",
+   "zh": "第一晚 Sara 清楚看到月球环形山，月亮是真实世界。"
+  },
+  {
+   "prompt_sv": "Hon började föra anteckningar om planeter, stjärnfall och månens olika faser varje vecka. Snart fylldes en hel skrivbok med observationer och teckningar.",
+   "model_sv": "Sara antecknade planeter, stjärnfall och månfaser tills en hel skrivbok var full.",
+   "zh": "Sara 记录行星流星月相，写满一本笔记本。"
+  },
+  {
+   "prompt_sv": "I skolan skrattade några åt hennes intresse och kallade henne för drömmare på rasterna. Sara brydde sig inte, för himlen var större än deras ord.",
+   "model_sv": "Några i skolan kallade Sara drömmare, men hon brydde sig inte om deras ord.",
+   "zh": "学校有人叫 Sara 梦想家，她不在乎。"
+  },
+  {
+   "prompt_sv": "En lärare upptäckte anteckningsboken och bad henne berätta för klassen om sina observationer. Plötsligt lyssnade alla och ställde nyfikna frågor till henne.",
+   "model_sv": "Läraren bad Sara berätta om observationerna, och klassen lyssnade och ställde nyfikna frågor.",
+   "zh": "老师请 Sara 分享观测，全班好奇提问。"
+  },
+  {
+   "prompt_sv": "Farfar tog med henne till ett observatorium där en stor kikare pekade mot vintergatan. Sara såg Saturnus ringar och grät av glädje.",
+   "model_sv": "På observatoriet såg Sara Saturnus ringar genom en stor kikare och grät av glädje.",
+   "zh": "在天文台 Sara 看到土星环，喜极而泣。"
+  },
+  {
+   "prompt_sv": "Den natten bestämde hon sig för att studera astronomi när hon blev äldre. Drömmen kändes avlägsen men möjlig, som stjärnorna själva.",
+   "model_sv": "Sara bestämde sig för att studera astronomi; drömmen kändes avlägsen men möjlig.",
+   "zh": "Sara 决定长大后学天文学，梦想遥远但可能。"
+  },
+  {
+   "prompt_sv": "Åren gick med studier, prov och långa nätter framför böcker och teleskop. Sara arbetade hårt och gav aldrig upp sin dröm.",
+   "model_sv": "Sara studerade hårt i många år med böcker och teleskop och gav aldrig upp drömmen.",
+   "zh": "Sara 多年苦读不放弃梦想。"
+  },
+  {
+   "prompt_sv": "Till slut stod hon som forskare under samma stjärnhimmel och log mot mörkret. Farfars teleskop stod fortfarande hemma, redo för nästa drömmare.",
+   "model_sv": "Som forskare log Sara mot stjärnhimlen, och farfars teleskop väntade på nästa drömmare hemma.",
+   "zh": "成为研究者的 Sara 对星空微笑，祖父望远镜等下一位梦想家。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Sara älskade stjärnhimlen och brukade ligga på gräsmattan och leta efter stjärnbilder om kvällarna. Hon kände igen Karlavagnen och den ljusa Polstjärnan.",
+   "answer_start": 35.66,
+   "answer_lang": "sv",
+   "answer_text": "Sara älskade stjärnhimlen och letade efter stjärnbilder som Karlavagnen på gräsmattan om kvällarna.",
+   "zh": "Sara 爱星空，晚间躺草坪找北斗七星等星座。",
+   "end": 42.52
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.02,
+   "orig_lang": "sv",
+   "orig_text": "Till födelsedagen fick hon ett litet teleskop av sin farfar, som själv varit sjöman. Han sade att stjärnorna en gång visat honom vägen hem.",
+   "answer_start": 79.02,
+   "answer_lang": "sv",
+   "answer_text": "Sara fick ett teleskop av farfar, som sade att stjärnorna visat honom vägen hem.",
+   "zh": "Sara 生日收到祖父的望远镜，他说星星曾指引回家。",
+   "end": 85.29
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.79,
+   "orig_lang": "sv",
+   "orig_text": "Första natten med teleskopet såg hon månens kratrar så tydligt att hon tappade andan. Månen var inte längre platt, utan en verklig värld.",
+   "answer_start": 122.03,
+   "answer_lang": "sv",
+   "answer_text": "Första natten såg Sara månens kratrar tydligt och förstod att månen var en verklig värld.",
+   "zh": "第一晚 Sara 清楚看到月球环形山，月亮是真实世界。",
+   "end": 128.59
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 130.09,
+   "orig_lang": "sv",
+   "orig_text": "Hon började föra anteckningar om planeter, stjärnfall och månens olika faser varje vecka. Snart fylldes en hel skrivbok med observationer och teckningar.",
+   "answer_start": 166.79,
+   "answer_lang": "sv",
+   "answer_text": "Sara antecknade planeter, stjärnfall och månfaser tills en hel skrivbok var full.",
+   "zh": "Sara 记录行星流星月相，写满一本笔记本。",
+   "end": 173.68
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 175.18,
+   "orig_lang": "sv",
+   "orig_text": "I skolan skrattade några åt hennes intresse och kallade henne för drömmare på rasterna. Sara brydde sig inte, för himlen var större än deras ord.",
+   "answer_start": 208.96,
+   "answer_lang": "sv",
+   "answer_text": "Några i skolan kallade Sara drömmare, men hon brydde sig inte om deras ord.",
+   "zh": "学校有人叫 Sara 梦想家，她不在乎。",
+   "end": 214.7
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 216.2,
+   "orig_lang": "sv",
+   "orig_text": "En lärare upptäckte anteckningsboken och bad henne berätta för klassen om sina observationer. Plötsligt lyssnade alla och ställde nyfikna frågor till henne.",
+   "answer_start": 252.06,
+   "answer_lang": "sv",
+   "answer_text": "Läraren bad Sara berätta om observationerna, och klassen lyssnade och ställde nyfikna frågor.",
+   "zh": "老师请 Sara 分享观测，全班好奇提问。",
+   "end": 259.0
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 260.5,
+   "orig_lang": "sv",
+   "orig_text": "Farfar tog med henne till ett observatorium där en stor kikare pekade mot vintergatan. Sara såg Saturnus ringar och grät av glädje.",
+   "answer_start": 294.36,
+   "answer_lang": "sv",
+   "answer_text": "På observatoriet såg Sara Saturnus ringar genom en stor kikare och grät av glädje.",
+   "zh": "在天文台 Sara 看到土星环，喜极而泣。",
+   "end": 301.08
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 302.58,
+   "orig_lang": "sv",
+   "orig_text": "Den natten bestämde hon sig för att studera astronomi när hon blev äldre. Drömmen kändes avlägsen men möjlig, som stjärnorna själva.",
+   "answer_start": 335.13,
+   "answer_lang": "sv",
+   "answer_text": "Sara bestämde sig för att studera astronomi; drömmen kändes avlägsen men möjlig.",
+   "zh": "Sara 决定长大后学天文学，梦想遥远但可能。",
+   "end": 341.83
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 343.33,
+   "orig_lang": "sv",
+   "orig_text": "Åren gick med studier, prov och långa nätter framför böcker och teleskop. Sara arbetade hårt och gav aldrig upp sin dröm.",
+   "answer_start": 375.15,
+   "answer_lang": "sv",
+   "answer_text": "Sara studerade hårt i många år med böcker och teleskop och gav aldrig upp drömmen.",
+   "zh": "Sara 多年苦读不放弃梦想。",
+   "end": 381.27
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 382.77,
+   "orig_lang": "sv",
+   "orig_text": "Till slut stod hon som forskare under samma stjärnhimmel och log mot mörkret. Farfars teleskop stod fortfarande hemma, redo för nästa drömmare.",
+   "answer_start": 418.02,
+   "answer_lang": "sv",
+   "answer_text": "Som forskare log Sara mot stjärnhimlen, och farfars teleskop väntade på nästa drömmare hemma.",
+   "zh": "成为研究者的 Sara 对星空微笑，祖父望远镜等下一位梦想家。",
+   "end": 425.07
+  }
+ ]
+}

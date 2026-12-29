@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-15-dialogue",
+ "episode": 15,
+ "mode": "dialogue",
+ "title_zh": "讨论：交通与旅行",
+ "title_sv": "Transport och resor",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-15-dialogue.mp3",
+ "duration": 369.73,
+ "turns": [
+  {
+   "prompt_sv": "Om du fick bestämma om tåg i stället för flyg under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar tåg i stället för flyg, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：如何看待以火车代飞机的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+  },
+  {
+   "prompt_sv": "Varför väcker cyklar i staden så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
+   "model_sv": "Å andra sidan kan cyklar i staden leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：城市自行车如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+  },
+  {
+   "prompt_sv": "Alex hävdar att bilpooler i bostadsområden kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
+   "model_sv": "Dessutom är det viktigt att fråga dem som berörs av bilpooler i bostadsområden, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：社区共享汽车是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+  },
+  {
+   "prompt_sv": "Hur skiljer sig synen på turism och lokalsamhället mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
+   "model_sv": "Om vi förändrar turism och lokalsamhället för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：旅游与地方社会的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+  },
+  {
+   "prompt_sv": "Vilka grupper vinner på avgifter för trängsel i städer i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
+   "model_sv": "Vissa menar att avgifter för trängsel i städer främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：城市拥堵费关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+  },
+  {
+   "prompt_sv": "Sam frågar om resor för att lära känna kulturer verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
+   "model_sv": "Slutligen bör vi komma ihåg att resor för att lära känna kulturer handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：如何改善旅行了解文化而不增加负担？答：另一方面要避免不公平和机会差距。"
+  },
+  {
+   "prompt_sv": "Vad skulle hända om säkerhet i trafiken helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
+   "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för säkerhet i trafiken och överskattar hur snabbt människor kan ändra sina vanor.",
+   "zh": "问：研究对交通安全有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+  },
+  {
+   "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för nattåg genom Europa, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "model_sv": "Eftersom nattåg genom Europa berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
+   "zh": "问：欧洲夜火车如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+  },
+  {
+   "prompt_sv": "Är det rättvist att alla betalar lika mycket för elbussar i kollektivtrafiken, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "model_sv": "Till exempel visar erfarenheter från mindre orter att elbussar i kollektivtrafiken fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
+   "zh": "问：若你决定电动公交会优先做什么？答：个人有责任，社会也须创造公平条件。"
+  },
+  {
+   "prompt_sv": "Vilken roll spelar medierna för bilden av semester hemma i Sverige, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "model_sv": "Trots att tekniken kan hjälpa till med semester hemma i Sverige, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
+   "zh": "问：为何瑞典国内度假引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Om du fick bestämma om tåg i stället för flyg under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
+   "answer_start": 22.44,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar tåg i stället för flyg, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
+   "zh": "问：如何看待以火车代飞机的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "end": 34.87
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.37,
+   "orig_lang": "sv",
+   "orig_text": "Varför väcker cyklar i staden så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
+   "answer_start": 58.8,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan kan cyklar i staden leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
+   "zh": "问：城市自行车如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "end": 68.55
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.05,
+   "orig_lang": "sv",
+   "orig_text": "Alex hävdar att bilpooler i bostadsområden kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
+   "answer_start": 98.64,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom är det viktigt att fråga dem som berörs av bilpooler i bostadsområden, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
+   "zh": "问：社区共享汽车是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "end": 109.66
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.16,
+   "orig_lang": "sv",
+   "orig_text": "Hur skiljer sig synen på turism och lokalsamhället mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
+   "answer_start": 135.15,
+   "answer_lang": "sv",
+   "answer_text": "Om vi förändrar turism och lokalsamhället för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
+   "zh": "问：旅游与地方社会的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "end": 146.43
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.93,
+   "orig_lang": "sv",
+   "orig_text": "Vilka grupper vinner på avgifter för trängsel i städer i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
+   "answer_start": 173.02,
+   "answer_lang": "sv",
+   "answer_text": "Vissa menar att avgifter för trängsel i städer främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
+   "zh": "问：城市拥堵费关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "end": 183.8
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 185.3,
+   "orig_lang": "sv",
+   "orig_text": "Sam frågar om resor för att lära känna kulturer verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
+   "answer_start": 211.1,
+   "answer_lang": "sv",
+   "answer_text": "Slutligen bör vi komma ihåg att resor för att lära känna kulturer handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
+   "zh": "问：如何改善旅行了解文化而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "end": 222.07
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 223.57,
+   "orig_lang": "sv",
+   "orig_text": "Vad skulle hända om säkerhet i trafiken helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
+   "answer_start": 247.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för säkerhet i trafiken och överskattar hur snabbt människor kan ändra sina vanor.",
+   "zh": "问：研究对交通安全有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "end": 257.1
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 258.6,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan skolan och arbetslivet förbereda människor för nattåg genom Europa, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
+   "answer_start": 283.63,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom nattåg genom Europa berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
+   "zh": "问：欧洲夜火车如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "end": 293.83
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 295.33,
+   "orig_lang": "sv",
+   "orig_text": "Är det rättvist att alla betalar lika mycket för elbussar i kollektivtrafiken, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
+   "answer_start": 321.91,
+   "answer_lang": "sv",
+   "answer_text": "Till exempel visar erfarenheter från mindre orter att elbussar i kollektivtrafiken fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
+   "zh": "问：若你决定电动公交会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "end": 332.76
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 334.26,
+   "orig_lang": "sv",
+   "orig_text": "Vilken roll spelar medierna för bilden av semester hemma i Sverige, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
+   "answer_start": 357.28,
+   "answer_lang": "sv",
+   "answer_text": "Trots att tekniken kan hjälpa till med semester hemma i Sverige, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
+   "zh": "问：为何瑞典国内度假引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "end": 367.77
+  }
+ ]
+}

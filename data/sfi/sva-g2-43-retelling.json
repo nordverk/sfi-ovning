@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-43-retelling",
+ "episode": 43,
+ "mode": "retelling",
+ "title_zh": "新闻复述：老年志愿者",
+ "title_sv": "Äldre volontärer hjälper till",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-43-retelling.mp3",
+ "duration": 465.54,
+ "turns": [
+  {
+   "prompt_sv": "På vårdcentralen hjälper pensionerade volontärer patienter att hitta rätt rum och fylla i blanketter. Verksamheten startade för ett år sedan och har blivit mycket uppskattad av personal och besökare.",
+   "model_sv": "Pensionerade volontärer hjälper patienter på vårdcentralen och verksamheten är mycket uppskattad varje dag.",
+   "zh": "退休志愿者在诊所帮助病人，深受好评。"
+  },
+  {
+   "prompt_sv": "Många äldre säger att uppdraget ger struktur åt veckan och en känsla av att fortfarande behövas. De träffar nya människor och håller sig aktiva både fysiskt och socialt.",
+   "model_sv": "Volontärerna får struktur, gemenskap och känslan av att fortfarande behövas i samhället.",
+   "zh": "志愿者获得规律、社交和被需要的感觉。"
+  },
+  {
+   "prompt_sv": "Personalen betonar att volontärerna aldrig utför medicinska uppgifter eller får ta del av känsliga journaler. Deras roll är att välkomna, vägleda och skapa lugn i väntrummet.",
+   "model_sv": "Volontärerna gör inga medicinska uppgifter utan välkomnar och vägleder besökare i väntrummet.",
+   "zh": "志愿者不做医疗工作，只迎接引导访客。"
+  },
+  {
+   "prompt_sv": "Sara, som arbetade som lärare i fyrtio år, läser högt för barn medan föräldrarna väntar på läkaren. Hon säger att skrattet i väntrummet gör besöket mindre skrämmande för familjerna.",
+   "model_sv": "Sara läser för barn i väntrummet och gör besöket mindre skrämmande för familjerna.",
+   "zh": "Sara 在候诊室给孩子读书，让就诊不那么可怕。"
+  },
+  {
+   "prompt_sv": "Kommunen vill utöka modellen till bibliotek, skolor och äldreboenden där behovet av sällskap är stort. Först måste man dock utbilda fler samordnare som kan stödja volontärerna i arbetet.",
+   "model_sv": "Kommunen vill utöka modellen till fler verksamheter men behöver först utbilda samordnare.",
+   "zh": "市镇想扩展到更多场所，但需先培训协调员。"
+  },
+  {
+   "prompt_sv": "Kritiker varnar för att frivilligt arbete inte får ersätta anställd personal i välfärden. De kräver tydliga gränser så att besparingar inte döljs bakom fina ord om engagemang.",
+   "model_sv": "Kritiker varnar för att volontärer inte får ersätta anställd personal i välfärden.",
+   "zh": "批评者警告志愿者不能替代福利系统的雇员。"
+  },
+  {
+   "prompt_sv": "En undersökning visar att volontärerna själva mår bättre och känner sig mindre ensamma än tidigare. Sambandet är särskilt tydligt bland dem som arbetar minst en dag i veckan.",
+   "model_sv": "Volontärerna mår bättre och känner sig mindre ensamma, särskilt de som hjälper varje vecka.",
+   "zh": "志愿者感觉更好、更不孤单，尤其每周帮忙者。"
+  },
+  {
+   "prompt_sv": "För att fler ska kunna delta erbjuds resor med buss och flexibla tider som passar olika hälsotillstånd. Ingen ska behöva avstå på grund av kostnader eller långa avstånd till verksamheten.",
+   "model_sv": "Bussresor och flexibla tider erbjuds så att fler kan delta oavsett kostnad och avstånd.",
+   "zh": "提供公交和灵活时间，让更多人不受费用距离限制。"
+  },
+  {
+   "prompt_sv": "Patienter berättar att ett vänligt ansikte vid dörren minskar stressen inför undersökningar och provtagningar. Särskilt nyanlända uppskattar hjälpen med skyltar, tider och praktiska frågor på enkel svenska.",
+   "model_sv": "Ett vänligt bemötande minskar stressen, särskilt för nyanlända som får praktisk hjälp på enkel svenska.",
+   "zh": "友善接待减轻压力，尤其帮助新来者处理实际问题。"
+  },
+  {
+   "prompt_sv": "Efter framgången planeras en fest där volontärerna tackas offentligt av kommunens ledning och vårdcentralens chef. Arrangörerna hoppas samtidigt att fler pensionärer ska anmäla sitt intresse inför hösten.",
+   "model_sv": "Volontärerna ska tackas vid en fest, och arrangörerna hoppas rekrytera fler till hösten.",
+   "zh": "将举办庆祝感谢志愿者，并希望秋季招募更多。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "På vårdcentralen hjälper pensionerade volontärer patienter att hitta rätt rum och fylla i blanketter. Verksamheten startade för ett år sedan och har blivit mycket uppskattad av personal och besökare.",
+   "answer_start": 38.27,
+   "answer_lang": "sv",
+   "answer_text": "Pensionerade volontärer hjälper patienter på vårdcentralen och verksamheten är mycket uppskattad varje dag.",
+   "zh": "退休志愿者在诊所帮助病人，深受好评。",
+   "end": 46.07
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 47.57,
+   "orig_lang": "sv",
+   "orig_text": "Många äldre säger att uppdraget ger struktur åt veckan och en känsla av att fortfarande behövas. De träffar nya människor och håller sig aktiva både fysiskt och socialt.",
+   "answer_start": 84.47,
+   "answer_lang": "sv",
+   "answer_text": "Volontärerna får struktur, gemenskap och känslan av att fortfarande behövas i samhället.",
+   "zh": "志愿者获得规律、社交和被需要的感觉。",
+   "end": 91.57
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 93.07,
+   "orig_lang": "sv",
+   "orig_text": "Personalen betonar att volontärerna aldrig utför medicinska uppgifter eller får ta del av känsliga journaler. Deras roll är att välkomna, vägleda och skapa lugn i väntrummet.",
+   "answer_start": 130.67,
+   "answer_lang": "sv",
+   "answer_text": "Volontärerna gör inga medicinska uppgifter utan välkomnar och vägleder besökare i väntrummet.",
+   "zh": "志愿者不做医疗工作，只迎接引导访客。",
+   "end": 138.06
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.56,
+   "orig_lang": "sv",
+   "orig_text": "Sara, som arbetade som lärare i fyrtio år, läser högt för barn medan föräldrarna väntar på läkaren. Hon säger att skrattet i väntrummet gör besöket mindre skrämmande för familjerna.",
+   "answer_start": 177.52,
+   "answer_lang": "sv",
+   "answer_text": "Sara läser för barn i väntrummet och gör besöket mindre skrämmande för familjerna.",
+   "zh": "Sara 在候诊室给孩子读书，让就诊不那么可怕。",
+   "end": 184.0
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 185.5,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen vill utöka modellen till bibliotek, skolor och äldreboenden där behovet av sällskap är stort. Först måste man dock utbilda fler samordnare som kan stödja volontärerna i arbetet.",
+   "answer_start": 224.03,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen vill utöka modellen till fler verksamheter men behöver först utbilda samordnare.",
+   "zh": "市镇想扩展到更多场所，但需先培训协调员。",
+   "end": 230.89
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 232.39,
+   "orig_lang": "sv",
+   "orig_text": "Kritiker varnar för att frivilligt arbete inte får ersätta anställd personal i välfärden. De kräver tydliga gränser så att besparingar inte döljs bakom fina ord om engagemang.",
+   "answer_start": 269.8,
+   "answer_lang": "sv",
+   "answer_text": "Kritiker varnar för att volontärer inte får ersätta anställd personal i välfärden.",
+   "zh": "批评者警告志愿者不能替代福利系统的雇员。",
+   "end": 276.16
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 277.66,
+   "orig_lang": "sv",
+   "orig_text": "En undersökning visar att volontärerna själva mår bättre och känner sig mindre ensamma än tidigare. Sambandet är särskilt tydligt bland dem som arbetar minst en dag i veckan.",
+   "answer_start": 314.77,
+   "answer_lang": "sv",
+   "answer_text": "Volontärerna mår bättre och känner sig mindre ensamma, särskilt de som hjälper varje vecka.",
+   "zh": "志愿者感觉更好、更不孤单，尤其每周帮忙者。",
+   "end": 321.56
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 323.06,
+   "orig_lang": "sv",
+   "orig_text": "För att fler ska kunna delta erbjuds resor med buss och flexibla tider som passar olika hälsotillstånd. Ingen ska behöva avstå på grund av kostnader eller långa avstånd till verksamheten.",
+   "answer_start": 360.78,
+   "answer_lang": "sv",
+   "answer_text": "Bussresor och flexibla tider erbjuds så att fler kan delta oavsett kostnad och avstånd.",
+   "zh": "提供公交和灵活时间，让更多人不受费用距离限制。",
+   "end": 367.91
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 369.41,
+   "orig_lang": "sv",
+   "orig_text": "Patienter berättar att ett vänligt ansikte vid dörren minskar stressen inför undersökningar och provtagningar. Särskilt nyanlända uppskattar hjälpen med skyltar, tider och praktiska frågor på enkel svenska.",
+   "answer_start": 408.37,
+   "answer_lang": "sv",
+   "answer_text": "Ett vänligt bemötande minskar stressen, särskilt för nyanlända som får praktisk hjälp på enkel svenska.",
+   "zh": "友善接待减轻压力，尤其帮助新来者处理实际问题。",
+   "end": 416.2
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 417.7,
+   "orig_lang": "sv",
+   "orig_text": "Efter framgången planeras en fest där volontärerna tackas offentligt av kommunens ledning och vårdcentralens chef. Arrangörerna hoppas samtidigt att fler pensionärer ska anmäla sitt intresse inför hösten.",
+   "answer_start": 456.68,
+   "answer_lang": "sv",
+   "answer_text": "Volontärerna ska tackas vid en fest, och arrangörerna hoppas rekrytera fler till hösten.",
+   "zh": "将举办庆祝感谢志愿者，并希望秋季招募更多。",
+   "end": 463.57
+  }
+ ]
+}

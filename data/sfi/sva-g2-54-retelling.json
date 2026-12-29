@@ -1,0 +1,194 @@
+{
+ "id": "sva-g2-54-retelling",
+ "episode": 54,
+ "mode": "retelling",
+ "title_zh": "文学复述：墙后的花园",
+ "title_sv": "Sara och trädgården bakom muren",
+ "level": "SVA grund delkurs 2 (GRNSVA2)",
+ "audio": "podcast/sva-g2/sva-g2-54-retelling.mp3",
+ "duration": 420.64,
+ "turns": [
+  {
+   "prompt_sv": "Bakom den höga muren i slutet av gatan fanns en trädgård som ingen längre skötte om. Sara gick förbi varje dag och undrade vad som dolde sig där.",
+   "model_sv": "Bakom en hög mur fanns en övergiven trädgård som Sara undrade över varje dag.",
+   "zh": "高墙后有座无人照料的花园，Sara 每天好奇。"
+  },
+  {
+   "prompt_sv": "En vårdag stod grinden på glänt och Sara smög försiktigt in mellan buskarna. Därinne doftade det av jord, regn och gamla rosor.",
+   "model_sv": "En vårdag smög Sara in genom grinden till doften av jord, regn och rosor.",
+   "zh": "春日 Sara 溜进门，闻到泥土雨水和玫瑰香。"
+  },
+  {
+   "prompt_sv": "Trädgården var vildvuxen men vacker, med äppelträd, en damm och en bänk av sten. Sara satte sig och lyssnade på fåglarna i träden.",
+   "model_sv": "Den vildvuxna trädgården hade äppelträd, en damm och en stenbänk där Sara lyssnade på fåglar.",
+   "zh": "荒芜花园有苹果树、池塘和石凳，Sara 听鸟鸣。"
+  },
+  {
+   "prompt_sv": "Grannen Sam berättade att trädgården tillhört en gammal lärare som planterat allt själv. Efter hennes död hade ingen orkat ta hand om den.",
+   "model_sv": "Sam berättade att en gammal lärare planterat trädgården, men ingen skötte den efter hennes död.",
+   "zh": "Sam 说一位老教师种了花园，她死后无人照料。"
+  },
+  {
+   "prompt_sv": "Sara började rensa ogräs och klippa buskar på eftermiddagarna efter skolan. Sam hjälpte till med verktyg och berättade historier om läraren.",
+   "model_sv": "Sara rensade ogräs efter skolan, och Sam hjälpte till och berättade om läraren.",
+   "zh": "Sara 放学后除草，Sam 帮忙并讲老师的故事。"
+  },
+  {
+   "prompt_sv": "Snart kom andra grannar med plantor, frön och kaffe till det gemensamma arbetet. Trädgården blev en mötesplats för gatan igen.",
+   "model_sv": "Grannar kom med plantor och kaffe, och trädgården blev gatans mötesplats igen.",
+   "zh": "邻居带来植物咖啡，花园再成街道聚会地。"
+  },
+  {
+   "prompt_sv": "På sommaren blommade rosorna rött och vitt, och barnen lekte vid dammen under träden. Sara kände att platsen hade vaknat till liv.",
+   "model_sv": "På sommaren blommade rosorna och barnen lekte vid dammen; platsen hade vaknat till liv.",
+   "zh": "夏天玫瑰盛开孩子在池边玩，地方苏醒了。"
+  },
+  {
+   "prompt_sv": "Kommunen ville först sälja marken, men invånarna samlade namn och protesterade tillsammans. Till slut beslutades att trädgården skulle bevaras för alla.",
+   "model_sv": "Kommunen ville sälja marken, men invånarna protesterade och trädgården bevarades för alla.",
+   "zh": "市镇想卖地，居民抗议，花园为所有人保留。"
+  },
+  {
+   "prompt_sv": "Sara planterade ett eget äppelträd i hörnet och skrev sitt namn på en liten skylt. Hon tänkte på läraren som hon aldrig träffat.",
+   "model_sv": "Sara planterade ett äppelträd med sitt namn och tänkte på läraren hon aldrig träffat.",
+   "zh": "Sara 种下写着自己名字的苹果树，想起未见过的老师。"
+  },
+  {
+   "prompt_sv": "Åren gick, men trädgården bakom muren förblev gatans hjärta i alla årstider. Varje vår mindes Sara hur allt hade börjat med en öppen grind.",
+   "model_sv": "Trädgården förblev gatans hjärta, och Sara mindes varje vår den öppna grinden.",
+   "zh": "花园仍是街道的心，Sara 每春想起敞开的门。"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Bakom den höga muren i slutet av gatan fanns en trädgård som ingen längre skötte om. Sara gick förbi varje dag och undrade vad som dolde sig där.",
+   "answer_start": 35.41,
+   "answer_lang": "sv",
+   "answer_text": "Bakom en hög mur fanns en övergiven trädgård som Sara undrade över varje dag.",
+   "zh": "高墙后有座无人照料的花园，Sara 每天好奇。",
+   "end": 41.91
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.41,
+   "orig_lang": "sv",
+   "orig_text": "En vårdag stod grinden på glänt och Sara smög försiktigt in mellan buskarna. Därinne doftade det av jord, regn och gamla rosor.",
+   "answer_start": 76.05,
+   "answer_lang": "sv",
+   "answer_text": "En vårdag smög Sara in genom grinden till doften av jord, regn och rosor.",
+   "zh": "春日 Sara 溜进门，闻到泥土雨水和玫瑰香。",
+   "end": 82.51
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.01,
+   "orig_lang": "sv",
+   "orig_text": "Trädgården var vildvuxen men vacker, med äppelträd, en damm och en bänk av sten. Sara satte sig och lyssnade på fåglarna i träden.",
+   "answer_start": 118.19,
+   "answer_lang": "sv",
+   "answer_text": "Den vildvuxna trädgården hade äppelträd, en damm och en stenbänk där Sara lyssnade på fåglar.",
+   "zh": "荒芜花园有苹果树、池塘和石凳，Sara 听鸟鸣。",
+   "end": 125.66
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 127.16,
+   "orig_lang": "sv",
+   "orig_text": "Grannen Sam berättade att trädgården tillhört en gammal lärare som planterat allt själv. Efter hennes död hade ingen orkat ta hand om den.",
+   "answer_start": 160.12,
+   "answer_lang": "sv",
+   "answer_text": "Sam berättade att en gammal lärare planterat trädgården, men ingen skötte den efter hennes död.",
+   "zh": "Sam 说一位老教师种了花园，她死后无人照料。",
+   "end": 167.18
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 168.68,
+   "orig_lang": "sv",
+   "orig_text": "Sara började rensa ogräs och klippa buskar på eftermiddagarna efter skolan. Sam hjälpte till med verktyg och berättade historier om läraren.",
+   "answer_start": 203.11,
+   "answer_lang": "sv",
+   "answer_text": "Sara rensade ogräs efter skolan, och Sam hjälpte till och berättade om läraren.",
+   "zh": "Sara 放学后除草，Sam 帮忙并讲老师的故事。",
+   "end": 209.68
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 211.18,
+   "orig_lang": "sv",
+   "orig_text": "Snart kom andra grannar med plantor, frön och kaffe till det gemensamma arbetet. Trädgården blev en mötesplats för gatan igen.",
+   "answer_start": 243.98,
+   "answer_lang": "sv",
+   "answer_text": "Grannar kom med plantor och kaffe, och trädgården blev gatans mötesplats igen.",
+   "zh": "邻居带来植物咖啡，花园再成街道聚会地。",
+   "end": 250.22
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 251.72,
+   "orig_lang": "sv",
+   "orig_text": "På sommaren blommade rosorna rött och vitt, och barnen lekte vid dammen under träden. Sara kände att platsen hade vaknat till liv.",
+   "answer_start": 284.11,
+   "answer_lang": "sv",
+   "answer_text": "På sommaren blommade rosorna och barnen lekte vid dammen; platsen hade vaknat till liv.",
+   "zh": "夏天玫瑰盛开孩子在池边玩，地方苏醒了。",
+   "end": 290.47
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 291.97,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ville först sälja marken, men invånarna samlade namn och protesterade tillsammans. Till slut beslutades att trädgården skulle bevaras för alla.",
+   "answer_start": 328.2,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen ville sälja marken, men invånarna protesterade och trädgården bevarades för alla.",
+   "zh": "市镇想卖地，居民抗议，花园为所有人保留。",
+   "end": 335.14
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 336.64,
+   "orig_lang": "sv",
+   "orig_text": "Sara planterade ett eget äppelträd i hörnet och skrev sitt namn på en liten skylt. Hon tänkte på läraren som hon aldrig träffat.",
+   "answer_start": 368.38,
+   "answer_lang": "sv",
+   "answer_text": "Sara planterade ett äppelträd med sitt namn och tänkte på läraren hon aldrig träffat.",
+   "zh": "Sara 种下写着自己名字的苹果树，想起未见过的老师。",
+   "end": 374.78
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 376.28,
+   "orig_lang": "sv",
+   "orig_text": "Åren gick, men trädgården bakom muren förblev gatans hjärta i alla årstider. Varje vår mindes Sara hur allt hade börjat med en öppen grind.",
+   "answer_start": 412.46,
+   "answer_lang": "sv",
+   "answer_text": "Trädgården förblev gatans hjärta, och Sara mindes varje vår den öppna grinden.",
+   "zh": "花园仍是街道的心，Sara 每春想起敞开的门。",
+   "end": 418.68
+  }
+ ]
+}
