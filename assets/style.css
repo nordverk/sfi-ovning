@@ -443,3 +443,11 @@ header .installrow{margin:0;flex-wrap:nowrap}
   #langtoggle{font-size:11.5px;padding:4px 7px}
   #pwabtn,#apkbtn{font-size:11.5px;padding:5px 5px}
 }
+
+/*20261230-bottomfix: main padding-bottom (96px) and body padding-bottom
+   (150px) stacked, leaving ~246px blank under the footer. Keep only the
+   clearance the floating vocab/top buttons need (~106px total below the
+   last footer line; mini player adds its measured height).*/
+main{padding-bottom:16px}
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-bottom))}
