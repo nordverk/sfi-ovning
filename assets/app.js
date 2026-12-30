@@ -552,7 +552,13 @@ function render(){
   // group into accordion sections, only one expanded, paginated inside
   const groups=groupedOrder(list);
   if(expandedGroup!==null&&!groups.some(g=>g.key===expandedGroup))expandedGroup=null;
-  $('#list').innerHTML=groups.map(g=>{
+  const speakSub=(CFG.kind==='sfi'&&skill==='kouyu'&&domain===sfiLevel&&!query)
+    ?'<div class="skillrow subrow speaksub" role="tablist" aria-label="'+U('口语子项','Speaking modes','Tala-lägen')+'">'
+      +['情景问答','跟读','复述'].map(m=>{
+        const eps=EPS.filter(e=>e.domain===sfiLevel&&e.group===m),d=doneIn(eps);
+        return `<button role="tab" data-speakmode="${m}" class="${group===m?'on':''}" aria-label="${esc(groupLoc(m))} ${U('已完成','Done','Klara')} ${d}/${eps.length}">${esc(groupLoc(m))} · ${d}/${eps.length}</button>`}).join('')
+      +'</div>':'';
+  $('#list').innerHTML=speakSub+groups.map(g=>{
     const open=g.key===expandedGroup,d=doneIn(g.eps);
     const shown=Math.min(shownByGroup[g.key]||PAGE,g.eps.length);
     return `<section class="acc ${open?'open':''}">
@@ -565,6 +571,9 @@ function render(){
       ${shown<g.eps.length?`<button class="loadmore" data-more="${esc(g.key)}">${T('加载更多（已显示','Load more (showing')} ${shown}/${g.eps.length}${T('）',')')}</button>`:''}
     </div>`:''}</section>`;
   }).join('')||`<p>${T('没有符合的集，换个关键词试试。','No matching episodes. Try another keyword.')}</p>`;
+  document.querySelectorAll('[data-speakmode]').forEach(b=>b.onclick=()=>{
+    if(group===b.dataset.speakmode)return;
+    group=b.dataset.speakmode;expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
   document.querySelectorAll('[data-groupkey]').forEach(b=>b.onclick=()=>{
     const opening=expandedGroup!==b.dataset.groupkey;
     expandedGroup=opening?b.dataset.groupkey:null;render();
@@ -1136,7 +1145,7 @@ function renderRW(){
          (C 11 / D 14; SVA grund has none). All kept. */
       body=`<h3 class="rwgroup">听写输入 · 打句子 (${U('已完成','Done','Klara')} ${rwDoneIn(rwView,items)}/${items.length})</h3>`+items.map(row).join('');
     }
-    const subrow=(rwView==='hora'||rwView==='dict')?`<div class="skillrow subrow" role="tablist" aria-label="听力子项">${[['hora','听力理解'],['dict','听写输入']].map(([k,z])=>`<button role="tab" data-subrw="${k}" class="${rwView===k?'on':''}">${z}</button>`).join('')}</div>`:'';
+    const subrow=(rwView==='hora'||rwView==='dict')?`<div class="skillrow subrow" role="tablist" aria-label="听力子项">${[['hora','听力理解'],['dict','听写输入']].map(([k,z])=>{const its=rwCollection(k).filter(x=>x.sfi_level===L),d=rwDoneIn(k,its);return `<button role="tab" data-subrw="${k}" class="${rwView===k?'on':''}" aria-label="${z} ${U('已完成','Done','Klara')} ${d}/${its.length}">${z} · ${d}/${its.length}</button>`}).join('')}</div>`:'';
     list.innerHTML=rwLevelSeg()+subrow+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel==='sva-g2'?'<p class="homehint">'+U('原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。','Original practice aligned with the GRNSVA2 syllabus, not an official exam (SVA grund has no national tests).','Originalmaterial som följer GRNSVA2, inte ett officiellt prov (SVA grund har inga nationella prov).')+'</p>':'')+body;
     bindRWLevel(list);
     list.querySelectorAll('[data-subrw]').forEach(b=>b.onclick=()=>{rwView=b.dataset.subrw;rwItem=null;render();window.scrollTo({top:0})});
