@@ -839,6 +839,7 @@ function renderHissList(){
 }
 function syncHiss(){
   const mark=$('#hissmark'),copy=$('#hisscopy'),clear=$('#hissclear'),list=$('#hisslist');if(!mark)return;
+  const adm=$('#hissadminlabel');if(adm)adm.textContent=L3('管理员测试调试专用按钮','Admin testing / debug only','Endast för administratörstest och felsökning','أزرار اختبار وتصحيح للمسؤول فقط');
   const n=hissQueue().length;
   if(!mark.dataset.flash)mark.textContent=L3('⚠ 标记杂音','⚠ Mark hiss','⚠ Markera brus','⚠ وضع علامة على الضوضاء');
   mark.title=L3('听到杂音时点一下，记下本集和时间点','Tap when you hear hiss to record this episode and time','Tryck när du hör brus för att spara avsnitt och tid','انقر عند سماع ضوضاء لتسجيل الحلقة والوقت');

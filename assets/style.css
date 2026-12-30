@@ -463,3 +463,12 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-b
 .hisstext{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
 .hissdel{flex:none;width:32px;height:32px;border-radius:8px;font-size:14px}
 @media(prefers-color-scheme:dark){#hissqueuebox{border-color:#374151}.hissitem{border-bottom-color:#374151}}
+
+/* Admin hiss box + svenska moderow 5 buttons (Xi 2026-12-30) */
+.controls.moderow{grid-template-columns:repeat(5,1fr)}
+@media(min-width:720px){.controls.moderow{grid-template-columns:repeat(5,1fr)}}
+.hissadmin{margin-top:8px;border:1.5px dashed #d97706;border-radius:12px;padding:8px 8px 8px}
+.hissadminlabel{font-size:12px;font-weight:600;color:#92400e;text-align:center;margin-bottom:6px;letter-spacing:.02em}
+.hissadmin .controls.hissrow{margin-top:0}
+.hissadmin #hissqueuebox{margin-bottom:0}
+@media(prefers-color-scheme:dark){.hissadmin{border-color:#92400e}.hissadminlabel{color:#fbbf24}}
