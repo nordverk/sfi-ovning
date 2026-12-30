@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag förstår inte. Kan du förklara igen?",
    "model_sv": "Jag förstår inte. Kan du förklara igen?",
-   "zh": "我不懂，你能再解释吗？"
+   "zh": "我不懂，你能再解释吗？",
+   "en": "I don't understand. Can you explain again?"
   },
   {
    "prompt_sv": "Hur säger man det på svenska?",
    "model_sv": "Hur säger man det på svenska?",
-   "zh": "这个用瑞典语怎么说？"
+   "zh": "这个用瑞典语怎么说？",
+   "en": "How do you say it in Swedish?"
   },
   {
    "prompt_sv": "Kan du tala långsamt, tack?",
    "model_sv": "Kan du tala långsamt, tack?",
-   "zh": "你能说慢点吗，谢谢？"
+   "zh": "你能说慢点吗，谢谢？",
+   "en": "Can you speak slowly, please?"
   },
   {
    "prompt_sv": "Vi har läxa till i morgon.",
    "model_sv": "Vi har läxa till i morgon.",
-   "zh": "我们明天有作业。"
+   "zh": "我们明天有作业。",
+   "en": "We have homework for tomorrow."
   },
   {
    "prompt_sv": "Lektionen börjar klockan nio.",
    "model_sv": "Lektionen börjar klockan nio.",
-   "zh": "课9点开始。"
+   "zh": "课9点开始。",
+   "en": "The lesson starts at nine o'clock."
   },
   {
    "prompt_sv": "Jag är sjuk och stannar hemma i dag.",
    "model_sv": "Jag är sjuk och stannar hemma i dag.",
-   "zh": "我生病了，今天待在家里。"
+   "zh": "我生病了，今天待在家里。",
+   "en": "I'm sick and staying home today."
   },
   {
    "prompt_sv": "Jag övar svenska varje dag.",
    "model_sv": "Jag övar svenska varje dag.",
-   "zh": "我每天练习瑞典语。"
+   "zh": "我每天练习瑞典语。",
+   "en": "I practice Swedish every day."
   },
   {
    "prompt_sv": "Läraren hjälper oss i klassrummet.",
    "model_sv": "Läraren hjälper oss i klassrummet.",
-   "zh": "老师在教室里帮我们。"
+   "zh": "老师在教室里帮我们。",
+   "en": "The teacher helps us in the classroom."
   },
   {
    "prompt_sv": "Jag vill fråga en sak.",
    "model_sv": "Jag vill fråga en sak.",
-   "zh": "我想问一件事。"
+   "zh": "我想问一件事。",
+   "en": "I want to ask one thing."
   },
   {
    "prompt_sv": "Tack för lektionen i dag!",
    "model_sv": "Tack för lektionen i dag!",
-   "zh": "谢谢今天的课！"
+   "zh": "谢谢今天的课！",
+   "en": "Thanks for the lesson today!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag förstår inte. Kan du förklara igen?",
    "zh": "我不懂，你能再解释吗？",
-   "end": 15.77
+   "end": 15.77,
+   "en": "I don't understand. Can you explain again?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Hur säger man det på svenska?",
    "zh": "这个用瑞典语怎么说？",
-   "end": 26.62
+   "end": 26.62,
+   "en": "How do you say it in Swedish?"
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Kan du tala långsamt, tack?",
    "zh": "你能说慢点吗，谢谢？",
-   "end": 38.38
+   "end": 38.38,
+   "en": "Can you speak slowly, please?"
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi har läxa till i morgon.",
    "zh": "我们明天有作业。",
-   "end": 48.97
+   "end": 48.97,
+   "en": "We have homework for tomorrow."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Lektionen börjar klockan nio.",
    "zh": "课9点开始。",
-   "end": 60.54
+   "end": 60.54,
+   "en": "The lesson starts at nine o'clock."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag är sjuk och stannar hemma i dag.",
    "zh": "我生病了，今天待在家里。",
-   "end": 72.06
+   "end": 72.06,
+   "en": "I'm sick and staying home today."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag övar svenska varje dag.",
    "zh": "我每天练习瑞典语。",
-   "end": 83.28
+   "end": 83.28,
+   "en": "I practice Swedish every day."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Läraren hjälper oss i klassrummet.",
    "zh": "老师在教室里帮我们。",
-   "end": 95.46
+   "end": 95.46,
+   "en": "The teacher helps us in the classroom."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vill fråga en sak.",
    "zh": "我想问一件事。",
-   "end": 106.16
+   "end": 106.16,
+   "en": "I want to ask one thing."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack för lektionen i dag!",
    "zh": "谢谢今天的课！",
-   "end": 117.02
+   "end": 117.02,
+   "en": "Thanks for the lesson today!"
   }
  ]
 }

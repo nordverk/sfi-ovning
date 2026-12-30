@@ -11,52 +11,62 @@
   {
    "prompt_sv": "I dag vill jag argumentera för att små val i vardagen kan göra stor skillnad för miljön och framtiden.",
    "model_sv": "I dag vill jag argumentera för att små val i vardagen kan göra stor skillnad för miljön och framtiden.",
-   "zh": "今天我想论证：日常小选择能对环境和未来产生大影响。"
+   "zh": "今天我想论证：日常小选择能对环境和未来产生大影响。",
+   "en": "Today I want to argue that small choices in everyday life can make a big difference to the environment and the future."
   },
   {
    "prompt_sv": "Många tror att bara regeringar och stora företag kan lösa klimatproblemen, men det stämmer inte helt enligt mig.",
    "model_sv": "Många tror att bara regeringar och stora företag kan lösa klimatproblemen, men det stämmer inte helt enligt mig.",
-   "zh": "很多人认为只有政府和大企业能解决气候问题，我不完全同意。"
+   "zh": "很多人认为只有政府和大企业能解决气候问题，我不完全同意。",
+   "en": "Many people think that only governments and big companies can solve the climate problems, but that is not entirely true in my opinion."
   },
   {
    "prompt_sv": "Om vi till exempel cyklar korta sträckor i stället för att köra bil minskar både utsläppen och bullret i staden.",
    "model_sv": "Om vi till exempel cyklar korta sträckor i stället för att köra bil minskar både utsläppen och bullret i staden.",
-   "zh": "例如短途骑车代替开车，能减少城市排放和噪音。"
+   "zh": "例如短途骑车代替开车，能减少城市排放和噪音。",
+   "en": "If, for example, we cycle short distances instead of driving, both emissions and noise in the city are reduced."
   },
   {
    "prompt_sv": "Vi kan också planera våra matinköp bättre, så att mindre mat slängs och hushållet samtidigt sparar en hel del pengar.",
    "model_sv": "Vi kan också planera våra matinköp bättre, så att mindre mat slängs och hushållet samtidigt sparar en hel del pengar.",
-   "zh": "我们也能更好地计划买菜，减少浪费并省钱。"
+   "zh": "我们也能更好地计划买菜，减少浪费并省钱。",
+   "en": "We can also plan our food purchases better, so that less food is thrown away and the household saves a lot of money at the same time."
   },
   {
    "prompt_sv": "Att sortera sopor, återanvända kläder och reparera saker är enkla vanor som nästan alla kan börja med redan i dag.",
    "model_sv": "Att sortera sopor, återanvända kläder och reparera saker är enkla vanor som nästan alla kan börja med redan i dag.",
-   "zh": "垃圾分类、重复使用衣物、修理物品是人人今天可开始的习惯。"
+   "zh": "垃圾分类、重复使用衣物、修理物品是人人今天可开始的习惯。",
+   "en": "Sorting garbage, reusing clothes and repairing things are simple habits that almost everyone can start today."
   },
   {
    "prompt_sv": "Samtidigt måste samhället göra det lätt att välja rätt, med bra kollektivtrafik, tydlig information och rimliga priser för alla.",
    "model_sv": "Samtidigt måste samhället göra det lätt att välja rätt, med bra kollektivtrafik, tydlig information och rimliga priser för alla.",
-   "zh": "同时社会要让正确选择容易：好公交、清楚信息、合理价格。"
+   "zh": "同时社会要让正确选择容易：好公交、清楚信息、合理价格。",
+   "en": "At the same time, society must make it easy to choose the right one, with good public transport, clear information and reasonable prices for everyone."
   },
   {
    "prompt_sv": "Det är orättvist om miljövänliga alternativ bara passar människor som redan har hög inkomst och mycket fritid varje vecka.",
    "model_sv": "Det är orättvist om miljövänliga alternativ bara passar människor som redan har hög inkomst och mycket fritid varje vecka.",
-   "zh": "如果环保选择只适合高收入、多空闲的人，就不公平。"
+   "zh": "如果环保选择只适合高收入、多空闲的人，就不公平。",
+   "en": "It is unfair if environmentally friendly options only suit people who already have a high income and a lot of free time each week."
   },
   {
    "prompt_sv": "Därför behövs både personligt ansvar och politiska beslut som hjälper människor att förändra sina vanor utan att känna skuld.",
    "model_sv": "Därför behövs både personligt ansvar och politiska beslut som hjälper människor att förändra sina vanor utan att känna skuld.",
-   "zh": "因此既需要个人责任，也需要帮助改变习惯的政策。"
+   "zh": "因此既需要个人责任，也需要帮助改变习惯的政策。",
+   "en": "Therefore, both personal responsibility and political decisions are needed to help people change their habits without feeling guilty."
   },
   {
    "prompt_sv": "När barn ser vuxna ta ansvar lär de sig att naturen är värdefull och att framtiden angår oss alla.",
    "model_sv": "När barn ser vuxna ta ansvar lär de sig att naturen är värdefull och att framtiden angår oss alla.",
-   "zh": "孩子看到大人负责，会学到自然宝贵、未来与所有人有关。"
+   "zh": "孩子看到大人负责，会学到自然宝贵、未来与所有人有关。",
+   "en": "When children see adults taking responsibility, they learn that nature is valuable and that the future concerns us all."
   },
   {
    "prompt_sv": "Avslutningsvis vill jag uppmana er att börja med en enda vana redan i morgon och sedan fortsätta steg för steg.",
    "model_sv": "Avslutningsvis vill jag uppmana er att börja med en enda vana redan i morgon och sedan fortsätta steg för steg.",
-   "zh": "最后我呼吁大家明天从一个习惯开始，逐步坚持。"
+   "zh": "最后我呼吁大家明天从一个习惯开始，逐步坚持。",
+   "en": "In conclusion, I would like to urge you to start with a single habit already tomorrow and then continue step by step."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "I dag vill jag argumentera för att små val i vardagen kan göra stor skillnad för miljön och framtiden.",
    "zh": "今天我想论证：日常小选择能对环境和未来产生大影响。",
-   "end": 21.67
+   "end": 21.67,
+   "en": "Today I want to argue that small choices in everyday life can make a big difference to the environment and the future."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Många tror att bara regeringar och stora företag kan lösa klimatproblemen, men det stämmer inte helt enligt mig.",
    "zh": "很多人认为只有政府和大企业能解决气候问题，我不完全同意。",
-   "end": 46.34
+   "end": 46.34,
+   "en": "Many people think that only governments and big companies can solve the climate problems, but that is not entirely true in my opinion."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi till exempel cyklar korta sträckor i stället för att köra bil minskar både utsläppen och bullret i staden.",
    "zh": "例如短途骑车代替开车，能减少城市排放和噪音。",
-   "end": 70.71
+   "end": 70.71,
+   "en": "If, for example, we cycle short distances instead of driving, both emissions and noise in the city are reduced."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi kan också planera våra matinköp bättre, så att mindre mat slängs och hushållet samtidigt sparar en hel del pengar.",
    "zh": "我们也能更好地计划买菜，减少浪费并省钱。",
-   "end": 96.56
+   "end": 96.56,
+   "en": "We can also plan our food purchases better, so that less food is thrown away and the household saves a lot of money at the same time."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Att sortera sopor, återanvända kläder och reparera saker är enkla vanor som nästan alla kan börja med redan i dag.",
    "zh": "垃圾分类、重复使用衣物、修理物品是人人今天可开始的习惯。",
-   "end": 122.62
+   "end": 122.62,
+   "en": "Sorting garbage, reusing clothes and repairing things are simple habits that almost everyone can start today."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Samtidigt måste samhället göra det lätt att välja rätt, med bra kollektivtrafik, tydlig information och rimliga priser för alla.",
    "zh": "同时社会要让正确选择容易：好公交、清楚信息、合理价格。",
-   "end": 151.4
+   "end": 151.4,
+   "en": "At the same time, society must make it easy to choose the right one, with good public transport, clear information and reasonable prices for everyone."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är orättvist om miljövänliga alternativ bara passar människor som redan har hög inkomst och mycket fritid varje vecka.",
    "zh": "如果环保选择只适合高收入、多空闲的人，就不公平。",
-   "end": 177.74
+   "end": 177.74,
+   "en": "It is unfair if environmentally friendly options only suit people who already have a high income and a lot of free time each week."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför behövs både personligt ansvar och politiska beslut som hjälper människor att förändra sina vanor utan att känna skuld.",
    "zh": "因此既需要个人责任，也需要帮助改变习惯的政策。",
-   "end": 205.43
+   "end": 205.43,
+   "en": "Therefore, both personal responsibility and political decisions are needed to help people change their habits without feeling guilty."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "När barn ser vuxna ta ansvar lär de sig att naturen är värdefull och att framtiden angår oss alla.",
    "zh": "孩子看到大人负责，会学到自然宝贵、未来与所有人有关。",
-   "end": 227.62
+   "end": 227.62,
+   "en": "When children see adults taking responsibility, they learn that nature is valuable and that the future concerns us all."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Avslutningsvis vill jag uppmana er att börja med en enda vana redan i morgon och sedan fortsätta steg för steg.",
    "zh": "最后我呼吁大家明天从一个习惯开始，逐步坚持。",
-   "end": 250.93
+   "end": 250.93,
+   "en": "In conclusion, I would like to urge you to start with a single habit already tomorrow and then continue step by step."
   }
  ]
 }

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.97,"end":13.39,"orig_text":"Mina grannar är snälla och hälsar alltid i trappan.","answer_text":"Mina grannar är snälla och hälsar alltid i trappan.","zh":"我的邻居很友好，在楼梯间总是打招呼。","speaker":"prompt","direction":"sv->sv"},{"start":14.89,"answer_start":23.91,"end":28.42,"orig_text":"På kvällen ska det vara tyst i huset efter klockan tio.","answer_text":"På kvällen ska det vara tyst i huset efter klockan tio.","zh":"晚上十点后楼里要安静。","speaker":"prompt","direction":"sv->sv"},{"start":29.92,"answer_start":38.24,"end":41.98,"orig_text":"Jag bokar tvättstugan på en lista vid dörren.","answer_text":"Jag bokar tvättstugan på en lista vid dörren.","zh":"我在门边的表上预约洗衣房。","speaker":"prompt","direction":"sv->sv"},{"start":43.48,"answer_start":53.21,"end":58.06,"orig_text":"I tvättstugan finns två tvättmaskiner och en torktumlare.","answer_text":"I tvättstugan finns två tvättmaskiner och en torktumlare.","zh":"洗衣房有两台洗衣机和一台烘干机。","speaker":"prompt","direction":"sv->sv"},{"start":59.56,"answer_start":66.87,"end":70.47,"orig_text":"Man ska städa tvättstugan efter sig.","answer_text":"Man ska städa tvättstugan efter sig.","zh":"用完洗衣房要打扫干净。","speaker":"prompt","direction":"sv->sv"},{"start":71.97,"answer_start":80.44,"end":84.66,"orig_text":"Cyklar står i cykelrummet på bottenvåningen.","answer_text":"Cyklar står i cykelrummet på bottenvåningen.","zh":"自行车放在一楼自行车房。","speaker":"prompt","direction":"sv->sv"},{"start":86.16,"answer_start":94.58,"end":98.63,"orig_text":"Om något är trasigt ringer jag hyresvärden.","answer_text":"Om något är trasigt ringer jag hyresvärden.","zh":"如果什么坏了，我给房东打电话。","speaker":"prompt","direction":"sv->sv"},{"start":100.13,"answer_start":107.49,"end":111.07,"orig_text":"Grannen över oss har en liten hund.","answer_text":"Grannen över oss har en liten hund.","zh":"我们楼上的邻居有一只小狗。","speaker":"prompt","direction":"sv->sv"},{"start":112.57,"answer_start":120.23,"end":123.93,"orig_text":"På sommaren sitter vi på gården och pratar.","answer_text":"På sommaren sitter vi på gården och pratar.","zh":"夏天我们坐在院子里聊天。","speaker":"prompt","direction":"sv->sv"},{"start":125.43,"answer_start":132.84,"end":136.22,"orig_text":"Det är bra att känna sina grannar lite.","answer_text":"Det är bra att känna sina grannar lite.","zh":"稍微认识邻居是好事。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-31-shadowing",
+ "episode": 31,
+ "mode": "shadowing",
+ "title_zh": "跟读：邻居和洗衣房",
+ "title_sv": "Grannar och tvättstugan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-31-shadowing.mp3",
+ "duration": 138.18,
+ "turns": [
+  {
+   "prompt_sv": "Mina grannar är snälla och hälsar alltid i trappan.",
+   "model_sv": "Mina grannar är snälla och hälsar alltid i trappan.",
+   "zh": "我的邻居很友好，在楼梯间总是打招呼。",
+   "en": "My neighbors are nice and always say hello on the stairs."
+  },
+  {
+   "prompt_sv": "På kvällen ska det vara tyst i huset efter klockan tio.",
+   "model_sv": "På kvällen ska det vara tyst i huset efter klockan tio.",
+   "zh": "晚上十点后楼里要安静。",
+   "en": "In the evening, the house must be quiet after ten o'clock."
+  },
+  {
+   "prompt_sv": "Jag bokar tvättstugan på en lista vid dörren.",
+   "model_sv": "Jag bokar tvättstugan på en lista vid dörren.",
+   "zh": "我在门边的表上预约洗衣房。",
+   "en": "I book the laundry on a list by the door."
+  },
+  {
+   "prompt_sv": "I tvättstugan finns två tvättmaskiner och en torktumlare.",
+   "model_sv": "I tvättstugan finns två tvättmaskiner och en torktumlare.",
+   "zh": "洗衣房有两台洗衣机和一台烘干机。",
+   "en": "In the laundry room there are two washing machines and a tumble dryer."
+  },
+  {
+   "prompt_sv": "Man ska städa tvättstugan efter sig.",
+   "model_sv": "Man ska städa tvättstugan efter sig.",
+   "zh": "用完洗衣房要打扫干净。",
+   "en": "You have to clean up the laundry room after yourself."
+  },
+  {
+   "prompt_sv": "Cyklar står i cykelrummet på bottenvåningen.",
+   "model_sv": "Cyklar står i cykelrummet på bottenvåningen.",
+   "zh": "自行车放在一楼自行车房。",
+   "en": "Bicycles are stored in the bicycle room on the ground floor."
+  },
+  {
+   "prompt_sv": "Om något är trasigt ringer jag hyresvärden.",
+   "model_sv": "Om något är trasigt ringer jag hyresvärden.",
+   "zh": "如果什么坏了，我给房东打电话。",
+   "en": "If something is broken, I call the landlord."
+  },
+  {
+   "prompt_sv": "Grannen över oss har en liten hund.",
+   "model_sv": "Grannen över oss har en liten hund.",
+   "zh": "我们楼上的邻居有一只小狗。",
+   "en": "The neighbor above us has a small dog."
+  },
+  {
+   "prompt_sv": "På sommaren sitter vi på gården och pratar.",
+   "model_sv": "På sommaren sitter vi på gården och pratar.",
+   "zh": "夏天我们坐在院子里聊天。",
+   "en": "In the summer we sit in the yard and talk."
+  },
+  {
+   "prompt_sv": "Det är bra att känna sina grannar lite.",
+   "model_sv": "Det är bra att känna sina grannar lite.",
+   "zh": "稍微认识邻居是好事。",
+   "en": "It's good to know your neighbors a little."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Mina grannar är snälla och hälsar alltid i trappan.",
+   "answer_start": 8.97,
+   "answer_lang": "sv",
+   "answer_text": "Mina grannar är snälla och hälsar alltid i trappan.",
+   "zh": "我的邻居很友好，在楼梯间总是打招呼。",
+   "end": 13.39,
+   "en": "My neighbors are nice and always say hello on the stairs."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.89,
+   "orig_lang": "sv",
+   "orig_text": "På kvällen ska det vara tyst i huset efter klockan tio.",
+   "answer_start": 23.91,
+   "answer_lang": "sv",
+   "answer_text": "På kvällen ska det vara tyst i huset efter klockan tio.",
+   "zh": "晚上十点后楼里要安静。",
+   "end": 28.42,
+   "en": "In the evening, the house must be quiet after ten o'clock."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.92,
+   "orig_lang": "sv",
+   "orig_text": "Jag bokar tvättstugan på en lista vid dörren.",
+   "answer_start": 38.24,
+   "answer_lang": "sv",
+   "answer_text": "Jag bokar tvättstugan på en lista vid dörren.",
+   "zh": "我在门边的表上预约洗衣房。",
+   "end": 41.98,
+   "en": "I book the laundry on a list by the door."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.48,
+   "orig_lang": "sv",
+   "orig_text": "I tvättstugan finns två tvättmaskiner och en torktumlare.",
+   "answer_start": 53.21,
+   "answer_lang": "sv",
+   "answer_text": "I tvättstugan finns två tvättmaskiner och en torktumlare.",
+   "zh": "洗衣房有两台洗衣机和一台烘干机。",
+   "end": 58.06,
+   "en": "In the laundry room there are two washing machines and a tumble dryer."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.56,
+   "orig_lang": "sv",
+   "orig_text": "Man ska städa tvättstugan efter sig.",
+   "answer_start": 66.87,
+   "answer_lang": "sv",
+   "answer_text": "Man ska städa tvättstugan efter sig.",
+   "zh": "用完洗衣房要打扫干净。",
+   "end": 70.47,
+   "en": "You have to clean up the laundry room after yourself."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 71.97,
+   "orig_lang": "sv",
+   "orig_text": "Cyklar står i cykelrummet på bottenvåningen.",
+   "answer_start": 80.44,
+   "answer_lang": "sv",
+   "answer_text": "Cyklar står i cykelrummet på bottenvåningen.",
+   "zh": "自行车放在一楼自行车房。",
+   "end": 84.66,
+   "en": "Bicycles are stored in the bicycle room on the ground floor."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.16,
+   "orig_lang": "sv",
+   "orig_text": "Om något är trasigt ringer jag hyresvärden.",
+   "answer_start": 94.58,
+   "answer_lang": "sv",
+   "answer_text": "Om något är trasigt ringer jag hyresvärden.",
+   "zh": "如果什么坏了，我给房东打电话。",
+   "end": 98.63,
+   "en": "If something is broken, I call the landlord."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 100.13,
+   "orig_lang": "sv",
+   "orig_text": "Grannen över oss har en liten hund.",
+   "answer_start": 107.49,
+   "answer_lang": "sv",
+   "answer_text": "Grannen över oss har en liten hund.",
+   "zh": "我们楼上的邻居有一只小狗。",
+   "end": 111.07,
+   "en": "The neighbor above us has a small dog."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.57,
+   "orig_lang": "sv",
+   "orig_text": "På sommaren sitter vi på gården och pratar.",
+   "answer_start": 120.23,
+   "answer_lang": "sv",
+   "answer_text": "På sommaren sitter vi på gården och pratar.",
+   "zh": "夏天我们坐在院子里聊天。",
+   "end": 123.93,
+   "en": "In the summer we sit in the yard and talk."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 125.43,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra att känna sina grannar lite.",
+   "answer_start": 132.84,
+   "answer_lang": "sv",
+   "answer_text": "Det är bra att känna sina grannar lite.",
+   "zh": "稍微认识邻居是好事。",
+   "end": 136.22,
+   "en": "It's good to know your neighbors a little."
+  }
+ ]
+}

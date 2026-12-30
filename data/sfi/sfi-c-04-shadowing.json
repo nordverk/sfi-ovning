@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.88,"end":14.9,"orig_text":"Min mamma är sextio år och min pappa är sextiotvå år.","answer_text":"Min mamma är sextio år och min pappa är sextiotvå år.","zh":"我妈妈六十岁，爸爸六十二岁。","speaker":"prompt","direction":"sv->sv"},{"start":16.4,"answer_start":23.0,"end":26.38,"orig_text":"De bor i en stad i Kina.","answer_text":"De bor i en stad i Kina.","zh":"他们住在中国一座城市里。","speaker":"prompt","direction":"sv->sv"},{"start":27.88,"answer_start":34.89,"end":38.03,"orig_text":"Min syster bor också i Kina.","answer_text":"Min syster bor också i Kina.","zh":"我姐姐也住在中国。","speaker":"prompt","direction":"sv->sv"},{"start":39.53,"answer_start":46.04,"end":49.28,"orig_text":"Hon har en man och två barn.","answer_text":"Hon har en man och två barn.","zh":"她有丈夫和两个孩子。","speaker":"prompt","direction":"sv->sv"},{"start":50.78,"answer_start":57.58,"end":61.01,"orig_text":"Jag saknar min familj ibland.","answer_text":"Jag saknar min familj ibland.","zh":"我有时想念家人。","speaker":"prompt","direction":"sv->sv"},{"start":62.51,"answer_start":70.27,"end":73.9,"orig_text":"Vi pratar på telefon varje vecka.","answer_text":"Vi pratar på telefon varje vecka.","zh":"我们每周通电话。","speaker":"prompt","direction":"sv->sv"},{"start":75.4,"answer_start":82.3,"end":85.74,"orig_text":"I somras kom min mamma till Sverige.","answer_text":"I somras kom min mamma till Sverige.","zh":"去年夏天我妈妈来瑞典。","speaker":"prompt","direction":"sv->sv"},{"start":87.24,"answer_start":94.5,"end":97.88,"orig_text":"Vi åkte till Stockholm tillsammans.","answer_text":"Vi åkte till Stockholm tillsammans.","zh":"我们一起去了斯德哥尔摩。","speaker":"prompt","direction":"sv->sv"},{"start":99.38,"answer_start":106.54,"end":109.8,"orig_text":"Det var roligt att visa henne staden.","answer_text":"Det var roligt att visa henne staden.","zh":"带她看这座城市很开心。","speaker":"prompt","direction":"sv->sv"},{"start":111.3,"answer_start":118.81,"end":122.34,"orig_text":"Nästa år vill jag resa till Kina igen.","answer_text":"Nästa år vill jag resa till Kina igen.","zh":"明年我想再回中国。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-04-shadowing",
+ "episode": 4,
+ "mode": "shadowing",
+ "title_zh": "跟读：我的家人",
+ "title_sv": "Familjen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-04-shadowing.mp3",
+ "duration": 124.3,
+ "turns": [
+  {
+   "prompt_sv": "Min mamma är sextio år och min pappa är sextiotvå år.",
+   "model_sv": "Min mamma är sextio år och min pappa är sextiotvå år.",
+   "zh": "我妈妈六十岁，爸爸六十二岁。",
+   "en": "My mother is sixty years old and my father is sixty-two years old."
+  },
+  {
+   "prompt_sv": "De bor i en stad i Kina.",
+   "model_sv": "De bor i en stad i Kina.",
+   "zh": "他们住在中国一座城市里。",
+   "en": "They live in a city in China."
+  },
+  {
+   "prompt_sv": "Min syster bor också i Kina.",
+   "model_sv": "Min syster bor också i Kina.",
+   "zh": "我姐姐也住在中国。",
+   "en": "My sister also lives in China."
+  },
+  {
+   "prompt_sv": "Hon har en man och två barn.",
+   "model_sv": "Hon har en man och två barn.",
+   "zh": "她有丈夫和两个孩子。",
+   "en": "She has a husband and two children."
+  },
+  {
+   "prompt_sv": "Jag saknar min familj ibland.",
+   "model_sv": "Jag saknar min familj ibland.",
+   "zh": "我有时想念家人。",
+   "en": "I miss my family sometimes."
+  },
+  {
+   "prompt_sv": "Vi pratar på telefon varje vecka.",
+   "model_sv": "Vi pratar på telefon varje vecka.",
+   "zh": "我们每周通电话。",
+   "en": "We talk on the phone every week."
+  },
+  {
+   "prompt_sv": "I somras kom min mamma till Sverige.",
+   "model_sv": "I somras kom min mamma till Sverige.",
+   "zh": "去年夏天我妈妈来瑞典。",
+   "en": "Last summer my mother came to Sweden."
+  },
+  {
+   "prompt_sv": "Vi åkte till Stockholm tillsammans.",
+   "model_sv": "Vi åkte till Stockholm tillsammans.",
+   "zh": "我们一起去了斯德哥尔摩。",
+   "en": "We went to Stockholm together."
+  },
+  {
+   "prompt_sv": "Det var roligt att visa henne staden.",
+   "model_sv": "Det var roligt att visa henne staden.",
+   "zh": "带她看这座城市很开心。",
+   "en": "It was fun to show her the city."
+  },
+  {
+   "prompt_sv": "Nästa år vill jag resa till Kina igen.",
+   "model_sv": "Nästa år vill jag resa till Kina igen.",
+   "zh": "明年我想再回中国。",
+   "en": "Next year I want to travel to China again."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Min mamma är sextio år och min pappa är sextiotvå år.",
+   "answer_start": 9.88,
+   "answer_lang": "sv",
+   "answer_text": "Min mamma är sextio år och min pappa är sextiotvå år.",
+   "zh": "我妈妈六十岁，爸爸六十二岁。",
+   "end": 14.9,
+   "en": "My mother is sixty years old and my father is sixty-two years old."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.4,
+   "orig_lang": "sv",
+   "orig_text": "De bor i en stad i Kina.",
+   "answer_start": 23.0,
+   "answer_lang": "sv",
+   "answer_text": "De bor i en stad i Kina.",
+   "zh": "他们住在中国一座城市里。",
+   "end": 26.38,
+   "en": "They live in a city in China."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 27.88,
+   "orig_lang": "sv",
+   "orig_text": "Min syster bor också i Kina.",
+   "answer_start": 34.89,
+   "answer_lang": "sv",
+   "answer_text": "Min syster bor också i Kina.",
+   "zh": "我姐姐也住在中国。",
+   "end": 38.03,
+   "en": "My sister also lives in China."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.53,
+   "orig_lang": "sv",
+   "orig_text": "Hon har en man och två barn.",
+   "answer_start": 46.04,
+   "answer_lang": "sv",
+   "answer_text": "Hon har en man och två barn.",
+   "zh": "她有丈夫和两个孩子。",
+   "end": 49.28,
+   "en": "She has a husband and two children."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 50.78,
+   "orig_lang": "sv",
+   "orig_text": "Jag saknar min familj ibland.",
+   "answer_start": 57.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag saknar min familj ibland.",
+   "zh": "我有时想念家人。",
+   "end": 61.01,
+   "en": "I miss my family sometimes."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.51,
+   "orig_lang": "sv",
+   "orig_text": "Vi pratar på telefon varje vecka.",
+   "answer_start": 70.27,
+   "answer_lang": "sv",
+   "answer_text": "Vi pratar på telefon varje vecka.",
+   "zh": "我们每周通电话。",
+   "end": 73.9,
+   "en": "We talk on the phone every week."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.4,
+   "orig_lang": "sv",
+   "orig_text": "I somras kom min mamma till Sverige.",
+   "answer_start": 82.3,
+   "answer_lang": "sv",
+   "answer_text": "I somras kom min mamma till Sverige.",
+   "zh": "去年夏天我妈妈来瑞典。",
+   "end": 85.74,
+   "en": "Last summer my mother came to Sweden."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.24,
+   "orig_lang": "sv",
+   "orig_text": "Vi åkte till Stockholm tillsammans.",
+   "answer_start": 94.5,
+   "answer_lang": "sv",
+   "answer_text": "Vi åkte till Stockholm tillsammans.",
+   "zh": "我们一起去了斯德哥尔摩。",
+   "end": 97.88,
+   "en": "We went to Stockholm together."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.38,
+   "orig_lang": "sv",
+   "orig_text": "Det var roligt att visa henne staden.",
+   "answer_start": 106.54,
+   "answer_lang": "sv",
+   "answer_text": "Det var roligt att visa henne staden.",
+   "zh": "带她看这座城市很开心。",
+   "end": 109.8,
+   "en": "It was fun to show her the city."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.3,
+   "orig_lang": "sv",
+   "orig_text": "Nästa år vill jag resa till Kina igen.",
+   "answer_start": 118.81,
+   "answer_lang": "sv",
+   "answer_text": "Nästa år vill jag resa till Kina igen.",
+   "zh": "明年我想再回中国。",
+   "end": 122.34,
+   "en": "Next year I want to travel to China again."
+  }
+ ]
+}

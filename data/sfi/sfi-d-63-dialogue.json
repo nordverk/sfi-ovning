@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":15.83,"end":24.54,"orig_text":"Hej, jag har just flyttat till Sverige. Vad ska jag göra först?","answer_text":"Du ska folkbokföra dig hos Skatteverket. Då registreras din adress och du kan få ett personnummer.","zh":"你好，我刚搬到瑞典，先做什么？—在税务局做人口登记，登记地址并可获得个人号码。","speaker":"prompt","direction":"sv->sv"},{"start":26.04,"answer_start":35.9,"end":43.49,"orig_text":"Hur lång tid tar det att få ett personnummer?","answer_text":"Det beror på din situation, men det tar ofta några veckor. Du får ett brev när det är klart.","zh":"获得个人号码要多久？—看情况，常常几周，办好会寄信。","speaker":"prompt","direction":"sv->sv"},{"start":44.99,"answer_start":58.22,"end":64.25,"orig_text":"Jag har bytt adress. Måste jag anmäla det?","answer_text":"Ja, du ska anmäla flytt inom en vecka, så att myndigheterna har rätt adress.","zh":"我换地址了，要申报吗？—要，一周内申报搬家，机构才有正确地址。","speaker":"prompt","direction":"sv->sv"},{"start":65.75,"answer_start":73.54,"end":82.61,"orig_text":"Vad är en deklaration?","answer_text":"Det är en redovisning av dina inkomster under året. De flesta får den förifylld och ska bara kontrollera den.","zh":"什么是报税表？—是全年收入申报，大多数人收到预填表，只需核对。","speaker":"prompt","direction":"sv->sv"},{"start":84.11,"answer_start":93.91,"end":102.36,"orig_text":"När ska deklarationen lämnas in?","answer_text":"Vanligtvis senast i början av maj. Det exakta datumet står i brevet eller på webbplatsen.","zh":"报税最迟何时交？—通常5月初，确切日期在信或网站上。","speaker":"prompt","direction":"sv->sv"},{"start":103.86,"answer_start":120.66,"end":128.31,"orig_text":"Jag tror att jag har betalat för mycket skatt. Får jag tillbaka pengar?","answer_text":"Om du har betalat för mycket får du skatteåterbäring. Den betalas ut till ditt bankkonto.","zh":"我好像税交多了，能退吗？—多交了会退税，打到你的银行账户。","speaker":"prompt","direction":"sv->sv"},{"start":129.81,"answer_start":138.19,"end":147.45,"orig_text":"Kan jag få ett id-kort hos er?","answer_text":"Ja, Skatteverket utfärdar id-kort för personer som är folkbokförda i Sverige. Du måste boka tid först.","zh":"能在你们这办身份证吗？—可以，税务局给在瑞典登记的人发身份证，要先预约。","speaker":"prompt","direction":"sv->sv"},{"start":148.95,"answer_start":164.39,"end":171.37,"orig_text":"Min arbetsgivare drar skatt från lönen. Är det rätt?","answer_text":"Ja, arbetsgivaren drar preliminärskatt varje månad och betalar in den till Skatteverket.","zh":"雇主从工资扣税，对吗？—对，雇主每月扣预缴税并交给税务局。","speaker":"prompt","direction":"sv->sv"},{"start":172.87,"answer_start":188.24,"end":194.2,"orig_text":"Jag har startat ett litet företag. Vad behöver jag göra?","answer_text":"Du ska registrera företaget och ansöka om F-skatt och momsregistrering.","zh":"我开了一家小公司，要做什么？—登记公司，申请 F-skatt 和增值税登记。","speaker":"prompt","direction":"sv->sv"},{"start":195.7,"answer_start":209.84,"end":216.34,"orig_text":"Tack för hjälpen. Var hittar jag mer information?","answer_text":"På skatteverket.se finns information på lätt svenska och på flera andra språk.","zh":"谢谢，在哪找更多信息？—skatteverket.se 有简单瑞典语和多种语言信息。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-63-dialogue",
+ "episode": 63,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在税务局 Skatteverket",
+ "title_sv": "Hos Skatteverket",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-63-dialogue.mp3",
+ "duration": 218.31,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag har just flyttat till Sverige. Vad ska jag göra först?",
+   "model_sv": "Du ska folkbokföra dig hos Skatteverket. Då registreras din adress och du kan få ett personnummer.",
+   "zh": "你好，我刚搬到瑞典，先做什么？—在税务局做人口登记，登记地址并可获得个人号码。",
+   "en": "Hi, I just moved to Sweden. What should I do first? — You must register with the Swedish Tax Agency. Then your address is registered and you can get a social security number."
+  },
+  {
+   "prompt_sv": "Hur lång tid tar det att få ett personnummer?",
+   "model_sv": "Det beror på din situation, men det tar ofta några veckor. Du får ett brev när det är klart.",
+   "zh": "获得个人号码要多久？—看情况，常常几周，办好会寄信。",
+   "en": "How long does it take to get a social security number? — It depends on your situation, but it often takes a few weeks. You will receive a letter when it is ready."
+  },
+  {
+   "prompt_sv": "Jag har bytt adress. Måste jag anmäla det?",
+   "model_sv": "Ja, du ska anmäla flytt inom en vecka, så att myndigheterna har rätt adress.",
+   "zh": "我换地址了，要申报吗？—要，一周内申报搬家，机构才有正确地址。",
+   "en": "I have changed my address. Do I have to report it? — Yes, you must report moving within a week, so that the authorities have the correct address."
+  },
+  {
+   "prompt_sv": "Vad är en deklaration?",
+   "model_sv": "Det är en redovisning av dina inkomster under året. De flesta får den förifylld och ska bara kontrollera den.",
+   "zh": "什么是报税表？—是全年收入申报，大多数人收到预填表，只需核对。",
+   "en": "What is a declaration? — It is a statement of your income during the year. Most people get it pre-filled and just have to check it."
+  },
+  {
+   "prompt_sv": "När ska deklarationen lämnas in?",
+   "model_sv": "Vanligtvis senast i början av maj. Det exakta datumet står i brevet eller på webbplatsen.",
+   "zh": "报税最迟何时交？—通常5月初，确切日期在信或网站上。",
+   "en": "When must the declaration be submitted? — Usually by the beginning of May at the latest. The exact date is in the letter or on the website."
+  },
+  {
+   "prompt_sv": "Jag tror att jag har betalat för mycket skatt. Får jag tillbaka pengar?",
+   "model_sv": "Om du har betalat för mycket får du skatteåterbäring. Den betalas ut till ditt bankkonto.",
+   "zh": "我好像税交多了，能退吗？—多交了会退税，打到你的银行账户。",
+   "en": "I think I have paid too much tax. Will I get a refund? — If you have paid too much, you will receive a tax refund. It is paid out to your bank account."
+  },
+  {
+   "prompt_sv": "Kan jag få ett id-kort hos er?",
+   "model_sv": "Ja, Skatteverket utfärdar id-kort för personer som är folkbokförda i Sverige. Du måste boka tid först.",
+   "zh": "能在你们这办身份证吗？—可以，税务局给在瑞典登记的人发身份证，要先预约。",
+   "en": "Can I get an ID card from you? — Yes, the Swedish Tax Agency issues ID cards for people registered in Sweden. You must make an appointment first."
+  },
+  {
+   "prompt_sv": "Min arbetsgivare drar skatt från lönen. Är det rätt?",
+   "model_sv": "Ja, arbetsgivaren drar preliminärskatt varje månad och betalar in den till Skatteverket.",
+   "zh": "雇主从工资扣税，对吗？—对，雇主每月扣预缴税并交给税务局。",
+   "en": "My employer deducts tax from the salary. Is that right? — Yes, the employer deducts preliminary tax every month and pays it to the Swedish Tax Agency."
+  },
+  {
+   "prompt_sv": "Jag har startat ett litet företag. Vad behöver jag göra?",
+   "model_sv": "Du ska registrera företaget och ansöka om F-skatt och momsregistrering.",
+   "zh": "我开了一家小公司，要做什么？—登记公司，申请 F-skatt 和增值税登记。",
+   "en": "I have started a small business. What do I need to do? — You must register the company and apply for F tax and VAT registration."
+  },
+  {
+   "prompt_sv": "Tack för hjälpen. Var hittar jag mer information?",
+   "model_sv": "På skatteverket.se finns information på lätt svenska och på flera andra språk.",
+   "zh": "谢谢，在哪找更多信息？—skatteverket.se 有简单瑞典语和多种语言信息。",
+   "en": "Thanks for the help. Where can I find more information? — At skatteverket.se, information is available in easy Swedish and in several other languages."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag har just flyttat till Sverige. Vad ska jag göra först?",
+   "answer_start": 15.83,
+   "answer_lang": "sv",
+   "answer_text": "Du ska folkbokföra dig hos Skatteverket. Då registreras din adress och du kan få ett personnummer.",
+   "zh": "你好，我刚搬到瑞典，先做什么？—在税务局做人口登记，登记地址并可获得个人号码。",
+   "end": 24.54,
+   "en": "Hi, I just moved to Sweden. What should I do first? — You must register with the Swedish Tax Agency. Then your address is registered and you can get a social security number."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.04,
+   "orig_lang": "sv",
+   "orig_text": "Hur lång tid tar det att få ett personnummer?",
+   "answer_start": 35.9,
+   "answer_lang": "sv",
+   "answer_text": "Det beror på din situation, men det tar ofta några veckor. Du får ett brev när det är klart.",
+   "zh": "获得个人号码要多久？—看情况，常常几周，办好会寄信。",
+   "end": 43.49,
+   "en": "How long does it take to get a social security number? — It depends on your situation, but it often takes a few weeks. You will receive a letter when it is ready."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.99,
+   "orig_lang": "sv",
+   "orig_text": "Jag har bytt adress. Måste jag anmäla det?",
+   "answer_start": 58.22,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du ska anmäla flytt inom en vecka, så att myndigheterna har rätt adress.",
+   "zh": "我换地址了，要申报吗？—要，一周内申报搬家，机构才有正确地址。",
+   "end": 64.25,
+   "en": "I have changed my address. Do I have to report it? — Yes, you must report moving within a week, so that the authorities have the correct address."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.75,
+   "orig_lang": "sv",
+   "orig_text": "Vad är en deklaration?",
+   "answer_start": 73.54,
+   "answer_lang": "sv",
+   "answer_text": "Det är en redovisning av dina inkomster under året. De flesta får den förifylld och ska bara kontrollera den.",
+   "zh": "什么是报税表？—是全年收入申报，大多数人收到预填表，只需核对。",
+   "end": 82.61,
+   "en": "What is a declaration? — It is a statement of your income during the year. Most people get it pre-filled and just have to check it."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.11,
+   "orig_lang": "sv",
+   "orig_text": "När ska deklarationen lämnas in?",
+   "answer_start": 93.91,
+   "answer_lang": "sv",
+   "answer_text": "Vanligtvis senast i början av maj. Det exakta datumet står i brevet eller på webbplatsen.",
+   "zh": "报税最迟何时交？—通常5月初，确切日期在信或网站上。",
+   "end": 102.36,
+   "en": "When must the declaration be submitted? — Usually by the beginning of May at the latest. The exact date is in the letter or on the website."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.86,
+   "orig_lang": "sv",
+   "orig_text": "Jag tror att jag har betalat för mycket skatt. Får jag tillbaka pengar?",
+   "answer_start": 120.66,
+   "answer_lang": "sv",
+   "answer_text": "Om du har betalat för mycket får du skatteåterbäring. Den betalas ut till ditt bankkonto.",
+   "zh": "我好像税交多了，能退吗？—多交了会退税，打到你的银行账户。",
+   "end": 128.31,
+   "en": "I think I have paid too much tax. Will I get a refund? — If you have paid too much, you will receive a tax refund. It is paid out to your bank account."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 129.81,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få ett id-kort hos er?",
+   "answer_start": 138.19,
+   "answer_lang": "sv",
+   "answer_text": "Ja, Skatteverket utfärdar id-kort för personer som är folkbokförda i Sverige. Du måste boka tid först.",
+   "zh": "能在你们这办身份证吗？—可以，税务局给在瑞典登记的人发身份证，要先预约。",
+   "end": 147.45,
+   "en": "Can I get an ID card from you? — Yes, the Swedish Tax Agency issues ID cards for people registered in Sweden. You must make an appointment first."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.95,
+   "orig_lang": "sv",
+   "orig_text": "Min arbetsgivare drar skatt från lönen. Är det rätt?",
+   "answer_start": 164.39,
+   "answer_lang": "sv",
+   "answer_text": "Ja, arbetsgivaren drar preliminärskatt varje månad och betalar in den till Skatteverket.",
+   "zh": "雇主从工资扣税，对吗？—对，雇主每月扣预缴税并交给税务局。",
+   "end": 171.37,
+   "en": "My employer deducts tax from the salary. Is that right? — Yes, the employer deducts preliminary tax every month and pays it to the Swedish Tax Agency."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 172.87,
+   "orig_lang": "sv",
+   "orig_text": "Jag har startat ett litet företag. Vad behöver jag göra?",
+   "answer_start": 188.24,
+   "answer_lang": "sv",
+   "answer_text": "Du ska registrera företaget och ansöka om F-skatt och momsregistrering.",
+   "zh": "我开了一家小公司，要做什么？—登记公司，申请 F-skatt 和增值税登记。",
+   "end": 194.2,
+   "en": "I have started a small business. What do I need to do? — You must register the company and apply for F tax and VAT registration."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 195.7,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen. Var hittar jag mer information?",
+   "answer_start": 209.84,
+   "answer_lang": "sv",
+   "answer_text": "På skatteverket.se finns information på lätt svenska och på flera andra språk.",
+   "zh": "谢谢，在哪找更多信息？—skatteverket.se 有简单瑞典语和多种语言信息。",
+   "end": 216.34,
+   "en": "Thanks for the help. Where can I find more information? — At skatteverket.se, information is available in easy Swedish and in several other languages."
+  }
+ ]
+}

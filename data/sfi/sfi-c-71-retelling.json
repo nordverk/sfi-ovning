@@ -11,52 +11,62 @@
   {
    "prompt_sv": "På måndagen gick Ali till Arbetsförmedlingen. Han ville söka jobb som kock.",
    "model_sv": "Ali gick till Arbetsförmedlingen för att söka jobb som kock.",
-   "zh": "周一Ali去就业局，想找厨师工作。"
+   "zh": "周一Ali去就业局，想找厨师工作。",
+   "en": "On Monday, Ali went to the Employment Agency. He wanted to apply for a job as a cook."
   },
   {
    "prompt_sv": "Han tog med sitt id-kort och skrev in sig. Personalen var vänlig.",
    "model_sv": "Han skrev in sig med sitt id-kort.",
-   "zh": "他带身份证登记，工作人员很友好。"
+   "zh": "他带身份证登记，工作人员很友好。",
+   "en": "He brought his ID card and signed in. The staff was friendly."
   },
   {
    "prompt_sv": "Sedan träffade han sin handläggare. De pratade om lediga jobb.",
    "model_sv": "Han träffade sin handläggare och pratade om jobb.",
-   "zh": "然后他见了经办人，谈了空缺工作。"
+   "zh": "然后他见了经办人，谈了空缺工作。",
+   "en": "Then he met with his case manager. They talked about open jobs."
   },
   {
    "prompt_sv": "På eftermiddagen gick Ali till kommunen. Han ansökte om förskola till sin dotter.",
    "model_sv": "På eftermiddagen ansökte han om förskola till sin dotter.",
-   "zh": "下午Ali去市政府，为女儿申请幼儿园。"
+   "zh": "下午Ali去市政府，为女儿申请幼儿园。",
+   "en": "In the afternoon, Ali went to the municipality. He applied for preschool for his daughter."
   },
   {
    "prompt_sv": "Han fyllde i en blankett. Det tog tio minuter.",
    "model_sv": "Han fyllde i en blankett på tio minuter.",
-   "zh": "他填了一张表，用了10分钟。"
+   "zh": "他填了一张表，用了10分钟。",
+   "en": "He filled out a form. It took ten minutes."
   },
   {
    "prompt_sv": "Sedan ringde han Försäkringskassan och frågade om barnbidrag.",
    "model_sv": "Sedan ringde han Försäkringskassan om barnbidrag.",
-   "zh": "然后他打给社保局，问儿童津贴。"
+   "zh": "然后他打给社保局，问儿童津贴。",
+   "en": "Then he called Försäkringskassan and asked about child support."
   },
   {
    "prompt_sv": "Kvinnan på telefonen förklarade långsamt. Ali förstod allt.",
    "model_sv": "Kvinnan förklarade långsamt och Ali förstod.",
-   "zh": "电话里的女士慢慢解释，Ali都懂了。"
+   "zh": "电话里的女士慢慢解释，Ali都懂了。",
+   "en": "The woman on the phone explained slowly. Ali understood everything."
   },
   {
    "prompt_sv": "På kvällen skickade Ali ett sms till sin lärare. Han berättade om dagen.",
    "model_sv": "På kvällen skickade han ett sms till läraren.",
-   "zh": "晚上Ali给老师发短信，讲了这一天。"
+   "zh": "晚上Ali给老师发短信，讲了这一天。",
+   "en": "In the evening, Ali sent a text message to his teacher. He told me about the day."
   },
   {
    "prompt_sv": "Ali var trött men glad. Nu visste han var han kunde få hjälp.",
    "model_sv": "Ali var trött men glad och visste var han fick hjälp.",
-   "zh": "Ali累但开心，现在知道在哪里能得到帮助。"
+   "zh": "Ali累但开心，现在知道在哪里能得到帮助。",
+   "en": "Ali was tired but happy. Now he knew where he could get help."
   },
   {
    "prompt_sv": "Nästa vecka ska han söka tre jobb och gå till skolan varje dag.",
    "model_sv": "Nästa vecka ska han söka jobb och gå till skolan.",
-   "zh": "下周他要找三份工作，每天去学校。"
+   "zh": "下周他要找三份工作，每天去学校。",
+   "en": "Next week he will apply for three jobs and go to school every day."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Ali gick till Arbetsförmedlingen för att söka jobb som kock.",
    "zh": "周一Ali去就业局，想找厨师工作。",
-   "end": 27.12
+   "end": 27.12,
+   "en": "On Monday, Ali went to the Employment Agency. He wanted to apply for a job as a cook."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Han skrev in sig med sitt id-kort.",
    "zh": "他带身份证登记，工作人员很友好。",
-   "end": 52.74
+   "end": 52.74,
+   "en": "He brought his ID card and signed in. The staff was friendly."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Han träffade sin handläggare och pratade om jobb.",
    "zh": "然后他见了经办人，谈了空缺工作。",
-   "end": 78.97
+   "end": 78.97,
+   "en": "Then he met with his case manager. They talked about open jobs."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "På eftermiddagen ansökte han om förskola till sin dotter.",
    "zh": "下午Ali去市政府，为女儿申请幼儿园。",
-   "end": 111.26
+   "end": 111.26,
+   "en": "In the afternoon, Ali went to the municipality. He applied for preschool for his daughter."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Han fyllde i en blankett på tio minuter.",
    "zh": "他填了一张表，用了10分钟。",
-   "end": 135.79
+   "end": 135.79,
+   "en": "He filled out a form. It took ten minutes."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Sedan ringde han Försäkringskassan om barnbidrag.",
    "zh": "然后他打给社保局，问儿童津贴。",
-   "end": 157.52
+   "end": 157.52,
+   "en": "Then he called Försäkringskassan and asked about child support."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Kvinnan förklarade långsamt och Ali förstod.",
    "zh": "电话里的女士慢慢解释，Ali都懂了。",
-   "end": 184.97
+   "end": 184.97,
+   "en": "The woman on the phone explained slowly. Ali understood everything."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "På kvällen skickade han ett sms till läraren.",
    "zh": "晚上Ali给老师发短信，讲了这一天。",
-   "end": 213.54
+   "end": 213.54,
+   "en": "In the evening, Ali sent a text message to his teacher. He told me about the day."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ali var trött men glad och visste var han fick hjälp.",
    "zh": "Ali累但开心，现在知道在哪里能得到帮助。",
-   "end": 239.76
+   "end": 239.76,
+   "en": "Ali was tired but happy. Now he knew where he could get help."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Nästa vecka ska han söka jobb och gå till skolan.",
    "zh": "下周他要找三份工作，每天去学校。",
-   "end": 261.09
+   "end": 261.09,
+   "en": "Next week he will apply for three jobs and go to school every day."
   }
  ]
 }

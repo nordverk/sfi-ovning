@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":12.33,"end":17.37,"orig_text":"Hej, min man har ramlat och kan inte stödja på foten.","answer_text":"Hej! När hände det, och har han mycket ont?","zh":"你好，我丈夫摔了，脚不能着地。—你好！什么时候发生的，很疼吗？","speaker":"prompt","direction":"sv->sv"},{"start":18.87,"answer_start":34.89,"end":41.27,"orig_text":"Det hände för en timme sedan. Foten är svullen och blå.","answer_text":"Då ska en läkare titta på den. Anmäl er här i luckan först.","zh":"一小时前。脚肿了发青。—医生要检查。先在这里登记。","speaker":"prompt","direction":"sv->sv"},{"start":42.77,"answer_start":58.4,"end":65.46,"orig_text":"Hur länge måste vi vänta? Det verkar vara många patienter här.","answer_text":"Det kan ta några timmar. De som är allvarligast sjuka får hjälp först.","zh":"要等多久？这里病人很多。—可能几小时。病情最重的先得到帮助。","speaker":"prompt","direction":"sv->sv"},{"start":66.96,"answer_start":77.54,"end":82.41,"orig_text":"Kan han få något mot smärtan medan vi väntar?","answer_text":"Ja, sjuksköterskan kan ge värktabletter om ni säger till.","zh":"等待时能给他止痛药吗？—可以，告诉护士就能给止痛片。","speaker":"prompt","direction":"sv->sv"},{"start":83.91,"answer_start":95.59,"end":100.58,"orig_text":"Ursäkta, han känner sig yr och illamående nu.","answer_text":"Säg till direkt om det blir värre, så kommer vi och tittar till honom.","zh":"不好意思，他现在头晕恶心。—加重立刻告诉我们，我们来查看。","speaker":"prompt","direction":"sv->sv"},{"start":102.08,"answer_start":114.41,"end":121.32,"orig_text":"När ska man ringa 112 i stället för att åka hit själv?","answer_text":"Ring 112 vid bröstsmärta, andningssvårigheter eller om någon är medvetslös.","zh":"什么时候该打112而不是自己来？—胸痛、呼吸困难或有人昏迷时打112。","speaker":"prompt","direction":"sv->sv"},{"start":122.82,"answer_start":140.91,"end":145.91,"orig_text":"Läkaren sa att foten inte är bruten, bara stukad. Vad gör vi hemma?","answer_text":"Vila, ha foten högt och använd kryckor i några dagar.","zh":"医生说脚没骨折，只是扭伤。在家怎么办？—休息、抬高脚、用几天拐杖。","speaker":"prompt","direction":"sv->sv"},{"start":147.41,"answer_start":157.47,"end":162.36,"orig_text":"Behöver han sjukskriva sig från arbetet?","answer_text":"Ja, läkaren skriver ett intyg för en vecka till att börja med.","zh":"他需要请病假吗？—需要，医生先开一周证明。","speaker":"prompt","direction":"sv->sv"},{"start":163.86,"answer_start":175.22,"end":181.41,"orig_text":"Om svullnaden inte går ner, vart ska vi vända oss då?","answer_text":"Då kontaktar ni vårdcentralen, eller ringer 1177 för råd.","zh":"如果肿胀不消，找谁？—联系诊所，或打1177咨询。","speaker":"prompt","direction":"sv->sv"},{"start":182.91,"answer_start":193.23,"end":201.1,"orig_text":"Tack för hjälpen, även om väntan var lång.","answer_text":"Varsågod. Det viktigaste är att det inte var en fraktur. Krya på er!","zh":"谢谢帮忙，虽然等了很久。—不客气。最重要的是没骨折。祝康复！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-43-dialogue",
+ "episode": 43,
+ "mode": "dialogue",
+ "title_zh": "情景问答：急诊与112",
+ "title_sv": "På akuten",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-43-dialogue.mp3",
+ "duration": 203.06,
+ "turns": [
+  {
+   "prompt_sv": "Hej, min man har ramlat och kan inte stödja på foten.",
+   "model_sv": "Hej! När hände det, och har han mycket ont?",
+   "zh": "你好，我丈夫摔了，脚不能着地。—你好！什么时候发生的，很疼吗？",
+   "en": "Hello, my husband has fallen and cannot support his foot. — Hello! When did it happen, and is he in a lot of pain?"
+  },
+  {
+   "prompt_sv": "Det hände för en timme sedan. Foten är svullen och blå.",
+   "model_sv": "Då ska en läkare titta på den. Anmäl er här i luckan först.",
+   "zh": "一小时前。脚肿了发青。—医生要检查。先在这里登记。",
+   "en": "It happened an hour ago. The foot is swollen and blue. — Then a doctor should look at it. Register here in the slot first."
+  },
+  {
+   "prompt_sv": "Hur länge måste vi vänta? Det verkar vara många patienter här.",
+   "model_sv": "Det kan ta några timmar. De som är allvarligast sjuka får hjälp först.",
+   "zh": "要等多久？这里病人很多。—可能几小时。病情最重的先得到帮助。",
+   "en": "How long do we have to wait? There seem to be a lot of patients here. — It may take a few hours. Those who are most seriously ill get help first."
+  },
+  {
+   "prompt_sv": "Kan han få något mot smärtan medan vi väntar?",
+   "model_sv": "Ja, sjuksköterskan kan ge värktabletter om ni säger till.",
+   "zh": "等待时能给他止痛药吗？—可以，告诉护士就能给止痛片。",
+   "en": "Can he get something for the pain while we wait? — Yes, the nurse can give painkillers if you let us know."
+  },
+  {
+   "prompt_sv": "Ursäkta, han känner sig yr och illamående nu.",
+   "model_sv": "Säg till direkt om det blir värre, så kommer vi och tittar till honom.",
+   "zh": "不好意思，他现在头晕恶心。—加重立刻告诉我们，我们来查看。",
+   "en": "Sorry, he's feeling dizzy and nauseous now. — Let me know right away if it gets worse, and we'll come and see him."
+  },
+  {
+   "prompt_sv": "När ska man ringa 112 i stället för att åka hit själv?",
+   "model_sv": "Ring 112 vid bröstsmärta, andningssvårigheter eller om någon är medvetslös.",
+   "zh": "什么时候该打112而不是自己来？—胸痛、呼吸困难或有人昏迷时打112。",
+   "en": "When should you call 112 instead of going here yourself? — Call 112 if you have chest pain, breathing difficulties or if someone is unconscious."
+  },
+  {
+   "prompt_sv": "Läkaren sa att foten inte är bruten, bara stukad. Vad gör vi hemma?",
+   "model_sv": "Vila, ha foten högt och använd kryckor i några dagar.",
+   "zh": "医生说脚没骨折，只是扭伤。在家怎么办？—休息、抬高脚、用几天拐杖。",
+   "en": "The doctor said the foot is not broken, just sprained. What do we do at home? — Rest, keep the foot elevated and use crutches for a few days."
+  },
+  {
+   "prompt_sv": "Behöver han sjukskriva sig från arbetet?",
+   "model_sv": "Ja, läkaren skriver ett intyg för en vecka till att börja med.",
+   "zh": "他需要请病假吗？—需要，医生先开一周证明。",
+   "en": "Does he need to take sick leave from work? — Yes, the doctor writes a certificate for one week to begin with."
+  },
+  {
+   "prompt_sv": "Om svullnaden inte går ner, vart ska vi vända oss då?",
+   "model_sv": "Då kontaktar ni vårdcentralen, eller ringer 1177 för råd.",
+   "zh": "如果肿胀不消，找谁？—联系诊所，或打1177咨询。",
+   "en": "If the swelling doesn't go down, where do we turn? — Then contact the health center, or call 1177 for advice."
+  },
+  {
+   "prompt_sv": "Tack för hjälpen, även om väntan var lång.",
+   "model_sv": "Varsågod. Det viktigaste är att det inte var en fraktur. Krya på er!",
+   "zh": "谢谢帮忙，虽然等了很久。—不客气。最重要的是没骨折。祝康复！",
+   "en": "Thanks for the help, even if the wait was long. — Go ahead. The most important thing is that it was not a fracture. Hurry up!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, min man har ramlat och kan inte stödja på foten.",
+   "answer_start": 12.33,
+   "answer_lang": "sv",
+   "answer_text": "Hej! När hände det, och har han mycket ont?",
+   "zh": "你好，我丈夫摔了，脚不能着地。—你好！什么时候发生的，很疼吗？",
+   "end": 17.37,
+   "en": "Hello, my husband has fallen and cannot support his foot. — Hello! When did it happen, and is he in a lot of pain?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.87,
+   "orig_lang": "sv",
+   "orig_text": "Det hände för en timme sedan. Foten är svullen och blå.",
+   "answer_start": 34.89,
+   "answer_lang": "sv",
+   "answer_text": "Då ska en läkare titta på den. Anmäl er här i luckan först.",
+   "zh": "一小时前。脚肿了发青。—医生要检查。先在这里登记。",
+   "end": 41.27,
+   "en": "It happened an hour ago. The foot is swollen and blue. — Then a doctor should look at it. Register here in the slot first."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.77,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge måste vi vänta? Det verkar vara många patienter här.",
+   "answer_start": 58.4,
+   "answer_lang": "sv",
+   "answer_text": "Det kan ta några timmar. De som är allvarligast sjuka får hjälp först.",
+   "zh": "要等多久？这里病人很多。—可能几小时。病情最重的先得到帮助。",
+   "end": 65.46,
+   "en": "How long do we have to wait? There seem to be a lot of patients here. — It may take a few hours. Those who are most seriously ill get help first."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.96,
+   "orig_lang": "sv",
+   "orig_text": "Kan han få något mot smärtan medan vi väntar?",
+   "answer_start": 77.54,
+   "answer_lang": "sv",
+   "answer_text": "Ja, sjuksköterskan kan ge värktabletter om ni säger till.",
+   "zh": "等待时能给他止痛药吗？—可以，告诉护士就能给止痛片。",
+   "end": 82.41,
+   "en": "Can he get something for the pain while we wait? — Yes, the nurse can give painkillers if you let us know."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.91,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, han känner sig yr och illamående nu.",
+   "answer_start": 95.59,
+   "answer_lang": "sv",
+   "answer_text": "Säg till direkt om det blir värre, så kommer vi och tittar till honom.",
+   "zh": "不好意思，他现在头晕恶心。—加重立刻告诉我们，我们来查看。",
+   "end": 100.58,
+   "en": "Sorry, he's feeling dizzy and nauseous now. — Let me know right away if it gets worse, and we'll come and see him."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.08,
+   "orig_lang": "sv",
+   "orig_text": "När ska man ringa 112 i stället för att åka hit själv?",
+   "answer_start": 114.41,
+   "answer_lang": "sv",
+   "answer_text": "Ring 112 vid bröstsmärta, andningssvårigheter eller om någon är medvetslös.",
+   "zh": "什么时候该打112而不是自己来？—胸痛、呼吸困难或有人昏迷时打112。",
+   "end": 121.32,
+   "en": "When should you call 112 instead of going here yourself? — Call 112 if you have chest pain, breathing difficulties or if someone is unconscious."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.82,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren sa att foten inte är bruten, bara stukad. Vad gör vi hemma?",
+   "answer_start": 140.91,
+   "answer_lang": "sv",
+   "answer_text": "Vila, ha foten högt och använd kryckor i några dagar.",
+   "zh": "医生说脚没骨折，只是扭伤。在家怎么办？—休息、抬高脚、用几天拐杖。",
+   "end": 145.91,
+   "en": "The doctor said the foot is not broken, just sprained. What do we do at home? — Rest, keep the foot elevated and use crutches for a few days."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.41,
+   "orig_lang": "sv",
+   "orig_text": "Behöver han sjukskriva sig från arbetet?",
+   "answer_start": 157.47,
+   "answer_lang": "sv",
+   "answer_text": "Ja, läkaren skriver ett intyg för en vecka till att börja med.",
+   "zh": "他需要请病假吗？—需要，医生先开一周证明。",
+   "end": 162.36,
+   "en": "Does he need to take sick leave from work? — Yes, the doctor writes a certificate for one week to begin with."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 163.86,
+   "orig_lang": "sv",
+   "orig_text": "Om svullnaden inte går ner, vart ska vi vända oss då?",
+   "answer_start": 175.22,
+   "answer_lang": "sv",
+   "answer_text": "Då kontaktar ni vårdcentralen, eller ringer 1177 för råd.",
+   "zh": "如果肿胀不消，找谁？—联系诊所，或打1177咨询。",
+   "end": 181.41,
+   "en": "If the swelling doesn't go down, where do we turn? — Then contact the health center, or call 1177 for advice."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 182.91,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen, även om väntan var lång.",
+   "answer_start": 193.23,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod. Det viktigaste är att det inte var en fraktur. Krya på er!",
+   "zh": "谢谢帮忙，虽然等了很久。—不客气。最重要的是没骨折。祝康复！",
+   "end": 201.1,
+   "en": "Thanks for the help, even if the wait was long. — Go ahead. The most important thing is that it was not a fracture. Hurry up!"
+  }
+ ]
+}

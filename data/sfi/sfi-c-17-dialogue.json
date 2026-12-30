@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Ursäkta, var är stationen?",
    "model_sv": "Stationen är rakt fram, sedan till vänster.",
-   "zh": "请问车站在哪里？—车站直走，然后左转。"
+   "zh": "请问车站在哪里？—车站直走，然后左转。",
+   "en": "Excuse me, where is the station? — The station is straight ahead, then to the left."
   },
   {
    "prompt_sv": "Är det långt till centrum?",
    "model_sv": "Nej, det är tio minuter att gå.",
-   "zh": "到市中心远吗？—不远，走路十分钟。"
+   "zh": "到市中心远吗？—不远，走路十分钟。",
+   "en": "Is it far to the city center? — No, it's ten minutes to walk."
   },
   {
    "prompt_sv": "Var ligger apoteket?",
    "model_sv": "Apoteket ligger bredvid banken.",
-   "zh": "药房在哪里？—药房在银行旁边。"
+   "zh": "药房在哪里？—药房在银行旁边。",
+   "en": "Where is the pharmacy? — The pharmacy is next to the bank."
   },
   {
    "prompt_sv": "Hur kommer jag till skolan?",
    "model_sv": "Ta buss nummer tre och gå av vid torget.",
-   "zh": "我怎么去学校？—坐三路公交，在广场下车。"
+   "zh": "我怎么去学校？—坐三路公交，在广场下车。",
+   "en": "How do I get to school? — Take bus number three and get off at the square."
   },
   {
    "prompt_sv": "Finns det en affär här nära?",
    "model_sv": "Ja, det finns en affär på nästa gata.",
-   "zh": "附近有商店吗？—有，下一条街有商店。"
+   "zh": "附近有商店吗？—有，下一条街有商店。",
+   "en": "Is there a store near here? — Yes, there is a shop on the next street."
   },
   {
    "prompt_sv": "Är biblioteket öppet i dag?",
    "model_sv": "Ja, det är öppet till klockan sex.",
-   "zh": "图书馆今天开门吗？—开，开到六点。"
+   "zh": "图书馆今天开门吗？—开，开到六点。",
+   "en": "Is the library open today? — Yes, it's open until six o'clock."
   },
   {
    "prompt_sv": "Kan du visa på kartan?",
    "model_sv": "Ja, vi är här och sjukhuset är där.",
-   "zh": "你能在地图上指一下吗？—可以，我们在这里，医院在那里。"
+   "zh": "你能在地图上指一下吗？—可以，我们在这里，医院在那里。",
+   "en": "Can you show on the map? — Yes, we are here and the hospital is there."
   },
   {
    "prompt_sv": "Går jag rätt väg till parken?",
    "model_sv": "Ja, parken är bakom skolan.",
-   "zh": "我去公园走对了吗？—对，公园在学校后面。"
+   "zh": "我去公园走对了吗？—对，公园在学校后面。",
+   "en": "Am I going the right way to the park? — Yes, the park is behind the school."
   },
   {
    "prompt_sv": "Var är toaletten?",
    "model_sv": "Toaletten är längst in till höger.",
-   "zh": "洗手间在哪里？—洗手间在最里面右边。"
+   "zh": "洗手间在哪里？—洗手间在最里面右边。",
+   "en": "Where is the restroom? — The toilet is on the far right."
   },
   {
    "prompt_sv": "Tack för hjälpen!",
    "model_sv": "Ingen orsak!",
-   "zh": "谢谢帮忙！—不客气！"
+   "zh": "谢谢帮忙！—不客气！",
+   "en": "Thanks for the help! — No reason!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Stationen är rakt fram, sedan till vänster.",
    "zh": "请问车站在哪里？—车站直走，然后左转。",
-   "end": 13.05
+   "end": 13.05,
+   "en": "Excuse me, where is the station? — The station is straight ahead, then to the left."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej, det är tio minuter att gå.",
    "zh": "到市中心远吗？—不远，走路十分钟。",
-   "end": 25.15
+   "end": 25.15,
+   "en": "Is it far to the city center? — No, it's ten minutes to walk."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Apoteket ligger bredvid banken.",
    "zh": "药房在哪里？—药房在银行旁边。",
-   "end": 37.95
+   "end": 37.95,
+   "en": "Where is the pharmacy? — The pharmacy is next to the bank."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ta buss nummer tre och gå av vid torget.",
    "zh": "我怎么去学校？—坐三路公交，在广场下车。",
-   "end": 50.74
+   "end": 50.74,
+   "en": "How do I get to school? — Take bus number three and get off at the square."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, det finns en affär på nästa gata.",
    "zh": "附近有商店吗？—有，下一条街有商店。",
-   "end": 63.88
+   "end": 63.88,
+   "en": "Is there a store near here? — Yes, there is a shop on the next street."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, det är öppet till klockan sex.",
    "zh": "图书馆今天开门吗？—开，开到六点。",
-   "end": 77.74
+   "end": 77.74,
+   "en": "Is the library open today? — Yes, it's open until six o'clock."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, vi är här och sjukhuset är där.",
    "zh": "你能在地图上指一下吗？—可以，我们在这里，医院在那里。",
-   "end": 90.93
+   "end": 90.93,
+   "en": "Can you show on the map? — Yes, we are here and the hospital is there."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, parken är bakom skolan.",
    "zh": "我去公园走对了吗？—对，公园在学校后面。",
-   "end": 103.8
+   "end": 103.8,
+   "en": "Am I going the right way to the park? — Yes, the park is behind the school."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Toaletten är längst in till höger.",
    "zh": "洗手间在哪里？—洗手间在最里面右边。",
-   "end": 116.18
+   "end": 116.18,
+   "en": "Where is the restroom? — The toilet is on the far right."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ingen orsak!",
    "zh": "谢谢帮忙！—不客气！",
-   "end": 126.49
+   "end": 126.49,
+   "en": "Thanks for the help! — No reason!"
   }
  ]
 }

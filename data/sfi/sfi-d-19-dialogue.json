@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":15.5,"end":21.41,"orig_text":"Kan vi prata lite? Jag blev ledsen av det du sa i går.","answer_text":"Förlåt, det var inte meningen. Vad var det som kändes fel?","zh":"能谈谈吗？昨天你说的话让我难过。—对不起，无意的，哪里不对？","speaker":"prompt","direction":"sv->sv"},{"start":22.91,"answer_start":33.48,"end":39.2,"orig_text":"Du lämnar ofta disken till mig efter ditt pass.","answer_text":"Det har du rätt i. Jag ska bli bättre på att städa efter mig.","zh":"你下班常把碗留给我洗。—你说得对，我会收拾干净。","speaker":"prompt","direction":"sv->sv"},{"start":40.7,"answer_start":51.99,"end":56.59,"orig_text":"Jag tycker att vi fördelar arbetet orättvist.","answer_text":"Låt oss göra en lista så att det blir tydligt vem som gör vad.","zh":"我觉得分工不公平。—我们列清单，明确谁做什么。","speaker":"prompt","direction":"sv->sv"},{"start":58.09,"answer_start":68.61,"end":74.85,"orig_text":"Varför fick du ledigt på lördag men inte jag?","answer_text":"Jag ansökte tidigare. Nästa gång kan du ansöka först.","zh":"为何你周六能休我不能？—我申请早，下次你先申请。","speaker":"prompt","direction":"sv->sv"},{"start":76.35,"answer_start":86.08,"end":91.58,"orig_text":"Jag känner att du avbryter mig på mötena.","answer_text":"Tack för att du säger det. Jag ska försöka lyssna färdigt.","zh":"开会时你总打断我。—谢谢提醒，我会听完。","speaker":"prompt","direction":"sv->sv"},{"start":93.08,"answer_start":103.53,"end":108.16,"orig_text":"Om vi inte kan lösa det själva, vad gör vi då?","answer_text":"Då pratar vi med chefen tillsammans, det brukar hjälpa.","zh":"我们自己解决不了怎么办？—一起找经理，通常有用。","speaker":"prompt","direction":"sv->sv"},{"start":109.66,"answer_start":121.66,"end":126.89,"orig_text":"Förlåt att jag höjde rösten förut, jag var stressad.","answer_text":"Det är okej. Jag förstår att det var mycket att göra.","zh":"抱歉刚才声音大了，我压力大。—没事，我理解当时很忙。","speaker":"prompt","direction":"sv->sv"},{"start":128.39,"answer_start":138.78,"end":144.42,"orig_text":"Kan du visa mig hur du vill att det ska göras?","answer_text":"Ja, titta här. Så här gör vi enligt rutinen.","zh":"能演示你希望怎么做吗？—好，看，按流程这样做。","speaker":"prompt","direction":"sv->sv"},{"start":145.92,"answer_start":159.28,"end":165.16,"orig_text":"Jag tycker om att arbeta med dig, men vi måste kommunicera bättre.","answer_text":"Jag håller med. Ska vi ta en kort avstämning varje måndag?","zh":"我喜欢和你共事，但沟通要更好。—同意，每周一短碰头？","speaker":"prompt","direction":"sv->sv"},{"start":166.66,"answer_start":177.43,"end":183.39,"orig_text":"Bra att vi kunde prata om det lugnt och sakligt.","answer_text":"Ja, nu känns det mycket bättre. Tack för samtalet!","zh":"能冷静谈真好。—是，现在好多了，谢谢谈话！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-19-dialogue",
+ "episode": 19,
+ "mode": "dialogue",
+ "title_zh": "情景问答：同事冲突",
+ "title_sv": "Konflikt med en kollega",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-19-dialogue.mp3",
+ "duration": 185.35,
+ "turns": [
+  {
+   "prompt_sv": "Kan vi prata lite? Jag blev ledsen av det du sa i går.",
+   "model_sv": "Förlåt, det var inte meningen. Vad var det som kändes fel?",
+   "zh": "能谈谈吗？昨天你说的话让我难过。—对不起，无意的，哪里不对？",
+   "en": "Can we talk a little? I was saddened by what you said yesterday. — Sorry, didn't mean to. What felt wrong?"
+  },
+  {
+   "prompt_sv": "Du lämnar ofta disken till mig efter ditt pass.",
+   "model_sv": "Det har du rätt i. Jag ska bli bättre på att städa efter mig.",
+   "zh": "你下班常把碗留给我洗。—你说得对，我会收拾干净。",
+   "en": "You often leave the dishes to me after your session. — You're right. I'll get better at cleaning up after myself."
+  },
+  {
+   "prompt_sv": "Jag tycker att vi fördelar arbetet orättvist.",
+   "model_sv": "Låt oss göra en lista så att det blir tydligt vem som gör vad.",
+   "zh": "我觉得分工不公平。—我们列清单，明确谁做什么。",
+   "en": "I think we distribute the work unfairly. — Let's make a list so it's clear who does what."
+  },
+  {
+   "prompt_sv": "Varför fick du ledigt på lördag men inte jag?",
+   "model_sv": "Jag ansökte tidigare. Nästa gång kan du ansöka först.",
+   "zh": "为何你周六能休我不能？—我申请早，下次你先申请。",
+   "en": "Why did you get Saturday off but I didn't? — I applied earlier. Next time you can apply first."
+  },
+  {
+   "prompt_sv": "Jag känner att du avbryter mig på mötena.",
+   "model_sv": "Tack för att du säger det. Jag ska försöka lyssna färdigt.",
+   "zh": "开会时你总打断我。—谢谢提醒，我会听完。",
+   "en": "I feel like you're interrupting me in the meetings. — Thanks for saying that. I'll try to finish listening."
+  },
+  {
+   "prompt_sv": "Om vi inte kan lösa det själva, vad gör vi då?",
+   "model_sv": "Då pratar vi med chefen tillsammans, det brukar hjälpa.",
+   "zh": "我们自己解决不了怎么办？—一起找经理，通常有用。",
+   "en": "If we can't solve it ourselves, what do we do? — Then we talk to the manager together, it usually helps."
+  },
+  {
+   "prompt_sv": "Förlåt att jag höjde rösten förut, jag var stressad.",
+   "model_sv": "Det är okej. Jag förstår att det var mycket att göra.",
+   "zh": "抱歉刚才声音大了，我压力大。—没事，我理解当时很忙。",
+   "en": "Sorry I raised my voice earlier, I was stressed. — It's okay. I understand that there was a lot to do."
+  },
+  {
+   "prompt_sv": "Kan du visa mig hur du vill att det ska göras?",
+   "model_sv": "Ja, titta här. Så här gör vi enligt rutinen.",
+   "zh": "能演示你希望怎么做吗？—好，看，按流程这样做。",
+   "en": "Can you show me how you want it done? — Yes, look here. This is how we do it according to the routine."
+  },
+  {
+   "prompt_sv": "Jag tycker om att arbeta med dig, men vi måste kommunicera bättre.",
+   "model_sv": "Jag håller med. Ska vi ta en kort avstämning varje måndag?",
+   "zh": "我喜欢和你共事，但沟通要更好。—同意，每周一短碰头？",
+   "en": "I enjoy working with you, but we need to communicate better. — I agree. Shall we take a short reconciliation every Monday?"
+  },
+  {
+   "prompt_sv": "Bra att vi kunde prata om det lugnt och sakligt.",
+   "model_sv": "Ja, nu känns det mycket bättre. Tack för samtalet!",
+   "zh": "能冷静谈真好。—是，现在好多了，谢谢谈话！",
+   "en": "Good that we could talk about it calmly and matter-of-factly. — Yes, now it feels much better. Thanks for the conversation!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Kan vi prata lite? Jag blev ledsen av det du sa i går.",
+   "answer_start": 15.5,
+   "answer_lang": "sv",
+   "answer_text": "Förlåt, det var inte meningen. Vad var det som kändes fel?",
+   "zh": "能谈谈吗？昨天你说的话让我难过。—对不起，无意的，哪里不对？",
+   "end": 21.41,
+   "en": "Can we talk a little? I was saddened by what you said yesterday. — Sorry, didn't mean to. What felt wrong?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 22.91,
+   "orig_lang": "sv",
+   "orig_text": "Du lämnar ofta disken till mig efter ditt pass.",
+   "answer_start": 33.48,
+   "answer_lang": "sv",
+   "answer_text": "Det har du rätt i. Jag ska bli bättre på att städa efter mig.",
+   "zh": "你下班常把碗留给我洗。—你说得对，我会收拾干净。",
+   "end": 39.2,
+   "en": "You often leave the dishes to me after your session. — You're right. I'll get better at cleaning up after myself."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.7,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker att vi fördelar arbetet orättvist.",
+   "answer_start": 51.99,
+   "answer_lang": "sv",
+   "answer_text": "Låt oss göra en lista så att det blir tydligt vem som gör vad.",
+   "zh": "我觉得分工不公平。—我们列清单，明确谁做什么。",
+   "end": 56.59,
+   "en": "I think we distribute the work unfairly. — Let's make a list so it's clear who does what."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.09,
+   "orig_lang": "sv",
+   "orig_text": "Varför fick du ledigt på lördag men inte jag?",
+   "answer_start": 68.61,
+   "answer_lang": "sv",
+   "answer_text": "Jag ansökte tidigare. Nästa gång kan du ansöka först.",
+   "zh": "为何你周六能休我不能？—我申请早，下次你先申请。",
+   "end": 74.85,
+   "en": "Why did you get Saturday off but I didn't? — I applied earlier. Next time you can apply first."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.35,
+   "orig_lang": "sv",
+   "orig_text": "Jag känner att du avbryter mig på mötena.",
+   "answer_start": 86.08,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du säger det. Jag ska försöka lyssna färdigt.",
+   "zh": "开会时你总打断我。—谢谢提醒，我会听完。",
+   "end": 91.58,
+   "en": "I feel like you're interrupting me in the meetings. — Thanks for saying that. I'll try to finish listening."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 93.08,
+   "orig_lang": "sv",
+   "orig_text": "Om vi inte kan lösa det själva, vad gör vi då?",
+   "answer_start": 103.53,
+   "answer_lang": "sv",
+   "answer_text": "Då pratar vi med chefen tillsammans, det brukar hjälpa.",
+   "zh": "我们自己解决不了怎么办？—一起找经理，通常有用。",
+   "end": 108.16,
+   "en": "If we can't solve it ourselves, what do we do? — Then we talk to the manager together, it usually helps."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.66,
+   "orig_lang": "sv",
+   "orig_text": "Förlåt att jag höjde rösten förut, jag var stressad.",
+   "answer_start": 121.66,
+   "answer_lang": "sv",
+   "answer_text": "Det är okej. Jag förstår att det var mycket att göra.",
+   "zh": "抱歉刚才声音大了，我压力大。—没事，我理解当时很忙。",
+   "end": 126.89,
+   "en": "Sorry I raised my voice earlier, I was stressed. — It's okay. I understand that there was a lot to do."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.39,
+   "orig_lang": "sv",
+   "orig_text": "Kan du visa mig hur du vill att det ska göras?",
+   "answer_start": 138.78,
+   "answer_lang": "sv",
+   "answer_text": "Ja, titta här. Så här gör vi enligt rutinen.",
+   "zh": "能演示你希望怎么做吗？—好，看，按流程这样做。",
+   "end": 144.42,
+   "en": "Can you show me how you want it done? — Yes, look here. This is how we do it according to the routine."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 145.92,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker om att arbeta med dig, men vi måste kommunicera bättre.",
+   "answer_start": 159.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag håller med. Ska vi ta en kort avstämning varje måndag?",
+   "zh": "我喜欢和你共事，但沟通要更好。—同意，每周一短碰头？",
+   "end": 165.16,
+   "en": "I enjoy working with you, but we need to communicate better. — I agree. Shall we take a short reconciliation every Monday?"
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 166.66,
+   "orig_lang": "sv",
+   "orig_text": "Bra att vi kunde prata om det lugnt och sakligt.",
+   "answer_start": 177.43,
+   "answer_lang": "sv",
+   "answer_text": "Ja, nu känns det mycket bättre. Tack för samtalet!",
+   "zh": "能冷静谈真好。—是，现在好多了，谢谢谈话！",
+   "end": 183.39,
+   "en": "Good that we could talk about it calmly and matter-of-factly. — Yes, now it feels much better. Thanks for the conversation!"
+  }
+ ]
+}

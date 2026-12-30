@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.37,"end":12.57,"orig_text":"Jag sover sju eller åtta timmar varje natt.","answer_text":"Jag sover sju eller åtta timmar varje natt.","zh":"我每晚睡七八个小时。","speaker":"prompt","direction":"sv->sv"},{"start":14.07,"answer_start":22.54,"end":26.98,"orig_text":"På morgonen äter jag frukost med ägg och bröd.","answer_text":"På morgonen äter jag frukost med ägg och bröd.","zh":"早上我吃鸡蛋和面包当早餐。","speaker":"prompt","direction":"sv->sv"},{"start":28.48,"answer_start":36.44,"end":40.16,"orig_text":"Jag promenerar trettio minuter varje dag.","answer_text":"Jag promenerar trettio minuter varje dag.","zh":"我每天散步三十分钟。","speaker":"prompt","direction":"sv->sv"},{"start":41.66,"answer_start":51.19,"end":55.63,"orig_text":"Vi äter grönsaker och fisk flera gånger i veckan.","answer_text":"Vi äter grönsaker och fisk flera gånger i veckan.","zh":"我们每周吃好几次蔬菜和鱼。","speaker":"prompt","direction":"sv->sv"},{"start":57.13,"answer_start":66.45,"end":71.13,"orig_text":"Jag dricker vatten, inte läsk, på vardagar.","answer_text":"Jag dricker vatten, inte läsk, på vardagar.","zh":"工作日我喝水，不喝汽水。","speaker":"prompt","direction":"sv->sv"},{"start":72.63,"answer_start":79.59,"end":82.68,"orig_text":"När jag är trött vilar jag en stund.","answer_text":"När jag är trött vilar jag en stund.","zh":"累的时候我休息一会儿。","speaker":"prompt","direction":"sv->sv"},{"start":84.18,"answer_start":92.15,"end":96.03,"orig_text":"Barnen leker ute och rör på sig mycket.","answer_text":"Barnen leker ute och rör på sig mycket.","zh":"孩子们在外面玩，活动很多。","speaker":"prompt","direction":"sv->sv"},{"start":97.53,"answer_start":104.64,"end":107.95,"orig_text":"Jag tvättar händerna före maten.","answer_text":"Jag tvättar händerna före maten.","zh":"饭前我洗手。","speaker":"prompt","direction":"sv->sv"},{"start":109.45,"answer_start":117.32,"end":121.11,"orig_text":"På helgen cyklar vi till skogen tillsammans.","answer_text":"På helgen cyklar vi till skogen tillsammans.","zh":"周末我们一起骑车去森林。","speaker":"prompt","direction":"sv->sv"},{"start":122.61,"answer_start":131.23,"end":135.52,"orig_text":"Det är viktigt att må bra i kroppen och i huvudet.","answer_text":"Det är viktigt att må bra i kroppen och i huvudet.","zh":"身体和心情都好很重要。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-35-shadowing",
+ "episode": 35,
+ "mode": "shadowing",
+ "title_zh": "跟读：每天保持健康",
+ "title_sv": "Må bra varje dag",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-35-shadowing.mp3",
+ "duration": 137.49,
+ "turns": [
+  {
+   "prompt_sv": "Jag sover sju eller åtta timmar varje natt.",
+   "model_sv": "Jag sover sju eller åtta timmar varje natt.",
+   "zh": "我每晚睡七八个小时。",
+   "en": "I sleep seven or eight hours every night."
+  },
+  {
+   "prompt_sv": "På morgonen äter jag frukost med ägg och bröd.",
+   "model_sv": "På morgonen äter jag frukost med ägg och bröd.",
+   "zh": "早上我吃鸡蛋和面包当早餐。",
+   "en": "In the morning I eat breakfast with eggs and bread."
+  },
+  {
+   "prompt_sv": "Jag promenerar trettio minuter varje dag.",
+   "model_sv": "Jag promenerar trettio minuter varje dag.",
+   "zh": "我每天散步三十分钟。",
+   "en": "I walk thirty minutes every day."
+  },
+  {
+   "prompt_sv": "Vi äter grönsaker och fisk flera gånger i veckan.",
+   "model_sv": "Vi äter grönsaker och fisk flera gånger i veckan.",
+   "zh": "我们每周吃好几次蔬菜和鱼。",
+   "en": "We eat vegetables and fish several times a week."
+  },
+  {
+   "prompt_sv": "Jag dricker vatten, inte läsk, på vardagar.",
+   "model_sv": "Jag dricker vatten, inte läsk, på vardagar.",
+   "zh": "工作日我喝水，不喝汽水。",
+   "en": "I drink water, not soda, on weekdays."
+  },
+  {
+   "prompt_sv": "När jag är trött vilar jag en stund.",
+   "model_sv": "När jag är trött vilar jag en stund.",
+   "zh": "累的时候我休息一会儿。",
+   "en": "When I'm tired, I rest for a while."
+  },
+  {
+   "prompt_sv": "Barnen leker ute och rör på sig mycket.",
+   "model_sv": "Barnen leker ute och rör på sig mycket.",
+   "zh": "孩子们在外面玩，活动很多。",
+   "en": "The children play outside and move a lot."
+  },
+  {
+   "prompt_sv": "Jag tvättar händerna före maten.",
+   "model_sv": "Jag tvättar händerna före maten.",
+   "zh": "饭前我洗手。",
+   "en": "I wash my hands before eating."
+  },
+  {
+   "prompt_sv": "På helgen cyklar vi till skogen tillsammans.",
+   "model_sv": "På helgen cyklar vi till skogen tillsammans.",
+   "zh": "周末我们一起骑车去森林。",
+   "en": "At the weekend we cycle to the forest together."
+  },
+  {
+   "prompt_sv": "Det är viktigt att må bra i kroppen och i huvudet.",
+   "model_sv": "Det är viktigt att må bra i kroppen och i huvudet.",
+   "zh": "身体和心情都好很重要。",
+   "en": "It is important to feel good in body and mind."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag sover sju eller åtta timmar varje natt.",
+   "answer_start": 8.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag sover sju eller åtta timmar varje natt.",
+   "zh": "我每晚睡七八个小时。",
+   "end": 12.57,
+   "en": "I sleep seven or eight hours every night."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.07,
+   "orig_lang": "sv",
+   "orig_text": "På morgonen äter jag frukost med ägg och bröd.",
+   "answer_start": 22.54,
+   "answer_lang": "sv",
+   "answer_text": "På morgonen äter jag frukost med ägg och bröd.",
+   "zh": "早上我吃鸡蛋和面包当早餐。",
+   "end": 26.98,
+   "en": "In the morning I eat breakfast with eggs and bread."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.48,
+   "orig_lang": "sv",
+   "orig_text": "Jag promenerar trettio minuter varje dag.",
+   "answer_start": 36.44,
+   "answer_lang": "sv",
+   "answer_text": "Jag promenerar trettio minuter varje dag.",
+   "zh": "我每天散步三十分钟。",
+   "end": 40.16,
+   "en": "I walk thirty minutes every day."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.66,
+   "orig_lang": "sv",
+   "orig_text": "Vi äter grönsaker och fisk flera gånger i veckan.",
+   "answer_start": 51.19,
+   "answer_lang": "sv",
+   "answer_text": "Vi äter grönsaker och fisk flera gånger i veckan.",
+   "zh": "我们每周吃好几次蔬菜和鱼。",
+   "end": 55.63,
+   "en": "We eat vegetables and fish several times a week."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.13,
+   "orig_lang": "sv",
+   "orig_text": "Jag dricker vatten, inte läsk, på vardagar.",
+   "answer_start": 66.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker vatten, inte läsk, på vardagar.",
+   "zh": "工作日我喝水，不喝汽水。",
+   "end": 71.13,
+   "en": "I drink water, not soda, on weekdays."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.63,
+   "orig_lang": "sv",
+   "orig_text": "När jag är trött vilar jag en stund.",
+   "answer_start": 79.59,
+   "answer_lang": "sv",
+   "answer_text": "När jag är trött vilar jag en stund.",
+   "zh": "累的时候我休息一会儿。",
+   "end": 82.68,
+   "en": "When I'm tired, I rest for a while."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.18,
+   "orig_lang": "sv",
+   "orig_text": "Barnen leker ute och rör på sig mycket.",
+   "answer_start": 92.15,
+   "answer_lang": "sv",
+   "answer_text": "Barnen leker ute och rör på sig mycket.",
+   "zh": "孩子们在外面玩，活动很多。",
+   "end": 96.03,
+   "en": "The children play outside and move a lot."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 97.53,
+   "orig_lang": "sv",
+   "orig_text": "Jag tvättar händerna före maten.",
+   "answer_start": 104.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag tvättar händerna före maten.",
+   "zh": "饭前我洗手。",
+   "end": 107.95,
+   "en": "I wash my hands before eating."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.45,
+   "orig_lang": "sv",
+   "orig_text": "På helgen cyklar vi till skogen tillsammans.",
+   "answer_start": 117.32,
+   "answer_lang": "sv",
+   "answer_text": "På helgen cyklar vi till skogen tillsammans.",
+   "zh": "周末我们一起骑车去森林。",
+   "end": 121.11,
+   "en": "At the weekend we cycle to the forest together."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.61,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att må bra i kroppen och i huvudet.",
+   "answer_start": 131.23,
+   "answer_lang": "sv",
+   "answer_text": "Det är viktigt att må bra i kroppen och i huvudet.",
+   "zh": "身体和心情都好很重要。",
+   "end": 135.52,
+   "en": "It is important to feel good in body and mind."
+  }
+ ]
+}

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.64,"end":15.72,"orig_text":"Jag tar bussen till jobbet, eftersom parkering i centrum är dyr.","answer_text":"Jag tar bussen till jobbet, eftersom parkering i centrum är dyr.","zh":"我坐公交上班，因为市中心停车贵。","speaker":"prompt","direction":"sv->sv"},{"start":17.22,"answer_start":28.51,"end":34.23,"orig_text":"Innan jag handlar skriver jag en lista, så att jag inte köper onödiga saker.","answer_text":"Innan jag handlar skriver jag en lista, så att jag inte köper onödiga saker.","zh":"购物前我写清单，以免买不需要的东西。","speaker":"prompt","direction":"sv->sv"},{"start":35.73,"answer_start":46.21,"end":51.18,"orig_text":"Jag jämför priser mellan olika affärer när jag ska köpa något dyrt.","answer_text":"Jag jämför priser mellan olika affärer när jag ska köpa något dyrt.","zh":"买贵东西时我比较不同商店价格。","speaker":"prompt","direction":"sv->sv"},{"start":52.68,"answer_start":63.06,"end":68.25,"orig_text":"På marknaden på lördagar köper vi grönsaker av lokala bönder.","answer_text":"På marknaden på lördagar köper vi grönsaker av lokala bönder.","zh":"周六市场我们向本地农民买蔬菜。","speaker":"prompt","direction":"sv->sv"},{"start":69.75,"answer_start":80.78,"end":86.14,"orig_text":"Om cykeln går sönder lämnar jag den till verkstaden nära stationen.","answer_text":"Om cykeln går sönder lämnar jag den till verkstaden nära stationen.","zh":"自行车坏了我就送车站附近修理店。","speaker":"prompt","direction":"sv->sv"},{"start":87.64,"answer_start":98.47,"end":103.85,"orig_text":"Vi sparar kvitton på större köp, ifall varan skulle gå sönder.","answer_text":"Vi sparar kvitton på större köp, ifall varan skulle gå sönder.","zh":"大件购买我们保存小票，以防商品损坏。","speaker":"prompt","direction":"sv->sv"},{"start":105.35,"answer_start":115.58,"end":120.5,"orig_text":"Det är billigare att åka tåg om man bokar biljetten tidigt.","answer_text":"Det är billigare att åka tåg om man bokar biljetten tidigt.","zh":"提前订火车票更便宜。","speaker":"prompt","direction":"sv->sv"},{"start":122.0,"answer_start":134.0,"end":139.83,"orig_text":"Jag betalar oftast med kort, men har alltid lite kontanter i plånboken.","answer_text":"Jag betalar oftast med kort, men har alltid lite kontanter i plånboken.","zh":"我通常刷卡，但钱包总带点现金。","speaker":"prompt","direction":"sv->sv"},{"start":141.33,"answer_start":151.51,"end":156.05,"orig_text":"När det snöar mycket tar resan till jobbet dubbelt så lång tid.","answer_text":"När det snöar mycket tar resan till jobbet dubbelt så lång tid.","zh":"大雪时上班路程时间翻倍。","speaker":"prompt","direction":"sv->sv"},{"start":157.55,"answer_start":167.98,"end":173.16,"orig_text":"Att planera inköpen sparar både tid och pengar för familjen.","answer_text":"Att planera inköpen sparar både tid och pengar för familjen.","zh":"计划购物为家庭省时省钱。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-57-shadowing",
+ "episode": 57,
+ "mode": "shadowing",
+ "title_zh": "跟读：出行与购物日常",
+ "title_sv": "Resa och handla i vardagen",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-57-shadowing.mp3",
+ "duration": 175.13,
+ "turns": [
+  {
+   "prompt_sv": "Jag tar bussen till jobbet, eftersom parkering i centrum är dyr.",
+   "model_sv": "Jag tar bussen till jobbet, eftersom parkering i centrum är dyr.",
+   "zh": "我坐公交上班，因为市中心停车贵。",
+   "en": "I take the bus to work, because downtown parking is expensive."
+  },
+  {
+   "prompt_sv": "Innan jag handlar skriver jag en lista, så att jag inte köper onödiga saker.",
+   "model_sv": "Innan jag handlar skriver jag en lista, så att jag inte köper onödiga saker.",
+   "zh": "购物前我写清单，以免买不需要的东西。",
+   "en": "Before I go shopping, I write a list, so that I don't buy unnecessary things."
+  },
+  {
+   "prompt_sv": "Jag jämför priser mellan olika affärer när jag ska köpa något dyrt.",
+   "model_sv": "Jag jämför priser mellan olika affärer när jag ska köpa något dyrt.",
+   "zh": "买贵东西时我比较不同商店价格。",
+   "en": "I compare prices between different stores when I want to buy something expensive."
+  },
+  {
+   "prompt_sv": "På marknaden på lördagar köper vi grönsaker av lokala bönder.",
+   "model_sv": "På marknaden på lördagar köper vi grönsaker av lokala bönder.",
+   "zh": "周六市场我们向本地农民买蔬菜。",
+   "en": "At the market on Saturdays we buy vegetables from local farmers."
+  },
+  {
+   "prompt_sv": "Om cykeln går sönder lämnar jag den till verkstaden nära stationen.",
+   "model_sv": "Om cykeln går sönder lämnar jag den till verkstaden nära stationen.",
+   "zh": "自行车坏了我就送车站附近修理店。",
+   "en": "If the bike breaks, I leave it at the workshop near the station."
+  },
+  {
+   "prompt_sv": "Vi sparar kvitton på större köp, ifall varan skulle gå sönder.",
+   "model_sv": "Vi sparar kvitton på större köp, ifall varan skulle gå sönder.",
+   "zh": "大件购买我们保存小票，以防商品损坏。",
+   "en": "We save receipts for larger purchases, in case the item breaks."
+  },
+  {
+   "prompt_sv": "Det är billigare att åka tåg om man bokar biljetten tidigt.",
+   "model_sv": "Det är billigare att åka tåg om man bokar biljetten tidigt.",
+   "zh": "提前订火车票更便宜。",
+   "en": "It is cheaper to travel by train if you book the ticket early."
+  },
+  {
+   "prompt_sv": "Jag betalar oftast med kort, men har alltid lite kontanter i plånboken.",
+   "model_sv": "Jag betalar oftast med kort, men har alltid lite kontanter i plånboken.",
+   "zh": "我通常刷卡，但钱包总带点现金。",
+   "en": "I usually pay by card, but always have some cash in my wallet."
+  },
+  {
+   "prompt_sv": "När det snöar mycket tar resan till jobbet dubbelt så lång tid.",
+   "model_sv": "När det snöar mycket tar resan till jobbet dubbelt så lång tid.",
+   "zh": "大雪时上班路程时间翻倍。",
+   "en": "When it snows a lot, the journey to work takes twice as long."
+  },
+  {
+   "prompt_sv": "Att planera inköpen sparar både tid och pengar för familjen.",
+   "model_sv": "Att planera inköpen sparar både tid och pengar för familjen.",
+   "zh": "计划购物为家庭省时省钱。",
+   "en": "Planning the purchases saves both time and money for the family."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag tar bussen till jobbet, eftersom parkering i centrum är dyr.",
+   "answer_start": 10.64,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar bussen till jobbet, eftersom parkering i centrum är dyr.",
+   "zh": "我坐公交上班，因为市中心停车贵。",
+   "end": 15.72,
+   "en": "I take the bus to work, because downtown parking is expensive."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 17.22,
+   "orig_lang": "sv",
+   "orig_text": "Innan jag handlar skriver jag en lista, så att jag inte köper onödiga saker.",
+   "answer_start": 28.51,
+   "answer_lang": "sv",
+   "answer_text": "Innan jag handlar skriver jag en lista, så att jag inte köper onödiga saker.",
+   "zh": "购物前我写清单，以免买不需要的东西。",
+   "end": 34.23,
+   "en": "Before I go shopping, I write a list, so that I don't buy unnecessary things."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.73,
+   "orig_lang": "sv",
+   "orig_text": "Jag jämför priser mellan olika affärer när jag ska köpa något dyrt.",
+   "answer_start": 46.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag jämför priser mellan olika affärer när jag ska köpa något dyrt.",
+   "zh": "买贵东西时我比较不同商店价格。",
+   "end": 51.18,
+   "en": "I compare prices between different stores when I want to buy something expensive."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.68,
+   "orig_lang": "sv",
+   "orig_text": "På marknaden på lördagar köper vi grönsaker av lokala bönder.",
+   "answer_start": 63.06,
+   "answer_lang": "sv",
+   "answer_text": "På marknaden på lördagar köper vi grönsaker av lokala bönder.",
+   "zh": "周六市场我们向本地农民买蔬菜。",
+   "end": 68.25,
+   "en": "At the market on Saturdays we buy vegetables from local farmers."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 69.75,
+   "orig_lang": "sv",
+   "orig_text": "Om cykeln går sönder lämnar jag den till verkstaden nära stationen.",
+   "answer_start": 80.78,
+   "answer_lang": "sv",
+   "answer_text": "Om cykeln går sönder lämnar jag den till verkstaden nära stationen.",
+   "zh": "自行车坏了我就送车站附近修理店。",
+   "end": 86.14,
+   "en": "If the bike breaks, I leave it at the workshop near the station."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.64,
+   "orig_lang": "sv",
+   "orig_text": "Vi sparar kvitton på större köp, ifall varan skulle gå sönder.",
+   "answer_start": 98.47,
+   "answer_lang": "sv",
+   "answer_text": "Vi sparar kvitton på större köp, ifall varan skulle gå sönder.",
+   "zh": "大件购买我们保存小票，以防商品损坏。",
+   "end": 103.85,
+   "en": "We save receipts for larger purchases, in case the item breaks."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 105.35,
+   "orig_lang": "sv",
+   "orig_text": "Det är billigare att åka tåg om man bokar biljetten tidigt.",
+   "answer_start": 115.58,
+   "answer_lang": "sv",
+   "answer_text": "Det är billigare att åka tåg om man bokar biljetten tidigt.",
+   "zh": "提前订火车票更便宜。",
+   "end": 120.5,
+   "en": "It is cheaper to travel by train if you book the ticket early."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag betalar oftast med kort, men har alltid lite kontanter i plånboken.",
+   "answer_start": 134.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag betalar oftast med kort, men har alltid lite kontanter i plånboken.",
+   "zh": "我通常刷卡，但钱包总带点现金。",
+   "end": 139.83,
+   "en": "I usually pay by card, but always have some cash in my wallet."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 141.33,
+   "orig_lang": "sv",
+   "orig_text": "När det snöar mycket tar resan till jobbet dubbelt så lång tid.",
+   "answer_start": 151.51,
+   "answer_lang": "sv",
+   "answer_text": "När det snöar mycket tar resan till jobbet dubbelt så lång tid.",
+   "zh": "大雪时上班路程时间翻倍。",
+   "end": 156.05,
+   "en": "When it snows a lot, the journey to work takes twice as long."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 157.55,
+   "orig_lang": "sv",
+   "orig_text": "Att planera inköpen sparar både tid och pengar för familjen.",
+   "answer_start": 167.98,
+   "answer_lang": "sv",
+   "answer_text": "Att planera inköpen sparar både tid och pengar för familjen.",
+   "zh": "计划购物为家庭省时省钱。",
+   "end": 173.16,
+   "en": "Planning the purchases saves both time and money for the family."
+  }
+ ]
+}

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.58,"end":16.29,"orig_text":"Berätta lite om dig själv och din erfarenhet.","answer_text":"Jag har arbetat tre år inom äldreomsorgen och trivs med att hjälpa människor.","zh":"介绍一下你自己和经验。—我在养老护理工作三年，喜欢帮助人。","speaker":"prompt","direction":"sv->sv"},{"start":17.79,"answer_start":26.75,"end":32.84,"orig_text":"Varför söker du just det här jobbet?","answer_text":"Eftersom jag vill utvecklas och ert företag erbjuder utbildning och bra kollegor.","zh":"为什么申请这份工作？—我想发展，贵公司提供培训和好同事。","speaker":"prompt","direction":"sv->sv"},{"start":34.34,"answer_start":43.3,"end":48.05,"orig_text":"Vilka är dina starkaste sidor?","answer_text":"Jag är noggrann, punktlig och lär mig nya uppgifter snabbt.","zh":"你最大的优点？—细心守时，学新任务快。","speaker":"prompt","direction":"sv->sv"},{"start":49.55,"answer_start":59.48,"end":63.95,"orig_text":"Kan du arbeta kvällar och helger ibland?","answer_text":"Ja, det går bra så länge jag får schemat i god tid.","zh":"能偶尔上晚班周末班吗？—可以，只要提前拿到排班。","speaker":"prompt","direction":"sv->sv"},{"start":65.45,"answer_start":74.4,"end":79.06,"orig_text":"När kan du börja om du får tjänsten?","answer_text":"Jag kan börja om två veckor, efter min uppsägningstid.","zh":"若录用何时能入职？—两周后，通知期结束后。","speaker":"prompt","direction":"sv->sv"},{"start":80.56,"answer_start":89.19,"end":94.79,"orig_text":"Har du några frågor om tjänsten?","answer_text":"Ja, hur ser en vanlig arbetsdag ut och vem blir min närmaste chef?","zh":"对岗位有问题吗？—日常工作怎样，直属上司是谁？","speaker":"prompt","direction":"sv->sv"},{"start":96.29,"answer_start":106.54,"end":110.33,"orig_text":"Vi återkommer inom en vecka med besked.","answer_text":"Tack, jag ser fram emot att höra från er.","zh":"我们一周内通知结果。—谢谢，期待回复。","speaker":"prompt","direction":"sv->sv"},{"start":111.83,"answer_start":128.63,"end":134.7,"orig_text":"Välkommen till din första dag! Här är ditt skåp och din bricka.","answer_text":"Tack så mycket. Vem ska jag följa i dag för att lära mig rutinerna?","zh":"欢迎第一天上班！这是柜子和工牌。—谢谢，今天跟谁学流程？","speaker":"prompt","direction":"sv->sv"},{"start":136.2,"answer_start":149.76,"end":154.92,"orig_text":"Om du är osäker på en uppgift, fråga hellre en gång för mycket.","answer_text":"Det ska jag göra. Det känns tryggt att veta det.","zh":"任务不确定时宁可多问。—我会的，这样很安心。","speaker":"prompt","direction":"sv->sv"},{"start":156.42,"answer_start":164.73,"end":171.19,"orig_text":"Hur har första veckan känts?","answer_text":"Mycket bra. Kollegorna är hjälpsamma och jag börjar förstå rutinerna.","zh":"第一周感觉如何？—很好，同事热心，我开始懂流程了。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-96-dialogue",
+ "episode": 96,
+ "mode": "dialogue",
+ "title_zh": "综合复习·工作：面试与新工作",
+ "title_sv": "Arbete: intervju och nytt jobb",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-96-dialogue.mp3",
+ "duration": 173.15,
+ "turns": [
+  {
+   "prompt_sv": "Berätta lite om dig själv och din erfarenhet.",
+   "model_sv": "Jag har arbetat tre år inom äldreomsorgen och trivs med att hjälpa människor.",
+   "zh": "介绍一下你自己和经验。—我在养老护理工作三年，喜欢帮助人。",
+   "en": "Tell us a little about yourself and your experience. — I have worked for three years in elderly care and enjoy helping people."
+  },
+  {
+   "prompt_sv": "Varför söker du just det här jobbet?",
+   "model_sv": "Eftersom jag vill utvecklas och ert företag erbjuder utbildning och bra kollegor.",
+   "zh": "为什么申请这份工作？—我想发展，贵公司提供培训和好同事。",
+   "en": "Why are you looking for this particular job? — Because I want to develop and your company offers training and good colleagues."
+  },
+  {
+   "prompt_sv": "Vilka är dina starkaste sidor?",
+   "model_sv": "Jag är noggrann, punktlig och lär mig nya uppgifter snabbt.",
+   "zh": "你最大的优点？—细心守时，学新任务快。",
+   "en": "What are your strongest points? — I am thorough, punctual and learn new tasks quickly."
+  },
+  {
+   "prompt_sv": "Kan du arbeta kvällar och helger ibland?",
+   "model_sv": "Ja, det går bra så länge jag får schemat i god tid.",
+   "zh": "能偶尔上晚班周末班吗？—可以，只要提前拿到排班。",
+   "en": "Can you work evenings and weekends sometimes? — Yes, it goes well as long as I get the schedule in good time."
+  },
+  {
+   "prompt_sv": "När kan du börja om du får tjänsten?",
+   "model_sv": "Jag kan börja om två veckor, efter min uppsägningstid.",
+   "zh": "若录用何时能入职？—两周后，通知期结束后。",
+   "en": "When can you start if you get the position? — I can start in two weeks, after my notice period."
+  },
+  {
+   "prompt_sv": "Har du några frågor om tjänsten?",
+   "model_sv": "Ja, hur ser en vanlig arbetsdag ut och vem blir min närmaste chef?",
+   "zh": "对岗位有问题吗？—日常工作怎样，直属上司是谁？",
+   "en": "Do you have any questions about the service? — Yes, what does a typical working day look like and who will be my immediate boss?"
+  },
+  {
+   "prompt_sv": "Vi återkommer inom en vecka med besked.",
+   "model_sv": "Tack, jag ser fram emot att höra från er.",
+   "zh": "我们一周内通知结果。—谢谢，期待回复。",
+   "en": "We will get back to you within a week with information. — Thanks, I look forward to hearing from you."
+  },
+  {
+   "prompt_sv": "Välkommen till din första dag! Här är ditt skåp och din bricka.",
+   "model_sv": "Tack så mycket. Vem ska jag följa i dag för att lära mig rutinerna?",
+   "zh": "欢迎第一天上班！这是柜子和工牌。—谢谢，今天跟谁学流程？",
+   "en": "Welcome to your first day! Here is your locker and tray. — Thank you very much. Who should I follow today to learn the routines?"
+  },
+  {
+   "prompt_sv": "Om du är osäker på en uppgift, fråga hellre en gång för mycket.",
+   "model_sv": "Det ska jag göra. Det känns tryggt att veta det.",
+   "zh": "任务不确定时宁可多问。—我会的，这样很安心。",
+   "en": "If you are unsure about a task, rather ask one too many times. — I will do that. It feels safe to know that."
+  },
+  {
+   "prompt_sv": "Hur har första veckan känts?",
+   "model_sv": "Mycket bra. Kollegorna är hjälpsamma och jag börjar förstå rutinerna.",
+   "zh": "第一周感觉如何？—很好，同事热心，我开始懂流程了。",
+   "en": "How has the first week been? — Very good. The colleagues are helpful and I am beginning to understand the procedures."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Berätta lite om dig själv och din erfarenhet.",
+   "answer_start": 10.58,
+   "answer_lang": "sv",
+   "answer_text": "Jag har arbetat tre år inom äldreomsorgen och trivs med att hjälpa människor.",
+   "zh": "介绍一下你自己和经验。—我在养老护理工作三年，喜欢帮助人。",
+   "end": 16.29,
+   "en": "Tell us a little about yourself and your experience. — I have worked for three years in elderly care and enjoy helping people."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 17.79,
+   "orig_lang": "sv",
+   "orig_text": "Varför söker du just det här jobbet?",
+   "answer_start": 26.75,
+   "answer_lang": "sv",
+   "answer_text": "Eftersom jag vill utvecklas och ert företag erbjuder utbildning och bra kollegor.",
+   "zh": "为什么申请这份工作？—我想发展，贵公司提供培训和好同事。",
+   "end": 32.84,
+   "en": "Why are you looking for this particular job? — Because I want to develop and your company offers training and good colleagues."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 34.34,
+   "orig_lang": "sv",
+   "orig_text": "Vilka är dina starkaste sidor?",
+   "answer_start": 43.3,
+   "answer_lang": "sv",
+   "answer_text": "Jag är noggrann, punktlig och lär mig nya uppgifter snabbt.",
+   "zh": "你最大的优点？—细心守时，学新任务快。",
+   "end": 48.05,
+   "en": "What are your strongest points? — I am thorough, punctual and learn new tasks quickly."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.55,
+   "orig_lang": "sv",
+   "orig_text": "Kan du arbeta kvällar och helger ibland?",
+   "answer_start": 59.48,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det går bra så länge jag får schemat i god tid.",
+   "zh": "能偶尔上晚班周末班吗？—可以，只要提前拿到排班。",
+   "end": 63.95,
+   "en": "Can you work evenings and weekends sometimes? — Yes, it goes well as long as I get the schedule in good time."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.45,
+   "orig_lang": "sv",
+   "orig_text": "När kan du börja om du får tjänsten?",
+   "answer_start": 74.4,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan börja om två veckor, efter min uppsägningstid.",
+   "zh": "若录用何时能入职？—两周后，通知期结束后。",
+   "end": 79.06,
+   "en": "When can you start if you get the position? — I can start in two weeks, after my notice period."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 80.56,
+   "orig_lang": "sv",
+   "orig_text": "Har du några frågor om tjänsten?",
+   "answer_start": 89.19,
+   "answer_lang": "sv",
+   "answer_text": "Ja, hur ser en vanlig arbetsdag ut och vem blir min närmaste chef?",
+   "zh": "对岗位有问题吗？—日常工作怎样，直属上司是谁？",
+   "end": 94.79,
+   "en": "Do you have any questions about the service? — Yes, what does a typical working day look like and who will be my immediate boss?"
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 96.29,
+   "orig_lang": "sv",
+   "orig_text": "Vi återkommer inom en vecka med besked.",
+   "answer_start": 106.54,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag ser fram emot att höra från er.",
+   "zh": "我们一周内通知结果。—谢谢，期待回复。",
+   "end": 110.33,
+   "en": "We will get back to you within a week with information. — Thanks, I look forward to hearing from you."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.83,
+   "orig_lang": "sv",
+   "orig_text": "Välkommen till din första dag! Här är ditt skåp och din bricka.",
+   "answer_start": 128.63,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket. Vem ska jag följa i dag för att lära mig rutinerna?",
+   "zh": "欢迎第一天上班！这是柜子和工牌。—谢谢，今天跟谁学流程？",
+   "end": 134.7,
+   "en": "Welcome to your first day! Here is your locker and tray. — Thank you very much. Who should I follow today to learn the routines?"
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.2,
+   "orig_lang": "sv",
+   "orig_text": "Om du är osäker på en uppgift, fråga hellre en gång för mycket.",
+   "answer_start": 149.76,
+   "answer_lang": "sv",
+   "answer_text": "Det ska jag göra. Det känns tryggt att veta det.",
+   "zh": "任务不确定时宁可多问。—我会的，这样很安心。",
+   "end": 154.92,
+   "en": "If you are unsure about a task, rather ask one too many times. — I will do that. It feels safe to know that."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 156.42,
+   "orig_lang": "sv",
+   "orig_text": "Hur har första veckan känts?",
+   "answer_start": 164.73,
+   "answer_lang": "sv",
+   "answer_text": "Mycket bra. Kollegorna är hjälpsamma och jag börjar förstå rutinerna.",
+   "zh": "第一周感觉如何？—很好，同事热心，我开始懂流程了。",
+   "end": 171.19,
+   "en": "How has the first week been? — Very good. The colleagues are helpful and I am beginning to understand the procedures."
+  }
+ ]
+}

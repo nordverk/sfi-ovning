@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":29.24,"end":35.81,"orig_text":"På måndagen var bussen sen, så Sara kom för sent till jobbet. Hon ringde chefen från hållplatsen och förklarade läget.","answer_text":"Bussen var sen på måndagen, så Sara ringde chefen och förklarade varför hon var sen.","zh":"周一公交晚点，萨拉打电话向老板解释迟到。","speaker":"prompt","direction":"sv->sv"},{"start":37.31,"answer_start":66.09,"end":71.83,"orig_text":"På tisdagen ringde skolan: sonen hade feber. Sara hämtade honom och anmälde vård av barn samma kväll.","answer_text":"Skolan ringde om sonens feber, och Sara anmälde vab samma kväll.","zh":"周二学校来电儿子发烧，萨拉当晚报vab。","speaker":"prompt","direction":"sv->sv"},{"start":73.33,"answer_start":101.64,"end":106.13,"orig_text":"På onsdagen gick Sara till banken för att fråga om en faktura. Personalen hjälpte henne att förstå avgiften.","answer_text":"Sara gick till banken och fick hjälp att förstå en faktura.","zh":"周三萨拉去银行询问发票，员工帮她理解费用。","speaker":"prompt","direction":"sv->sv"},{"start":107.63,"answer_start":136.86,"end":142.46,"orig_text":"På torsdagen lämnade hon tillbaka en trasig lampa i affären. Hon fick pengarna tillbaka eftersom hon hade kvittot.","answer_text":"Hon reklamerade en trasig lampa och fick pengarna tillbaka med kvittot.","zh":"周四她退回坏台灯，凭小票退款。","speaker":"prompt","direction":"sv->sv"},{"start":143.96,"answer_start":171.94,"end":177.32,"orig_text":"På fredagen hade dottern utvecklingssamtal. Läraren sa att dottern gjorde stora framsteg i svenska.","answer_text":"På utvecklingssamtalet fick Sara veta att dottern gjort stora framsteg.","zh":"周五女儿发展谈话，老师说她瑞典语进步大。","speaker":"prompt","direction":"sv->sv"},{"start":178.82,"answer_start":206.23,"end":211.01,"orig_text":"På lördagen handlade familjen mat för hela veckan. De skrev en lista för att inte glömma något viktigt.","answer_text":"Familjen veckohandlade med en lista för att inte glömma något.","zh":"周六全家采购一周食品，写清单防遗漏。","speaker":"prompt","direction":"sv->sv"},{"start":212.51,"answer_start":240.74,"end":246.28,"orig_text":"På söndagen promenerade de i skogen och vilade. Sara kände att veckan hade varit stressig men ändå bra.","answer_text":"På söndagen vilade familjen i skogen efter en stressig men bra vecka.","zh":"周日他们在森林散步休息，虽忙但不错。","speaker":"prompt","direction":"sv->sv"},{"start":247.78,"answer_start":274.95,"end":280.23,"orig_text":"Nästa vecka ska Sara till tandläkaren för en kontroll. Hon har redan bokat tid och skrivit det i kalendern.","answer_text":"Sara har bokat tandläkartid nästa vecka och skrivit det i kalendern.","zh":"下周萨拉看牙检查，已预约记日历。","speaker":"prompt","direction":"sv->sv"},{"start":281.73,"answer_start":307.59,"end":312.42,"orig_text":"Hon bestämde sig för att ta en tidigare buss på morgnarna. Då slipper hon stressa om bussen är sen.","answer_text":"Hon ska ta en tidigare buss för att slippa stress vid förseningar.","zh":"她决定早上坐早一班公交，避免延误紧张。","speaker":"prompt","direction":"sv->sv"},{"start":313.92,"answer_start":342.72,"end":348.0,"orig_text":"Trots allt tyckte Sara att hon klarade vardagen bättre nu. Svenskan gick lättare både på jobbet och i skolan.","answer_text":"Sara kände att vardagen fungerade bättre och att svenskan gick lättare.","zh":"尽管如此萨拉觉得日常更顺利，瑞典语更轻松。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-60-retelling",
+ "episode": 60,
+ "mode": "retelling",
+ "title_zh": "复述：忙碌的一周",
+ "title_sv": "En stressig vecka",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-60-retelling.mp3",
+ "duration": 349.96,
+ "turns": [
+  {
+   "prompt_sv": "På måndagen var bussen sen, så Sara kom för sent till jobbet. Hon ringde chefen från hållplatsen och förklarade läget.",
+   "model_sv": "Bussen var sen på måndagen, så Sara ringde chefen och förklarade varför hon var sen.",
+   "zh": "周一公交晚点，萨拉打电话向老板解释迟到。",
+   "en": "On Monday, the bus was late, so Sara was late for work. She called the manager from the stop and explained the situation."
+  },
+  {
+   "prompt_sv": "På tisdagen ringde skolan: sonen hade feber. Sara hämtade honom och anmälde vård av barn samma kväll.",
+   "model_sv": "Skolan ringde om sonens feber, och Sara anmälde vab samma kväll.",
+   "zh": "周二学校来电儿子发烧，萨拉当晚报vab。",
+   "en": "On Tuesday, the school called: the son had a fever. Sara picked him up and reported child care that evening."
+  },
+  {
+   "prompt_sv": "På onsdagen gick Sara till banken för att fråga om en faktura. Personalen hjälpte henne att förstå avgiften.",
+   "model_sv": "Sara gick till banken och fick hjälp att förstå en faktura.",
+   "zh": "周三萨拉去银行询问发票，员工帮她理解费用。",
+   "en": "On Wednesday, Sara went to the bank to ask about an invoice. The staff helped her understand the fee."
+  },
+  {
+   "prompt_sv": "På torsdagen lämnade hon tillbaka en trasig lampa i affären. Hon fick pengarna tillbaka eftersom hon hade kvittot.",
+   "model_sv": "Hon reklamerade en trasig lampa och fick pengarna tillbaka med kvittot.",
+   "zh": "周四她退回坏台灯，凭小票退款。",
+   "en": "On Thursday, she returned a broken lamp to the store. She got the money back because she had the receipt."
+  },
+  {
+   "prompt_sv": "På fredagen hade dottern utvecklingssamtal. Läraren sa att dottern gjorde stora framsteg i svenska.",
+   "model_sv": "På utvecklingssamtalet fick Sara veta att dottern gjort stora framsteg.",
+   "zh": "周五女儿发展谈话，老师说她瑞典语进步大。",
+   "en": "On Friday, the daughter had a development interview. The teacher said that the daughter made great progress in Swedish."
+  },
+  {
+   "prompt_sv": "På lördagen handlade familjen mat för hela veckan. De skrev en lista för att inte glömma något viktigt.",
+   "model_sv": "Familjen veckohandlade med en lista för att inte glömma något.",
+   "zh": "周六全家采购一周食品，写清单防遗漏。",
+   "en": "On Saturday, the family shopped for food for the whole week. They wrote a list so as not to forget anything important."
+  },
+  {
+   "prompt_sv": "På söndagen promenerade de i skogen och vilade. Sara kände att veckan hade varit stressig men ändå bra.",
+   "model_sv": "På söndagen vilade familjen i skogen efter en stressig men bra vecka.",
+   "zh": "周日他们在森林散步休息，虽忙但不错。",
+   "en": "On Sunday they walked in the forest and rested. Sara felt that the week had been stressful but still good."
+  },
+  {
+   "prompt_sv": "Nästa vecka ska Sara till tandläkaren för en kontroll. Hon har redan bokat tid och skrivit det i kalendern.",
+   "model_sv": "Sara har bokat tandläkartid nästa vecka och skrivit det i kalendern.",
+   "zh": "下周萨拉看牙检查，已预约记日历。",
+   "en": "Next week, Sara is going to the dentist for a check-up. She has already booked an appointment and written it in the calendar."
+  },
+  {
+   "prompt_sv": "Hon bestämde sig för att ta en tidigare buss på morgnarna. Då slipper hon stressa om bussen är sen.",
+   "model_sv": "Hon ska ta en tidigare buss för att slippa stress vid förseningar.",
+   "zh": "她决定早上坐早一班公交，避免延误紧张。",
+   "en": "She decided to take an earlier bus in the mornings. Then she won't have to stress if the bus is late."
+  },
+  {
+   "prompt_sv": "Trots allt tyckte Sara att hon klarade vardagen bättre nu. Svenskan gick lättare både på jobbet och i skolan.",
+   "model_sv": "Sara kände att vardagen fungerade bättre och att svenskan gick lättare.",
+   "zh": "尽管如此萨拉觉得日常更顺利，瑞典语更轻松。",
+   "en": "Despite everything, Sara thought she coped with everyday life better now. The Swede had an easier time both at work and at school."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "På måndagen var bussen sen, så Sara kom för sent till jobbet. Hon ringde chefen från hållplatsen och förklarade läget.",
+   "answer_start": 29.24,
+   "answer_lang": "sv",
+   "answer_text": "Bussen var sen på måndagen, så Sara ringde chefen och förklarade varför hon var sen.",
+   "zh": "周一公交晚点，萨拉打电话向老板解释迟到。",
+   "end": 35.81,
+   "en": "On Monday, the bus was late, so Sara was late for work. She called the manager from the stop and explained the situation."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.31,
+   "orig_lang": "sv",
+   "orig_text": "På tisdagen ringde skolan: sonen hade feber. Sara hämtade honom och anmälde vård av barn samma kväll.",
+   "answer_start": 66.09,
+   "answer_lang": "sv",
+   "answer_text": "Skolan ringde om sonens feber, och Sara anmälde vab samma kväll.",
+   "zh": "周二学校来电儿子发烧，萨拉当晚报vab。",
+   "end": 71.83,
+   "en": "On Tuesday, the school called: the son had a fever. Sara picked him up and reported child care that evening."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.33,
+   "orig_lang": "sv",
+   "orig_text": "På onsdagen gick Sara till banken för att fråga om en faktura. Personalen hjälpte henne att förstå avgiften.",
+   "answer_start": 101.64,
+   "answer_lang": "sv",
+   "answer_text": "Sara gick till banken och fick hjälp att förstå en faktura.",
+   "zh": "周三萨拉去银行询问发票，员工帮她理解费用。",
+   "end": 106.13,
+   "en": "On Wednesday, Sara went to the bank to ask about an invoice. The staff helped her understand the fee."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.63,
+   "orig_lang": "sv",
+   "orig_text": "På torsdagen lämnade hon tillbaka en trasig lampa i affären. Hon fick pengarna tillbaka eftersom hon hade kvittot.",
+   "answer_start": 136.86,
+   "answer_lang": "sv",
+   "answer_text": "Hon reklamerade en trasig lampa och fick pengarna tillbaka med kvittot.",
+   "zh": "周四她退回坏台灯，凭小票退款。",
+   "end": 142.46,
+   "en": "On Thursday, she returned a broken lamp to the store. She got the money back because she had the receipt."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 143.96,
+   "orig_lang": "sv",
+   "orig_text": "På fredagen hade dottern utvecklingssamtal. Läraren sa att dottern gjorde stora framsteg i svenska.",
+   "answer_start": 171.94,
+   "answer_lang": "sv",
+   "answer_text": "På utvecklingssamtalet fick Sara veta att dottern gjort stora framsteg.",
+   "zh": "周五女儿发展谈话，老师说她瑞典语进步大。",
+   "end": 177.32,
+   "en": "On Friday, the daughter had a development interview. The teacher said that the daughter made great progress in Swedish."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 178.82,
+   "orig_lang": "sv",
+   "orig_text": "På lördagen handlade familjen mat för hela veckan. De skrev en lista för att inte glömma något viktigt.",
+   "answer_start": 206.23,
+   "answer_lang": "sv",
+   "answer_text": "Familjen veckohandlade med en lista för att inte glömma något.",
+   "zh": "周六全家采购一周食品，写清单防遗漏。",
+   "end": 211.01,
+   "en": "On Saturday, the family shopped for food for the whole week. They wrote a list so as not to forget anything important."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 212.51,
+   "orig_lang": "sv",
+   "orig_text": "På söndagen promenerade de i skogen och vilade. Sara kände att veckan hade varit stressig men ändå bra.",
+   "answer_start": 240.74,
+   "answer_lang": "sv",
+   "answer_text": "På söndagen vilade familjen i skogen efter en stressig men bra vecka.",
+   "zh": "周日他们在森林散步休息，虽忙但不错。",
+   "end": 246.28,
+   "en": "On Sunday they walked in the forest and rested. Sara felt that the week had been stressful but still good."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 247.78,
+   "orig_lang": "sv",
+   "orig_text": "Nästa vecka ska Sara till tandläkaren för en kontroll. Hon har redan bokat tid och skrivit det i kalendern.",
+   "answer_start": 274.95,
+   "answer_lang": "sv",
+   "answer_text": "Sara har bokat tandläkartid nästa vecka och skrivit det i kalendern.",
+   "zh": "下周萨拉看牙检查，已预约记日历。",
+   "end": 280.23,
+   "en": "Next week, Sara is going to the dentist for a check-up. She has already booked an appointment and written it in the calendar."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 281.73,
+   "orig_lang": "sv",
+   "orig_text": "Hon bestämde sig för att ta en tidigare buss på morgnarna. Då slipper hon stressa om bussen är sen.",
+   "answer_start": 307.59,
+   "answer_lang": "sv",
+   "answer_text": "Hon ska ta en tidigare buss för att slippa stress vid förseningar.",
+   "zh": "她决定早上坐早一班公交，避免延误紧张。",
+   "end": 312.42,
+   "en": "She decided to take an earlier bus in the mornings. Then she won't have to stress if the bus is late."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 313.92,
+   "orig_lang": "sv",
+   "orig_text": "Trots allt tyckte Sara att hon klarade vardagen bättre nu. Svenskan gick lättare både på jobbet och i skolan.",
+   "answer_start": 342.72,
+   "answer_lang": "sv",
+   "answer_text": "Sara kände att vardagen fungerade bättre och att svenskan gick lättare.",
+   "zh": "尽管如此萨拉觉得日常更顺利，瑞典语更轻松。",
+   "end": 348.0,
+   "en": "Despite everything, Sara thought she coped with everyday life better now. The Swede had an easier time both at work and at school."
+  }
+ ]
+}

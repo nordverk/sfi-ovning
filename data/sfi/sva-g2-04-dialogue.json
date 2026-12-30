@@ -11,52 +11,62 @@
   {
    "prompt_sv": "På vilket sätt hänger sociala medier för unga ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
    "model_sv": "Till exempel kan sociala medier för unga påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
-   "zh": "问：如何看待青少年社交媒体的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待青少年社交媒体的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "In what way is social media for young people connected to democracy and trust, and why can small decisions have big consequences for society? — For example, social media for young people can affect both finances and security, which shows that the issue is more complicated than it first appears."
   },
   {
    "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller falska nyheter på internet och andra viktiga behov?",
    "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar falska nyheter på internet, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
-   "zh": "问：网络假新闻如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：网络假新闻如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "How should municipalities prioritize when money and staff are not enough for everything, especially when it comes to fake news on the Internet and other important needs? — In conclusion, we need to balance freedom and responsibility when discussing fake news on the Internet, because all people have different needs, resources and circumstances in life."
   },
   {
    "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå reklam riktad mot barn bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
    "model_sv": "Å andra sidan kan reklam riktad mot barn leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
-   "zh": "问：面向儿童广告是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：面向儿童广告是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "What experiences from other countries can help us understand advertising aimed at children better, and what needs to be adapted to Swedish conditions and traditions? — On the other hand, advertising aimed at children can lead to injustice if certain groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "prompt_sv": "Är public service i demokratin mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
    "model_sv": "Dessutom är det viktigt att fråga dem som berörs av public service i demokratin, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
-   "zh": "问：民主中的公共服务媒体的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：民主中的公共服务媒体的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "Is public service in democracy mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — In addition, it is important to ask those affected by public service in democracy, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "prompt_sv": "Hur kan unga människor påverka utvecklingen kring influencers och köpvanor, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
    "model_sv": "Om vi förändrar influencers och köpvanor för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
-   "zh": "问：网红与消费习惯关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：网红与消费习惯关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "How can young people influence the development of influencers and buying habits, and why does the adult world sometimes listen too little to their ideas and experiences? — If we change influencers and buying habits too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "prompt_sv": "Vad betyder anonymitet på nätet för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
    "model_sv": "Vissa menar att anonymitet på nätet främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
-   "zh": "问：如何改善网络匿名而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善网络匿名而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "What does online anonymity mean for people of different backgrounds, and how can society avoid that certain voices are never heard in the debate? — Some believe that anonymity online is primarily the responsibility of the individual, however I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "prompt_sv": "Om vi jämför dagens situation med för tjugo år sedan, hur har tidningar bakom betalvägg förändrats och vilka lärdomar bör vi ta med oss?",
    "model_sv": "Slutligen bör vi komma ihåg att tidningar bakom betalvägg handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
-   "zh": "问：研究对付费墙报纸有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对付费墙报纸有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "If we compare today's situation with twenty years ago, how have newspapers behind paywalls changed and what lessons should we take with us? — Finally, we should remember that newspapers behind paywalls are about people's everyday lives, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "prompt_sv": "Vilka kompromisser är möjliga kring bilder som manipuleras digitalt, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
    "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för bilder som manipuleras digitalt och överskattar hur snabbt människor kan ändra sina vanor.",
-   "zh": "问：数字篡改图片如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：数字篡改图片如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "What compromises are possible around images that are digitally manipulated, so that different interests can meet without any group feeling completely overrun? — I partially agree, but on the other hand, the costs of digitally manipulated images are often underestimated and overestimated how quickly people can change their habits."
   },
   {
    "prompt_sv": "Hur kan vi mäta om insatser för algoritmer som styr flöden verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
    "model_sv": "Eftersom algoritmer som styr flöden berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
-   "zh": "问：若你决定算法推送会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定算法推送会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "How can we measure whether efforts for algorithms that control flows really work, and which results should weigh more heavily when we evaluate them afterwards? — Since algorithms that control flows affect so many different groups, the solution must be flexible and at the same time clear enough to create trust among citizens."
   },
   {
    "prompt_sv": "Vad tycker du om journalistik i krissituationer, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
    "model_sv": "Till exempel visar erfarenheter från mindre orter att journalistik i krissituationer fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
-   "zh": "问：为何危机新闻报道引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何危机新闻报道引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "What do you think about journalism in crisis situations, and what advantages or disadvantages do you see for people of different ages and life situations today? — For example, experiences from smaller towns show that journalism in crisis situations works best when local people are allowed to participate and design the efforts from the beginning."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan sociala medier för unga påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
    "zh": "问：如何看待青少年社交媒体的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 33.83
+   "end": 33.83,
+   "en": "In what way is social media for young people connected to democracy and trust, and why can small decisions have big consequences for society? — For example, social media for young people can affect both finances and security, which shows that the issue is more complicated than it first appears."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar falska nyheter på internet, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
    "zh": "问：网络假新闻如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 72.97
+   "end": 72.97,
+   "en": "How should municipalities prioritize when money and staff are not enough for everything, especially when it comes to fake news on the Internet and other important needs? — In conclusion, we need to balance freedom and responsibility when discussing fake news on the Internet, because all people have different needs, resources and circumstances in life."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan kan reklam riktad mot barn leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
    "zh": "问：面向儿童广告是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 109.71
+   "end": 109.71,
+   "en": "What experiences from other countries can help us understand advertising aimed at children better, and what needs to be adapted to Swedish conditions and traditions? — On the other hand, advertising aimed at children can lead to injustice if certain groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom är det viktigt att fråga dem som berörs av public service i demokratin, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
    "zh": "问：民主中的公共服务媒体的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 149.74
+   "end": 149.74,
+   "en": "Is public service in democracy mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — In addition, it is important to ask those affected by public service in democracy, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi förändrar influencers och köpvanor för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
    "zh": "问：网红与消费习惯关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 188.58
+   "end": 188.58,
+   "en": "How can young people influence the development of influencers and buying habits, and why does the adult world sometimes listen too little to their ideas and experiences? — If we change influencers and buying habits too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Vissa menar att anonymitet på nätet främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
    "zh": "问：如何改善网络匿名而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 224.82
+   "end": 224.82,
+   "en": "What does online anonymity mean for people of different backgrounds, and how can society avoid that certain voices are never heard in the debate? — Some believe that anonymity online is primarily the responsibility of the individual, however I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen bör vi komma ihåg att tidningar bakom betalvägg handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
    "zh": "问：研究对付费墙报纸有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 259.66
+   "end": 259.66,
+   "en": "If we compare today's situation with twenty years ago, how have newspapers behind paywalls changed and what lessons should we take with us? — Finally, we should remember that newspapers behind paywalls are about people's everyday lives, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för bilder som manipuleras digitalt och överskattar hur snabbt människor kan ändra sina vanor.",
    "zh": "问：数字篡改图片如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 297.24
+   "end": 297.24,
+   "en": "What compromises are possible around images that are digitally manipulated, so that different interests can meet without any group feeling completely overrun? — I partially agree, but on the other hand, the costs of digitally manipulated images are often underestimated and overestimated how quickly people can change their habits."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom algoritmer som styr flöden berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
    "zh": "问：若你决定算法推送会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 334.58
+   "end": 334.58,
+   "en": "How can we measure whether efforts for algorithms that control flows really work, and which results should weigh more heavily when we evaluate them afterwards? — Since algorithms that control flows affect so many different groups, the solution must be flexible and at the same time clear enough to create trust among citizens."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel visar erfarenheter från mindre orter att journalistik i krissituationer fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
    "zh": "问：为何危机新闻报道引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 371.45
+   "end": 371.45,
+   "en": "What do you think about journalism in crisis situations, and what advantages or disadvantages do you see for people of different ages and life situations today? — For example, experiences from smaller towns show that journalism in crisis situations works best when local people are allowed to participate and design the efforts from the beginning."
   }
  ]
 }

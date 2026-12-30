@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vad arbetar du med?",
    "model_sv": "Jag arbetar på ett lager. Jag packar varor och kör truck ibland.",
-   "zh": "你做什么工作？—在仓库打包货物，有时开叉车。"
+   "zh": "你做什么工作？—在仓库打包货物，有时开叉车。",
+   "en": "What do you work on? — I work in a warehouse. I pack goods and sometimes drive a truck."
   },
   {
    "prompt_sv": "När börjar du jobbet?",
    "model_sv": "Jag börjar klockan sju på morgonen och slutar klockan fyra.",
-   "zh": "你何时上班？—早上7点到下午4点。"
+   "zh": "你何时上班？—早上7点到下午4点。",
+   "en": "When do you start work? — I start at seven in the morning and finish at four."
   },
   {
    "prompt_sv": "Vad gör du på rasten?",
    "model_sv": "Jag äter lunch och pratar med mina kollegor.",
-   "zh": "休息时做什么？—吃午餐和同事聊天。"
+   "zh": "休息时做什么？—吃午餐和同事聊天。",
+   "en": "What do you do on break? — I eat lunch and talk with my colleagues."
   },
   {
    "prompt_sv": "Är ditt jobb stressigt?",
    "model_sv": "Ibland är det stressigt, men chefen hjälper oss.",
-   "zh": "你的工作有压力吗？—有时有，但老板帮我们。"
+   "zh": "你的工作有压力吗？—有时有，但老板帮我们。",
+   "en": "Is your job stressful? — Sometimes it's stressful, but the manager helps us."
   },
   {
    "prompt_sv": "Hur tar du dig till jobbet?",
    "model_sv": "Jag cyklar när det är fint väder, annars tar jag bussen.",
-   "zh": "你如何去上班？—天气好骑车，否则乘公交。"
+   "zh": "你如何去上班？—天气好骑车，否则乘公交。",
+   "en": "How do you get to work? — I cycle when the weather is nice, otherwise I take the bus."
   },
   {
    "prompt_sv": "Vad vill du arbeta med i framtiden?",
    "model_sv": "Jag vill arbeta inom vården. Jag tycker om att hjälpa människor.",
-   "zh": "你将来想做什么？—想从事医疗，喜欢帮助人。"
+   "zh": "你将来想做什么？—想从事医疗，喜欢帮助人。",
+   "en": "What do you want to work on in the future? — I want to work in healthcare. I enjoy helping people."
   },
   {
    "prompt_sv": "Har du haft praktik?",
    "model_sv": "Ja, jag hade praktik på en förskola i tre månader.",
-   "zh": "你实习过吗？—在幼儿园实习3个月。"
+   "zh": "你实习过吗？—在幼儿园实习3个月。",
+   "en": "Have you had an internship? — Yes, I did an internship at a preschool for three months."
   },
   {
    "prompt_sv": "Vad säger du om du är sjuk?",
    "model_sv": "Jag ringer chefen på morgonen och säger att jag är sjuk.",
-   "zh": "生病时你说什么？—早上打电话给老板说我病了。"
+   "zh": "生病时你说什么？—早上打电话给老板说我病了。",
+   "en": "What do you say if you are sick? — I call the boss in the morning and say I'm sick."
   },
   {
    "prompt_sv": "Tycker du om dina kollegor?",
    "model_sv": "Ja, de är hjälpsamma och vi skrattar mycket tillsammans.",
-   "zh": "你喜欢同事吗？—喜欢，他们乐于助人我们常笑。"
+   "zh": "你喜欢同事吗？—喜欢，他们乐于助人我们常笑。",
+   "en": "Do you like your colleagues? — Yes, they are helpful and we laugh a lot together."
   },
   {
    "prompt_sv": "När har du semester?",
    "model_sv": "Jag har semester i juli. Då ska jag resa till familjen.",
-   "zh": "你何时休假？—7月，去看家人。"
+   "zh": "你何时休假？—7月，去看家人。",
+   "en": "When do you have vacation? — I have vacation in July. Then I will travel to the family."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag arbetar på ett lager. Jag packar varor och kör truck ibland.",
    "zh": "你做什么工作？—在仓库打包货物，有时开叉车。",
-   "end": 13.95
+   "end": 13.95,
+   "en": "What do you work on? — I work in a warehouse. I pack goods and sometimes drive a truck."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag börjar klockan sju på morgonen och slutar klockan fyra.",
    "zh": "你何时上班？—早上7点到下午4点。",
-   "end": 27.62
+   "end": 27.62,
+   "en": "When do you start work? — I start at seven in the morning and finish at four."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag äter lunch och pratar med mina kollegor.",
    "zh": "休息时做什么？—吃午餐和同事聊天。",
-   "end": 40.0
+   "end": 40.0,
+   "en": "What do you do on break? — I eat lunch and talk with my colleagues."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ibland är det stressigt, men chefen hjälper oss.",
    "zh": "你的工作有压力吗？—有时有，但老板帮我们。",
-   "end": 53.19
+   "end": 53.19,
+   "en": "Is your job stressful? — Sometimes it's stressful, but the manager helps us."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag cyklar när det är fint väder, annars tar jag bussen.",
    "zh": "你如何去上班？—天气好骑车，否则乘公交。",
-   "end": 66.79
+   "end": 66.79,
+   "en": "How do you get to work? — I cycle when the weather is nice, otherwise I take the bus."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vill arbeta inom vården. Jag tycker om att hjälpa människor.",
    "zh": "你将来想做什么？—想从事医疗，喜欢帮助人。",
-   "end": 83.84
+   "end": 83.84,
+   "en": "What do you want to work on in the future? — I want to work in healthcare. I enjoy helping people."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag hade praktik på en förskola i tre månader.",
    "zh": "你实习过吗？—在幼儿园实习3个月。",
-   "end": 97.3
+   "end": 97.3,
+   "en": "Have you had an internship? — Yes, I did an internship at a preschool for three months."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ringer chefen på morgonen och säger att jag är sjuk.",
    "zh": "生病时你说什么？—早上打电话给老板说我病了。",
-   "end": 110.94
+   "end": 110.94,
+   "en": "What do you say if you are sick? — I call the boss in the morning and say I'm sick."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, de är hjälpsamma och vi skrattar mycket tillsammans.",
    "zh": "你喜欢同事吗？—喜欢，他们乐于助人我们常笑。",
-   "end": 125.06
+   "end": 125.06,
+   "en": "Do you like your colleagues? — Yes, they are helpful and we laugh a lot together."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har semester i juli. Då ska jag resa till familjen.",
    "zh": "你何时休假？—7月，去看家人。",
-   "end": 139.61
+   "end": 139.61,
+   "en": "When do you have vacation? — I have vacation in July. Then I will travel to the family."
   }
  ]
 }

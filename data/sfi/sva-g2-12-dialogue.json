@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vilken roll spelar medierna för bilden av bibliotek i små orter, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
    "model_sv": "Jag anser att bibliotek i små orter kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
-   "zh": "问：如何看待小地方图书馆的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待小地方图书馆的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "What role does the media play in the image of libraries in small towns, and how can we as readers vet claims before sharing them? — I believe that libraries in small towns require clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "prompt_sv": "Om musikundervisning för barn blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
    "model_sv": "Trots att musikundervisning för barn ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
-   "zh": "问：儿童音乐教育如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：儿童音乐教育如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "If music education for children becomes more important in the future, what skills and qualities will people need to develop in the next ten years? — Although music education for children is often described as a problem, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "prompt_sv": "Hur kan vi diskutera museer med fri entré med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
    "model_sv": "Till exempel kan museer med fri entré påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
-   "zh": "问：免费博物馆是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：免费博物馆是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "How can we discuss museums with free entry with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — For example, museums with free admission can affect both finances and safety, which shows that the issue is more complicated than it first appears."
   },
   {
    "prompt_sv": "Vad är det starkaste argumentet för idrott för alla åldrar, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
    "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar idrott för alla åldrar, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
-   "zh": "问：全龄体育的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：全龄体育的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "What is the strongest argument for sports for all ages, what is the strongest argument against, and which weighs heaviest for you personally? — In summary, we need to balance freedom and responsibility when we discuss sports for all ages, because all people have different needs, resources and conditions in life."
   },
   {
    "prompt_sv": "På vilket sätt hänger film och streamingtjänster ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
    "model_sv": "Å andra sidan kan film och streamingtjänster leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
-   "zh": "问：电影流媒体关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：电影流媒体关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "In what way are movies and streaming services connected to democracy and trust, and why can small decisions have big consequences for society? — On the other hand, movies and streaming services can lead to injustice if certain groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller läsning av böcker och andra viktiga behov?",
    "model_sv": "Dessutom är det viktigt att fråga dem som berörs av läsning av böcker, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
-   "zh": "问：如何改善读书而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善读书而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "How should municipalities prioritize when money and staff are not enough for everything, especially when it comes to reading books and other important needs? — In addition, it is important to ask those affected by reading books, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå lokala festivaler och gemenskap bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
    "model_sv": "Om vi förändrar lokala festivaler och gemenskap för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
-   "zh": "问：研究对本地节庆与社区有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对本地节庆与社区有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "What experiences from other countries can help us understand local festivals and community better, and what needs to be adapted to Swedish conditions and traditions? — If we change local festivals and community too quickly, we risk new problems, so it is wise to try solutions incrementally and evaluate the results carefully."
   },
   {
    "prompt_sv": "Är konst i offentliga rum mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
    "model_sv": "Vissa menar att konst i offentliga rum främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
-   "zh": "问：公共空间艺术如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：公共空间艺术如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "Is art in public spaces mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — Some believe that art in public spaces is primarily the responsibility of the individual, however I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "prompt_sv": "Hur kan unga människor påverka utvecklingen kring föreningsliv på fritiden, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
    "model_sv": "Slutligen bör vi komma ihåg att föreningsliv på fritiden handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
-   "zh": "问：若你决定休闲社团会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定休闲社团会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "How can young people influence the development of club life in their spare time, and why does the adult world sometimes listen too little to their ideas and experiences? — Finally, we should remember that association life in leisure time is about people's everyday life, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "prompt_sv": "Vad betyder spel och e-sport för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
    "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för spel och e-sport och överskattar hur snabbt människor kan ändra sina vanor.",
-   "zh": "问：为何游戏电竞引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何游戏电竞引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "What do games and e-sports mean to people from different backgrounds, and how can society avoid that certain voices are never heard in the debate? — I partially agree, but on the other hand, the costs of gaming and e-sports are often underestimated and overestimated how quickly people can change their habits."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag anser att bibliotek i små orter kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
    "zh": "问：如何看待小地方图书馆的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 33.71
+   "end": 33.71,
+   "en": "What role does the media play in the image of libraries in small towns, and how can we as readers vet claims before sharing them? — I believe that libraries in small towns require clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att musikundervisning för barn ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
    "zh": "问：儿童音乐教育如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 73.17
+   "end": 73.17,
+   "en": "If music education for children becomes more important in the future, what skills and qualities will people need to develop in the next ten years? — Although music education for children is often described as a problem, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan museer med fri entré påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
    "zh": "问：免费博物馆是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 108.74
+   "end": 108.74,
+   "en": "How can we discuss museums with free entry with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — For example, museums with free admission can affect both finances and safety, which shows that the issue is more complicated than it first appears."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar idrott för alla åldrar, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
    "zh": "问：全龄体育的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 146.81
+   "end": 146.81,
+   "en": "What is the strongest argument for sports for all ages, what is the strongest argument against, and which weighs heaviest for you personally? — In summary, we need to balance freedom and responsibility when we discuss sports for all ages, because all people have different needs, resources and conditions in life."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan kan film och streamingtjänster leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
    "zh": "问：电影流媒体关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 182.74
+   "end": 182.74,
+   "en": "In what way are movies and streaming services connected to democracy and trust, and why can small decisions have big consequences for society? — On the other hand, movies and streaming services can lead to injustice if certain groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom är det viktigt att fråga dem som berörs av läsning av böcker, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
    "zh": "问：如何改善读书而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 217.81
+   "end": 217.81,
+   "en": "How should municipalities prioritize when money and staff are not enough for everything, especially when it comes to reading books and other important needs? — In addition, it is important to ask those affected by reading books, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi förändrar lokala festivaler och gemenskap för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
    "zh": "问：研究对本地节庆与社区有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 258.21
+   "end": 258.21,
+   "en": "What experiences from other countries can help us understand local festivals and community better, and what needs to be adapted to Swedish conditions and traditions? — If we change local festivals and community too quickly, we risk new problems, so it is wise to try solutions incrementally and evaluate the results carefully."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Vissa menar att konst i offentliga rum främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
    "zh": "问：公共空间艺术如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 296.22
+   "end": 296.22,
+   "en": "Is art in public spaces mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — Some believe that art in public spaces is primarily the responsibility of the individual, however I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen bör vi komma ihåg att föreningsliv på fritiden handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
    "zh": "问：若你决定休闲社团会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 334.33
+   "end": 334.33,
+   "en": "How can young people influence the development of club life in their spare time, and why does the adult world sometimes listen too little to their ideas and experiences? — Finally, we should remember that association life in leisure time is about people's everyday life, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för spel och e-sport och överskattar hur snabbt människor kan ändra sina vanor.",
    "zh": "问：为何游戏电竞引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 368.73
+   "end": 368.73,
+   "en": "What do games and e-sports mean to people from different backgrounds, and how can society avoid that certain voices are never heard in the debate? — I partially agree, but on the other hand, the costs of gaming and e-sports are often underestimated and overestimated how quickly people can change their habits."
   }
  ]
 }

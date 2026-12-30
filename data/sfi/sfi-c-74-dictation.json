@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Ring mig i morgon klockan tio.",
    "model_sv": "Ring mig i morgon klockan tio.",
-   "zh": "明天10点打给我。"
+   "zh": "明天10点打给我。",
+   "en": "Call me tomorrow at ten o'clock."
   },
   {
    "prompt_sv": "Jag skickar ett sms till läraren.",
    "model_sv": "Jag skickar ett sms till läraren.",
-   "zh": "我给老师发短信。"
+   "zh": "我给老师发短信。",
+   "en": "I send a text message to the teacher."
   },
   {
    "prompt_sv": "Tack för ditt mejl, Sara.",
    "model_sv": "Tack för ditt mejl, Sara.",
-   "zh": "谢谢你的邮件，Sara。"
+   "zh": "谢谢你的邮件，Sara。",
+   "en": "Thanks for your email, Sara."
   },
   {
    "prompt_sv": "Mitt telefonnummer är noll sju tre, fyrtiofem, sextioåtta, nittio.",
    "model_sv": "Mitt telefonnummer är noll sju tre, fyrtiofem, sextioåtta, nittio.",
-   "zh": "我的电话号码是073-45 68 90。"
+   "zh": "我的电话号码是073-45 68 90。",
+   "en": "My phone number is zero seven three forty five sixty eight ninety."
   },
   {
    "prompt_sv": "Mötet är på fredag klockan tretton.",
    "model_sv": "Mötet är på fredag klockan tretton.",
-   "zh": "会议周五13点。"
+   "zh": "会议周五13点。",
+   "en": "The meeting is on Friday at three o'clock."
   },
   {
    "prompt_sv": "Jag kan inte komma i dag, jag är sjuk.",
    "model_sv": "Jag kan inte komma i dag, jag är sjuk.",
-   "zh": "我今天来不了，我生病了。"
+   "zh": "我今天来不了，我生病了。",
+   "en": "I can't come today, I'm sick."
   },
   {
    "prompt_sv": "Skicka adressen till mig, tack.",
    "model_sv": "Skicka adressen till mig, tack.",
-   "zh": "请把地址发给我，谢谢。"
+   "zh": "请把地址发给我，谢谢。",
+   "en": "Please send me the address."
   },
   {
    "prompt_sv": "Vi ses vid biblioteket klockan tre.",
    "model_sv": "Vi ses vid biblioteket klockan tre.",
-   "zh": "我们3点在图书馆见。"
+   "zh": "我们3点在图书馆见。",
+   "en": "See you at the library at three o'clock."
   },
   {
    "prompt_sv": "Svara gärna på mejlet i kväll.",
    "model_sv": "Svara gärna på mejlet i kväll.",
-   "zh": "请今晚回复邮件。"
+   "zh": "请今晚回复邮件。",
+   "en": "Please reply to the email this evening."
   },
   {
    "prompt_sv": "Ha en bra dag och vi hörs snart!",
    "model_sv": "Ha en bra dag och vi hörs snart!",
-   "zh": "祝今天愉快，我们很快联系！"
+   "zh": "祝今天愉快，我们很快联系！",
+   "en": "Have a great day and see you soon!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Ring mig i morgon klockan tio.",
    "zh": "明天10点打给我。",
-   "end": 11.5
+   "end": 11.5,
+   "en": "Call me tomorrow at ten o'clock."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag skickar ett sms till läraren.",
    "zh": "我给老师发短信。",
-   "end": 24.67
+   "end": 24.67,
+   "en": "I send a text message to the teacher."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack för ditt mejl, Sara.",
    "zh": "谢谢你的邮件，Sara。",
-   "end": 36.29
+   "end": 36.29,
+   "en": "Thanks for your email, Sara."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Mitt telefonnummer är noll sju tre, fyrtiofem, sextioåtta, nittio.",
    "zh": "我的电话号码是073-45 68 90。",
-   "end": 59.83
+   "end": 59.83,
+   "en": "My phone number is zero seven three forty five sixty eight ninety."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Mötet är på fredag klockan tretton.",
    "zh": "会议周五13点。",
-   "end": 73.73
+   "end": 73.73,
+   "en": "The meeting is on Friday at three o'clock."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag kan inte komma i dag, jag är sjuk.",
    "zh": "我今天来不了，我生病了。",
-   "end": 87.09
+   "end": 87.09,
+   "en": "I can't come today, I'm sick."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Skicka adressen till mig, tack.",
    "zh": "请把地址发给我，谢谢。",
-   "end": 100.47
+   "end": 100.47,
+   "en": "Please send me the address."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi ses vid biblioteket klockan tre.",
    "zh": "我们3点在图书馆见。",
-   "end": 114.81
+   "end": 114.81,
+   "en": "See you at the library at three o'clock."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Svara gärna på mejlet i kväll.",
    "zh": "请今晚回复邮件。",
-   "end": 127.25
+   "end": 127.25,
+   "en": "Please reply to the email this evening."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ha en bra dag och vi hörs snart!",
    "zh": "祝今天愉快，我们很快联系！",
-   "end": 139.92
+   "end": 139.92,
+   "en": "Have a great day and see you soon!"
   }
  ]
 }

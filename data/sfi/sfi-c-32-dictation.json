@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.81,"end":12.7,"orig_text":"Jag bor på Storgatan tolv i Uppsala.","answer_text":"Jag bor på Storgatan tolv i Uppsala.","zh":"我住在乌普萨拉大街12号。","speaker":"prompt","direction":"sv->sv"},{"start":14.2,"answer_start":22.96,"end":26.7,"orig_text":"Lägenheten har tre rum och kök.","answer_text":"Lägenheten har tre rum och kök.","zh":"公寓有三室一厨。","speaker":"prompt","direction":"sv->sv"},{"start":28.2,"answer_start":39.03,"end":43.81,"orig_text":"Hyran är åtta tusen fem hundra kronor i månaden.","answer_text":"Hyran är åtta tusen fem hundra kronor i månaden.","zh":"房租每月8500克朗。","speaker":"prompt","direction":"sv->sv"},{"start":45.31,"answer_start":52.51,"end":55.65,"orig_text":"Vi bor på tredje våningen.","answer_text":"Vi bor på tredje våningen.","zh":"我们住在三楼。","speaker":"prompt","direction":"sv->sv"},{"start":57.15,"answer_start":68.39,"end":73.35,"orig_text":"Tvättstugan är öppen från klockan sju till klockan tjugoett.","answer_text":"Tvättstugan är öppen från klockan sju till klockan tjugoett.","zh":"洗衣房7点到21点开放。","speaker":"prompt","direction":"sv->sv"},{"start":74.85,"answer_start":84.13,"end":88.18,"orig_text":"Min granne heter Sara och bor bredvid oss.","answer_text":"Min granne heter Sara och bor bredvid oss.","zh":"我的邻居叫萨拉，住我们隔壁。","speaker":"prompt","direction":"sv->sv"},{"start":89.68,"answer_start":98.38,"end":102.13,"orig_text":"Soffan kostade fyra tusen kronor.","answer_text":"Soffan kostade fyra tusen kronor.","zh":"沙发花了4000克朗。","speaker":"prompt","direction":"sv->sv"},{"start":103.63,"answer_start":113.19,"end":117.34,"orig_text":"Balkongen är liten men solig på morgonen.","answer_text":"Balkongen är liten men solig på morgonen.","zh":"阳台小，但早上阳光好。","speaker":"prompt","direction":"sv->sv"},{"start":118.84,"answer_start":127.88,"end":131.75,"orig_text":"Hyresvärden kommer på tisdag klockan tio.","answer_text":"Hyresvärden kommer på tisdag klockan tio.","zh":"房东周二10点来。","speaker":"prompt","direction":"sv->sv"},{"start":133.25,"answer_start":141.83,"end":145.48,"orig_text":"Posten kommer till lådan nere i hallen.","answer_text":"Posten kommer till lådan nere i hallen.","zh":"邮件送到楼下大厅的信箱。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-32-dictation",
+ "episode": 32,
+ "mode": "dictation",
+ "title_zh": "听写：住房信息",
+ "title_sv": "Bostad – adress och hyra",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-32-dictation.mp3",
+ "duration": 147.44,
+ "turns": [
+  {
+   "prompt_sv": "Jag bor på Storgatan tolv i Uppsala.",
+   "model_sv": "Jag bor på Storgatan tolv i Uppsala.",
+   "zh": "我住在乌普萨拉大街12号。",
+   "en": "I live on Storgatan twelve in Uppsala."
+  },
+  {
+   "prompt_sv": "Lägenheten har tre rum och kök.",
+   "model_sv": "Lägenheten har tre rum och kök.",
+   "zh": "公寓有三室一厨。",
+   "en": "The apartment has three rooms and a kitchen."
+  },
+  {
+   "prompt_sv": "Hyran är åtta tusen fem hundra kronor i månaden.",
+   "model_sv": "Hyran är åtta tusen fem hundra kronor i månaden.",
+   "zh": "房租每月8500克朗。",
+   "en": "The rent is eight thousand five hundred kroner a month."
+  },
+  {
+   "prompt_sv": "Vi bor på tredje våningen.",
+   "model_sv": "Vi bor på tredje våningen.",
+   "zh": "我们住在三楼。",
+   "en": "We live on the third floor."
+  },
+  {
+   "prompt_sv": "Tvättstugan är öppen från klockan sju till klockan tjugoett.",
+   "model_sv": "Tvättstugan är öppen från klockan sju till klockan tjugoett.",
+   "zh": "洗衣房7点到21点开放。",
+   "en": "The laundry room is open from seven o'clock to twenty one o'clock."
+  },
+  {
+   "prompt_sv": "Min granne heter Sara och bor bredvid oss.",
+   "model_sv": "Min granne heter Sara och bor bredvid oss.",
+   "zh": "我的邻居叫萨拉，住我们隔壁。",
+   "en": "My neighbor's name is Sara and she lives next to us."
+  },
+  {
+   "prompt_sv": "Soffan kostade fyra tusen kronor.",
+   "model_sv": "Soffan kostade fyra tusen kronor.",
+   "zh": "沙发花了4000克朗。",
+   "en": "The sofa cost four thousand kroner."
+  },
+  {
+   "prompt_sv": "Balkongen är liten men solig på morgonen.",
+   "model_sv": "Balkongen är liten men solig på morgonen.",
+   "zh": "阳台小，但早上阳光好。",
+   "en": "The balcony is small but sunny in the morning."
+  },
+  {
+   "prompt_sv": "Hyresvärden kommer på tisdag klockan tio.",
+   "model_sv": "Hyresvärden kommer på tisdag klockan tio.",
+   "zh": "房东周二10点来。",
+   "en": "The landlord will come on Tuesday at ten o'clock."
+  },
+  {
+   "prompt_sv": "Posten kommer till lådan nere i hallen.",
+   "model_sv": "Posten kommer till lådan nere i hallen.",
+   "zh": "邮件送到楼下大厅的信箱。",
+   "en": "The mail comes to the box down the hall."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag bor på Storgatan tolv i Uppsala.",
+   "answer_start": 8.81,
+   "answer_lang": "sv",
+   "answer_text": "Jag bor på Storgatan tolv i Uppsala.",
+   "zh": "我住在乌普萨拉大街12号。",
+   "end": 12.7,
+   "en": "I live on Storgatan twelve in Uppsala."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.2,
+   "orig_lang": "sv",
+   "orig_text": "Lägenheten har tre rum och kök.",
+   "answer_start": 22.96,
+   "answer_lang": "sv",
+   "answer_text": "Lägenheten har tre rum och kök.",
+   "zh": "公寓有三室一厨。",
+   "end": 26.7,
+   "en": "The apartment has three rooms and a kitchen."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.2,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är åtta tusen fem hundra kronor i månaden.",
+   "answer_start": 39.03,
+   "answer_lang": "sv",
+   "answer_text": "Hyran är åtta tusen fem hundra kronor i månaden.",
+   "zh": "房租每月8500克朗。",
+   "end": 43.81,
+   "en": "The rent is eight thousand five hundred kroner a month."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.31,
+   "orig_lang": "sv",
+   "orig_text": "Vi bor på tredje våningen.",
+   "answer_start": 52.51,
+   "answer_lang": "sv",
+   "answer_text": "Vi bor på tredje våningen.",
+   "zh": "我们住在三楼。",
+   "end": 55.65,
+   "en": "We live on the third floor."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.15,
+   "orig_lang": "sv",
+   "orig_text": "Tvättstugan är öppen från klockan sju till klockan tjugoett.",
+   "answer_start": 68.39,
+   "answer_lang": "sv",
+   "answer_text": "Tvättstugan är öppen från klockan sju till klockan tjugoett.",
+   "zh": "洗衣房7点到21点开放。",
+   "end": 73.35,
+   "en": "The laundry room is open from seven o'clock to twenty one o'clock."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.85,
+   "orig_lang": "sv",
+   "orig_text": "Min granne heter Sara och bor bredvid oss.",
+   "answer_start": 84.13,
+   "answer_lang": "sv",
+   "answer_text": "Min granne heter Sara och bor bredvid oss.",
+   "zh": "我的邻居叫萨拉，住我们隔壁。",
+   "end": 88.18,
+   "en": "My neighbor's name is Sara and she lives next to us."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.68,
+   "orig_lang": "sv",
+   "orig_text": "Soffan kostade fyra tusen kronor.",
+   "answer_start": 98.38,
+   "answer_lang": "sv",
+   "answer_text": "Soffan kostade fyra tusen kronor.",
+   "zh": "沙发花了4000克朗。",
+   "end": 102.13,
+   "en": "The sofa cost four thousand kroner."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.63,
+   "orig_lang": "sv",
+   "orig_text": "Balkongen är liten men solig på morgonen.",
+   "answer_start": 113.19,
+   "answer_lang": "sv",
+   "answer_text": "Balkongen är liten men solig på morgonen.",
+   "zh": "阳台小，但早上阳光好。",
+   "end": 117.34,
+   "en": "The balcony is small but sunny in the morning."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 118.84,
+   "orig_lang": "sv",
+   "orig_text": "Hyresvärden kommer på tisdag klockan tio.",
+   "answer_start": 127.88,
+   "answer_lang": "sv",
+   "answer_text": "Hyresvärden kommer på tisdag klockan tio.",
+   "zh": "房东周二10点来。",
+   "end": 131.75,
+   "en": "The landlord will come on Tuesday at ten o'clock."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.25,
+   "orig_lang": "sv",
+   "orig_text": "Posten kommer till lådan nere i hallen.",
+   "answer_start": 141.83,
+   "answer_lang": "sv",
+   "answer_text": "Posten kommer till lådan nere i hallen.",
+   "zh": "邮件送到楼下大厅的信箱。",
+   "end": 145.48,
+   "en": "The mail comes to the box down the hall."
+  }
+ ]
+}

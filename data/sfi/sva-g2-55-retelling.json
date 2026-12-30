@@ -11,52 +11,62 @@
   {
    "prompt_sv": "I den lilla verkstaden vid torget reparerade den gamle klockmakaren klockor från hela staden. Alex brukade stanna utanför fönstret och titta på alla visarna.",
    "model_sv": "Den gamle klockmakaren reparerade stadens klockor, och Alex brukade titta in genom fönstret.",
-   "zh": "老钟表匠修理全城的钟，Alex 常在窗外看。"
+   "zh": "老钟表匠修理全城的钟，Alex 常在窗外看。",
+   "en": "In the small workshop by the square, the old clockmaker repaired clocks from all over the city. Alex used to stay outside the window and watch all the clocks."
   },
   {
    "prompt_sv": "En dag vinkade klockmakaren in honom och frågade om han ville lära sig hantverket. Alex nickade förvånat och fick en liten skruvmejsel i handen.",
    "model_sv": "Klockmakaren bjöd in Alex att lära sig hantverket och gav honom en liten skruvmejsel.",
-   "zh": "钟表匠邀 Alex 学手艺，给他小螺丝刀。"
+   "zh": "钟表匠邀 Alex 学手艺，给他小螺丝刀。",
+   "en": "One day the watchmaker beckoned him in and asked if he wanted to learn the craft. Alex nodded in surprise and got a small screwdriver in his hand."
   },
   {
    "prompt_sv": "Första veckan fick Alex bara sortera skruvar och lyssna på klockornas olika tickande ljud. Klockmakaren sade att tålamod var det viktigaste verktyget av alla.",
    "model_sv": "Första veckan sorterade Alex skruvar och lärde sig att tålamod var viktigaste verktyget.",
-   "zh": "第一周 Alex 分拣螺丝，学到耐心是最重要工具。"
+   "zh": "第一周 Alex 分拣螺丝，学到耐心是最重要工具。",
+   "en": "The first week, Alex only had to sort screws and listen to the different ticking sounds of the clocks. The watchmaker said that patience was the most important tool of all."
   },
   {
    "prompt_sv": "Sakta lärde han sig hur kugghjul, fjädrar och visare samarbetade inuti de små uren. Varje klocka hade sin egen historia och sitt eget ljud.",
    "model_sv": "Alex lärde sig hur kugghjul och fjädrar samarbetar, och varje klocka hade sin historia.",
-   "zh": "Alex 学会齿轮弹簧如何配合，每座钟都有故事。"
+   "zh": "Alex 学会齿轮弹簧如何配合，每座钟都有故事。",
+   "en": "Slowly, he learned how the gears, springs and hands worked together inside the tiny impurities. Each bell had its own history and its own sound."
   },
   {
    "prompt_sv": "En kvinna lämnade in sin fars fickur, som stannat samma dag som han dog. Hon grät när klockmakaren lovade att försöka laga det.",
    "model_sv": "En kvinna lämnade sin döde fars stannade fickur och grät när reparation lovades.",
-   "zh": "一位女子送来去世父亲停走的怀表，哭着听承诺修理。"
+   "zh": "一位女子送来去世父亲停走的怀表，哭着听承诺修理。",
+   "en": "A woman handed in her father's pocket watch, which stopped on the day he died. She cried when the watchmaker promised to try to fix it."
   },
   {
    "prompt_sv": "Alex arbetade försiktigt i flera dagar under klockmakarens vakande ögon och lugna råd. Till slut började fickuret ticka igen, svagt men stadigt.",
    "model_sv": "Alex arbetade försiktigt i flera dagar tills fickuret började ticka igen, svagt men stadigt.",
-   "zh": "Alex 小心工作数日，怀表终于微弱而稳定地走动。"
+   "zh": "Alex 小心工作数日，怀表终于微弱而稳定地走动。",
+   "en": "Alex worked carefully for several days under the watchmaker's watchful eyes and calm advice. Finally the pocket watch started ticking again, faintly but steadily."
   },
   {
    "prompt_sv": "När kvinnan hämtade uret höll hon det mot örat och log genom tårarna. Hon sade att det lät som hennes fars hjärta.",
    "model_sv": "Kvinnan höll uret mot örat, log genom tårar och sade att det lät som faderns hjärta.",
-   "zh": "女子把表贴耳，含泪笑说像父亲的心跳。"
+   "zh": "女子把表贴耳，含泪笑说像父亲的心跳。",
+   "en": "When the woman retrieved the watch, she held it to her ear and smiled through her tears. She said it sounded like her father's heart."
   },
   {
    "prompt_sv": "Klockmakaren blev äldre och händerna började darra när han arbetade med de minsta delarna. Alex tog över allt fler uppgifter i verkstaden.",
    "model_sv": "Klockmakarens händer darrade alltmer, så Alex tog över fler uppgifter i verkstaden.",
-   "zh": "钟表匠手越来越抖，Alex 接手更多工作。"
+   "zh": "钟表匠手越来越抖，Alex 接手更多工作。",
+   "en": "The watchmaker grew older and his hands began to tremble as he worked on the smallest parts. Alex took over more and more tasks in the workshop."
   },
   {
    "prompt_sv": "När klockmakaren dog lämnade han verkstaden till Alex i sitt testamente med en kort hälsning. På lappen stod det bara: fortsätt lyssna.",
    "model_sv": "Klockmakaren lämnade verkstaden till Alex med hälsningen: fortsätt lyssna, på en liten lapp.",
-   "zh": "钟表匠把作坊留给 Alex，纸条写着：继续倾听。"
+   "zh": "钟表匠把作坊留给 Alex，纸条写着：继续倾听。",
+   "en": "When the watchmaker died, he left the workshop to Alex in his will with a short greeting. The note just said: keep listening."
   },
   {
    "prompt_sv": "Alex hängde lappen över arbetsbänken och öppnade verkstaden varje morgon som förr. Klockorna tickade vidare, och tiden fick fortsätta sin långsamma vandring.",
    "model_sv": "Alex hängde lappen över bänken och öppnade verkstaden varje morgon medan klockorna tickade.",
-   "zh": "Alex 把纸条挂在工作台上，每天开门，钟声继续。"
+   "zh": "Alex 把纸条挂在工作台上，每天开门，钟声继续。",
+   "en": "Alex hung the note over the workbench and opened the workshop every morning as before. The clocks ticked on, and time had to continue its slow journey."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Den gamle klockmakaren reparerade stadens klockor, och Alex brukade titta in genom fönstret.",
    "zh": "老钟表匠修理全城的钟，Alex 常在窗外看。",
-   "end": 43.93
+   "end": 43.93,
+   "en": "In the small workshop by the square, the old clockmaker repaired clocks from all over the city. Alex used to stay outside the window and watch all the clocks."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Klockmakaren bjöd in Alex att lära sig hantverket och gav honom en liten skruvmejsel.",
    "zh": "钟表匠邀 Alex 学手艺，给他小螺丝刀。",
-   "end": 86.83
+   "end": 86.83,
+   "en": "One day the watchmaker beckoned him in and asked if he wanted to learn the craft. Alex nodded in surprise and got a small screwdriver in his hand."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Första veckan sorterade Alex skruvar och lärde sig att tålamod var viktigaste verktyget.",
    "zh": "第一周 Alex 分拣螺丝，学到耐心是最重要工具。",
-   "end": 131.28
+   "end": 131.28,
+   "en": "The first week, Alex only had to sort screws and listen to the different ticking sounds of the clocks. The watchmaker said that patience was the most important tool of all."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex lärde sig hur kugghjul och fjädrar samarbetar, och varje klocka hade sin historia.",
    "zh": "Alex 学会齿轮弹簧如何配合，每座钟都有故事。",
-   "end": 176.04
+   "end": 176.04,
+   "en": "Slowly, he learned how the gears, springs and hands worked together inside the tiny impurities. Each bell had its own history and its own sound."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "En kvinna lämnade sin döde fars stannade fickur och grät när reparation lovades.",
    "zh": "一位女子送来去世父亲停走的怀表，哭着听承诺修理。",
-   "end": 216.08
+   "end": 216.08,
+   "en": "A woman handed in her father's pocket watch, which stopped on the day he died. She cried when the watchmaker promised to try to fix it."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex arbetade försiktigt i flera dagar tills fickuret började ticka igen, svagt men stadigt.",
    "zh": "Alex 小心工作数日，怀表终于微弱而稳定地走动。",
-   "end": 261.87
+   "end": 261.87,
+   "en": "Alex worked carefully for several days under the watchmaker's watchful eyes and calm advice. Finally the pocket watch started ticking again, faintly but steadily."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Kvinnan höll uret mot örat, log genom tårar och sade att det lät som faderns hjärta.",
    "zh": "女子把表贴耳，含泪笑说像父亲的心跳。",
-   "end": 299.0
+   "end": 299.0,
+   "en": "When the woman retrieved the watch, she held it to her ear and smiled through her tears. She said it sounded like her father's heart."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Klockmakarens händer darrade alltmer, så Alex tog över fler uppgifter i verkstaden.",
    "zh": "钟表匠手越来越抖，Alex 接手更多工作。",
-   "end": 341.13
+   "end": 341.13,
+   "en": "The watchmaker grew older and his hands began to tremble as he worked on the smallest parts. Alex took over more and more tasks in the workshop."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Klockmakaren lämnade verkstaden till Alex med hälsningen: fortsätt lyssna, på en liten lapp.",
    "zh": "钟表匠把作坊留给 Alex，纸条写着：继续倾听。",
-   "end": 383.24
+   "end": 383.24,
+   "en": "When the watchmaker died, he left the workshop to Alex in his will with a short greeting. The note just said: keep listening."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex hängde lappen över bänken och öppnade verkstaden varje morgon medan klockorna tickade.",
    "zh": "Alex 把纸条挂在工作台上，每天开门，钟声继续。",
-   "end": 427.66
+   "end": 427.66,
+   "en": "Alex hung the note over the workbench and opened the workshop every morning as before. The clocks ticked on, and time had to continue its slow journey."
   }
  ]
 }

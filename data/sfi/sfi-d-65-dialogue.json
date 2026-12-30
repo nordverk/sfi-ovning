@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":13.04,"end":22.57,"orig_text":"Hej, jag vill ansöka om förskoleplats till min dotter.","answer_text":"Hej! Du ansöker på kommunens webbplats. Barnet har rätt till plats från ett års ålder.","zh":"你好，我想为女儿申请幼儿园。—在市政府网站申请，孩子满一岁有权入园。","speaker":"prompt","direction":"sv->sv"},{"start":24.07,"answer_start":33.09,"end":40.79,"orig_text":"Hur långt i förväg ska jag ansöka?","answer_text":"Ansök gärna minst fyra månader innan du behöver platsen, så ökar chansen att få den förskola du önskar.","zh":"要提前多久申请？—最好至少提前四个月，更容易得到想要的幼儿园。","speaker":"prompt","direction":"sv->sv"},{"start":42.29,"answer_start":57.86,"end":67.2,"orig_text":"Min mamma är gammal och behöver hjälp hemma. Vem kontaktar jag?","answer_text":"Du kontaktar kommunens biståndshandläggare. De utreder vilken hjälp hon kan få, till exempel hemtjänst.","zh":"我妈妈年纪大需要居家帮助，联系谁？—联系市政府援助经办人，他们评估可获得的帮助，如居家护理。","speaker":"prompt","direction":"sv->sv"},{"start":68.7,"answer_start":83.23,"end":91.03,"orig_text":"Vi vill bygga en altan. Behöver vi tillstånd?","answer_text":"Ibland behövs bygglov. Kontakta kommunens bygglovsavdelning innan ni börjar bygga.","zh":"我们想建露台，需要许可吗？—有时需要建筑许可，开工前联系市政府建筑许可部门。","speaker":"prompt","direction":"sv->sv"},{"start":92.53,"answer_start":103.37,"end":111.12,"orig_text":"Var lämnar jag gamla möbler och elektronik?","answer_text":"Det lämnar du på återvinningscentralen. Det är gratis för privatpersoner i kommunen.","zh":"旧家具和电器送哪？—送回收中心，本市居民免费。","speaker":"prompt","direction":"sv->sv"},{"start":112.62,"answer_start":128.96,"end":137.05,"orig_text":"Jag har svårt att betala hyran den här månaden. Finns det hjälp?","answer_text":"Du kan ansöka om försörjningsstöd hos socialtjänsten. De tittar på hela din ekonomi.","zh":"我这个月付房租困难，有帮助吗？—可向社会服务处申请生活补助，他们会看你整体经济。","speaker":"prompt","direction":"sv->sv"},{"start":138.55,"answer_start":148.8,"end":157.8,"orig_text":"Finns det aktiviteter för barn på lovet?","answer_text":"Ja, biblioteket och fritidsgården ordnar aktiviteter. Programmet finns på kommunens webbplats.","zh":"假期有儿童活动吗？—有，图书馆和青少年活动中心举办，节目在市政府网站。","speaker":"prompt","direction":"sv->sv"},{"start":159.3,"answer_start":175.78,"end":181.95,"orig_text":"Gatlyktan utanför vårt hus är trasig. Vem fixar den?","answer_text":"Anmäl det via kommunens felanmälan på nätet, så skickar vi någon att laga den.","zh":"我们家外路灯坏了，谁修？—在网上向市政府报修，我们会派人修。","speaker":"prompt","direction":"sv->sv"},{"start":183.45,"answer_start":195.71,"end":202.81,"orig_text":"Kan jag rösta i kommunvalet om jag inte är svensk medborgare?","answer_text":"Ja, om du har varit folkbokförd i Sverige i minst tre år får du rösta i kommun- och regionval.","zh":"不是瑞典公民能在市选举投票吗？—在瑞典登记至少三年，可投市和地区选举。","speaker":"prompt","direction":"sv->sv"},{"start":204.31,"answer_start":220.53,"end":228.83,"orig_text":"Tack för informationen. Var ligger medborgarkontoret?","answer_text":"Det ligger i kommunhuset vid torget. Där kan du få hjälp med många av kommunens tjänster.","zh":"谢谢信息，市民服务处在哪？—在广场旁市政厅，可帮你办很多市政服务。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-65-dialogue",
+ "episode": 65,
+ "mode": "dialogue",
+ "title_zh": "情景问答：市政府 kommunen 的服务",
+ "title_sv": "Kommunens tjänster",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-65-dialogue.mp3",
+ "duration": 230.79,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag vill ansöka om förskoleplats till min dotter.",
+   "model_sv": "Hej! Du ansöker på kommunens webbplats. Barnet har rätt till plats från ett års ålder.",
+   "zh": "你好，我想为女儿申请幼儿园。—在市政府网站申请，孩子满一岁有权入园。",
+   "en": "Hello, I want to apply for a preschool place for my daughter. — Hello! You apply on the municipality's website. The child is entitled to a seat from the age of one."
+  },
+  {
+   "prompt_sv": "Hur långt i förväg ska jag ansöka?",
+   "model_sv": "Ansök gärna minst fyra månader innan du behöver platsen, så ökar chansen att få den förskola du önskar.",
+   "zh": "要提前多久申请？—最好至少提前四个月，更容易得到想要的幼儿园。",
+   "en": "How far in advance should I apply? — Please apply at least four months before you need the place, so the chance of getting the preschool you want increases."
+  },
+  {
+   "prompt_sv": "Min mamma är gammal och behöver hjälp hemma. Vem kontaktar jag?",
+   "model_sv": "Du kontaktar kommunens biståndshandläggare. De utreder vilken hjälp hon kan få, till exempel hemtjänst.",
+   "zh": "我妈妈年纪大需要居家帮助，联系谁？—联系市政府援助经办人，他们评估可获得的帮助，如居家护理。",
+   "en": "My mother is old and needs help at home. Who do I contact? — You contact the municipality's aid officer. They are investigating what help she can get, for example home care."
+  },
+  {
+   "prompt_sv": "Vi vill bygga en altan. Behöver vi tillstånd?",
+   "model_sv": "Ibland behövs bygglov. Kontakta kommunens bygglovsavdelning innan ni börjar bygga.",
+   "zh": "我们想建露台，需要许可吗？—有时需要建筑许可，开工前联系市政府建筑许可部门。",
+   "en": "We want to build a balcony. Do we need permission? — Sometimes a building permit is required. Contact the municipality's building permit department before you start building."
+  },
+  {
+   "prompt_sv": "Var lämnar jag gamla möbler och elektronik?",
+   "model_sv": "Det lämnar du på återvinningscentralen. Det är gratis för privatpersoner i kommunen.",
+   "zh": "旧家具和电器送哪？—送回收中心，本市居民免费。",
+   "en": "Where do I leave old furniture and electronics? — You leave it at the recycling center. It is free for private individuals in the municipality."
+  },
+  {
+   "prompt_sv": "Jag har svårt att betala hyran den här månaden. Finns det hjälp?",
+   "model_sv": "Du kan ansöka om försörjningsstöd hos socialtjänsten. De tittar på hela din ekonomi.",
+   "zh": "我这个月付房租困难，有帮助吗？—可向社会服务处申请生活补助，他们会看你整体经济。",
+   "en": "I'm having trouble paying the rent this month. Is there help? — You can apply for income support from the social service. They look at your entire finances."
+  },
+  {
+   "prompt_sv": "Finns det aktiviteter för barn på lovet?",
+   "model_sv": "Ja, biblioteket och fritidsgården ordnar aktiviteter. Programmet finns på kommunens webbplats.",
+   "zh": "假期有儿童活动吗？—有，图书馆和青少年活动中心举办，节目在市政府网站。",
+   "en": "Are there activities for children on holiday? — Yes, the library and recreation center organize activities. The program is available on the municipality's website."
+  },
+  {
+   "prompt_sv": "Gatlyktan utanför vårt hus är trasig. Vem fixar den?",
+   "model_sv": "Anmäl det via kommunens felanmälan på nätet, så skickar vi någon att laga den.",
+   "zh": "我们家外路灯坏了，谁修？—在网上向市政府报修，我们会派人修。",
+   "en": "The street lamp outside our house is broken. Who fixes it? — Report it via the municipality's online fault report, and we will send someone to fix it."
+  },
+  {
+   "prompt_sv": "Kan jag rösta i kommunvalet om jag inte är svensk medborgare?",
+   "model_sv": "Ja, om du har varit folkbokförd i Sverige i minst tre år får du rösta i kommun- och regionval.",
+   "zh": "不是瑞典公民能在市选举投票吗？—在瑞典登记至少三年，可投市和地区选举。",
+   "en": "Can I vote in the municipal elections if I am not a Swedish citizen? — Yes, if you have been registered in Sweden for at least three years, you can vote in municipal and regional elections."
+  },
+  {
+   "prompt_sv": "Tack för informationen. Var ligger medborgarkontoret?",
+   "model_sv": "Det ligger i kommunhuset vid torget. Där kan du få hjälp med många av kommunens tjänster.",
+   "zh": "谢谢信息，市民服务处在哪？—在广场旁市政厅，可帮你办很多市政服务。",
+   "en": "Thanks for the information. Where is the citizen's office? — It is located in the town hall by the square. There you can get help with many of the municipality's services."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag vill ansöka om förskoleplats till min dotter.",
+   "answer_start": 13.04,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Du ansöker på kommunens webbplats. Barnet har rätt till plats från ett års ålder.",
+   "zh": "你好，我想为女儿申请幼儿园。—在市政府网站申请，孩子满一岁有权入园。",
+   "end": 22.57,
+   "en": "Hello, I want to apply for a preschool place for my daughter. — Hello! You apply on the municipality's website. The child is entitled to a seat from the age of one."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.07,
+   "orig_lang": "sv",
+   "orig_text": "Hur långt i förväg ska jag ansöka?",
+   "answer_start": 33.09,
+   "answer_lang": "sv",
+   "answer_text": "Ansök gärna minst fyra månader innan du behöver platsen, så ökar chansen att få den förskola du önskar.",
+   "zh": "要提前多久申请？—最好至少提前四个月，更容易得到想要的幼儿园。",
+   "end": 40.79,
+   "en": "How far in advance should I apply? — Please apply at least four months before you need the place, so the chance of getting the preschool you want increases."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.29,
+   "orig_lang": "sv",
+   "orig_text": "Min mamma är gammal och behöver hjälp hemma. Vem kontaktar jag?",
+   "answer_start": 57.86,
+   "answer_lang": "sv",
+   "answer_text": "Du kontaktar kommunens biståndshandläggare. De utreder vilken hjälp hon kan få, till exempel hemtjänst.",
+   "zh": "我妈妈年纪大需要居家帮助，联系谁？—联系市政府援助经办人，他们评估可获得的帮助，如居家护理。",
+   "end": 67.2,
+   "en": "My mother is old and needs help at home. Who do I contact? — You contact the municipality's aid officer. They are investigating what help she can get, for example home care."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.7,
+   "orig_lang": "sv",
+   "orig_text": "Vi vill bygga en altan. Behöver vi tillstånd?",
+   "answer_start": 83.23,
+   "answer_lang": "sv",
+   "answer_text": "Ibland behövs bygglov. Kontakta kommunens bygglovsavdelning innan ni börjar bygga.",
+   "zh": "我们想建露台，需要许可吗？—有时需要建筑许可，开工前联系市政府建筑许可部门。",
+   "end": 91.03,
+   "en": "We want to build a balcony. Do we need permission? — Sometimes a building permit is required. Contact the municipality's building permit department before you start building."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.53,
+   "orig_lang": "sv",
+   "orig_text": "Var lämnar jag gamla möbler och elektronik?",
+   "answer_start": 103.37,
+   "answer_lang": "sv",
+   "answer_text": "Det lämnar du på återvinningscentralen. Det är gratis för privatpersoner i kommunen.",
+   "zh": "旧家具和电器送哪？—送回收中心，本市居民免费。",
+   "end": 111.12,
+   "en": "Where do I leave old furniture and electronics? — You leave it at the recycling center. It is free for private individuals in the municipality."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.62,
+   "orig_lang": "sv",
+   "orig_text": "Jag har svårt att betala hyran den här månaden. Finns det hjälp?",
+   "answer_start": 128.96,
+   "answer_lang": "sv",
+   "answer_text": "Du kan ansöka om försörjningsstöd hos socialtjänsten. De tittar på hela din ekonomi.",
+   "zh": "我这个月付房租困难，有帮助吗？—可向社会服务处申请生活补助，他们会看你整体经济。",
+   "end": 137.05,
+   "en": "I'm having trouble paying the rent this month. Is there help? — You can apply for income support from the social service. They look at your entire finances."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 138.55,
+   "orig_lang": "sv",
+   "orig_text": "Finns det aktiviteter för barn på lovet?",
+   "answer_start": 148.8,
+   "answer_lang": "sv",
+   "answer_text": "Ja, biblioteket och fritidsgården ordnar aktiviteter. Programmet finns på kommunens webbplats.",
+   "zh": "假期有儿童活动吗？—有，图书馆和青少年活动中心举办，节目在市政府网站。",
+   "end": 157.8,
+   "en": "Are there activities for children on holiday? — Yes, the library and recreation center organize activities. The program is available on the municipality's website."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 159.3,
+   "orig_lang": "sv",
+   "orig_text": "Gatlyktan utanför vårt hus är trasig. Vem fixar den?",
+   "answer_start": 175.78,
+   "answer_lang": "sv",
+   "answer_text": "Anmäl det via kommunens felanmälan på nätet, så skickar vi någon att laga den.",
+   "zh": "我们家外路灯坏了，谁修？—在网上向市政府报修，我们会派人修。",
+   "end": 181.95,
+   "en": "The street lamp outside our house is broken. Who fixes it? — Report it via the municipality's online fault report, and we will send someone to fix it."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 183.45,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag rösta i kommunvalet om jag inte är svensk medborgare?",
+   "answer_start": 195.71,
+   "answer_lang": "sv",
+   "answer_text": "Ja, om du har varit folkbokförd i Sverige i minst tre år får du rösta i kommun- och regionval.",
+   "zh": "不是瑞典公民能在市选举投票吗？—在瑞典登记至少三年，可投市和地区选举。",
+   "end": 202.81,
+   "en": "Can I vote in the municipal elections if I am not a Swedish citizen? — Yes, if you have been registered in Sweden for at least three years, you can vote in municipal and regional elections."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 204.31,
+   "orig_lang": "sv",
+   "orig_text": "Tack för informationen. Var ligger medborgarkontoret?",
+   "answer_start": 220.53,
+   "answer_lang": "sv",
+   "answer_text": "Det ligger i kommunhuset vid torget. Där kan du få hjälp med många av kommunens tjänster.",
+   "zh": "谢谢信息，市民服务处在哪？—在广场旁市政厅，可帮你办很多市政服务。",
+   "end": 228.83,
+   "en": "Thanks for the information. Where is the citizen's office? — It is located in the town hall by the square. There you can get help with many of the municipality's services."
+  }
+ ]
+}

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "En ny studie visar att vuxna som sover mindre än sex timmar oftare blir sjuka. Sömnbrist påverkar immunförsvaret, minnet och förmågan att fatta beslut.",
    "model_sv": "En studie visar att mindre än sex timmars sömn ökar sjukdom och försämrar minnet.",
-   "zh": "研究显示睡眠少于六小时更易生病、记忆变差。"
+   "zh": "研究显示睡眠少于六小时更易生病、记忆变差。",
+   "en": "A new study shows that adults who sleep less than six hours get sick more often. Lack of sleep affects the immune system, memory and the ability to make decisions."
   },
   {
    "prompt_sv": "Forskarna följde tusentals personer under tio år och jämförde deras sömnvanor med hälsan. Sambandet var tydligast bland dem med oregelbundna arbetstider.",
    "model_sv": "Forskarna följde tusentals personer i tio år, och sambandet var tydligast vid oregelbundna arbetstider.",
-   "zh": "研究者跟踪数千人十年，不规律工作者关联最明显。"
+   "zh": "研究者跟踪数千人十年，不规律工作者关联最明显。",
+   "en": "The researchers followed thousands of people for ten years and compared their sleep habits with their health. The association was clearest among those with irregular working hours."
   },
   {
    "prompt_sv": "Många deltagare sade att stress och skärmar på kvällen gjorde det svårt att somna. Särskilt nyheter och sociala medier höll hjärnan aktiv länge.",
    "model_sv": "Stress och skärmar på kvällen, särskilt nyheter och sociala medier, försvårar insomningen för många.",
-   "zh": "晚间压力和屏幕，尤其新闻社交媒体，让人难入睡。"
+   "zh": "晚间压力和屏幕，尤其新闻社交媒体，让人难入睡。",
+   "en": "Many participants said that stress and screens in the evening made it difficult to fall asleep. Especially news and social media kept the brain active for a long time."
   },
   {
    "prompt_sv": "Läkaren Sara råder patienter att ha fasta tider, svalt sovrum och lugna rutiner före läggdags. Kaffe sent på dagen bör också undvikas.",
    "model_sv": "Sara råder till fasta tider, svalt sovrum, lugna rutiner och ingen sen kaffe.",
-   "zh": "Sara 建议固定时间、凉爽卧室、平静作息、晚间不喝咖啡。"
+   "zh": "Sara 建议固定时间、凉爽卧室、平静作息、晚间不喝咖啡。",
+   "en": "Doctor Sara advises patients to have fixed times, a cool bedroom and calm routines before bedtime. Coffee late in the day should also be avoided."
   },
   {
    "prompt_sv": "Arbetsgivare uppmanas att se över scheman för personal som arbetar natt eller tidiga morgnar. Utvilade anställda gör färre misstag och mår bättre.",
    "model_sv": "Arbetsgivare bör se över natt- och morgonscheman, eftersom utvilad personal gör färre misstag.",
-   "zh": "雇主应审查夜班早班表，休息好的人少犯错。"
+   "zh": "雇主应审查夜班早班表，休息好的人少犯错。",
+   "en": "Employers are advised to review the schedules of staff working at night or early mornings. Rested employees make fewer mistakes and feel better."
   },
   {
    "prompt_sv": "Studien visar också att korta tupplurar på dagen kan hjälpa, om de inte blir för långa. Mer än en timme kan störa nattsömnen.",
    "model_sv": "Korta tupplurar kan hjälpa, men mer än en timme riskerar att störa nattsömnen.",
-   "zh": "短午睡有帮助，超过一小时可能扰乱夜眠。"
+   "zh": "短午睡有帮助，超过一小时可能扰乱夜眠。",
+   "en": "The study also shows that short naps during the day can help, as long as they are not too long. More than an hour can disturb the night's sleep."
   },
   {
    "prompt_sv": "Ungdomar sover i genomsnitt mindre än rekommenderat, vilket påverkar skolan och humöret negativt. Experter vill att skolstarten flyttas senare för tonåringar.",
    "model_sv": "Ungdomar sover för lite, och experter vill flytta skolstarten senare för tonåringar.",
-   "zh": "青少年睡眠不足，专家想推迟上学时间。"
+   "zh": "青少年睡眠不足，专家想推迟上学时间。",
+   "en": "On average, young people sleep less than recommended, which negatively affects school and mood. Experts want the start of school to be moved later for teenagers."
   },
   {
    "prompt_sv": "Samtidigt varnar forskarna för att sömnproblem kan bero på sjukdomar som behöver behandling. Den som ofta vaknar trött bör söka vård och utredas.",
    "model_sv": "Sömnproblem kan bero på sjukdomar, så den som ofta vaknar trött bör söka vård.",
-   "zh": "睡眠问题可能源于疾病，常疲倦醒来应就医。"
+   "zh": "睡眠问题可能源于疾病，常疲倦醒来应就医。",
+   "en": "At the same time, the researchers warn that sleep problems can be caused by diseases that need treatment. Anyone who often wakes up tired should seek care and be investigated."
   },
   {
    "prompt_sv": "Sömntabletter kan hjälpa tillfälligt men löser sällan orsaken till problemet på lång sikt. I stället rekommenderas samtalsterapi och förändrade vanor först.",
    "model_sv": "Sömntabletter hjälper bara tillfälligt; terapi och ändrade vanor rekommenderas i stället på sikt.",
-   "zh": "安眠药只暂时有效，长期推荐治疗和改变习惯。"
+   "zh": "安眠药只暂时有效，长期推荐治疗和改变习惯。",
+   "en": "Sleeping pills can help temporarily but rarely solve the cause of the problem in the long term. Instead, talk therapy and changing habits are recommended first."
   },
   {
    "prompt_sv": "Forskarna hoppas att resultaten får samhället att värdera sömn lika högt som motion och mat. Hälsa byggs nämligen av alla tre delarna tillsammans.",
    "model_sv": "Forskarna vill att sömn värderas lika högt som motion och mat för hälsan.",
-   "zh": "研究者希望睡眠与运动饮食同等受重视。"
+   "zh": "研究者希望睡眠与运动饮食同等受重视。",
+   "en": "The researchers hope that the results will make society value sleep as highly as exercise and food. Health is built from all three parts together."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "En studie visar att mindre än sex timmars sömn ökar sjukdom och försämrar minnet.",
    "zh": "研究显示睡眠少于六小时更易生病、记忆变差。",
-   "end": 43.45
+   "end": 43.45,
+   "en": "A new study shows that adults who sleep less than six hours get sick more often. Lack of sleep affects the immune system, memory and the ability to make decisions."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Forskarna följde tusentals personer i tio år, och sambandet var tydligast vid oregelbundna arbetstider.",
    "zh": "研究者跟踪数千人十年，不规律工作者关联最明显。",
-   "end": 89.77
+   "end": 89.77,
+   "en": "The researchers followed thousands of people for ten years and compared their sleep habits with their health. The association was clearest among those with irregular working hours."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Stress och skärmar på kvällen, särskilt nyheter och sociala medier, försvårar insomningen för många.",
    "zh": "晚间压力和屏幕，尤其新闻社交媒体，让人难入睡。",
-   "end": 135.06
+   "end": 135.06,
+   "en": "Many participants said that stress and screens in the evening made it difficult to fall asleep. Especially news and social media kept the brain active for a long time."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara råder till fasta tider, svalt sovrum, lugna rutiner och ingen sen kaffe.",
    "zh": "Sara 建议固定时间、凉爽卧室、平静作息、晚间不喝咖啡。",
-   "end": 179.63
+   "end": 179.63,
+   "en": "Doctor Sara advises patients to have fixed times, a cool bedroom and calm routines before bedtime. Coffee late in the day should also be avoided."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Arbetsgivare bör se över natt- och morgonscheman, eftersom utvilad personal gör färre misstag.",
    "zh": "雇主应审查夜班早班表，休息好的人少犯错。",
-   "end": 224.68
+   "end": 224.68,
+   "en": "Employers are advised to review the schedules of staff working at night or early mornings. Rested employees make fewer mistakes and feel better."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Korta tupplurar kan hjälpa, men mer än en timme riskerar att störa nattsömnen.",
    "zh": "短午睡有帮助，超过一小时可能扰乱夜眠。",
-   "end": 264.54
+   "end": 264.54,
+   "en": "The study also shows that short naps during the day can help, as long as they are not too long. More than an hour can disturb the night's sleep."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ungdomar sover för lite, och experter vill flytta skolstarten senare för tonåringar.",
    "zh": "青少年睡眠不足，专家想推迟上学时间。",
-   "end": 309.8
+   "end": 309.8,
+   "en": "On average, young people sleep less than recommended, which negatively affects school and mood. Experts want the start of school to be moved later for teenagers."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Sömnproblem kan bero på sjukdomar, så den som ofta vaknar trött bör söka vård.",
    "zh": "睡眠问题可能源于疾病，常疲倦醒来应就医。",
-   "end": 353.23
+   "end": 353.23,
+   "en": "At the same time, the researchers warn that sleep problems can be caused by diseases that need treatment. Anyone who often wakes up tired should seek care and be investigated."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Sömntabletter hjälper bara tillfälligt; terapi och ändrade vanor rekommenderas i stället på sikt.",
    "zh": "安眠药只暂时有效，长期推荐治疗和改变习惯。",
-   "end": 399.21
+   "end": 399.21,
+   "en": "Sleeping pills can help temporarily but rarely solve the cause of the problem in the long term. Instead, talk therapy and changing habits are recommended first."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Forskarna vill att sömn värderas lika högt som motion och mat för hälsan.",
    "zh": "研究者希望睡眠与运动饮食同等受重视。",
-   "end": 442.32
+   "end": 442.32,
+   "en": "The researchers hope that the results will make society value sleep as highly as exercise and food. Health is built from all three parts together."
   }
  ]
 }

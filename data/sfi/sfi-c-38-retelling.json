@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Sara blev sjuk på måndagen. Hon hade feber och ont i halsen. Hon låg hemma och sov mycket.",
    "model_sv": "Sara blev sjuk på måndagen med feber och ont i halsen. Hon vilade hemma.",
-   "zh": "萨拉周一病了，发烧喉咙疼，在家休息。"
+   "zh": "萨拉周一病了，发烧喉咙疼，在家休息。",
+   "en": "Sara got sick on Monday. She had a fever and a sore throat. She was at home and slept a lot."
   },
   {
    "prompt_sv": "Ahmed hade ont i tanden. Han ringde tandläkaren och fick en tid samma dag.",
    "model_sv": "Ahmed hade ont i tanden och fick en tid hos tandläkaren samma dag.",
-   "zh": "艾哈迈德牙疼，当天约到了牙医。"
+   "zh": "艾哈迈德牙疼，当天约到了牙医。",
+   "en": "Ahmed had a toothache. He called the dentist and got an appointment the same day."
   },
   {
    "prompt_sv": "Maja ramlade på isen och fick ont i benet. Läkaren sa att benet inte var brutet.",
    "model_sv": "Maja ramlade och fick ont i benet, men det var inte brutet.",
-   "zh": "玛雅在冰上摔倒腿疼，但没骨折。"
+   "zh": "玛雅在冰上摔倒腿疼，但没骨折。",
+   "en": "Maja fell on the ice and hurt her leg. The doctor said the leg was not broken."
   },
   {
    "prompt_sv": "Barnen var förkylda i en vecka. De stannade hemma från förskolan och drack varm mjölk.",
    "model_sv": "De förkylda barnen stannade hemma från förskolan i en vecka.",
-   "zh": "感冒的孩子一周没去幼儿园。"
+   "zh": "感冒的孩子一周没去幼儿园。",
+   "en": "The children had colds for a week. They stayed home from preschool and drank warm milk."
   },
   {
    "prompt_sv": "Jonas var trött och sov dåligt. Han började promenera varje kväll och mådde bättre.",
    "model_sv": "Jonas sov dåligt, men kvällspromenader hjälpte honom att må bättre.",
-   "zh": "约纳斯睡不好，晚间散步让他好转。"
+   "zh": "约纳斯睡不好，晚间散步让他好转。",
+   "en": "Jonas was tired and slept poorly. He started walking every night and felt better."
   },
   {
    "prompt_sv": "Fatima gick till vårdcentralen för ont i magen. Läkaren tog ett prov och gav henne medicin.",
    "model_sv": "Fatima sökte vård för magont och fick medicin av läkaren.",
-   "zh": "法蒂玛因胃痛就医，医生给了药。"
+   "zh": "法蒂玛因胃痛就医，医生给了药。",
+   "en": "Fatima went to the health center for a stomach ache. The doctor took a sample and gave her medicine."
   },
   {
    "prompt_sv": "Erik hostade länge efter förkylningen. Till slut blev hostan bättre och han gick till jobbet.",
    "model_sv": "Efter förkylningen hostade Erik länge, men sedan gick han till jobbet igen.",
-   "zh": "埃里克感冒后咳了很久，后来回去上班了。"
+   "zh": "埃里克感冒后咳了很久，后来回去上班了。",
+   "en": "Erik coughed for a long time after the cold. Finally the cough got better and he went to work."
   },
   {
    "prompt_sv": "Lena bröt armen på semestern. Hon hade gips i fyra veckor.",
    "model_sv": "Lena bröt armen på semestern och hade gips i fyra veckor.",
-   "zh": "莉娜假期摔断手臂，打了四周石膏。"
+   "zh": "莉娜假期摔断手臂，打了四周石膏。",
+   "en": "Lena broke her arm on vacation. She had a cast for four weeks."
   },
   {
    "prompt_sv": "Familjen tog vaccin på vårdcentralen i oktober. Ingen blev mycket sjuk på vintern.",
    "model_sv": "Familjen vaccinerade sig i oktober och ingen blev mycket sjuk på vintern.",
-   "zh": "全家十月接种疫苗，冬天没人病得很重。"
+   "zh": "全家十月接种疫苗，冬天没人病得很重。",
+   "en": "The family received vaccines at the health center in October. No one got very sick in the winter."
   },
   {
    "prompt_sv": "Omar vilade hemma tre dagar. På fredagen mådde han bra och träffade sina vänner.",
    "model_sv": "Omar vilade tre dagar och mådde bra på fredagen.",
-   "zh": "奥马尔休息三天，周五就好了。"
+   "zh": "奥马尔休息三天，周五就好了。",
+   "en": "Omar rested at home for three days. On Friday he was fine and met his friends."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara blev sjuk på måndagen med feber och ont i halsen. Hon vilade hemma.",
    "zh": "萨拉周一病了，发烧喉咙疼，在家休息。",
-   "end": 36.53
+   "end": 36.53,
+   "en": "Sara got sick on Monday. She had a fever and a sore throat. She was at home and slept a lot."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Ahmed hade ont i tanden och fick en tid hos tandläkaren samma dag.",
    "zh": "艾哈迈德牙疼，当天约到了牙医。",
-   "end": 65.6
+   "end": 65.6,
+   "en": "Ahmed had a toothache. He called the dentist and got an appointment the same day."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Maja ramlade och fick ont i benet, men det var inte brutet.",
    "zh": "玛雅在冰上摔倒腿疼，但没骨折。",
-   "end": 97.46
+   "end": 97.46,
+   "en": "Maja fell on the ice and hurt her leg. The doctor said the leg was not broken."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "De förkylda barnen stannade hemma från förskolan i en vecka.",
    "zh": "感冒的孩子一周没去幼儿园。",
-   "end": 128.85
+   "end": 128.85,
+   "en": "The children had colds for a week. They stayed home from preschool and drank warm milk."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jonas sov dåligt, men kvällspromenader hjälpte honom att må bättre.",
    "zh": "约纳斯睡不好，晚间散步让他好转。",
-   "end": 160.33
+   "end": 160.33,
+   "en": "Jonas was tired and slept poorly. He started walking every night and felt better."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Fatima sökte vård för magont och fick medicin av läkaren.",
    "zh": "法蒂玛因胃痛就医，医生给了药。",
-   "end": 193.71
+   "end": 193.71,
+   "en": "Fatima went to the health center for a stomach ache. The doctor took a sample and gave her medicine."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Efter förkylningen hostade Erik länge, men sedan gick han till jobbet igen.",
    "zh": "埃里克感冒后咳了很久，后来回去上班了。",
-   "end": 226.44
+   "end": 226.44,
+   "en": "Erik coughed for a long time after the cold. Finally the cough got better and he went to work."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Lena bröt armen på semestern och hade gips i fyra veckor.",
    "zh": "莉娜假期摔断手臂，打了四周石膏。",
-   "end": 253.46
+   "end": 253.46,
+   "en": "Lena broke her arm on vacation. She had a cast for four weeks."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Familjen vaccinerade sig i oktober och ingen blev mycket sjuk på vintern.",
    "zh": "全家十月接种疫苗，冬天没人病得很重。",
-   "end": 285.96
+   "end": 285.96,
+   "en": "The family received vaccines at the health center in October. No one got very sick in the winter."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Omar vilade tre dagar och mådde bra på fredagen.",
    "zh": "奥马尔休息三天，周五就好了。",
-   "end": 315.76
+   "end": 315.76,
+   "en": "Omar rested at home for three days. On Friday he was fine and met his friends."
   }
  ]
 }

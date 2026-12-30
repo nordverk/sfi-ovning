@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Den här tröjan är billig.",
    "model_sv": "Den här tröjan är billig.",
-   "zh": "这件毛衣便宜。"
+   "zh": "这件毛衣便宜。",
+   "en": "This shirt is cheap."
   },
   {
    "prompt_sv": "De här skorna är dyra.",
    "model_sv": "De här skorna är dyra.",
-   "zh": "这双鞋贵。"
+   "zh": "这双鞋贵。",
+   "en": "These shoes are expensive."
   },
   {
    "prompt_sv": "Mjölken kostar arton kronor.",
    "model_sv": "Mjölken kostar arton kronor.",
-   "zh": "牛奶18克朗。"
+   "zh": "牛奶18克朗。",
+   "en": "The milk costs eighteen kroner."
   },
   {
    "prompt_sv": "Jag köper bara mat på rea.",
    "model_sv": "Jag köper bara mat på rea.",
-   "zh": "我只买打折食品。"
+   "zh": "我只买打折食品。",
+   "en": "I only buy food on sale."
   },
   {
    "prompt_sv": "Det är billigare att laga mat hemma.",
    "model_sv": "Det är billigare att laga mat hemma.",
-   "zh": "在家做饭更便宜。"
+   "zh": "在家做饭更便宜。",
+   "en": "It is cheaper to cook at home."
   },
   {
    "prompt_sv": "Biljetten kostar hundrafemtio kronor.",
    "model_sv": "Biljetten kostar hundrafemtio kronor.",
-   "zh": "票150克朗。"
+   "zh": "票150克朗。",
+   "en": "The ticket costs one hundred and fifty kroner."
   },
   {
    "prompt_sv": "Jag sparar pengar till en cykel.",
    "model_sv": "Jag sparar pengar till en cykel.",
-   "zh": "我在存钱买自行车。"
+   "zh": "我在存钱买自行车。",
+   "en": "I'm saving money for a bike."
   },
   {
    "prompt_sv": "Hur mycket kostar det totalt?",
    "model_sv": "Hur mycket kostar det totalt?",
-   "zh": "一共多少钱？"
+   "zh": "一共多少钱？",
+   "en": "How much does it cost in total?"
   },
   {
    "prompt_sv": "Jag betalar med kort i affären.",
    "model_sv": "Jag betalar med kort i affären.",
-   "zh": "我在商店刷卡付款。"
+   "zh": "我在商店刷卡付款。",
+   "en": "I pay by card in the store."
   },
   {
    "prompt_sv": "Femtio kronor är inte så dyrt.",
    "model_sv": "Femtio kronor är inte så dyrt.",
-   "zh": "50克朗不太贵。"
+   "zh": "50克朗不太贵。",
+   "en": "Fifty kroner is not that expensive."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Den här tröjan är billig.",
    "zh": "这件毛衣便宜。",
-   "end": 9.67
+   "end": 9.67,
+   "en": "This shirt is cheap."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "De här skorna är dyra.",
    "zh": "这双鞋贵。",
-   "end": 20.14
+   "end": 20.14,
+   "en": "These shoes are expensive."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Mjölken kostar arton kronor.",
    "zh": "牛奶18克朗。",
-   "end": 32.15
+   "end": 32.15,
+   "en": "The milk costs eighteen kroner."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag köper bara mat på rea.",
    "zh": "我只买打折食品。",
-   "end": 43.52
+   "end": 43.52,
+   "en": "I only buy food on sale."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är billigare att laga mat hemma.",
    "zh": "在家做饭更便宜。",
-   "end": 55.43
+   "end": 55.43,
+   "en": "It is cheaper to cook at home."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Biljetten kostar hundrafemtio kronor.",
    "zh": "票150克朗。",
-   "end": 68.68
+   "end": 68.68,
+   "en": "The ticket costs one hundred and fifty kroner."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag sparar pengar till en cykel.",
    "zh": "我在存钱买自行车。",
-   "end": 80.13
+   "end": 80.13,
+   "en": "I'm saving money for a bike."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Hur mycket kostar det totalt?",
    "zh": "一共多少钱？",
-   "end": 91.45
+   "end": 91.45,
+   "en": "How much does it cost in total?"
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag betalar med kort i affären.",
    "zh": "我在商店刷卡付款。",
-   "end": 103.2
+   "end": 103.2,
+   "en": "I pay by card in the store."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Femtio kronor är inte så dyrt.",
    "zh": "50克朗不太贵。",
-   "end": 114.97
+   "end": 114.97,
+   "en": "Fifty kroner is not that expensive."
   }
  ]
 }

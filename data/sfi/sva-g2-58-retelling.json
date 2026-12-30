@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Alex körde hem genom skogen när snön plötsligt började falla tätare och tätare. Vägen försvann under vita drivor och sikten blev nästan noll.",
    "model_sv": "Alex körde genom skogen när snön föll tätare och vägen försvann under drivor.",
-   "zh": "Alex 开车穿森林时雪越下越大，路被雪堆掩埋。"
+   "zh": "Alex 开车穿森林时雪越下越大，路被雪堆掩埋。",
+   "en": "Alex was driving home through the woods when the snow suddenly started falling harder and harder. The road disappeared under white drifts and visibility became almost zero."
   },
   {
    "prompt_sv": "Bilen fastnade i en snödriva vid en avtagsväg långt från närmaste hus. Mobilen hade ingen täckning och mörkret föll snabbt över träden.",
    "model_sv": "Bilen fastnade långt från hus, mobilen saknade täckning och mörkret föll snabbt.",
-   "zh": "车陷在远离房屋处，手机无信号，天迅速黑。"
+   "zh": "车陷在远离房屋处，手机无信号，天迅速黑。",
+   "en": "The car got stuck in a snowdrift at a slip road far from the nearest house. The mobile had no coverage and darkness quickly fell over the trees."
   },
   {
    "prompt_sv": "Alex mindes en gammal stuga vid sjön och började gå ditåt genom den djupa snön. Varje steg var tungt och vinden bet i ansiktet.",
    "model_sv": "Alex gick mot en gammal stuga vid sjön genom djup snö och bitande vind.",
-   "zh": "Alex 冒着深雪刺骨风走向湖边旧屋。"
+   "zh": "Alex 冒着深雪刺骨风走向湖边旧屋。",
+   "en": "Alex remembered an old cabin by the lake and started walking towards it through the deep snow. Every step was heavy and the wind bit his face."
   },
   {
    "prompt_sv": "Dörren till stugan var olåst, som brukligt var i trakten för den som behövde skydd. Inne fanns ved, tändstickor och en gammal filt.",
    "model_sv": "Stugans dörr var olåst, och inne fanns ved, tändstickor och en gammal filt.",
-   "zh": "小屋门没锁，里面有柴、火柴和旧毯子。"
+   "zh": "小屋门没锁，里面有柴、火柴和旧毯子。",
+   "en": "The door to the cabin was unlocked, as was customary in the area for those who needed protection. Inside was firewood, matches and an old blanket."
   },
   {
    "prompt_sv": "Han tände elden i kaminen och värmde händerna medan stormen rasade utanför fönstret. I skafferiet hittade han knäckebröd och en burk soppa.",
    "model_sv": "Alex tände kaminen och hittade knäckebröd och soppa medan stormen rasade utanför.",
-   "zh": "Alex 点燃炉子找到脆饼和汤，外面风暴肆虐。"
+   "zh": "Alex 点燃炉子找到脆饼和汤，外面风暴肆虐。",
+   "en": "He lit the fire in the stove and warmed his hands while the storm raged outside the window. In the pantry he found crackers and a can of soup."
   },
   {
    "prompt_sv": "Under natten tänkte han på sitt stressiga liv i staden och alla krav han bar. Här, ensam i stugan, behövde han ingenting prestera.",
    "model_sv": "I stugan tänkte Alex på stadens stress och kände att han ingenting behövde prestera.",
-   "zh": "在小屋 Alex 想起城市压力，感到无需表现什么。"
+   "zh": "在小屋 Alex 想起城市压力，感到无需表现什么。",
+   "en": "During the night he thought about his stressful life in the city and all the demands he carried. Here, alone in the cabin, he didn't have to perform anything."
   },
   {
    "prompt_sv": "Han skrev några rader i gästboken på bordet och tackade den okända ägaren för skyddet. Sedan somnade han till eldens mjuka sprakande ljud.",
    "model_sv": "Alex tackade ägaren i gästboken och somnade till eldens mjuka sprakande ljud.",
-   "zh": "Alex 在留言簿感谢主人，伴着火声睡着。"
+   "zh": "Alex 在留言簿感谢主人，伴着火声睡着。",
+   "en": "He wrote a few lines in the guest book on the table and thanked the unknown owner for the protection. Then he fell asleep to the soft crackling sound of the fire."
   },
   {
    "prompt_sv": "På morgonen hade stormen dragit förbi och solen glittrade över den vita sjön. En plogbil hördes på avstånd närma sig vägen.",
    "model_sv": "På morgonen sken solen över sjön och en plogbil närmade sig vägen på avstånd.",
-   "zh": "清晨阳光照湖面，远处铲雪车接近道路。"
+   "zh": "清晨阳光照湖面，远处铲雪车接近道路。",
+   "en": "In the morning the storm had passed and the sun glistened over the white lake. A plow truck was heard in the distance approaching the road."
   },
   {
    "prompt_sv": "Alex städade stugan, fyllde på vedförrådet och lämnade en slant för maten han ätit. Sedan gick han tillbaka mot bilen i solen.",
    "model_sv": "Alex städade stugan, fyllde vedförrådet och gick tillbaka mot bilen i solen.",
-   "zh": "Alex 打扫小屋补柴，阳光下走回汽车。"
+   "zh": "Alex 打扫小屋补柴，阳光下走回汽车。",
+   "en": "Alex cleaned the cabin, replenished the wood supply and left a penny for the food he ate. Then he walked back towards the car in the sun."
   },
   {
    "prompt_sv": "Hemma berättade han om natten i stugan för vännerna, som lyssnade förundrade. Själv visste han att stormen gett honom något viktigt: stillhet.",
    "model_sv": "Alex berättade om stugnatten för vännerna och visste att stormen gett honom stillhet.",
-   "zh": "Alex 向朋友讲小屋之夜，知道风暴给了他宁静。"
+   "zh": "Alex 向朋友讲小屋之夜，知道风暴给了他宁静。",
+   "en": "At home, he told his friends about the night in the cabin, who listened in amazement. He himself knew that the storm had given him something important: silence."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex körde genom skogen när snön föll tätare och vägen försvann under drivor.",
    "zh": "Alex 开车穿森林时雪越下越大，路被雪堆掩埋。",
-   "end": 41.51
+   "end": 41.51,
+   "en": "Alex was driving home through the woods when the snow suddenly started falling harder and harder. The road disappeared under white drifts and visibility became almost zero."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Bilen fastnade långt från hus, mobilen saknade täckning och mörkret föll snabbt.",
    "zh": "车陷在远离房屋处，手机无信号，天迅速黑。",
-   "end": 85.4
+   "end": 85.4,
+   "en": "The car got stuck in a snowdrift at a slip road far from the nearest house. The mobile had no coverage and darkness quickly fell over the trees."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex gick mot en gammal stuga vid sjön genom djup snö och bitande vind.",
    "zh": "Alex 冒着深雪刺骨风走向湖边旧屋。",
-   "end": 126.71
+   "end": 126.71,
+   "en": "Alex remembered an old cabin by the lake and started walking towards it through the deep snow. Every step was heavy and the wind bit his face."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Stugans dörr var olåst, och inne fanns ved, tändstickor och en gammal filt.",
    "zh": "小屋门没锁，里面有柴、火柴和旧毯子。",
-   "end": 169.06
+   "end": 169.06,
+   "en": "The door to the cabin was unlocked, as was customary in the area for those who needed protection. Inside was firewood, matches and an old blanket."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex tände kaminen och hittade knäckebröd och soppa medan stormen rasade utanför.",
    "zh": "Alex 点燃炉子找到脆饼和汤，外面风暴肆虐。",
-   "end": 211.96
+   "end": 211.96,
+   "en": "He lit the fire in the stove and warmed his hands while the storm raged outside the window. In the pantry he found crackers and a can of soup."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "I stugan tänkte Alex på stadens stress och kände att han ingenting behövde prestera.",
    "zh": "在小屋 Alex 想起城市压力，感到无需表现什么。",
-   "end": 252.63
+   "end": 252.63,
+   "en": "During the night he thought about his stressful life in the city and all the demands he carried. Here, alone in the cabin, he didn't have to perform anything."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex tackade ägaren i gästboken och somnade till eldens mjuka sprakande ljud.",
    "zh": "Alex 在留言簿感谢主人，伴着火声睡着。",
-   "end": 294.72
+   "end": 294.72,
+   "en": "He wrote a few lines in the guest book on the table and thanked the unknown owner for the protection. Then he fell asleep to the soft crackling sound of the fire."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "På morgonen sken solen över sjön och en plogbil närmade sig vägen på avstånd.",
    "zh": "清晨阳光照湖面，远处铲雪车接近道路。",
-   "end": 334.14
+   "end": 334.14,
+   "en": "In the morning the storm had passed and the sun glistened over the white lake. A plow truck was heard in the distance approaching the road."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex städade stugan, fyllde vedförrådet och gick tillbaka mot bilen i solen.",
    "zh": "Alex 打扫小屋补柴，阳光下走回汽车。",
-   "end": 377.12
+   "end": 377.12,
+   "en": "Alex cleaned the cabin, replenished the wood supply and left a penny for the food he ate. Then he walked back towards the car in the sun."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex berättade om stugnatten för vännerna och visste att stormen gett honom stillhet.",
    "zh": "Alex 向朋友讲小屋之夜，知道风暴给了他宁静。",
-   "end": 420.06
+   "end": 420.06,
+   "en": "At home, he told his friends about the night in the cabin, who listened in amazement. He himself knew that the storm had given him something important: silence."
   }
  ]
 }

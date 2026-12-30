@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Lönen betalas ut den tjugofemte varje månad.",
    "model_sv": "Lönen betalas ut den tjugofemte varje månad.",
-   "zh": "工资每月25号发放。"
+   "zh": "工资每月25号发放。",
+   "en": "The salary is paid on the twenty-fifth of each month."
   },
   {
    "prompt_sv": "På lönebeskedet ser man bruttolön och nettolön.",
    "model_sv": "På lönebeskedet ser man bruttolön och nettolön.",
-   "zh": "工资单上能看到税前和税后工资。"
+   "zh": "工资单上能看到税前和税后工资。",
+   "en": "On the salary statement you can see gross salary and net salary."
   },
   {
    "prompt_sv": "Skatten dras automatiskt från lönen varje månad.",
    "model_sv": "Skatten dras automatiskt från lönen varje månad.",
-   "zh": "税每月自动从工资扣除。"
+   "zh": "税每月自动从工资扣除。",
+   "en": "The tax is automatically deducted from the salary every month."
   },
   {
    "prompt_sv": "OB-tillägg får man när man arbetar kvällar och helger.",
    "model_sv": "OB-tillägg får man när man arbetar kvällar och helger.",
-   "zh": "晚上和周末工作有OB补贴。"
+   "zh": "晚上和周末工作有OB补贴。",
+   "en": "You get an OB supplement when you work evenings and weekends."
   },
   {
    "prompt_sv": "Den här månaden fick jag extra betalt för övertid.",
    "model_sv": "Den här månaden fick jag extra betalt för övertid.",
-   "zh": "这个月我有加班费。"
+   "zh": "这个月我有加班费。",
+   "en": "This month I was paid extra for overtime."
   },
   {
    "prompt_sv": "Semesterersättningen betalas ut när man har semester.",
    "model_sv": "Semesterersättningen betalas ut när man har semester.",
-   "zh": "年假补贴休假时发放。"
+   "zh": "年假补贴休假时发放。",
+   "en": "The holiday allowance is paid when you are on holiday."
   },
   {
    "prompt_sv": "Det är viktigt att kontrollera lönebeskedet varje månad.",
    "model_sv": "Det är viktigt att kontrollera lönebeskedet varje månad.",
-   "zh": "每月核对工资单很重要。"
+   "zh": "每月核对工资单很重要。",
+   "en": "It is important to check the salary statement every month."
   },
   {
    "prompt_sv": "Om något är fel ska man kontakta lönekontoret.",
    "model_sv": "Om något är fel ska man kontakta lönekontoret.",
-   "zh": "有错误要联系工资办公室。"
+   "zh": "有错误要联系工资办公室。",
+   "en": "If something is wrong, you must contact the payroll office."
   },
   {
    "prompt_sv": "En del av lönen går till pensionen, tjänstepension heter det.",
    "model_sv": "En del av lönen går till pensionen, tjänstepension heter det.",
-   "zh": "一部分工资进养老金，叫职业养老金。"
+   "zh": "一部分工资进养老金，叫职业养老金。",
+   "en": "Part of the salary goes to the pension, it's called occupational pension."
   },
   {
    "prompt_sv": "Jag sparar en del av lönen varje månad till framtiden.",
    "model_sv": "Jag sparar en del av lönen varje månad till framtiden.",
-   "zh": "我每月存一部分工资为将来。"
+   "zh": "我每月存一部分工资为将来。",
+   "en": "I save part of my salary every month for the future."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Lönen betalas ut den tjugofemte varje månad.",
    "zh": "工资每月25号发放。",
-   "end": 13.68
+   "end": 13.68,
+   "en": "The salary is paid on the twenty-fifth of each month."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "På lönebeskedet ser man bruttolön och nettolön.",
    "zh": "工资单上能看到税前和税后工资。",
-   "end": 28.62
+   "end": 28.62,
+   "en": "On the salary statement you can see gross salary and net salary."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Skatten dras automatiskt från lönen varje månad.",
    "zh": "税每月自动从工资扣除。",
-   "end": 44.36
+   "end": 44.36,
+   "en": "The tax is automatically deducted from the salary every month."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "OB-tillägg får man när man arbetar kvällar och helger.",
    "zh": "晚上和周末工作有OB补贴。",
-   "end": 60.31
+   "end": 60.31,
+   "en": "You get an OB supplement when you work evenings and weekends."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Den här månaden fick jag extra betalt för övertid.",
    "zh": "这个月我有加班费。",
-   "end": 75.27
+   "end": 75.27,
+   "en": "This month I was paid extra for overtime."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Semesterersättningen betalas ut när man har semester.",
    "zh": "年假补贴休假时发放。",
-   "end": 90.67
+   "end": 90.67,
+   "en": "The holiday allowance is paid when you are on holiday."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är viktigt att kontrollera lönebeskedet varje månad.",
    "zh": "每月核对工资单很重要。",
-   "end": 106.7
+   "end": 106.7,
+   "en": "It is important to check the salary statement every month."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Om något är fel ska man kontakta lönekontoret.",
    "zh": "有错误要联系工资办公室。",
-   "end": 121.29
+   "end": 121.29,
+   "en": "If something is wrong, you must contact the payroll office."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "En del av lönen går till pensionen, tjänstepension heter det.",
    "zh": "一部分工资进养老金，叫职业养老金。",
-   "end": 138.46
+   "end": 138.46,
+   "en": "Part of the salary goes to the pension, it's called occupational pension."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag sparar en del av lönen varje månad till framtiden.",
    "zh": "我每月存一部分工资为将来。",
-   "end": 154.34
+   "end": 154.34,
+   "en": "I save part of my salary every month for the future."
   }
  ]
 }

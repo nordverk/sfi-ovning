@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vad gör du på fritiden?",
    "model_sv": "På fritiden läser jag böcker och promenerar.",
-   "zh": "你业余时间做什么？—业余时间我看书和散步。"
+   "zh": "你业余时间做什么？—业余时间我看书和散步。",
+   "en": "What do you do in your spare time? — In my spare time I read books and go for walks."
   },
   {
    "prompt_sv": "Vilken musik tycker du om?",
    "model_sv": "Jag tycker om lugn musik. Jag lyssnar ofta hemma.",
-   "zh": "你喜欢什么音乐？—我喜欢安静的音乐，经常在家听。"
+   "zh": "你喜欢什么音乐？—我喜欢安静的音乐，经常在家听。",
+   "en": "What music do you like? — I like calm music. I often listen at home."
   },
   {
    "prompt_sv": "Tycker du om att laga mat?",
    "model_sv": "Ja, jag älskar att laga mat. I går lagade jag soppa.",
-   "zh": "你喜欢做饭吗？—喜欢，我爱做饭，昨天做了汤。"
+   "zh": "你喜欢做饭吗？—喜欢，我爱做饭，昨天做了汤。",
+   "en": "Do you enjoy cooking? — Yes, I love to cook. Yesterday I made soup."
   },
   {
    "prompt_sv": "Har du någon hobby?",
    "model_sv": "Ja, jag målar och fotograferar på helgen.",
-   "zh": "你有什么爱好吗？—有，我周末画画和拍照。"
+   "zh": "你有什么爱好吗？—有，我周末画画和拍照。",
+   "en": "Do you have any hobby? — Yes, I paint and photograph on the weekend."
   },
   {
    "prompt_sv": "Vill du gå på bio med mig på lördag?",
    "model_sv": "Ja gärna! Vilken film ska vi se?",
-   "zh": "周六想和我去看电影吗？—好啊！我们看什么电影？"
+   "zh": "周六想和我去看电影吗？—好啊！我们看什么电影？",
+   "en": "Do you want to go to the cinema with me on Saturday? — Yes please! Which movie should we see?"
   },
   {
    "prompt_sv": "Jag tycker om att vara i naturen.",
    "model_sv": "Jag också. Vi kan promenera i skogen på söndag.",
-   "zh": "我喜欢在大自然里。—我也是，周日我们可以去森林散步。"
+   "zh": "我喜欢在大自然里。—我也是，周日我们可以去森林散步。",
+   "en": "I enjoy being in nature. — Me too. We can walk in the forest on Sunday."
   },
   {
    "prompt_sv": "Spelar du något instrument?",
    "model_sv": "Ja, jag spelar lite piano hemma.",
-   "zh": "你会乐器吗？—会，我在家弹一点钢琴。"
+   "zh": "你会乐器吗？—会，我在家弹一点钢琴。",
+   "en": "Do you play any instrument? — Yes, I play a little piano at home."
   },
   {
    "prompt_sv": "Läser du svenska böcker?",
    "model_sv": "Ja, jag läser enkla svenska böcker från biblioteket.",
-   "zh": "你读瑞典语书吗？—读，我读图书馆的简单瑞典语书。"
+   "zh": "你读瑞典语书吗？—读，我读图书馆的简单瑞典语书。",
+   "en": "Do you read Swedish books? — Yes, I read simple Swedish books from the library."
   },
   {
    "prompt_sv": "Vad gör du med dina vänner?",
    "model_sv": "Vi dricker kaffe, pratar och spelar spel.",
-   "zh": "你和朋友做什么？—我们喝咖啡、聊天、玩游戏。"
+   "zh": "你和朋友做什么？—我们喝咖啡、聊天、玩游戏。",
+   "en": "What do you do with your friends? — We drink coffee, talk and play games."
   },
   {
    "prompt_sv": "Det låter trevligt!",
    "model_sv": "Ja, det är roligt att träffa vänner.",
-   "zh": "听起来很愉快！—是的，见朋友很开心。"
+   "zh": "听起来很愉快！—是的，见朋友很开心。",
+   "en": "That sounds nice! — Yes, it's fun to meet friends."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "På fritiden läser jag böcker och promenerar.",
    "zh": "你业余时间做什么？—业余时间我看书和散步。",
-   "end": 12.02
+   "end": 12.02,
+   "en": "What do you do in your spare time? — In my spare time I read books and go for walks."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker om lugn musik. Jag lyssnar ofta hemma.",
    "zh": "你喜欢什么音乐？—我喜欢安静的音乐，经常在家听。",
-   "end": 27.67
+   "end": 27.67,
+   "en": "What music do you like? — I like calm music. I often listen at home."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag älskar att laga mat. I går lagade jag soppa.",
    "zh": "你喜欢做饭吗？—喜欢，我爱做饭，昨天做了汤。",
-   "end": 43.42
+   "end": 43.42,
+   "en": "Do you enjoy cooking? — Yes, I love to cook. Yesterday I made soup."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag målar och fotograferar på helgen.",
    "zh": "你有什么爱好吗？—有，我周末画画和拍照。",
-   "end": 56.22
+   "end": 56.22,
+   "en": "Do you have any hobby? — Yes, I paint and photograph on the weekend."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja gärna! Vilken film ska vi se?",
    "zh": "周六想和我去看电影吗？—好啊！我们看什么电影？",
-   "end": 71.41
+   "end": 71.41,
+   "en": "Do you want to go to the cinema with me on Saturday? — Yes please! Which movie should we see?"
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag också. Vi kan promenera i skogen på söndag.",
    "zh": "我喜欢在大自然里。—我也是，周日我们可以去森林散步。",
-   "end": 87.42
+   "end": 87.42,
+   "en": "I enjoy being in nature. — Me too. We can walk in the forest on Sunday."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag spelar lite piano hemma.",
    "zh": "你会乐器吗？—会，我在家弹一点钢琴。",
-   "end": 101.12
+   "end": 101.12,
+   "en": "Do you play any instrument? — Yes, I play a little piano at home."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag läser enkla svenska böcker från biblioteket.",
    "zh": "你读瑞典语书吗？—读，我读图书馆的简单瑞典语书。",
-   "end": 115.18
+   "end": 115.18,
+   "en": "Do you read Swedish books? — Yes, I read simple Swedish books from the library."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi dricker kaffe, pratar och spelar spel.",
    "zh": "你和朋友做什么？—我们喝咖啡、聊天、玩游戏。",
-   "end": 128.97
+   "end": 128.97,
+   "en": "What do you do with your friends? — We drink coffee, talk and play games."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, det är roligt att träffa vänner.",
    "zh": "听起来很愉快！—是的，见朋友很开心。",
-   "end": 141.21
+   "end": 141.21,
+   "en": "That sounds nice! — Yes, it's fun to meet friends."
   }
  ]
 }

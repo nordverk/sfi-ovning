@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.72,"end":12.94,"orig_text":"Alla som bor i lägenhet bör ha en hemförsäkring.","answer_text":"Alla som bor i lägenhet bör ha en hemförsäkring.","zh":"住公寓的人都应有家庭保险。","speaker":"prompt","direction":"sv->sv"},{"start":14.44,"answer_start":23.47,"end":28.29,"orig_text":"Försäkringen gäller om det blir brand eller vattenskada.","answer_text":"Försäkringen gäller om det blir brand eller vattenskada.","zh":"火灾或水损时保险赔付。","speaker":"prompt","direction":"sv->sv"},{"start":29.79,"answer_start":38.21,"end":42.36,"orig_text":"Den täcker också stöld om någon bryter sig in.","answer_text":"Den täcker också stöld om någon bryter sig in.","zh":"入室盗窃也赔。","speaker":"prompt","direction":"sv->sv"},{"start":43.86,"answer_start":53.54,"end":58.63,"orig_text":"I hemförsäkringen ingår ofta reseskydd och ansvarsskydd.","answer_text":"I hemförsäkringen ingår ofta reseskydd och ansvarsskydd.","zh":"家庭保险常含旅行和责任保障。","speaker":"prompt","direction":"sv->sv"},{"start":60.13,"answer_start":69.65,"end":74.5,"orig_text":"Självrisken är beloppet man betalar själv vid en skada.","answer_text":"Självrisken är beloppet man betalar själv vid en skada.","zh":"免赔额是出险时自己付的部分。","speaker":"prompt","direction":"sv->sv"},{"start":76.0,"answer_start":85.27,"end":89.74,"orig_text":"Det är klokt att jämföra priser mellan olika bolag.","answer_text":"Det är klokt att jämföra priser mellan olika bolag.","zh":"比较不同公司价格明智。","speaker":"prompt","direction":"sv->sv"},{"start":91.24,"answer_start":102.13,"end":107.72,"orig_text":"Spara kvitton på dyra saker, till exempel cykel och dator.","answer_text":"Spara kvitton på dyra saker, till exempel cykel och dator.","zh":"保存贵重物品收据，如自行车电脑。","speaker":"prompt","direction":"sv->sv"},{"start":109.22,"answer_start":119.1,"end":123.99,"orig_text":"Om något händer ska man anmäla skadan så snart som möjligt.","answer_text":"Om något händer ska man anmäla skadan så snart som möjligt.","zh":"出事要尽快报案理赔。","speaker":"prompt","direction":"sv->sv"},{"start":125.49,"answer_start":135.57,"end":140.66,"orig_text":"Hyresvärdens försäkring täcker huset, inte dina saker.","answer_text":"Hyresvärdens försäkring täcker huset, inte dina saker.","zh":"房东保险保房子，不保你的物品。","speaker":"prompt","direction":"sv->sv"},{"start":142.16,"answer_start":151.99,"end":156.77,"orig_text":"En hemförsäkring kostar ungefär hundra kronor i månaden.","answer_text":"En hemförsäkring kostar ungefär hundra kronor i månaden.","zh":"家庭保险约每月一百克朗。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-33-shadowing",
+ "episode": 33,
+ "mode": "shadowing",
+ "title_zh": "跟读：家庭保险",
+ "title_sv": "Hemförsäkring",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-33-shadowing.mp3",
+ "duration": 158.73,
+ "turns": [
+  {
+   "prompt_sv": "Alla som bor i lägenhet bör ha en hemförsäkring.",
+   "model_sv": "Alla som bor i lägenhet bör ha en hemförsäkring.",
+   "zh": "住公寓的人都应有家庭保险。",
+   "en": "Everyone who lives in an apartment should have home insurance."
+  },
+  {
+   "prompt_sv": "Försäkringen gäller om det blir brand eller vattenskada.",
+   "model_sv": "Försäkringen gäller om det blir brand eller vattenskada.",
+   "zh": "火灾或水损时保险赔付。",
+   "en": "The insurance applies if there is fire or water damage."
+  },
+  {
+   "prompt_sv": "Den täcker också stöld om någon bryter sig in.",
+   "model_sv": "Den täcker också stöld om någon bryter sig in.",
+   "zh": "入室盗窃也赔。",
+   "en": "It also covers theft if someone breaks in."
+  },
+  {
+   "prompt_sv": "I hemförsäkringen ingår ofta reseskydd och ansvarsskydd.",
+   "model_sv": "I hemförsäkringen ingår ofta reseskydd och ansvarsskydd.",
+   "zh": "家庭保险常含旅行和责任保障。",
+   "en": "Home insurance often includes travel cover and liability cover."
+  },
+  {
+   "prompt_sv": "Självrisken är beloppet man betalar själv vid en skada.",
+   "model_sv": "Självrisken är beloppet man betalar själv vid en skada.",
+   "zh": "免赔额是出险时自己付的部分。",
+   "en": "The deductible is the amount you pay yourself in the event of an injury."
+  },
+  {
+   "prompt_sv": "Det är klokt att jämföra priser mellan olika bolag.",
+   "model_sv": "Det är klokt att jämföra priser mellan olika bolag.",
+   "zh": "比较不同公司价格明智。",
+   "en": "It is wise to compare prices between different companies."
+  },
+  {
+   "prompt_sv": "Spara kvitton på dyra saker, till exempel cykel och dator.",
+   "model_sv": "Spara kvitton på dyra saker, till exempel cykel och dator.",
+   "zh": "保存贵重物品收据，如自行车电脑。",
+   "en": "Save receipts for expensive things, such as bicycles and computers."
+  },
+  {
+   "prompt_sv": "Om något händer ska man anmäla skadan så snart som möjligt.",
+   "model_sv": "Om något händer ska man anmäla skadan så snart som möjligt.",
+   "zh": "出事要尽快报案理赔。",
+   "en": "If something happens, the damage must be reported as soon as possible."
+  },
+  {
+   "prompt_sv": "Hyresvärdens försäkring täcker huset, inte dina saker.",
+   "model_sv": "Hyresvärdens försäkring täcker huset, inte dina saker.",
+   "zh": "房东保险保房子，不保你的物品。",
+   "en": "Landlord's insurance covers the house, not your belongings."
+  },
+  {
+   "prompt_sv": "En hemförsäkring kostar ungefär hundra kronor i månaden.",
+   "model_sv": "En hemförsäkring kostar ungefär hundra kronor i månaden.",
+   "zh": "家庭保险约每月一百克朗。",
+   "en": "Home insurance costs approximately one hundred kroner a month."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Alla som bor i lägenhet bör ha en hemförsäkring.",
+   "answer_start": 8.72,
+   "answer_lang": "sv",
+   "answer_text": "Alla som bor i lägenhet bör ha en hemförsäkring.",
+   "zh": "住公寓的人都应有家庭保险。",
+   "end": 12.94,
+   "en": "Everyone who lives in an apartment should have home insurance."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.44,
+   "orig_lang": "sv",
+   "orig_text": "Försäkringen gäller om det blir brand eller vattenskada.",
+   "answer_start": 23.47,
+   "answer_lang": "sv",
+   "answer_text": "Försäkringen gäller om det blir brand eller vattenskada.",
+   "zh": "火灾或水损时保险赔付。",
+   "end": 28.29,
+   "en": "The insurance applies if there is fire or water damage."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.79,
+   "orig_lang": "sv",
+   "orig_text": "Den täcker också stöld om någon bryter sig in.",
+   "answer_start": 38.21,
+   "answer_lang": "sv",
+   "answer_text": "Den täcker också stöld om någon bryter sig in.",
+   "zh": "入室盗窃也赔。",
+   "end": 42.36,
+   "en": "It also covers theft if someone breaks in."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.86,
+   "orig_lang": "sv",
+   "orig_text": "I hemförsäkringen ingår ofta reseskydd och ansvarsskydd.",
+   "answer_start": 53.54,
+   "answer_lang": "sv",
+   "answer_text": "I hemförsäkringen ingår ofta reseskydd och ansvarsskydd.",
+   "zh": "家庭保险常含旅行和责任保障。",
+   "end": 58.63,
+   "en": "Home insurance often includes travel cover and liability cover."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.13,
+   "orig_lang": "sv",
+   "orig_text": "Självrisken är beloppet man betalar själv vid en skada.",
+   "answer_start": 69.65,
+   "answer_lang": "sv",
+   "answer_text": "Självrisken är beloppet man betalar själv vid en skada.",
+   "zh": "免赔额是出险时自己付的部分。",
+   "end": 74.5,
+   "en": "The deductible is the amount you pay yourself in the event of an injury."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.0,
+   "orig_lang": "sv",
+   "orig_text": "Det är klokt att jämföra priser mellan olika bolag.",
+   "answer_start": 85.27,
+   "answer_lang": "sv",
+   "answer_text": "Det är klokt att jämföra priser mellan olika bolag.",
+   "zh": "比较不同公司价格明智。",
+   "end": 89.74,
+   "en": "It is wise to compare prices between different companies."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.24,
+   "orig_lang": "sv",
+   "orig_text": "Spara kvitton på dyra saker, till exempel cykel och dator.",
+   "answer_start": 102.13,
+   "answer_lang": "sv",
+   "answer_text": "Spara kvitton på dyra saker, till exempel cykel och dator.",
+   "zh": "保存贵重物品收据，如自行车电脑。",
+   "end": 107.72,
+   "en": "Save receipts for expensive things, such as bicycles and computers."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.22,
+   "orig_lang": "sv",
+   "orig_text": "Om något händer ska man anmäla skadan så snart som möjligt.",
+   "answer_start": 119.1,
+   "answer_lang": "sv",
+   "answer_text": "Om något händer ska man anmäla skadan så snart som möjligt.",
+   "zh": "出事要尽快报案理赔。",
+   "end": 123.99,
+   "en": "If something happens, the damage must be reported as soon as possible."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 125.49,
+   "orig_lang": "sv",
+   "orig_text": "Hyresvärdens försäkring täcker huset, inte dina saker.",
+   "answer_start": 135.57,
+   "answer_lang": "sv",
+   "answer_text": "Hyresvärdens försäkring täcker huset, inte dina saker.",
+   "zh": "房东保险保房子，不保你的物品。",
+   "end": 140.66,
+   "en": "Landlord's insurance covers the house, not your belongings."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 142.16,
+   "orig_lang": "sv",
+   "orig_text": "En hemförsäkring kostar ungefär hundra kronor i månaden.",
+   "answer_start": 151.99,
+   "answer_lang": "sv",
+   "answer_text": "En hemförsäkring kostar ungefär hundra kronor i månaden.",
+   "zh": "家庭保险约每月一百克朗。",
+   "end": 156.77,
+   "en": "Home insurance costs approximately one hundred kroner a month."
+  }
+ ]
+}

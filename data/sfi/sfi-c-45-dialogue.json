@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej, det här är pappa till Sara i klass ett.",
    "model_sv": "Hej! Är Sara sjuk i dag?",
-   "zh": "你好，我是一年级萨拉的爸爸。—你好！萨拉今天生病了吗？"
+   "zh": "你好，我是一年级萨拉的爸爸。—你好！萨拉今天生病了吗？",
+   "en": "Hello, this is Sara's father in first grade. — Hello! Is Sara sick today?"
   },
   {
    "prompt_sv": "Ja, hon har feber och ont i halsen.",
    "model_sv": "Stackars Sara. Hon ska stanna hemma i dag.",
-   "zh": "是的，她发烧喉咙疼。—可怜的萨拉。她今天在家休息。"
+   "zh": "是的，她发烧喉咙疼。—可怜的萨拉。她今天在家休息。",
+   "en": "Yes, she has a fever and a sore throat. — Poor Sara. She will stay at home today."
   },
   {
    "prompt_sv": "Hon hostar också och är mycket trött.",
    "model_sv": "Ge henne vatten och låt henne vila.",
-   "zh": "她还咳嗽，很累。—给她喝水，让她休息。"
+   "zh": "她还咳嗽，很累。—给她喝水，让她休息。",
+   "en": "She also coughs and is very tired. — Give her water and let her rest."
   },
   {
    "prompt_sv": "Ska jag ringa vårdcentralen?",
    "model_sv": "Om febern är hög i morgon också, ring 1177.",
-   "zh": "我要给诊所打电话吗？—如果明天还高烧，打1177。"
+   "zh": "我要给诊所打电话吗？—如果明天还高烧，打1177。",
+   "en": "Should I call the health center? — If the fever is high tomorrow too, call 1177."
   },
   {
    "prompt_sv": "När kan hon gå till skolan igen?",
    "model_sv": "Hon ska vara frisk en hel dag först.",
-   "zh": "她什么时候能回学校？—她要先完全好一整天。"
+   "zh": "她什么时候能回学校？—她要先完全好一整天。",
+   "en": "When can she go to school again? — She should be healthy for a whole day first."
   },
   {
    "prompt_sv": "Jag stannar hemma med henne i dag.",
    "model_sv": "Okej. Du kan anmäla vab till Försäkringskassan.",
-   "zh": "我今天在家陪她。—好。你可以向社保局申报护理孩子假。"
+   "zh": "我今天在家陪她。—好。你可以向社保局申报护理孩子假。",
+   "en": "I'm staying home with her today. — Okay. You can report vab to Försäkringskassan."
   },
   {
    "prompt_sv": "Har klassen läxor i dag?",
    "model_sv": "Nej, inga läxor i dag. Hon kan läsa en bok hemma.",
-   "zh": "今天班级有作业吗？—没有作业。她可以在家读本书。"
+   "zh": "今天班级有作业吗？—没有作业。她可以在家读本书。",
+   "en": "Does the class have homework today? — No, no homework today. She can read a book at home."
   },
   {
    "prompt_sv": "Tack. Jag ringer igen i morgon.",
    "model_sv": "Bra. Krya på Sara!",
-   "zh": "谢谢。我明天再打电话。—好。祝萨拉康复！"
+   "zh": "谢谢。我明天再打电话。—好。祝萨拉康复！",
+   "en": "Thank you. I'll call again tomorrow. — Good. Come on Sara!"
   },
   {
    "prompt_sv": "Ursäkta, kan du säga det en gång till, långsamt?",
    "model_sv": "Självklart. Sara ska vila hemma i dag och i morgon.",
-   "zh": "不好意思，能慢慢再说一遍吗？—当然。萨拉今天和明天在家休息。"
+   "zh": "不好意思，能慢慢再说一遍吗？—当然。萨拉今天和明天在家休息。",
+   "en": "Excuse me, can you say that one more time, slowly? — Of course. Sara will rest at home today and tomorrow."
   },
   {
    "prompt_sv": "Nu förstår jag. Tack så mycket!",
    "model_sv": "Varsågod. Hej då!",
-   "zh": "现在我明白了。非常感谢！—不客气。再见！"
+   "zh": "现在我明白了。非常感谢！—不客气。再见！",
+   "en": "Now I understand. Thank you very much! — Go ahead. Bye then!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej! Är Sara sjuk i dag?",
    "zh": "你好，我是一年级萨拉的爸爸。—你好！萨拉今天生病了吗？",
-   "end": 15.96
+   "end": 15.96,
+   "en": "Hello, this is Sara's father in first grade. — Hello! Is Sara sick today?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Stackars Sara. Hon ska stanna hemma i dag.",
    "zh": "是的，她发烧喉咙疼。—可怜的萨拉。她今天在家休息。",
-   "end": 33.55
+   "end": 33.55,
+   "en": "Yes, she has a fever and a sore throat. — Poor Sara. She will stay at home today."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Ge henne vatten och låt henne vila.",
    "zh": "她还咳嗽，很累。—给她喝水，让她休息。",
-   "end": 48.39
+   "end": 48.39,
+   "en": "She also coughs and is very tired. — Give her water and let her rest."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Om febern är hög i morgon också, ring 1177.",
    "zh": "我要给诊所打电话吗？—如果明天还高烧，打1177。",
-   "end": 63.75
+   "end": 63.75,
+   "en": "Should I call the health center? — If the fever is high tomorrow too, call 1177."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon ska vara frisk en hel dag först.",
    "zh": "她什么时候能回学校？—她要先完全好一整天。",
-   "end": 77.32
+   "end": 77.32,
+   "en": "When can she go to school again? — She should be healthy for a whole day first."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Okej. Du kan anmäla vab till Försäkringskassan.",
    "zh": "我今天在家陪她。—好。你可以向社保局申报护理孩子假。",
-   "end": 92.95
+   "end": 92.95,
+   "en": "I'm staying home with her today. — Okay. You can report vab to Försäkringskassan."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej, inga läxor i dag. Hon kan läsa en bok hemma.",
    "zh": "今天班级有作业吗？—没有作业。她可以在家读本书。",
-   "end": 109.4
+   "end": 109.4,
+   "en": "Does the class have homework today? — No, no homework today. She can read a book at home."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Bra. Krya på Sara!",
    "zh": "谢谢。我明天再打电话。—好。祝萨拉康复！",
-   "end": 126.94
+   "end": 126.94,
+   "en": "Thank you. I'll call again tomorrow. — Good. Come on Sara!"
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Självklart. Sara ska vila hemma i dag och i morgon.",
    "zh": "不好意思，能慢慢再说一遍吗？—当然。萨拉今天和明天在家休息。",
-   "end": 147.57
+   "end": 147.57,
+   "en": "Excuse me, can you say that one more time, slowly? — Of course. Sara will rest at home today and tomorrow."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Varsågod. Hej då!",
    "zh": "现在我明白了。非常感谢！—不客气。再见！",
-   "end": 165.36
+   "end": 165.36,
+   "en": "Now I understand. Thank you very much! — Go ahead. Bye then!"
   }
  ]
 }

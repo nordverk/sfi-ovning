@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":16.34,"end":21.34,"orig_text":"Jag skulle vilja engagera mig som volontär. Var kan jag hjälpa till?","answer_text":"Röda Korset söker läxhjälpare och besöksvänner till äldre.","zh":"我想做志愿者，哪里能帮忙？—红十字会招作业辅导和老人探访志愿者。","speaker":"prompt","direction":"sv->sv"},{"start":22.84,"answer_start":32.44,"end":37.22,"orig_text":"Hur mycket tid behöver man lägga varje vecka?","answer_text":"Det räcker med två timmar i veckan, och du väljer själv dag.","zh":"每周需多少时间？—两小时足够，自选日子。","speaker":"prompt","direction":"sv->sv"},{"start":38.72,"answer_start":48.19,"end":53.35,"orig_text":"Behöver man någon särskild utbildning?","answer_text":"Nej, du får en introduktion och stöd av en samordnare.","zh":"需特殊培训吗？—不用，有介绍和协调员支持。","speaker":"prompt","direction":"sv->sv"},{"start":54.85,"answer_start":63.88,"end":69.25,"orig_text":"Vad gör en besöksvän egentligen?","answer_text":"Man promenerar, pratar och dricker kaffe med en äldre person.","zh":"探访志愿者具体做什么？—陪老人散步聊天喝咖啡。","speaker":"prompt","direction":"sv->sv"},{"start":70.75,"answer_start":85.8,"end":91.13,"orig_text":"Det låter meningsfullt. Kan jag prova en gång först?","answer_text":"Självklart, du kan följa med en erfaren volontär första gången.","zh":"很有意义，能先试一次吗？—当然，首次跟有经验者。","speaker":"prompt","direction":"sv->sv"},{"start":92.63,"answer_start":105.61,"end":111.03,"orig_text":"Finns det aktiviteter där nyanlända och svenskar träffas?","answer_text":"Ja, språkkaféet på biblioteket varje torsdag är populärt.","zh":"有新移民与瑞典人相聚活动吗？—图书馆周四语言咖啡很受欢迎。","speaker":"prompt","direction":"sv->sv"},{"start":112.53,"answer_start":124.27,"end":129.31,"orig_text":"Jag kan hjälpa till att träna barn i fotboll på lördagar.","answer_text":"Vad bra, idrottsföreningen behöver alltid fler ledare.","zh":"我周六能帮训练孩子足球。—太好，体育协会总需更多教练。","speaker":"prompt","direction":"sv->sv"},{"start":130.81,"answer_start":142.36,"end":148.46,"orig_text":"Ger volontärarbete något för framtida jobb?","answer_text":"Ja, det ger erfarenhet, kontakter och något att skriva i cv:t.","zh":"志愿工作对未来就业有帮助吗？—有经验人脉，可写简历。","speaker":"prompt","direction":"sv->sv"},{"start":149.96,"answer_start":161.64,"end":167.78,"orig_text":"Då anmäler jag mig till språkkaféet och läxhjälpen.","answer_text":"Härligt! Jag skickar information och kontaktuppgifter till dig.","zh":"那我报名语言咖啡和作业辅导。—太好了！发信息和联系方式给你。","speaker":"prompt","direction":"sv->sv"},{"start":169.28,"answer_start":182.91,"end":187.23,"orig_text":"Tack. Det känns bra att bidra till samhället.","answer_text":"Och du kommer att lära känna många nya människor på köpet.","zh":"谢谢，为社会贡献感觉好。—你还会结识许多新人。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-110-dialogue",
+ "episode": 110,
+ "mode": "dialogue",
+ "title_zh": "综合复习·社会：志愿活动与社区参与",
+ "title_sv": "Samhälle: volontärarbete",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-110-dialogue.mp3",
+ "duration": 189.19,
+ "turns": [
+  {
+   "prompt_sv": "Jag skulle vilja engagera mig som volontär. Var kan jag hjälpa till?",
+   "model_sv": "Röda Korset söker läxhjälpare och besöksvänner till äldre.",
+   "zh": "我想做志愿者，哪里能帮忙？—红十字会招作业辅导和老人探访志愿者。",
+   "en": "I would like to get involved as a volunteer. Where can I help? — The Red Cross is looking for homework helpers and visiting friends for the elderly."
+  },
+  {
+   "prompt_sv": "Hur mycket tid behöver man lägga varje vecka?",
+   "model_sv": "Det räcker med två timmar i veckan, och du väljer själv dag.",
+   "zh": "每周需多少时间？—两小时足够，自选日子。",
+   "en": "How much time do you need to spend each week? — Two hours a week is enough, and you choose the day yourself."
+  },
+  {
+   "prompt_sv": "Behöver man någon särskild utbildning?",
+   "model_sv": "Nej, du får en introduktion och stöd av en samordnare.",
+   "zh": "需特殊培训吗？—不用，有介绍和协调员支持。",
+   "en": "Do you need any special training? — No, you will receive an introduction and support from a coordinator."
+  },
+  {
+   "prompt_sv": "Vad gör en besöksvän egentligen?",
+   "model_sv": "Man promenerar, pratar och dricker kaffe med en äldre person.",
+   "zh": "探访志愿者具体做什么？—陪老人散步聊天喝咖啡。",
+   "en": "What does a visiting friend actually do? — You walk, talk and drink coffee with an elderly person."
+  },
+  {
+   "prompt_sv": "Det låter meningsfullt. Kan jag prova en gång först?",
+   "model_sv": "Självklart, du kan följa med en erfaren volontär första gången.",
+   "zh": "很有意义，能先试一次吗？—当然，首次跟有经验者。",
+   "en": "That sounds meaningful. Can I try once first? — Of course, you can accompany an experienced volunteer the first time."
+  },
+  {
+   "prompt_sv": "Finns det aktiviteter där nyanlända och svenskar träffas?",
+   "model_sv": "Ja, språkkaféet på biblioteket varje torsdag är populärt.",
+   "zh": "有新移民与瑞典人相聚活动吗？—图书馆周四语言咖啡很受欢迎。",
+   "en": "Are there activities where newcomers and Swedes meet? — Yes, the language cafe in the library every Thursday is popular."
+  },
+  {
+   "prompt_sv": "Jag kan hjälpa till att träna barn i fotboll på lördagar.",
+   "model_sv": "Vad bra, idrottsföreningen behöver alltid fler ledare.",
+   "zh": "我周六能帮训练孩子足球。—太好，体育协会总需更多教练。",
+   "en": "I can help train children in soccer on Saturdays. — How good, the sports association always needs more leaders."
+  },
+  {
+   "prompt_sv": "Ger volontärarbete något för framtida jobb?",
+   "model_sv": "Ja, det ger erfarenhet, kontakter och något att skriva i cv:t.",
+   "zh": "志愿工作对未来就业有帮助吗？—有经验人脉，可写简历。",
+   "en": "Does volunteering provide anything for future jobs? — Yes, it gives experience, contacts and something to write in the CV."
+  },
+  {
+   "prompt_sv": "Då anmäler jag mig till språkkaféet och läxhjälpen.",
+   "model_sv": "Härligt! Jag skickar information och kontaktuppgifter till dig.",
+   "zh": "那我报名语言咖啡和作业辅导。—太好了！发信息和联系方式给你。",
+   "en": "Then I sign up for the language cafe and homework help. — Lovely! I will send you information and contact details."
+  },
+  {
+   "prompt_sv": "Tack. Det känns bra att bidra till samhället.",
+   "model_sv": "Och du kommer att lära känna många nya människor på köpet.",
+   "zh": "谢谢，为社会贡献感觉好。—你还会结识许多新人。",
+   "en": "Thank you. It feels good to contribute to society. — And you'll get to know a lot of new people along the way."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag skulle vilja engagera mig som volontär. Var kan jag hjälpa till?",
+   "answer_start": 16.34,
+   "answer_lang": "sv",
+   "answer_text": "Röda Korset söker läxhjälpare och besöksvänner till äldre.",
+   "zh": "我想做志愿者，哪里能帮忙？—红十字会招作业辅导和老人探访志愿者。",
+   "end": 21.34,
+   "en": "I would like to get involved as a volunteer. Where can I help? — The Red Cross is looking for homework helpers and visiting friends for the elderly."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 22.84,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket tid behöver man lägga varje vecka?",
+   "answer_start": 32.44,
+   "answer_lang": "sv",
+   "answer_text": "Det räcker med två timmar i veckan, och du väljer själv dag.",
+   "zh": "每周需多少时间？—两小时足够，自选日子。",
+   "end": 37.22,
+   "en": "How much time do you need to spend each week? — Two hours a week is enough, and you choose the day yourself."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.72,
+   "orig_lang": "sv",
+   "orig_text": "Behöver man någon särskild utbildning?",
+   "answer_start": 48.19,
+   "answer_lang": "sv",
+   "answer_text": "Nej, du får en introduktion och stöd av en samordnare.",
+   "zh": "需特殊培训吗？—不用，有介绍和协调员支持。",
+   "end": 53.35,
+   "en": "Do you need any special training? — No, you will receive an introduction and support from a coordinator."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 54.85,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör en besöksvän egentligen?",
+   "answer_start": 63.88,
+   "answer_lang": "sv",
+   "answer_text": "Man promenerar, pratar och dricker kaffe med en äldre person.",
+   "zh": "探访志愿者具体做什么？—陪老人散步聊天喝咖啡。",
+   "end": 69.25,
+   "en": "What does a visiting friend actually do? — You walk, talk and drink coffee with an elderly person."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.75,
+   "orig_lang": "sv",
+   "orig_text": "Det låter meningsfullt. Kan jag prova en gång först?",
+   "answer_start": 85.8,
+   "answer_lang": "sv",
+   "answer_text": "Självklart, du kan följa med en erfaren volontär första gången.",
+   "zh": "很有意义，能先试一次吗？—当然，首次跟有经验者。",
+   "end": 91.13,
+   "en": "That sounds meaningful. Can I try once first? — Of course, you can accompany an experienced volunteer the first time."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.63,
+   "orig_lang": "sv",
+   "orig_text": "Finns det aktiviteter där nyanlända och svenskar träffas?",
+   "answer_start": 105.61,
+   "answer_lang": "sv",
+   "answer_text": "Ja, språkkaféet på biblioteket varje torsdag är populärt.",
+   "zh": "有新移民与瑞典人相聚活动吗？—图书馆周四语言咖啡很受欢迎。",
+   "end": 111.03,
+   "en": "Are there activities where newcomers and Swedes meet? — Yes, the language cafe in the library every Thursday is popular."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.53,
+   "orig_lang": "sv",
+   "orig_text": "Jag kan hjälpa till att träna barn i fotboll på lördagar.",
+   "answer_start": 124.27,
+   "answer_lang": "sv",
+   "answer_text": "Vad bra, idrottsföreningen behöver alltid fler ledare.",
+   "zh": "我周六能帮训练孩子足球。—太好，体育协会总需更多教练。",
+   "end": 129.31,
+   "en": "I can help train children in soccer on Saturdays. — How good, the sports association always needs more leaders."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 130.81,
+   "orig_lang": "sv",
+   "orig_text": "Ger volontärarbete något för framtida jobb?",
+   "answer_start": 142.36,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det ger erfarenhet, kontakter och något att skriva i cv:t.",
+   "zh": "志愿工作对未来就业有帮助吗？—有经验人脉，可写简历。",
+   "end": 148.46,
+   "en": "Does volunteering provide anything for future jobs? — Yes, it gives experience, contacts and something to write in the CV."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 149.96,
+   "orig_lang": "sv",
+   "orig_text": "Då anmäler jag mig till språkkaféet och läxhjälpen.",
+   "answer_start": 161.64,
+   "answer_lang": "sv",
+   "answer_text": "Härligt! Jag skickar information och kontaktuppgifter till dig.",
+   "zh": "那我报名语言咖啡和作业辅导。—太好了！发信息和联系方式给你。",
+   "end": 167.78,
+   "en": "Then I sign up for the language cafe and homework help. — Lovely! I will send you information and contact details."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 169.28,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Det känns bra att bidra till samhället.",
+   "answer_start": 182.91,
+   "answer_lang": "sv",
+   "answer_text": "Och du kommer att lära känna många nya människor på köpet.",
+   "zh": "谢谢，为社会贡献感觉好。—你还会结识许多新人。",
+   "end": 187.23,
+   "en": "Thank you. It feels good to contribute to society. — And you'll get to know a lot of new people along the way."
+  }
+ ]
+}

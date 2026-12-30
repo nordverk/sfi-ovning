@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":7.21,"end":10.38,"orig_text":"Hur är vädret i dag?","answer_text":"Det är soligt och varmt i dag.","zh":"今天天气怎么样？—今天晴朗温暖。","speaker":"prompt","direction":"sv->sv"},{"start":11.88,"answer_start":18.7,"end":23.04,"orig_text":"Regnar det ute?","answer_text":"Nej, det regnar inte, men det är molnigt.","zh":"外面下雨吗？—不下，但多云。","speaker":"prompt","direction":"sv->sv"},{"start":24.54,"answer_start":30.78,"end":33.7,"orig_text":"Hur kallt är det?","answer_text":"Det är fem grader kallt.","zh":"有多冷？—零下五度。","speaker":"prompt","direction":"sv->sv"},{"start":35.2,"answer_start":42.02,"end":45.12,"orig_text":"Behöver jag en jacka?","answer_text":"Ja, det blåser mycket i dag.","zh":"我需要外套吗？—需要，今天风很大。","speaker":"prompt","direction":"sv->sv"},{"start":46.62,"answer_start":53.7,"end":57.18,"orig_text":"Snöade det i går?","answer_text":"Ja, det snöade hela dagen i går.","zh":"昨天下雪了吗？—下了，昨天下了一整天。","speaker":"prompt","direction":"sv->sv"},{"start":58.68,"answer_start":66.99,"end":71.19,"orig_text":"Blir det fint väder i morgon?","answer_text":"Ja, i morgon blir det sol och tjugo grader.","zh":"明天天气好吗？—好，明天晴天，二十度。","speaker":"prompt","direction":"sv->sv"},{"start":72.69,"answer_start":80.67,"end":84.78,"orig_text":"Tycker du om vintern i Sverige?","answer_text":"Vintern är kall, men snön är vacker.","zh":"你喜欢瑞典的冬天吗？—冬天冷，但雪很美。","speaker":"prompt","direction":"sv->sv"},{"start":86.28,"answer_start":93.74,"end":97.32,"orig_text":"Vad gör du när det regnar?","answer_text":"Jag stannar hemma och läser en bok.","zh":"下雨时你做什么？—我待在家看书。","speaker":"prompt","direction":"sv->sv"},{"start":98.82,"answer_start":105.64,"end":109.53,"orig_text":"Är det mörkt på vintern?","answer_text":"Ja, det är mörkt på morgonen och på kvällen.","zh":"冬天天黑吗？—是的，早上和晚上都黑。","speaker":"prompt","direction":"sv->sv"},{"start":111.03,"answer_start":118.88,"end":123.18,"orig_text":"När är det ljust på sommaren?","answer_text":"På sommaren är det ljust till klockan tio på kvällen.","zh":"夏天什么时候天亮？—夏天晚上十点还亮。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-09-dialogue",
+ "episode": 9,
+ "mode": "dialogue",
+ "title_zh": "情景问答：今天的天气",
+ "title_sv": "Vädret i dag",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-09-dialogue.mp3",
+ "duration": 125.14,
+ "turns": [
+  {
+   "prompt_sv": "Hur är vädret i dag?",
+   "model_sv": "Det är soligt och varmt i dag.",
+   "zh": "今天天气怎么样？—今天晴朗温暖。",
+   "en": "How is the weather today? — It is sunny and warm today."
+  },
+  {
+   "prompt_sv": "Regnar det ute?",
+   "model_sv": "Nej, det regnar inte, men det är molnigt.",
+   "zh": "外面下雨吗？—不下，但多云。",
+   "en": "Is it raining outside? — No, it's not raining, but it's cloudy."
+  },
+  {
+   "prompt_sv": "Hur kallt är det?",
+   "model_sv": "Det är fem grader kallt.",
+   "zh": "有多冷？—零下五度。",
+   "en": "How cold is it? — It is five degrees cold."
+  },
+  {
+   "prompt_sv": "Behöver jag en jacka?",
+   "model_sv": "Ja, det blåser mycket i dag.",
+   "zh": "我需要外套吗？—需要，今天风很大。",
+   "en": "Do I need a jacket? — Yes, it's very windy today."
+  },
+  {
+   "prompt_sv": "Snöade det i går?",
+   "model_sv": "Ja, det snöade hela dagen i går.",
+   "zh": "昨天下雪了吗？—下了，昨天下了一整天。",
+   "en": "Did it snow yesterday? — Yes, it snowed all day yesterday."
+  },
+  {
+   "prompt_sv": "Blir det fint väder i morgon?",
+   "model_sv": "Ja, i morgon blir det sol och tjugo grader.",
+   "zh": "明天天气好吗？—好，明天晴天，二十度。",
+   "en": "Will the weather be nice tomorrow? — Yes, tomorrow it will be sunny and twenty degrees."
+  },
+  {
+   "prompt_sv": "Tycker du om vintern i Sverige?",
+   "model_sv": "Vintern är kall, men snön är vacker.",
+   "zh": "你喜欢瑞典的冬天吗？—冬天冷，但雪很美。",
+   "en": "Do you like winter in Sweden? — Winter is cold, but the snow is beautiful."
+  },
+  {
+   "prompt_sv": "Vad gör du när det regnar?",
+   "model_sv": "Jag stannar hemma och läser en bok.",
+   "zh": "下雨时你做什么？—我待在家看书。",
+   "en": "What do you do when it rains? — I stay at home and read a book."
+  },
+  {
+   "prompt_sv": "Är det mörkt på vintern?",
+   "model_sv": "Ja, det är mörkt på morgonen och på kvällen.",
+   "zh": "冬天天黑吗？—是的，早上和晚上都黑。",
+   "en": "Is it dark in winter? — Yes, it is dark in the morning and in the evening."
+  },
+  {
+   "prompt_sv": "När är det ljust på sommaren?",
+   "model_sv": "På sommaren är det ljust till klockan tio på kvällen.",
+   "zh": "夏天什么时候天亮？—夏天晚上十点还亮。",
+   "en": "When is it light in the summer? — In the summer, it is light until ten o'clock in the evening."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur är vädret i dag?",
+   "answer_start": 7.21,
+   "answer_lang": "sv",
+   "answer_text": "Det är soligt och varmt i dag.",
+   "zh": "今天天气怎么样？—今天晴朗温暖。",
+   "end": 10.38,
+   "en": "How is the weather today? — It is sunny and warm today."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 11.88,
+   "orig_lang": "sv",
+   "orig_text": "Regnar det ute?",
+   "answer_start": 18.7,
+   "answer_lang": "sv",
+   "answer_text": "Nej, det regnar inte, men det är molnigt.",
+   "zh": "外面下雨吗？—不下，但多云。",
+   "end": 23.04,
+   "en": "Is it raining outside? — No, it's not raining, but it's cloudy."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.54,
+   "orig_lang": "sv",
+   "orig_text": "Hur kallt är det?",
+   "answer_start": 30.78,
+   "answer_lang": "sv",
+   "answer_text": "Det är fem grader kallt.",
+   "zh": "有多冷？—零下五度。",
+   "end": 33.7,
+   "en": "How cold is it? — It is five degrees cold."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.2,
+   "orig_lang": "sv",
+   "orig_text": "Behöver jag en jacka?",
+   "answer_start": 42.02,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det blåser mycket i dag.",
+   "zh": "我需要外套吗？—需要，今天风很大。",
+   "end": 45.12,
+   "en": "Do I need a jacket? — Yes, it's very windy today."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.62,
+   "orig_lang": "sv",
+   "orig_text": "Snöade det i går?",
+   "answer_start": 53.7,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det snöade hela dagen i går.",
+   "zh": "昨天下雪了吗？—下了，昨天下了一整天。",
+   "end": 57.18,
+   "en": "Did it snow yesterday? — Yes, it snowed all day yesterday."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.68,
+   "orig_lang": "sv",
+   "orig_text": "Blir det fint väder i morgon?",
+   "answer_start": 66.99,
+   "answer_lang": "sv",
+   "answer_text": "Ja, i morgon blir det sol och tjugo grader.",
+   "zh": "明天天气好吗？—好，明天晴天，二十度。",
+   "end": 71.19,
+   "en": "Will the weather be nice tomorrow? — Yes, tomorrow it will be sunny and twenty degrees."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.69,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du om vintern i Sverige?",
+   "answer_start": 80.67,
+   "answer_lang": "sv",
+   "answer_text": "Vintern är kall, men snön är vacker.",
+   "zh": "你喜欢瑞典的冬天吗？—冬天冷，但雪很美。",
+   "end": 84.78,
+   "en": "Do you like winter in Sweden? — Winter is cold, but the snow is beautiful."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.28,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du när det regnar?",
+   "answer_start": 93.74,
+   "answer_lang": "sv",
+   "answer_text": "Jag stannar hemma och läser en bok.",
+   "zh": "下雨时你做什么？—我待在家看书。",
+   "end": 97.32,
+   "en": "What do you do when it rains? — I stay at home and read a book."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.82,
+   "orig_lang": "sv",
+   "orig_text": "Är det mörkt på vintern?",
+   "answer_start": 105.64,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är mörkt på morgonen och på kvällen.",
+   "zh": "冬天天黑吗？—是的，早上和晚上都黑。",
+   "end": 109.53,
+   "en": "Is it dark in winter? — Yes, it is dark in the morning and in the evening."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.03,
+   "orig_lang": "sv",
+   "orig_text": "När är det ljust på sommaren?",
+   "answer_start": 118.88,
+   "answer_lang": "sv",
+   "answer_text": "På sommaren är det ljust till klockan tio på kvällen.",
+   "zh": "夏天什么时候天亮？—夏天晚上十点还亮。",
+   "end": 123.18,
+   "en": "When is it light in the summer? — In the summer, it is light until ten o'clock in the evening."
+  }
+ ]
+}

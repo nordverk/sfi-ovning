@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej, jag vill boka en tid hos en läkare.",
    "model_sv": "Hej! Vad har du för problem?",
-   "zh": "你好，我想预约医生。—你好！你有什么问题？"
+   "zh": "你好，我想预约医生。—你好！你有什么问题？",
+   "en": "Hi, I want to make an appointment with a doctor. — Hello! What is your problem?"
   },
   {
    "prompt_sv": "Jag har ont i ryggen sedan en vecka.",
    "model_sv": "Okej. Kan du komma på torsdag klockan nio?",
-   "zh": "我背疼一周了。—好。周四九点能来吗？"
+   "zh": "我背疼一周了。—好。周四九点能来吗？",
+   "en": "I've had back pain since a week. — Okay. Can you come on Thursday at nine o'clock?"
   },
   {
    "prompt_sv": "Torsdag klockan nio passar bra.",
    "model_sv": "Bra. Vad heter du och vad är ditt personnummer?",
-   "zh": "周四九点可以。—好。你叫什么，个人号码是多少？"
+   "zh": "周四九点可以。—好。你叫什么，个人号码是多少？",
+   "en": "Thursday at nine is good. — Good. What is your name and what is your social security number?"
   },
   {
    "prompt_sv": "Jag heter Li Wei. Behöver jag ta med legitimation?",
    "model_sv": "Ja, ta med legitimation när du kommer.",
-   "zh": "我叫李伟。需要带身份证件吗？—需要，来时带证件。"
+   "zh": "我叫李伟。需要带身份证件吗？—需要，来时带证件。",
+   "en": "My name is Li Wei. Do I need to bring identification? — Yes, bring identification when you arrive."
   },
   {
    "prompt_sv": "Var ska jag anmäla mig?",
    "model_sv": "Du anmäler dig i receptionen på vårdcentralen.",
-   "zh": "我在哪里登记？—在诊所前台登记。"
+   "zh": "我在哪里登记？—在诊所前台登记。",
+   "en": "Where should I register? — You register at the reception at the health centre."
   },
   {
    "prompt_sv": "Kan jag få en tolk? Min svenska är inte så bra.",
    "model_sv": "Ja, vi kan boka en tolk. Vilket språk talar du?",
-   "zh": "能安排翻译吗？我的瑞典语不太好。—可以约翻译。你说什么语言？"
+   "zh": "能安排翻译吗？我的瑞典语不太好。—可以约翻译。你说什么语言？",
+   "en": "Can I have an interpreter? My Swedish is not that good. — Yes, we can book an interpreter. What language do you speak?"
   },
   {
    "prompt_sv": "Jag talar kinesiska.",
    "model_sv": "Då bokar jag en kinesisk tolk till torsdag.",
-   "zh": "我说中文。—那我约周四的中文翻译。"
+   "zh": "我说中文。—那我约周四的中文翻译。",
+   "en": "I speak Chinese. — Then I book a Chinese interpreter for Thursday."
   },
   {
    "prompt_sv": "Vad kostar besöket?",
    "model_sv": "Det kostar tre hundra kronor. Du kan betala med kort.",
-   "zh": "看病多少钱？—300克朗。可以刷卡。"
+   "zh": "看病多少钱？—300克朗。可以刷卡。",
+   "en": "How much does the visit cost? — It costs three hundred kroner. You can pay by card."
   },
   {
    "prompt_sv": "Om jag inte kan komma, vad ska jag göra?",
    "model_sv": "Ring oss och avboka senast dagen före.",
-   "zh": "如果我不能来，怎么办？—打电话给我们，最迟前一天取消。"
+   "zh": "如果我不能来，怎么办？—打电话给我们，最迟前一天取消。",
+   "en": "If I can't come, what should I do? — Call us and cancel no later than the day before."
   },
   {
    "prompt_sv": "Tack för hjälpen! Då ses vi på torsdag.",
    "model_sv": "Varsågod. Krya på dig!",
-   "zh": "谢谢帮忙！周四见。—不客气。祝康复！"
+   "zh": "谢谢帮忙！周四见。—不客气。祝康复！",
+   "en": "Thanks for the help! See you on Thursday then. — Go ahead. Get well!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej! Vad har du för problem?",
    "zh": "你好，我想预约医生。—你好！你有什么问题？",
-   "end": 14.66
+   "end": 14.66,
+   "en": "Hi, I want to make an appointment with a doctor. — Hello! What is your problem?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Okej. Kan du komma på torsdag klockan nio?",
    "zh": "我背疼一周了。—好。周四九点能来吗？",
-   "end": 30.2
+   "end": 30.2,
+   "en": "I've had back pain since a week. — Okay. Can you come on Thursday at nine o'clock?"
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Bra. Vad heter du och vad är ditt personnummer?",
    "zh": "周四九点可以。—好。你叫什么，个人号码是多少？",
-   "end": 45.85
+   "end": 45.85,
+   "en": "Thursday at nine is good. — Good. What is your name and what is your social security number?"
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, ta med legitimation när du kommer.",
    "zh": "我叫李伟。需要带身份证件吗？—需要，来时带证件。",
-   "end": 66.45
+   "end": 66.45,
+   "en": "My name is Li Wei. Do I need to bring identification? — Yes, bring identification when you arrive."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Du anmäler dig i receptionen på vårdcentralen.",
    "zh": "我在哪里登记？—在诊所前台登记。",
-   "end": 80.22
+   "end": 80.22,
+   "en": "Where should I register? — You register at the reception at the health centre."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, vi kan boka en tolk. Vilket språk talar du?",
    "zh": "能安排翻译吗？我的瑞典语不太好。—可以约翻译。你说什么语言？",
-   "end": 102.85
+   "end": 102.85,
+   "en": "Can I have an interpreter? My Swedish is not that good. — Yes, we can book an interpreter. What language do you speak?"
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Då bokar jag en kinesisk tolk till torsdag.",
    "zh": "我说中文。—那我约周四的中文翻译。",
-   "end": 116.59
+   "end": 116.59,
+   "en": "I speak Chinese. — Then I book a Chinese interpreter for Thursday."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Det kostar tre hundra kronor. Du kan betala med kort.",
    "zh": "看病多少钱？—300克朗。可以刷卡。",
-   "end": 132.01
+   "end": 132.01,
+   "en": "How much does the visit cost? — It costs three hundred kroner. You can pay by card."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ring oss och avboka senast dagen före.",
    "zh": "如果我不能来，怎么办？—打电话给我们，最迟前一天取消。",
-   "end": 146.89
+   "end": 146.89,
+   "en": "If I can't come, what should I do? — Call us and cancel no later than the day before."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Varsågod. Krya på dig!",
    "zh": "谢谢帮忙！周四见。—不客气。祝康复！",
-   "end": 166.63
+   "end": 166.63,
+   "en": "Thanks for the help! See you on Thursday then. — Go ahead. Get well!"
   }
  ]
 }

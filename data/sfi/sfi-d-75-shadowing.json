@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej, jag heter Mei och kommer från Kina. Jag har bott i Sverige i tre år.",
    "model_sv": "Hej, jag heter Mei och kommer från Kina. Jag har bott i Sverige i tre år.",
-   "zh": "你好，我叫梅，来自中国，在瑞典住了三年。"
+   "zh": "你好，我叫梅，来自中国，在瑞典住了三年。",
+   "en": "Hello, my name is Mei and I am from China. I have lived in Sweden for three years."
   },
   {
    "prompt_sv": "Jag bor i en lägenhet i Malmö tillsammans med min familj.",
    "model_sv": "Jag bor i en lägenhet i Malmö tillsammans med min familj.",
-   "zh": "我和家人住在马尔默的一套公寓里。"
+   "zh": "我和家人住在马尔默的一套公寓里。",
+   "en": "I live in an apartment in Malmö with my family."
   },
   {
    "prompt_sv": "I mitt hemland arbetade jag som lärare i tio år.",
    "model_sv": "I mitt hemland arbetade jag som lärare i tio år.",
-   "zh": "在祖国我当了十年老师。"
+   "zh": "在祖国我当了十年老师。",
+   "en": "In my home country I worked as a teacher for ten years."
   },
   {
    "prompt_sv": "Nu studerar jag svenska på SFI och söker arbete inom vården.",
    "model_sv": "Nu studerar jag svenska på SFI och söker arbete inom vården.",
-   "zh": "现在我在 SFI 学瑞典语，寻找护理工作。"
+   "zh": "现在我在 SFI 学瑞典语，寻找护理工作。",
+   "en": "Now I'm studying Swedish at SFI and looking for work in healthcare."
   },
   {
    "prompt_sv": "På fritiden tycker jag om att laga mat, promenera och läsa böcker.",
    "model_sv": "På fritiden tycker jag om att laga mat, promenera och läsa böcker.",
-   "zh": "空闲时我喜欢做饭、散步和读书。"
+   "zh": "空闲时我喜欢做饭、散步和读书。",
+   "en": "In my spare time I enjoy cooking, walking and reading books."
   },
   {
    "prompt_sv": "Jag tycker om Sverige eftersom naturen är vacker och samhället är lugnt.",
    "model_sv": "Jag tycker om Sverige eftersom naturen är vacker och samhället är lugnt.",
-   "zh": "我喜欢瑞典，因为自然美、社会安静。"
+   "zh": "我喜欢瑞典，因为自然美、社会安静。",
+   "en": "I like Sweden because the nature is beautiful and the society is peaceful."
   },
   {
    "prompt_sv": "Det svåraste för mig är uttalet, men jag övar varje dag.",
    "model_sv": "Det svåraste för mig är uttalet, men jag övar varje dag.",
-   "zh": "对我最难的是发音，但我每天练习。"
+   "zh": "对我最难的是发音，但我每天练习。",
+   "en": "The hardest thing for me is the pronunciation, but I practice every day."
   },
   {
    "prompt_sv": "I framtiden hoppas jag få ett fast jobb och fortsätta studera.",
    "model_sv": "I framtiden hoppas jag få ett fast jobb och fortsätta studera.",
-   "zh": "未来我希望有固定工作并继续学习。"
+   "zh": "未来我希望有固定工作并继续学习。",
+   "en": "In the future, I hope to get a permanent job and continue studying."
   },
   {
    "prompt_sv": "Min familj är viktig för mig och vi äter middag tillsammans varje kväll.",
    "model_sv": "Min familj är viktig för mig och vi äter middag tillsammans varje kväll.",
-   "zh": "家人对我重要，我们每晚一起吃晚饭。"
+   "zh": "家人对我重要，我们每晚一起吃晚饭。",
+   "en": "My family is important to me and we have dinner together every night."
   },
   {
    "prompt_sv": "Tack för att ni lyssnade. Har ni några frågor till mig?",
    "model_sv": "Tack för att ni lyssnade. Har ni några frågor till mig?",
-   "zh": "谢谢聆听，你们有问题问我吗？"
+   "zh": "谢谢聆听，你们有问题问我吗？",
+   "en": "Thank you for listening. Do you have any questions for me?"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej, jag heter Mei och kommer från Kina. Jag har bott i Sverige i tre år.",
    "zh": "你好，我叫梅，来自中国，在瑞典住了三年。",
-   "end": 21.31
+   "end": 21.31,
+   "en": "Hello, my name is Mei and I am from China. I have lived in Sweden for three years."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag bor i en lägenhet i Malmö tillsammans med min familj.",
    "zh": "我和家人住在马尔默的一套公寓里。",
-   "end": 37.21
+   "end": 37.21,
+   "en": "I live in an apartment in Malmö with my family."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "I mitt hemland arbetade jag som lärare i tio år.",
    "zh": "在祖国我当了十年老师。",
-   "end": 52.58
+   "end": 52.58,
+   "en": "In my home country I worked as a teacher for ten years."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Nu studerar jag svenska på SFI och söker arbete inom vården.",
    "zh": "现在我在 SFI 学瑞典语，寻找护理工作。",
-   "end": 69.8
+   "end": 69.8,
+   "en": "Now I'm studying Swedish at SFI and looking for work in healthcare."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "På fritiden tycker jag om att laga mat, promenera och läsa böcker.",
    "zh": "空闲时我喜欢做饭、散步和读书。",
-   "end": 87.04
+   "end": 87.04,
+   "en": "In my spare time I enjoy cooking, walking and reading books."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker om Sverige eftersom naturen är vacker och samhället är lugnt.",
    "zh": "我喜欢瑞典，因为自然美、社会安静。",
-   "end": 104.64
+   "end": 104.64,
+   "en": "I like Sweden because the nature is beautiful and the society is peaceful."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det svåraste för mig är uttalet, men jag övar varje dag.",
    "zh": "对我最难的是发音，但我每天练习。",
-   "end": 120.53
+   "end": 120.53,
+   "en": "The hardest thing for me is the pronunciation, but I practice every day."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "I framtiden hoppas jag få ett fast jobb och fortsätta studera.",
    "zh": "未来我希望有固定工作并继续学习。",
-   "end": 136.35
+   "end": 136.35,
+   "en": "In the future, I hope to get a permanent job and continue studying."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Min familj är viktig för mig och vi äter middag tillsammans varje kväll.",
    "zh": "家人对我重要，我们每晚一起吃晚饭。",
-   "end": 153.22
+   "end": 153.22,
+   "en": "My family is important to me and we have dinner together every night."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack för att ni lyssnade. Har ni några frågor till mig?",
    "zh": "谢谢聆听，你们有问题问我吗？",
-   "end": 171.49
+   "end": 171.49,
+   "en": "Thank you for listening. Do you have any questions for me?"
   }
  ]
 }

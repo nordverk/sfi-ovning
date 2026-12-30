@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.63,"end":14.45,"orig_text":"Varje eftermiddag gör min dotter läxorna vid köksbordet.","answer_text":"Varje eftermiddag gör min dotter läxorna vid köksbordet.","zh":"每天下午女儿在餐桌做作业。","speaker":"prompt","direction":"sv->sv"},{"start":15.95,"answer_start":27.04,"end":32.44,"orig_text":"Jag kan inte alltid hjälpa henne med svenskan, men vi försöker tillsammans.","answer_text":"Jag kan inte alltid hjälpa henne med svenskan, men vi försöker tillsammans.","zh":"我不总能帮她瑞典语，但我们一起努力。","speaker":"prompt","direction":"sv->sv"},{"start":33.94,"answer_start":44.07,"end":49.28,"orig_text":"Läraren säger att läsning hemma är viktigare än många läxor.","answer_text":"Läraren säger att läsning hemma är viktigare än många läxor.","zh":"老师说在家阅读比很多作业更重要。","speaker":"prompt","direction":"sv->sv"},{"start":50.78,"answer_start":63.13,"end":69.3,"orig_text":"Vi lånar böcker på biblioteket varje vecka, både på svenska och vårt språk.","answer_text":"Vi lånar böcker på biblioteket varje vecka, både på svenska och vårt språk.","zh":"我们每周去图书馆借书，瑞典语和母语都有。","speaker":"prompt","direction":"sv->sv"},{"start":70.8,"answer_start":81.99,"end":87.51,"orig_text":"Om läxan är för svår skriver jag en kommentar till läraren i plattformen.","answer_text":"Om läxan är för svår skriver jag en kommentar till läraren i plattformen.","zh":"如果作业太难，我在平台给老师留言。","speaker":"prompt","direction":"sv->sv"},{"start":89.01,"answer_start":99.29,"end":104.62,"orig_text":"Min son övar multiplikationstabellen medan vi lagar middag.","answer_text":"Min son övar multiplikationstabellen medan vi lagar middag.","zh":"我们做晚饭时儿子练习乘法表。","speaker":"prompt","direction":"sv->sv"},{"start":106.12,"answer_start":115.54,"end":120.53,"orig_text":"Det är bra med en fast tid för läxor, så att det blir en vana.","answer_text":"Det är bra med en fast tid för läxor, så att det blir en vana.","zh":"固定作业时间很好，能养成习惯。","speaker":"prompt","direction":"sv->sv"},{"start":122.03,"answer_start":132.72,"end":138.07,"orig_text":"Ibland vill barnen spela datorspel i stället, och då måste vi säga nej.","answer_text":"Ibland vill barnen spela datorspel i stället, och då måste vi säga nej.","zh":"有时孩子想玩电脑游戏，我们必须说不。","speaker":"prompt","direction":"sv->sv"},{"start":139.57,"answer_start":149.85,"end":155.04,"orig_text":"Efter läxorna får de leka ute en stund innan det är dags för middag.","answer_text":"Efter läxorna får de leka ute en stund innan det är dags för middag.","zh":"作业后他们可以在外面玩一会儿再吃晚饭。","speaker":"prompt","direction":"sv->sv"},{"start":156.54,"answer_start":165.86,"end":170.18,"orig_text":"Jag är stolt när jag ser hur mycket de lär sig varje termin.","answer_text":"Jag är stolt när jag ser hur mycket de lär sig varje termin.","zh":"看到他们每学期学这么多，我很自豪。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-47-shadowing",
+ "episode": 47,
+ "mode": "shadowing",
+ "title_zh": "跟读：作业与阅读",
+ "title_sv": "Läxor och läsning hemma",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-47-shadowing.mp3",
+ "duration": 172.15,
+ "turns": [
+  {
+   "prompt_sv": "Varje eftermiddag gör min dotter läxorna vid köksbordet.",
+   "model_sv": "Varje eftermiddag gör min dotter läxorna vid köksbordet.",
+   "zh": "每天下午女儿在餐桌做作业。",
+   "en": "Every afternoon my daughter does her homework at the kitchen table."
+  },
+  {
+   "prompt_sv": "Jag kan inte alltid hjälpa henne med svenskan, men vi försöker tillsammans.",
+   "model_sv": "Jag kan inte alltid hjälpa henne med svenskan, men vi försöker tillsammans.",
+   "zh": "我不总能帮她瑞典语，但我们一起努力。",
+   "en": "I can't always help her with Swedish, but we try together."
+  },
+  {
+   "prompt_sv": "Läraren säger att läsning hemma är viktigare än många läxor.",
+   "model_sv": "Läraren säger att läsning hemma är viktigare än många läxor.",
+   "zh": "老师说在家阅读比很多作业更重要。",
+   "en": "The teacher says that reading at home is more important than a lot of homework."
+  },
+  {
+   "prompt_sv": "Vi lånar böcker på biblioteket varje vecka, både på svenska och vårt språk.",
+   "model_sv": "Vi lånar böcker på biblioteket varje vecka, både på svenska och vårt språk.",
+   "zh": "我们每周去图书馆借书，瑞典语和母语都有。",
+   "en": "We borrow books from the library every week, both in Swedish and our language."
+  },
+  {
+   "prompt_sv": "Om läxan är för svår skriver jag en kommentar till läraren i plattformen.",
+   "model_sv": "Om läxan är för svår skriver jag en kommentar till läraren i plattformen.",
+   "zh": "如果作业太难，我在平台给老师留言。",
+   "en": "If the homework is too difficult, I write a comment to the teacher in the platform."
+  },
+  {
+   "prompt_sv": "Min son övar multiplikationstabellen medan vi lagar middag.",
+   "model_sv": "Min son övar multiplikationstabellen medan vi lagar middag.",
+   "zh": "我们做晚饭时儿子练习乘法表。",
+   "en": "My son practices the multiplication table while we cook dinner."
+  },
+  {
+   "prompt_sv": "Det är bra med en fast tid för läxor, så att det blir en vana.",
+   "model_sv": "Det är bra med en fast tid för läxor, så att det blir en vana.",
+   "zh": "固定作业时间很好，能养成习惯。",
+   "en": "It is good to have a fixed time for homework, so that it becomes a habit."
+  },
+  {
+   "prompt_sv": "Ibland vill barnen spela datorspel i stället, och då måste vi säga nej.",
+   "model_sv": "Ibland vill barnen spela datorspel i stället, och då måste vi säga nej.",
+   "zh": "有时孩子想玩电脑游戏，我们必须说不。",
+   "en": "Sometimes the kids want to play computer games instead, and then we have to say no."
+  },
+  {
+   "prompt_sv": "Efter läxorna får de leka ute en stund innan det är dags för middag.",
+   "model_sv": "Efter läxorna får de leka ute en stund innan det är dags för middag.",
+   "zh": "作业后他们可以在外面玩一会儿再吃晚饭。",
+   "en": "After homework, they get to play outside for a while before it's time for dinner."
+  },
+  {
+   "prompt_sv": "Jag är stolt när jag ser hur mycket de lär sig varje termin.",
+   "model_sv": "Jag är stolt när jag ser hur mycket de lär sig varje termin.",
+   "zh": "看到他们每学期学这么多，我很自豪。",
+   "en": "I am proud when I see how much they learn each semester."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Varje eftermiddag gör min dotter läxorna vid köksbordet.",
+   "answer_start": 9.63,
+   "answer_lang": "sv",
+   "answer_text": "Varje eftermiddag gör min dotter läxorna vid köksbordet.",
+   "zh": "每天下午女儿在餐桌做作业。",
+   "end": 14.45,
+   "en": "Every afternoon my daughter does her homework at the kitchen table."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.95,
+   "orig_lang": "sv",
+   "orig_text": "Jag kan inte alltid hjälpa henne med svenskan, men vi försöker tillsammans.",
+   "answer_start": 27.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan inte alltid hjälpa henne med svenskan, men vi försöker tillsammans.",
+   "zh": "我不总能帮她瑞典语，但我们一起努力。",
+   "end": 32.44,
+   "en": "I can't always help her with Swedish, but we try together."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.94,
+   "orig_lang": "sv",
+   "orig_text": "Läraren säger att läsning hemma är viktigare än många läxor.",
+   "answer_start": 44.07,
+   "answer_lang": "sv",
+   "answer_text": "Läraren säger att läsning hemma är viktigare än många läxor.",
+   "zh": "老师说在家阅读比很多作业更重要。",
+   "end": 49.28,
+   "en": "The teacher says that reading at home is more important than a lot of homework."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 50.78,
+   "orig_lang": "sv",
+   "orig_text": "Vi lånar böcker på biblioteket varje vecka, både på svenska och vårt språk.",
+   "answer_start": 63.13,
+   "answer_lang": "sv",
+   "answer_text": "Vi lånar böcker på biblioteket varje vecka, både på svenska och vårt språk.",
+   "zh": "我们每周去图书馆借书，瑞典语和母语都有。",
+   "end": 69.3,
+   "en": "We borrow books from the library every week, both in Swedish and our language."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.8,
+   "orig_lang": "sv",
+   "orig_text": "Om läxan är för svår skriver jag en kommentar till läraren i plattformen.",
+   "answer_start": 81.99,
+   "answer_lang": "sv",
+   "answer_text": "Om läxan är för svår skriver jag en kommentar till läraren i plattformen.",
+   "zh": "如果作业太难，我在平台给老师留言。",
+   "end": 87.51,
+   "en": "If the homework is too difficult, I write a comment to the teacher in the platform."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.01,
+   "orig_lang": "sv",
+   "orig_text": "Min son övar multiplikationstabellen medan vi lagar middag.",
+   "answer_start": 99.29,
+   "answer_lang": "sv",
+   "answer_text": "Min son övar multiplikationstabellen medan vi lagar middag.",
+   "zh": "我们做晚饭时儿子练习乘法表。",
+   "end": 104.62,
+   "en": "My son practices the multiplication table while we cook dinner."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.12,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra med en fast tid för läxor, så att det blir en vana.",
+   "answer_start": 115.54,
+   "answer_lang": "sv",
+   "answer_text": "Det är bra med en fast tid för läxor, så att det blir en vana.",
+   "zh": "固定作业时间很好，能养成习惯。",
+   "end": 120.53,
+   "en": "It is good to have a fixed time for homework, so that it becomes a habit."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.03,
+   "orig_lang": "sv",
+   "orig_text": "Ibland vill barnen spela datorspel i stället, och då måste vi säga nej.",
+   "answer_start": 132.72,
+   "answer_lang": "sv",
+   "answer_text": "Ibland vill barnen spela datorspel i stället, och då måste vi säga nej.",
+   "zh": "有时孩子想玩电脑游戏，我们必须说不。",
+   "end": 138.07,
+   "en": "Sometimes the kids want to play computer games instead, and then we have to say no."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.57,
+   "orig_lang": "sv",
+   "orig_text": "Efter läxorna får de leka ute en stund innan det är dags för middag.",
+   "answer_start": 149.85,
+   "answer_lang": "sv",
+   "answer_text": "Efter läxorna får de leka ute en stund innan det är dags för middag.",
+   "zh": "作业后他们可以在外面玩一会儿再吃晚饭。",
+   "end": 155.04,
+   "en": "After homework, they get to play outside for a while before it's time for dinner."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 156.54,
+   "orig_lang": "sv",
+   "orig_text": "Jag är stolt när jag ser hur mycket de lär sig varje termin.",
+   "answer_start": 165.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag är stolt när jag ser hur mycket de lär sig varje termin.",
+   "zh": "看到他们每学期学这么多，我很自豪。",
+   "end": 170.18,
+   "en": "I am proud when I see how much they learn each semester."
+  }
+ ]
+}

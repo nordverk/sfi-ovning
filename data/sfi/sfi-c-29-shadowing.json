@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":7.11,"end":10.64,"orig_text":"I köket lagar vi mat varje dag.","answer_text":"I köket lagar vi mat varje dag.","zh":"我们在厨房每天做饭。","speaker":"prompt","direction":"sv->sv"},{"start":12.14,"answer_start":18.99,"end":22.4,"orig_text":"Spisen och ugnen är nya.","answer_text":"Spisen och ugnen är nya.","zh":"炉灶和烤箱是新的。","speaker":"prompt","direction":"sv->sv"},{"start":23.9,"answer_start":33.27,"end":37.93,"orig_text":"I kylskåpet har vi mjölk, ägg och grönsaker.","answer_text":"I kylskåpet har vi mjölk, ägg och grönsaker.","zh":"冰箱里有牛奶、鸡蛋和蔬菜。","speaker":"prompt","direction":"sv->sv"},{"start":39.43,"answer_start":48.96,"end":53.78,"orig_text":"Tallrikar och glas står i skåpet över diskbänken.","answer_text":"Tallrikar och glas står i skåpet över diskbänken.","zh":"盘子和杯子在水槽上方的柜子里。","speaker":"prompt","direction":"sv->sv"},{"start":55.28,"answer_start":63.55,"end":67.46,"orig_text":"Jag diskar efter maten och torkar bordet.","answer_text":"Jag diskar efter maten och torkar bordet.","zh":"饭后我洗碗、擦桌子。","speaker":"prompt","direction":"sv->sv"},{"start":68.96,"answer_start":78.64,"end":83.53,"orig_text":"I badrummet finns en dusch, en toalett och ett handfat.","answer_text":"I badrummet finns en dusch, en toalett och ett handfat.","zh":"浴室有淋浴、马桶和洗手池。","speaker":"prompt","direction":"sv->sv"},{"start":85.03,"answer_start":93.1,"end":97.03,"orig_text":"Handdukarna hänger på väggen bredvid duschen.","answer_text":"Handdukarna hänger på väggen bredvid duschen.","zh":"毛巾挂在淋浴旁边的墙上。","speaker":"prompt","direction":"sv->sv"},{"start":98.53,"answer_start":106.45,"end":110.31,"orig_text":"Jag borstar tänderna på morgonen och på kvällen.","answer_text":"Jag borstar tänderna på morgonen och på kvällen.","zh":"我早上和晚上刷牙。","speaker":"prompt","direction":"sv->sv"},{"start":111.81,"answer_start":120.83,"end":125.47,"orig_text":"Tvättmaskinen står i badrummet, inte i köket.","answer_text":"Tvättmaskinen står i badrummet, inte i köket.","zh":"洗衣机在浴室，不在厨房。","speaker":"prompt","direction":"sv->sv"},{"start":126.97,"answer_start":135.28,"end":139.41,"orig_text":"På lördagar städar vi köket och badrummet.","answer_text":"På lördagar städar vi köket och badrummet.","zh":"周六我们打扫厨房和浴室。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-29-shadowing",
+ "episode": 29,
+ "mode": "shadowing",
+ "title_zh": "跟读：厨房和浴室",
+ "title_sv": "Kök och badrum",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-29-shadowing.mp3",
+ "duration": 141.37,
+ "turns": [
+  {
+   "prompt_sv": "I köket lagar vi mat varje dag.",
+   "model_sv": "I köket lagar vi mat varje dag.",
+   "zh": "我们在厨房每天做饭。",
+   "en": "In the kitchen we cook every day."
+  },
+  {
+   "prompt_sv": "Spisen och ugnen är nya.",
+   "model_sv": "Spisen och ugnen är nya.",
+   "zh": "炉灶和烤箱是新的。",
+   "en": "The stove and oven are new."
+  },
+  {
+   "prompt_sv": "I kylskåpet har vi mjölk, ägg och grönsaker.",
+   "model_sv": "I kylskåpet har vi mjölk, ägg och grönsaker.",
+   "zh": "冰箱里有牛奶、鸡蛋和蔬菜。",
+   "en": "We have milk, eggs and vegetables in the fridge."
+  },
+  {
+   "prompt_sv": "Tallrikar och glas står i skåpet över diskbänken.",
+   "model_sv": "Tallrikar och glas står i skåpet över diskbänken.",
+   "zh": "盘子和杯子在水槽上方的柜子里。",
+   "en": "Plates and glasses are in the cabinet above the sink."
+  },
+  {
+   "prompt_sv": "Jag diskar efter maten och torkar bordet.",
+   "model_sv": "Jag diskar efter maten och torkar bordet.",
+   "zh": "饭后我洗碗、擦桌子。",
+   "en": "I wash the dishes after the food and wipe the table."
+  },
+  {
+   "prompt_sv": "I badrummet finns en dusch, en toalett och ett handfat.",
+   "model_sv": "I badrummet finns en dusch, en toalett och ett handfat.",
+   "zh": "浴室有淋浴、马桶和洗手池。",
+   "en": "In the bathroom there is a shower, a toilet and a sink."
+  },
+  {
+   "prompt_sv": "Handdukarna hänger på väggen bredvid duschen.",
+   "model_sv": "Handdukarna hänger på väggen bredvid duschen.",
+   "zh": "毛巾挂在淋浴旁边的墙上。",
+   "en": "The towels hang on the wall next to the shower."
+  },
+  {
+   "prompt_sv": "Jag borstar tänderna på morgonen och på kvällen.",
+   "model_sv": "Jag borstar tänderna på morgonen och på kvällen.",
+   "zh": "我早上和晚上刷牙。",
+   "en": "I brush my teeth in the morning and in the evening."
+  },
+  {
+   "prompt_sv": "Tvättmaskinen står i badrummet, inte i köket.",
+   "model_sv": "Tvättmaskinen står i badrummet, inte i köket.",
+   "zh": "洗衣机在浴室，不在厨房。",
+   "en": "The washing machine is in the bathroom, not in the kitchen."
+  },
+  {
+   "prompt_sv": "På lördagar städar vi köket och badrummet.",
+   "model_sv": "På lördagar städar vi köket och badrummet.",
+   "zh": "周六我们打扫厨房和浴室。",
+   "en": "On Saturdays we clean the kitchen and bathroom."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I köket lagar vi mat varje dag.",
+   "answer_start": 7.11,
+   "answer_lang": "sv",
+   "answer_text": "I köket lagar vi mat varje dag.",
+   "zh": "我们在厨房每天做饭。",
+   "end": 10.64,
+   "en": "In the kitchen we cook every day."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.14,
+   "orig_lang": "sv",
+   "orig_text": "Spisen och ugnen är nya.",
+   "answer_start": 18.99,
+   "answer_lang": "sv",
+   "answer_text": "Spisen och ugnen är nya.",
+   "zh": "炉灶和烤箱是新的。",
+   "end": 22.4,
+   "en": "The stove and oven are new."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.9,
+   "orig_lang": "sv",
+   "orig_text": "I kylskåpet har vi mjölk, ägg och grönsaker.",
+   "answer_start": 33.27,
+   "answer_lang": "sv",
+   "answer_text": "I kylskåpet har vi mjölk, ägg och grönsaker.",
+   "zh": "冰箱里有牛奶、鸡蛋和蔬菜。",
+   "end": 37.93,
+   "en": "We have milk, eggs and vegetables in the fridge."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.43,
+   "orig_lang": "sv",
+   "orig_text": "Tallrikar och glas står i skåpet över diskbänken.",
+   "answer_start": 48.96,
+   "answer_lang": "sv",
+   "answer_text": "Tallrikar och glas står i skåpet över diskbänken.",
+   "zh": "盘子和杯子在水槽上方的柜子里。",
+   "end": 53.78,
+   "en": "Plates and glasses are in the cabinet above the sink."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 55.28,
+   "orig_lang": "sv",
+   "orig_text": "Jag diskar efter maten och torkar bordet.",
+   "answer_start": 63.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag diskar efter maten och torkar bordet.",
+   "zh": "饭后我洗碗、擦桌子。",
+   "end": 67.46,
+   "en": "I wash the dishes after the food and wipe the table."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.96,
+   "orig_lang": "sv",
+   "orig_text": "I badrummet finns en dusch, en toalett och ett handfat.",
+   "answer_start": 78.64,
+   "answer_lang": "sv",
+   "answer_text": "I badrummet finns en dusch, en toalett och ett handfat.",
+   "zh": "浴室有淋浴、马桶和洗手池。",
+   "end": 83.53,
+   "en": "In the bathroom there is a shower, a toilet and a sink."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.03,
+   "orig_lang": "sv",
+   "orig_text": "Handdukarna hänger på väggen bredvid duschen.",
+   "answer_start": 93.1,
+   "answer_lang": "sv",
+   "answer_text": "Handdukarna hänger på väggen bredvid duschen.",
+   "zh": "毛巾挂在淋浴旁边的墙上。",
+   "end": 97.03,
+   "en": "The towels hang on the wall next to the shower."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.53,
+   "orig_lang": "sv",
+   "orig_text": "Jag borstar tänderna på morgonen och på kvällen.",
+   "answer_start": 106.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag borstar tänderna på morgonen och på kvällen.",
+   "zh": "我早上和晚上刷牙。",
+   "end": 110.31,
+   "en": "I brush my teeth in the morning and in the evening."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.81,
+   "orig_lang": "sv",
+   "orig_text": "Tvättmaskinen står i badrummet, inte i köket.",
+   "answer_start": 120.83,
+   "answer_lang": "sv",
+   "answer_text": "Tvättmaskinen står i badrummet, inte i köket.",
+   "zh": "洗衣机在浴室，不在厨房。",
+   "end": 125.47,
+   "en": "The washing machine is in the bathroom, not in the kitchen."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 126.97,
+   "orig_lang": "sv",
+   "orig_text": "På lördagar städar vi köket och badrummet.",
+   "answer_start": 135.28,
+   "answer_lang": "sv",
+   "answer_text": "På lördagar städar vi köket och badrummet.",
+   "zh": "周六我们打扫厨房和浴室。",
+   "end": 139.41,
+   "en": "On Saturdays we clean the kitchen and bathroom."
+  }
+ ]
+}

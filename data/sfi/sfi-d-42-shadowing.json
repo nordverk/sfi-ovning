@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.32,"end":13.64,"orig_text":"Jag försöker röra på mig minst trettio minuter varje dag.","answer_text":"Jag försöker röra på mig minst trettio minuter varje dag.","zh":"我尽量每天活动至少三十分钟。","speaker":"prompt","direction":"sv->sv"},{"start":15.14,"answer_start":24.77,"end":29.57,"orig_text":"På helgerna cyklar vi ofta till skogen och äter lunch ute.","answer_text":"På helgerna cyklar vi ofta till skogen och äter lunch ute.","zh":"周末我们常骑车去森林，在户外午餐。","speaker":"prompt","direction":"sv->sv"},{"start":31.07,"answer_start":40.75,"end":45.84,"orig_text":"Till frukost äter jag havregrynsgröt med bär och mjölk.","answer_text":"Till frukost äter jag havregrynsgröt med bär och mjölk.","zh":"早餐我吃燕麦粥配浆果和牛奶。","speaker":"prompt","direction":"sv->sv"},{"start":47.34,"answer_start":58.23,"end":63.65,"orig_text":"Vi lagar mer mat hemma nu, eftersom det är billigare och nyttigare.","answer_text":"Vi lagar mer mat hemma nu, eftersom det är billigare och nyttigare.","zh":"我们现在更多在家做饭，因为更便宜健康。","speaker":"prompt","direction":"sv->sv"},{"start":65.15,"answer_start":76.04,"end":81.56,"orig_text":"Jag dricker vatten i stället för läsk, utom vid festliga tillfällen.","answer_text":"Jag dricker vatten i stället för läsk, utom vid festliga tillfällen.","zh":"我喝水代替汽水，节日除外。","speaker":"prompt","direction":"sv->sv"},{"start":83.06,"answer_start":92.38,"end":96.99,"orig_text":"Grönsaker och fisk äter vi flera gånger i veckan.","answer_text":"Grönsaker och fisk äter vi flera gånger i veckan.","zh":"蔬菜和鱼我们每周吃好几次。","speaker":"prompt","direction":"sv->sv"},{"start":98.49,"answer_start":108.52,"end":113.15,"orig_text":"Efter träningen stretchar jag för att undvika att få ont i musklerna.","answer_text":"Efter träningen stretchar jag för att undvika att få ont i musklerna.","zh":"训练后我拉伸，避免肌肉酸痛。","speaker":"prompt","direction":"sv->sv"},{"start":114.65,"answer_start":125.09,"end":130.2,"orig_text":"Barnen tycker om att simma, så vi går till simhallen på söndagar.","answer_text":"Barnen tycker om att simma, så vi går till simhallen på söndagar.","zh":"孩子喜欢游泳，我们周日去游泳馆。","speaker":"prompt","direction":"sv->sv"},{"start":131.7,"answer_start":141.58,"end":146.06,"orig_text":"Det är lättare att hålla en vana om man gör det tillsammans med någon.","answer_text":"Det är lättare att hålla en vana om man gör det tillsammans med någon.","zh":"和别人一起更容易坚持习惯。","speaker":"prompt","direction":"sv->sv"},{"start":147.56,"answer_start":159.21,"end":165.06,"orig_text":"Målet är inte att bli smal, utan att må bra och orka mer i vardagen.","answer_text":"Målet är inte att bli smal, utan att må bra och orka mer i vardagen.","zh":"目标不是变瘦，而是感觉好、日常更有精力。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-42-shadowing",
+ "episode": 42,
+ "mode": "shadowing",
+ "title_zh": "跟读：运动与饮食",
+ "title_sv": "Motion och mat",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-42-shadowing.mp3",
+ "duration": 167.03,
+ "turns": [
+  {
+   "prompt_sv": "Jag försöker röra på mig minst trettio minuter varje dag.",
+   "model_sv": "Jag försöker röra på mig minst trettio minuter varje dag.",
+   "zh": "我尽量每天活动至少三十分钟。",
+   "en": "I try to move at least thirty minutes every day."
+  },
+  {
+   "prompt_sv": "På helgerna cyklar vi ofta till skogen och äter lunch ute.",
+   "model_sv": "På helgerna cyklar vi ofta till skogen och äter lunch ute.",
+   "zh": "周末我们常骑车去森林，在户外午餐。",
+   "en": "On the weekends we often cycle to the forest and eat lunch outside."
+  },
+  {
+   "prompt_sv": "Till frukost äter jag havregrynsgröt med bär och mjölk.",
+   "model_sv": "Till frukost äter jag havregrynsgröt med bär och mjölk.",
+   "zh": "早餐我吃燕麦粥配浆果和牛奶。",
+   "en": "For breakfast I eat oatmeal with berries and milk."
+  },
+  {
+   "prompt_sv": "Vi lagar mer mat hemma nu, eftersom det är billigare och nyttigare.",
+   "model_sv": "Vi lagar mer mat hemma nu, eftersom det är billigare och nyttigare.",
+   "zh": "我们现在更多在家做饭，因为更便宜健康。",
+   "en": "We cook more at home now, because it's cheaper and healthier."
+  },
+  {
+   "prompt_sv": "Jag dricker vatten i stället för läsk, utom vid festliga tillfällen.",
+   "model_sv": "Jag dricker vatten i stället för läsk, utom vid festliga tillfällen.",
+   "zh": "我喝水代替汽水，节日除外。",
+   "en": "I drink water instead of soda, except on festive occasions."
+  },
+  {
+   "prompt_sv": "Grönsaker och fisk äter vi flera gånger i veckan.",
+   "model_sv": "Grönsaker och fisk äter vi flera gånger i veckan.",
+   "zh": "蔬菜和鱼我们每周吃好几次。",
+   "en": "We eat vegetables and fish several times a week."
+  },
+  {
+   "prompt_sv": "Efter träningen stretchar jag för att undvika att få ont i musklerna.",
+   "model_sv": "Efter träningen stretchar jag för att undvika att få ont i musklerna.",
+   "zh": "训练后我拉伸，避免肌肉酸痛。",
+   "en": "After training, I stretch to avoid muscle soreness."
+  },
+  {
+   "prompt_sv": "Barnen tycker om att simma, så vi går till simhallen på söndagar.",
+   "model_sv": "Barnen tycker om att simma, så vi går till simhallen på söndagar.",
+   "zh": "孩子喜欢游泳，我们周日去游泳馆。",
+   "en": "The children like to swim, so we go to the swimming pool on Sundays."
+  },
+  {
+   "prompt_sv": "Det är lättare att hålla en vana om man gör det tillsammans med någon.",
+   "model_sv": "Det är lättare att hålla en vana om man gör det tillsammans med någon.",
+   "zh": "和别人一起更容易坚持习惯。",
+   "en": "It's easier to stick to a habit if you do it together with someone."
+  },
+  {
+   "prompt_sv": "Målet är inte att bli smal, utan att må bra och orka mer i vardagen.",
+   "model_sv": "Målet är inte att bli smal, utan att må bra och orka mer i vardagen.",
+   "zh": "目标不是变瘦，而是感觉好、日常更有精力。",
+   "en": "The goal is not to become thin, but to feel good and have more energy in everyday life."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag försöker röra på mig minst trettio minuter varje dag.",
+   "answer_start": 9.32,
+   "answer_lang": "sv",
+   "answer_text": "Jag försöker röra på mig minst trettio minuter varje dag.",
+   "zh": "我尽量每天活动至少三十分钟。",
+   "end": 13.64,
+   "en": "I try to move at least thirty minutes every day."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.14,
+   "orig_lang": "sv",
+   "orig_text": "På helgerna cyklar vi ofta till skogen och äter lunch ute.",
+   "answer_start": 24.77,
+   "answer_lang": "sv",
+   "answer_text": "På helgerna cyklar vi ofta till skogen och äter lunch ute.",
+   "zh": "周末我们常骑车去森林，在户外午餐。",
+   "end": 29.57,
+   "en": "On the weekends we often cycle to the forest and eat lunch outside."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.07,
+   "orig_lang": "sv",
+   "orig_text": "Till frukost äter jag havregrynsgröt med bär och mjölk.",
+   "answer_start": 40.75,
+   "answer_lang": "sv",
+   "answer_text": "Till frukost äter jag havregrynsgröt med bär och mjölk.",
+   "zh": "早餐我吃燕麦粥配浆果和牛奶。",
+   "end": 45.84,
+   "en": "For breakfast I eat oatmeal with berries and milk."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 47.34,
+   "orig_lang": "sv",
+   "orig_text": "Vi lagar mer mat hemma nu, eftersom det är billigare och nyttigare.",
+   "answer_start": 58.23,
+   "answer_lang": "sv",
+   "answer_text": "Vi lagar mer mat hemma nu, eftersom det är billigare och nyttigare.",
+   "zh": "我们现在更多在家做饭，因为更便宜健康。",
+   "end": 63.65,
+   "en": "We cook more at home now, because it's cheaper and healthier."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.15,
+   "orig_lang": "sv",
+   "orig_text": "Jag dricker vatten i stället för läsk, utom vid festliga tillfällen.",
+   "answer_start": 76.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag dricker vatten i stället för läsk, utom vid festliga tillfällen.",
+   "zh": "我喝水代替汽水，节日除外。",
+   "end": 81.56,
+   "en": "I drink water instead of soda, except on festive occasions."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.06,
+   "orig_lang": "sv",
+   "orig_text": "Grönsaker och fisk äter vi flera gånger i veckan.",
+   "answer_start": 92.38,
+   "answer_lang": "sv",
+   "answer_text": "Grönsaker och fisk äter vi flera gånger i veckan.",
+   "zh": "蔬菜和鱼我们每周吃好几次。",
+   "end": 96.99,
+   "en": "We eat vegetables and fish several times a week."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.49,
+   "orig_lang": "sv",
+   "orig_text": "Efter träningen stretchar jag för att undvika att få ont i musklerna.",
+   "answer_start": 108.52,
+   "answer_lang": "sv",
+   "answer_text": "Efter träningen stretchar jag för att undvika att få ont i musklerna.",
+   "zh": "训练后我拉伸，避免肌肉酸痛。",
+   "end": 113.15,
+   "en": "After training, I stretch to avoid muscle soreness."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.65,
+   "orig_lang": "sv",
+   "orig_text": "Barnen tycker om att simma, så vi går till simhallen på söndagar.",
+   "answer_start": 125.09,
+   "answer_lang": "sv",
+   "answer_text": "Barnen tycker om att simma, så vi går till simhallen på söndagar.",
+   "zh": "孩子喜欢游泳，我们周日去游泳馆。",
+   "end": 130.2,
+   "en": "The children like to swim, so we go to the swimming pool on Sundays."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 131.7,
+   "orig_lang": "sv",
+   "orig_text": "Det är lättare att hålla en vana om man gör det tillsammans med någon.",
+   "answer_start": 141.58,
+   "answer_lang": "sv",
+   "answer_text": "Det är lättare att hålla en vana om man gör det tillsammans med någon.",
+   "zh": "和别人一起更容易坚持习惯。",
+   "end": 146.06,
+   "en": "It's easier to stick to a habit if you do it together with someone."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.56,
+   "orig_lang": "sv",
+   "orig_text": "Målet är inte att bli smal, utan att må bra och orka mer i vardagen.",
+   "answer_start": 159.21,
+   "answer_lang": "sv",
+   "answer_text": "Målet är inte att bli smal, utan att må bra och orka mer i vardagen.",
+   "zh": "目标不是变瘦，而是感觉好、日常更有精力。",
+   "end": 165.06,
+   "en": "The goal is not to become thin, but to feel good and have more energy in everyday life."
+  }
+ ]
+}

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej! Jag vill börja på en simkurs.",
    "model_sv": "Hej! Vi har en simkurs för vuxna på tisdagar.",
-   "zh": "你好！我想上游泳课。—你好！我们周二有成人游泳课。"
+   "zh": "你好！我想上游泳课。—你好！我们周二有成人游泳课。",
+   "en": "Hello! I want to start a swimming course. — Hello! We have a swimming course for adults on Tuesdays."
   },
   {
    "prompt_sv": "När börjar kursen?",
    "model_sv": "Kursen börjar nästa vecka klockan arton.",
-   "zh": "课程什么时候开始？—下周18点开始。"
+   "zh": "课程什么时候开始？—下周18点开始。",
+   "en": "When does the course start? — The course starts next week at eight o'clock."
   },
   {
    "prompt_sv": "Vad kostar kursen?",
    "model_sv": "Kursen kostar åttahundra kronor för tio gånger.",
-   "zh": "课程多少钱？—十次课800克朗。"
+   "zh": "课程多少钱？—十次课800克朗。",
+   "en": "How much does the course cost? — The course costs eight hundred kroner for ten times."
   },
   {
    "prompt_sv": "Hur anmäler jag mig?",
    "model_sv": "Du anmäler dig på vår webbplats eller här i receptionen.",
-   "zh": "我怎样报名？—在我们网站或这里前台报名。"
+   "zh": "我怎样报名？—在我们网站或这里前台报名。",
+   "en": "How do I register? — You register on our website or here at reception."
   },
   {
    "prompt_sv": "Vad ska jag ta med mig?",
    "model_sv": "Ta med baddräkt, handduk och ett hänglås.",
-   "zh": "我要带什么？—带泳衣、毛巾和一把挂锁。"
+   "zh": "我要带什么？—带泳衣、毛巾和一把挂锁。",
+   "en": "What should I bring with me? — Bring a bathing suit, towel and a padlock."
   },
   {
    "prompt_sv": "Jag kan inte simma så bra. Går det bra?",
    "model_sv": "Ja, kursen är för nybörjare. Läraren hjälper dig.",
-   "zh": "我游泳不太好，可以吗？—可以，这是初学者课程，老师会帮你。"
+   "zh": "我游泳不太好，可以吗？—可以，这是初学者课程，老师会帮你。",
+   "en": "I can't swim very well. Are you doing well? — Yes, the course is for beginners. The teacher will help you."
   },
   {
    "prompt_sv": "Finns det också yoga här?",
    "model_sv": "Ja, vi har yoga på måndagar och torsdagar.",
-   "zh": "这里也有瑜伽吗？—有，我们周一和周四有瑜伽。"
+   "zh": "这里也有瑜伽吗？—有，我们周一和周四有瑜伽。",
+   "en": "Is there also yoga here? — Yes, we have yoga on Mondays and Thursdays."
   },
   {
    "prompt_sv": "Kan min dotter gå på danskurs?",
    "model_sv": "Ja, barn kan dansa här på lördagar.",
-   "zh": "我女儿能上舞蹈课吗？—能，孩子周六可以在这里跳舞。"
+   "zh": "我女儿能上舞蹈课吗？—能，孩子周六可以在这里跳舞。",
+   "en": "Can my daughter take dance lessons? — Yes, children can dance here on Saturdays."
   },
   {
    "prompt_sv": "Kan jag betala med Swish?",
    "model_sv": "Ja, du kan betala med Swish eller kort.",
-   "zh": "我能用Swish付款吗？—能，可以用Swish或刷卡。"
+   "zh": "我能用Swish付款吗？—能，可以用Swish或刷卡。",
+   "en": "Can I pay with Swish? — Yes, you can pay with Swish or card."
   },
   {
    "prompt_sv": "Bra, då anmäler jag mig nu. Tack!",
    "model_sv": "Välkommen till kursen! Vi ses på tisdag.",
-   "zh": "好，我现在报名，谢谢！—欢迎来上课！周二见。"
+   "zh": "好，我现在报名，谢谢！—欢迎来上课！周二见。",
+   "en": "Good, I'll sign up now. Thanks! — Welcome to the course! See you on Tuesday."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej! Vi har en simkurs för vuxna på tisdagar.",
    "zh": "你好！我想上游泳课。—你好！我们周二有成人游泳课。",
-   "end": 17.47
+   "end": 17.47,
+   "en": "Hello! I want to start a swimming course. — Hello! We have a swimming course for adults on Tuesdays."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Kursen börjar nästa vecka klockan arton.",
    "zh": "课程什么时候开始？—下周18点开始。",
-   "end": 30.13
+   "end": 30.13,
+   "en": "When does the course start? — The course starts next week at eight o'clock."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Kursen kostar åttahundra kronor för tio gånger.",
    "zh": "课程多少钱？—十次课800克朗。",
-   "end": 43.1
+   "end": 43.1,
+   "en": "How much does the course cost? — The course costs eight hundred kroner for ten times."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Du anmäler dig på vår webbplats eller här i receptionen.",
    "zh": "我怎样报名？—在我们网站或这里前台报名。",
-   "end": 56.52
+   "end": 56.52,
+   "en": "How do I register? — You register on our website or here at reception."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ta med baddräkt, handduk och ett hänglås.",
    "zh": "我要带什么？—带泳衣、毛巾和一把挂锁。",
-   "end": 68.93
+   "end": 68.93,
+   "en": "What should I bring with me? — Bring a bathing suit, towel and a padlock."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, kursen är för nybörjare. Läraren hjälper dig.",
    "zh": "我游泳不太好，可以吗？—可以，这是初学者课程，老师会帮你。",
-   "end": 89.0
+   "end": 89.0,
+   "en": "I can't swim very well. Are you doing well? — Yes, the course is for beginners. The teacher will help you."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, vi har yoga på måndagar och torsdagar.",
    "zh": "这里也有瑜伽吗？—有，我们周一和周四有瑜伽。",
-   "end": 101.87
+   "end": 101.87,
+   "en": "Is there also yoga here? — Yes, we have yoga on Mondays and Thursdays."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, barn kan dansa här på lördagar.",
    "zh": "我女儿能上舞蹈课吗？—能，孩子周六可以在这里跳舞。",
-   "end": 115.21
+   "end": 115.21,
+   "en": "Can my daughter take dance lessons? — Yes, children can dance here on Saturdays."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, du kan betala med Swish eller kort.",
    "zh": "我能用Swish付款吗？—能，可以用Swish或刷卡。",
-   "end": 127.77
+   "end": 127.77,
+   "en": "Can I pay with Swish? — Yes, you can pay with Swish or card."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Välkommen till kursen! Vi ses på tisdag.",
    "zh": "好，我现在报名，谢谢！—欢迎来上课！周二见。",
-   "end": 147.24
+   "end": 147.24,
+   "en": "Good, I'll sign up now. Thanks! — Welcome to the course! See you on Tuesday."
   }
  ]
 }

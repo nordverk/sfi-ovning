@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":16.93,"end":21.85,"orig_text":"Välkomna till föräldramötet! I kväll ska vi prata om terminen.","answer_text":"Tack! Kommer ni att berätta om läxorna också?","zh":"欢迎参加家长会！今晚谈这学期。—谢谢！也会讲作业吗？","speaker":"prompt","direction":"sv->sv"},{"start":23.35,"answer_start":36.84,"end":41.02,"orig_text":"Ja, först berättar jag om schemat och sedan om läxor och prov.","answer_text":"Hur ofta kommer barnen att ha prov i matematik?","zh":"是的，先讲课表，再讲作业和考试。—数学多久考一次？","speaker":"prompt","direction":"sv->sv"},{"start":42.52,"answer_start":56.59,"end":60.84,"orig_text":"Ungefär en gång i månaden, och datumen står på skolans hemsida.","answer_text":"Var hittar jag information om mitt barns resultat?","zh":"大约每月一次，日期在学校网站。—在哪里看我孩子的成绩？","speaker":"prompt","direction":"sv->sv"},{"start":62.34,"answer_start":76.35,"end":80.7,"orig_text":"Resultaten finns i skolplattformen, där du loggar in med BankID.","answer_text":"Vad gör jag om jag har glömt mitt lösenord till plattformen?","zh":"成绩在学校平台，用BankID登录。—忘了平台密码怎么办？","speaker":"prompt","direction":"sv->sv"},{"start":82.2,"answer_start":94.66,"end":98.76,"orig_text":"Då kan expeditionen hjälpa dig att få ett nytt lösenord.","answer_text":"Hur går det för klassen i svenska, tycker du?","zh":"办公室能帮你重置密码。—你觉得班级瑞典语怎么样？","speaker":"prompt","direction":"sv->sv"},{"start":100.26,"answer_start":114.47,"end":118.43,"orig_text":"De läser bättre nu, men vi behöver öva mer på att skriva texter.","answer_text":"Kan vi föräldrar hjälpa till med läsningen hemma?","zh":"他们阅读进步了，但写作需要多练。—家长在家能帮阅读吗？","speaker":"prompt","direction":"sv->sv"},{"start":119.93,"answer_start":133.81,"end":138.73,"orig_text":"Ja, läs gärna tjugo minuter varje kväll tillsammans med barnet.","answer_text":"Ska barnen ha med sig gympakläder på tisdagar fortfarande?","zh":"是的，每晚陪孩子读二十分钟。—周二还要带体育服吗？","speaker":"prompt","direction":"sv->sv"},{"start":140.23,"answer_start":152.88,"end":156.98,"orig_text":"Ja, idrotten är på tisdag och fredag den här terminen.","answer_text":"När är nästa utvecklingssamtal för eleverna?","zh":"是的，这学期体育在周二和周五。—下次学生发展谈话什么时候？","speaker":"prompt","direction":"sv->sv"},{"start":158.48,"answer_start":174.57,"end":179.37,"orig_text":"I november. Ni får en inbjudan med tider att välja mellan.","answer_text":"Finns det möjlighet att få tolk på samtalet om det behövs?","zh":"11月。你们会收到邀请，可选时间。—需要的话谈话能安排翻译吗？","speaker":"prompt","direction":"sv->sv"},{"start":180.87,"answer_start":193.39,"end":200.14,"orig_text":"Absolut, säg bara till i förväg så bokar vi en tolk.","answer_text":"Tack för informationen! Det känns bra att veta hur terminen ser ut.","zh":"当然，提前说一声我们就约翻译。—谢谢信息！了解学期安排很好。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-45-dialogue",
+ "episode": 45,
+ "mode": "dialogue",
+ "title_zh": "情景问答：家长会",
+ "title_sv": "Föräldramöte i skolan",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-45-dialogue.mp3",
+ "duration": 202.1,
+ "turns": [
+  {
+   "prompt_sv": "Välkomna till föräldramötet! I kväll ska vi prata om terminen.",
+   "model_sv": "Tack! Kommer ni att berätta om läxorna också?",
+   "zh": "欢迎参加家长会！今晚谈这学期。—谢谢！也会讲作业吗？",
+   "en": "Welcome to the parents' meeting! Tonight we will talk about the semester. — Thank you! Will you tell me about the homework too?"
+  },
+  {
+   "prompt_sv": "Ja, först berättar jag om schemat och sedan om läxor och prov.",
+   "model_sv": "Hur ofta kommer barnen att ha prov i matematik?",
+   "zh": "是的，先讲课表，再讲作业和考试。—数学多久考一次？",
+   "en": "Yes, first I will tell you about the schedule and then about homework and tests. — How often will the children have math tests?"
+  },
+  {
+   "prompt_sv": "Ungefär en gång i månaden, och datumen står på skolans hemsida.",
+   "model_sv": "Var hittar jag information om mitt barns resultat?",
+   "zh": "大约每月一次，日期在学校网站。—在哪里看我孩子的成绩？",
+   "en": "About once a month, and the dates are on the school's website. — Where can I find information about my child's results?"
+  },
+  {
+   "prompt_sv": "Resultaten finns i skolplattformen, där du loggar in med BankID.",
+   "model_sv": "Vad gör jag om jag har glömt mitt lösenord till plattformen?",
+   "zh": "成绩在学校平台，用BankID登录。—忘了平台密码怎么办？",
+   "en": "The results can be found in the school platform, where you log in with BankID. — What do I do if I have forgotten my password to the platform?"
+  },
+  {
+   "prompt_sv": "Då kan expeditionen hjälpa dig att få ett nytt lösenord.",
+   "model_sv": "Hur går det för klassen i svenska, tycker du?",
+   "zh": "办公室能帮你重置密码。—你觉得班级瑞典语怎么样？",
+   "en": "Then the expedition can help you get a new password. — How is the Swedish class going, do you think?"
+  },
+  {
+   "prompt_sv": "De läser bättre nu, men vi behöver öva mer på att skriva texter.",
+   "model_sv": "Kan vi föräldrar hjälpa till med läsningen hemma?",
+   "zh": "他们阅读进步了，但写作需要多练。—家长在家能帮阅读吗？",
+   "en": "They read better now, but we need more practice writing texts. — Can we parents help with reading at home?"
+  },
+  {
+   "prompt_sv": "Ja, läs gärna tjugo minuter varje kväll tillsammans med barnet.",
+   "model_sv": "Ska barnen ha med sig gympakläder på tisdagar fortfarande?",
+   "zh": "是的，每晚陪孩子读二十分钟。—周二还要带体育服吗？",
+   "en": "Yes, feel free to read twenty minutes every evening together with the child. — Should the kids still wear gym clothes on Tuesdays?"
+  },
+  {
+   "prompt_sv": "Ja, idrotten är på tisdag och fredag den här terminen.",
+   "model_sv": "När är nästa utvecklingssamtal för eleverna?",
+   "zh": "是的，这学期体育在周二和周五。—下次学生发展谈话什么时候？",
+   "en": "Yes, sports are on Tuesday and Friday this term. — When is the next development interview for the students?"
+  },
+  {
+   "prompt_sv": "I november. Ni får en inbjudan med tider att välja mellan.",
+   "model_sv": "Finns det möjlighet att få tolk på samtalet om det behövs?",
+   "zh": "11月。你们会收到邀请，可选时间。—需要的话谈话能安排翻译吗？",
+   "en": "In November. You will receive an invitation with times to choose from. — Is it possible to have an interpreter at the call if needed?"
+  },
+  {
+   "prompt_sv": "Absolut, säg bara till i förväg så bokar vi en tolk.",
+   "model_sv": "Tack för informationen! Det känns bra att veta hur terminen ser ut.",
+   "zh": "当然，提前说一声我们就约翻译。—谢谢信息！了解学期安排很好。",
+   "en": "Absolutely, just let us know in advance and we will book an interpreter. — Thanks for the information! It feels good to know how the semester looks like."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Välkomna till föräldramötet! I kväll ska vi prata om terminen.",
+   "answer_start": 16.93,
+   "answer_lang": "sv",
+   "answer_text": "Tack! Kommer ni att berätta om läxorna också?",
+   "zh": "欢迎参加家长会！今晚谈这学期。—谢谢！也会讲作业吗？",
+   "end": 21.85,
+   "en": "Welcome to the parents' meeting! Tonight we will talk about the semester. — Thank you! Will you tell me about the homework too?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.35,
+   "orig_lang": "sv",
+   "orig_text": "Ja, först berättar jag om schemat och sedan om läxor och prov.",
+   "answer_start": 36.84,
+   "answer_lang": "sv",
+   "answer_text": "Hur ofta kommer barnen att ha prov i matematik?",
+   "zh": "是的，先讲课表，再讲作业和考试。—数学多久考一次？",
+   "end": 41.02,
+   "en": "Yes, first I will tell you about the schedule and then about homework and tests. — How often will the children have math tests?"
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.52,
+   "orig_lang": "sv",
+   "orig_text": "Ungefär en gång i månaden, och datumen står på skolans hemsida.",
+   "answer_start": 56.59,
+   "answer_lang": "sv",
+   "answer_text": "Var hittar jag information om mitt barns resultat?",
+   "zh": "大约每月一次，日期在学校网站。—在哪里看我孩子的成绩？",
+   "end": 60.84,
+   "en": "About once a month, and the dates are on the school's website. — Where can I find information about my child's results?"
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.34,
+   "orig_lang": "sv",
+   "orig_text": "Resultaten finns i skolplattformen, där du loggar in med BankID.",
+   "answer_start": 76.35,
+   "answer_lang": "sv",
+   "answer_text": "Vad gör jag om jag har glömt mitt lösenord till plattformen?",
+   "zh": "成绩在学校平台，用BankID登录。—忘了平台密码怎么办？",
+   "end": 80.7,
+   "en": "The results can be found in the school platform, where you log in with BankID. — What do I do if I have forgotten my password to the platform?"
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 82.2,
+   "orig_lang": "sv",
+   "orig_text": "Då kan expeditionen hjälpa dig att få ett nytt lösenord.",
+   "answer_start": 94.66,
+   "answer_lang": "sv",
+   "answer_text": "Hur går det för klassen i svenska, tycker du?",
+   "zh": "办公室能帮你重置密码。—你觉得班级瑞典语怎么样？",
+   "end": 98.76,
+   "en": "Then the expedition can help you get a new password. — How is the Swedish class going, do you think?"
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 100.26,
+   "orig_lang": "sv",
+   "orig_text": "De läser bättre nu, men vi behöver öva mer på att skriva texter.",
+   "answer_start": 114.47,
+   "answer_lang": "sv",
+   "answer_text": "Kan vi föräldrar hjälpa till med läsningen hemma?",
+   "zh": "他们阅读进步了，但写作需要多练。—家长在家能帮阅读吗？",
+   "end": 118.43,
+   "en": "They read better now, but we need more practice writing texts. — Can we parents help with reading at home?"
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.93,
+   "orig_lang": "sv",
+   "orig_text": "Ja, läs gärna tjugo minuter varje kväll tillsammans med barnet.",
+   "answer_start": 133.81,
+   "answer_lang": "sv",
+   "answer_text": "Ska barnen ha med sig gympakläder på tisdagar fortfarande?",
+   "zh": "是的，每晚陪孩子读二十分钟。—周二还要带体育服吗？",
+   "end": 138.73,
+   "en": "Yes, feel free to read twenty minutes every evening together with the child. — Should the kids still wear gym clothes on Tuesdays?"
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.23,
+   "orig_lang": "sv",
+   "orig_text": "Ja, idrotten är på tisdag och fredag den här terminen.",
+   "answer_start": 152.88,
+   "answer_lang": "sv",
+   "answer_text": "När är nästa utvecklingssamtal för eleverna?",
+   "zh": "是的，这学期体育在周二和周五。—下次学生发展谈话什么时候？",
+   "end": 156.98,
+   "en": "Yes, sports are on Tuesday and Friday this term. — When is the next development interview for the students?"
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 158.48,
+   "orig_lang": "sv",
+   "orig_text": "I november. Ni får en inbjudan med tider att välja mellan.",
+   "answer_start": 174.57,
+   "answer_lang": "sv",
+   "answer_text": "Finns det möjlighet att få tolk på samtalet om det behövs?",
+   "zh": "11月。你们会收到邀请，可选时间。—需要的话谈话能安排翻译吗？",
+   "end": 179.37,
+   "en": "In November. You will receive an invitation with times to choose from. — Is it possible to have an interpreter at the call if needed?"
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 180.87,
+   "orig_lang": "sv",
+   "orig_text": "Absolut, säg bara till i förväg så bokar vi en tolk.",
+   "answer_start": 193.39,
+   "answer_lang": "sv",
+   "answer_text": "Tack för informationen! Det känns bra att veta hur terminen ser ut.",
+   "zh": "当然，提前说一声我们就约翻译。—谢谢信息！了解学期安排很好。",
+   "end": 200.14,
+   "en": "Absolutely, just let us know in advance and we will book an interpreter. — Thanks for the information! It feels good to know how the semester looks like."
+  }
+ ]
+}

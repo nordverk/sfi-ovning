@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Därför avslutar jag med en fråga om frukost med energi som jag hoppas att ni tar med er hem och diskuterar med andra.",
    "model_sv": "Därför avslutar jag med en fråga om frukost med energi som jag hoppas att ni tar med er hem och diskuterar med andra.",
-   "zh": "今天我将介绍精力早餐，并说明它为何对我和许多人重要。"
+   "zh": "今天我将介绍精力早餐，并说明它为何对我和许多人重要。",
+   "en": "Therefore, I will conclude with a question about breakfast with energy that I hope you will take home and discuss with others."
   },
   {
    "prompt_sv": "Med kunskap, mod och omtanke kan promenader efter arbetet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
    "model_sv": "Med kunskap, mod och omtanke kan promenader efter arbetet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
-   "zh": "想到工作后散步时，我意识到日常小改变对未来和社区意义重大。"
+   "zh": "想到工作后散步时，我意识到日常小改变对未来和社区意义重大。",
+   "en": "With knowledge, courage and consideration, walking after work can become a force that strengthens both the individual and the community in the society we share."
   },
   {
    "prompt_sv": "I dag ska jag berätta om sömn under natten och förklara varför ämnet är viktigt för både mig och många andra människor.",
    "model_sv": "I dag ska jag berätta om sömn under natten och förklara varför ämnet är viktigt för både mig och många andra människor.",
-   "zh": "首先我用简单例子描述夜间睡眠，让听众能跟上演讲。"
+   "zh": "首先我用简单例子描述夜间睡眠，让听众能跟上演讲。",
+   "en": "Today I will talk about sleep during the night and explain why the topic is important to both me and many other people."
   },
   {
    "prompt_sv": "När jag tänker på vatten i stället för läsk minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
    "model_sv": "När jag tänker på vatten i stället för läsk minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
-   "zh": "我选择以水代汽水的重要原因是它影响我们的选择、习惯和关系。"
+   "zh": "我选择以水代汽水的重要原因是它影响我们的选择、习惯和关系。",
+   "en": "When I think of water instead of soft drinks, I remember how small changes in everyday life can have a big impact on the future and on the community."
   },
   {
    "prompt_sv": "För det första vill jag beskriva pauser från skärmen med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
    "model_sv": "För det första vill jag beskriva pauser från skärmen med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
-   "zh": "仔细看屏幕休息，会看到需要知识、耐心与合作的机会和挑战。"
+   "zh": "仔细看屏幕休息，会看到需要知识、耐心与合作的机会和挑战。",
+   "en": "First, I want to describe breaks from the screen with simple examples, so that everyone listening can follow along with the presentation."
   },
   {
    "prompt_sv": "En viktig anledning till att jag valt mat lagad hemma är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
    "model_sv": "En viktig anledning till att jag valt mat lagad hemma är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
-   "zh": "日常生活中我多方面感受到家做饭，尤其与不同背景的人相遇时。"
+   "zh": "日常生活中我多方面感受到家做饭，尤其与不同背景的人相遇时。",
+   "en": "An important reason why I chose food cooked at home is that the subject affects our choices, our habits and our relationships every day."
   },
   {
    "prompt_sv": "Om vi tittar närmare på vänner och samtal ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
    "model_sv": "Om vi tittar närmare på vänner och samtal ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
-   "zh": "此外朋友交谈能教会我们责任，因为决定常影响他人。"
+   "zh": "此外朋友交谈能教会我们责任，因为决定常影响他人。",
+   "en": "If we look more closely at friends and conversations, we see both opportunities and challenges that require knowledge, patience and cooperation between people."
   },
   {
    "prompt_sv": "I min vardag märker jag motion med glädje på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
    "model_sv": "I min vardag märker jag motion med glädje på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
-   "zh": "一个普通日子的例子说明快乐运动的重要性，小选择带来大不同。"
+   "zh": "一个普通日子的例子说明快乐运动的重要性，小选择带来大不同。",
+   "en": "In my everyday life, I notice exercise with joy in several ways, especially when I meet people with different experiences, ages and backgrounds in society."
   },
   {
    "prompt_sv": "Dessutom kan lugn andning vid stress lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
    "model_sv": "Dessutom kan lugn andning vid stress lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
-   "zh": "同时要记住压力平静呼吸各地不同，受地点、文化和条件影响。"
+   "zh": "同时要记住压力平静呼吸各地不同，受地点、文化和条件影响。",
+   "en": "In addition, calm breathing during stress can teach us something about responsibility, because our decisions often affect other people more than we first realize."
   },
   {
    "prompt_sv": "Ett exempel som visar betydelsen av regelbundna hälsokontroller kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
    "model_sv": "Ett exempel som visar betydelsen av regelbundna hälsokontroller kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
-   "zh": "因此在决定对定期体检的看法前，应倾听不同声音。"
+   "zh": "因此在决定对定期体检的看法前，应倾听不同声音。",
+   "en": "An example that shows the importance of regular health checks comes from an ordinary day, when a small choice made a big difference for many."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför avslutar jag med en fråga om frukost med energi som jag hoppas att ni tar med er hem och diskuterar med andra.",
    "zh": "今天我将介绍精力早餐，并说明它为何对我和许多人重要。",
-   "end": 22.78
+   "end": 22.78,
+   "en": "Therefore, I will conclude with a question about breakfast with energy that I hope you will take home and discuss with others."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Med kunskap, mod och omtanke kan promenader efter arbetet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
    "zh": "想到工作后散步时，我意识到日常小改变对未来和社区意义重大。",
-   "end": 54.24
+   "end": 54.24,
+   "en": "With knowledge, courage and consideration, walking after work can become a force that strengthens both the individual and the community in the society we share."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "I dag ska jag berätta om sömn under natten och förklara varför ämnet är viktigt för både mig och många andra människor.",
    "zh": "首先我用简单例子描述夜间睡眠，让听众能跟上演讲。",
-   "end": 78.5
+   "end": 78.5,
+   "en": "Today I will talk about sleep during the night and explain why the topic is important to both me and many other people."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "När jag tänker på vatten i stället för läsk minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
    "zh": "我选择以水代汽水的重要原因是它影响我们的选择、习惯和关系。",
-   "end": 106.75
+   "end": 106.75,
+   "en": "When I think of water instead of soft drinks, I remember how small changes in everyday life can have a big impact on the future and on the community."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "För det första vill jag beskriva pauser från skärmen med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
    "zh": "仔细看屏幕休息，会看到需要知识、耐心与合作的机会和挑战。",
-   "end": 132.41
+   "end": 132.41,
+   "en": "First, I want to describe breaks from the screen with simple examples, so that everyone listening can follow along with the presentation."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "En viktig anledning till att jag valt mat lagad hemma är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
    "zh": "日常生活中我多方面感受到家做饭，尤其与不同背景的人相遇时。",
-   "end": 159.76
+   "end": 159.76,
+   "en": "An important reason why I chose food cooked at home is that the subject affects our choices, our habits and our relationships every day."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi tittar närmare på vänner och samtal ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
    "zh": "此外朋友交谈能教会我们责任，因为决定常影响他人。",
-   "end": 190.03
+   "end": 190.03,
+   "en": "If we look more closely at friends and conversations, we see both opportunities and challenges that require knowledge, patience and cooperation between people."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "I min vardag märker jag motion med glädje på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
    "zh": "一个普通日子的例子说明快乐运动的重要性，小选择带来大不同。",
-   "end": 221.62
+   "end": 221.62,
+   "en": "In my everyday life, I notice exercise with joy in several ways, especially when I meet people with different experiences, ages and backgrounds in society."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom kan lugn andning vid stress lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
    "zh": "同时要记住压力平静呼吸各地不同，受地点、文化和条件影响。",
-   "end": 251.39
+   "end": 251.39,
+   "en": "In addition, calm breathing during stress can teach us something about responsibility, because our decisions often affect other people more than we first realize."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ett exempel som visar betydelsen av regelbundna hälsokontroller kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
    "zh": "因此在决定对定期体检的看法前，应倾听不同声音。",
-   "end": 280.25
+   "end": 280.25,
+   "en": "An example that shows the importance of regular health checks comes from an ordinary day, when a small choice made a big difference for many."
   }
  ]
 }

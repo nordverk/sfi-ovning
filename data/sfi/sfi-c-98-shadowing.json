@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag bor i en lägenhet med tre rum.",
    "model_sv": "Jag bor i en lägenhet med tre rum.",
-   "zh": "我住三居室公寓。"
+   "zh": "我住三居室公寓。",
+   "en": "I live in an apartment with three rooms."
   },
   {
    "prompt_sv": "Hyran betalar jag i slutet av månaden.",
    "model_sv": "Hyran betalar jag i slutet av månaden.",
-   "zh": "房租我月底付。"
+   "zh": "房租我月底付。",
+   "en": "I pay the rent at the end of the month."
   },
   {
    "prompt_sv": "Köket är litet men ljust och fint.",
    "model_sv": "Köket är litet men ljust och fint.",
-   "zh": "厨房小但明亮漂亮。"
+   "zh": "厨房小但明亮漂亮。",
+   "en": "The kitchen is small but bright and nice."
   },
   {
    "prompt_sv": "Jag tvättar kläder i tvättstugan.",
    "model_sv": "Jag tvättar kläder i tvättstugan.",
-   "zh": "我在洗衣房洗衣服。"
+   "zh": "我在洗衣房洗衣服。",
+   "en": "I wash clothes in the laundry room."
   },
   {
    "prompt_sv": "Grannarna är lugna och trevliga.",
    "model_sv": "Grannarna är lugna och trevliga.",
-   "zh": "邻居安静友好。"
+   "zh": "邻居安静友好。",
+   "en": "The neighbors are quiet and nice."
   },
   {
    "prompt_sv": "Det finns en park nära vårt hus.",
    "model_sv": "Det finns en park nära vårt hus.",
-   "zh": "我们房子附近有公园。"
+   "zh": "我们房子附近有公园。",
+   "en": "There is a park near our house."
   },
   {
    "prompt_sv": "Om något går sönder ringer jag hyresvärden.",
    "model_sv": "Om något går sönder ringer jag hyresvärden.",
-   "zh": "东西坏了我打电话给房东。"
+   "zh": "东西坏了我打电话给房东。",
+   "en": "If something breaks, I call the landlord."
   },
   {
    "prompt_sv": "Vi sorterar soporna varje dag.",
    "model_sv": "Vi sorterar soporna varje dag.",
-   "zh": "我们每天垃圾分类。"
+   "zh": "我们每天垃圾分类。",
+   "en": "We sort the garbage every day."
   },
   {
    "prompt_sv": "På balkongen dricker vi kaffe på sommaren.",
    "model_sv": "På balkongen dricker vi kaffe på sommaren.",
-   "zh": "夏天我们在阳台喝咖啡。"
+   "zh": "夏天我们在阳台喝咖啡。",
+   "en": "We drink coffee on the balcony in the summer."
   },
   {
    "prompt_sv": "Jag trivs bra i mitt område.",
    "model_sv": "Jag trivs bra i mitt område.",
-   "zh": "我很喜欢我的小区。"
+   "zh": "我很喜欢我的小区。",
+   "en": "I feel good in my area."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag bor i en lägenhet med tre rum.",
    "zh": "我住三居室公寓。",
-   "end": 11.21
+   "end": 11.21,
+   "en": "I live in an apartment with three rooms."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Hyran betalar jag i slutet av månaden.",
    "zh": "房租我月底付。",
-   "end": 24.73
+   "end": 24.73,
+   "en": "I pay the rent at the end of the month."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Köket är litet men ljust och fint.",
    "zh": "厨房小但明亮漂亮。",
-   "end": 38.58
+   "end": 38.58,
+   "en": "The kitchen is small but bright and nice."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tvättar kläder i tvättstugan.",
    "zh": "我在洗衣房洗衣服。",
-   "end": 50.79
+   "end": 50.79,
+   "en": "I wash clothes in the laundry room."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Grannarna är lugna och trevliga.",
    "zh": "邻居安静友好。",
-   "end": 62.82
+   "end": 62.82,
+   "en": "The neighbors are quiet and nice."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Det finns en park nära vårt hus.",
    "zh": "我们房子附近有公园。",
-   "end": 74.76
+   "end": 74.76,
+   "en": "There is a park near our house."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Om något går sönder ringer jag hyresvärden.",
    "zh": "东西坏了我打电话给房东。",
-   "end": 88.57
+   "end": 88.57,
+   "en": "If something breaks, I call the landlord."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi sorterar soporna varje dag.",
    "zh": "我们每天垃圾分类。",
-   "end": 100.16
+   "end": 100.16,
+   "en": "We sort the garbage every day."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "På balkongen dricker vi kaffe på sommaren.",
    "zh": "夏天我们在阳台喝咖啡。",
-   "end": 112.86
+   "end": 112.86,
+   "en": "We drink coffee on the balcony in the summer."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag trivs bra i mitt område.",
    "zh": "我很喜欢我的小区。",
-   "end": 124.36
+   "end": 124.36,
+   "en": "I feel good in my area."
   }
  ]
 }

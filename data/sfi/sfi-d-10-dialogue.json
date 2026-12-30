@@ -1,1 +1,254 @@
-{"timeline":[{"start":0.0,"answer_start":9.48,"end":13.92,"orig_text":"Vad tycker du om att arbeta hemifrån?","answer_text":"Jag tycker det är bra ibland, men jag saknar kollegorna.","zh":"你怎么看在家工作？—有时好，但我想念同事。","speaker":"prompt","direction":"sv->sv"},{"start":15.42,"answer_start":26.38,"end":32.93,"orig_text":"Är det bra att barn har mobiltelefoner i skolan?","answer_text":"Det finns både för- och nackdelar. Ibland stör de lektionen.","zh":"孩子在学校用手机好吗？—有好有坏，有时扰乱课堂。","speaker":"prompt","direction":"sv->sv"},{"start":34.43,"answer_start":44.75,"end":49.39,"orig_text":"Ska man cykla eller åka bil till jobbet?","answer_text":"Att cykla är bättre för hälsan och miljön, tycker jag.","zh":"上班骑车还是开车？—我觉得骑车对健康环境更好。","speaker":"prompt","direction":"sv->sv"},{"start":50.89,"answer_start":60.75,"end":65.43,"orig_text":"Vad är viktigast när man väljer ett arbete?","answer_text":"För mig är bra kollegor och rimlig lön viktigast.","zh":"选工作最重要的是什么？—对我来说好同事和合理工资。","speaker":"prompt","direction":"sv->sv"},{"start":66.93,"answer_start":76.28,"end":81.65,"orig_text":"Tycker du att det är dyrt att bo i Sverige?","answer_text":"Ja, bostäder är dyra, men många saker fungerar bra.","zh":"你觉得在瑞典生活贵吗？—住房贵，但很多事运转良好。","speaker":"prompt","direction":"sv->sv"},{"start":83.15,"answer_start":92.05,"end":96.87,"orig_text":"Hur kan man lära sig svenska snabbare?","answer_text":"Man ska prata mycket, lyssna på radio och läsa varje dag.","zh":"怎样更快学瑞典语？—多说、听广播、每天阅读。","speaker":"prompt","direction":"sv->sv"},{"start":98.37,"answer_start":106.29,"end":110.83,"orig_text":"Är det bra att handla på nätet?","answer_text":"Det är bekvämt, men jag tycker om att se varorna i affären.","zh":"网购好吗？—方便，但我喜欢在店里看商品。","speaker":"prompt","direction":"sv->sv"},{"start":112.33,"answer_start":119.79,"end":124.74,"orig_text":"Vad gör du för att må bra?","answer_text":"Jag promenerar, sover ordentligt och träffar vänner.","zh":"你做什么保持健康？—散步、好好睡觉、见朋友。","speaker":"prompt","direction":"sv->sv"},{"start":126.24,"answer_start":133.83,"end":137.84,"orig_text":"Ska barn hjälpa till hemma?","answer_text":"Ja, det är bra att barn lär sig ansvar hemma.","zh":"孩子应该帮忙做家务吗？—应该，学会责任感。","speaker":"prompt","direction":"sv->sv"},{"start":139.34,"answer_start":147.78,"end":152.85,"orig_text":"Vad tycker du om vintern i Sverige?","answer_text":"Vintern är kall och mörk, men snön är vacker.","zh":"你怎么看瑞典冬天？—冷而黑，但雪很美。","speaker":"prompt","direction":"sv->sv"},{"start":154.35,"answer_start":163.89,"end":169.57,"orig_text":"Är det viktigt att kunna engelska i Sverige?","answer_text":"Ja, många pratar engelska, men svenska är viktigast för jobb.","zh":"在瑞典会英语重要吗？—重要，但瑞典语对工作最重要。","speaker":"prompt","direction":"sv->sv"},{"start":171.07,"answer_start":179.19,"end":183.7,"orig_text":"Hur ser framtiden ut för dig?","answer_text":"Jag hoppas få ett fast jobb och fortsätta studera svenska.","zh":"你对未来有什么打算？—希望有固定工作，继续学瑞典语。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-10-dialogue",
+ "episode": 10,
+ "mode": "dialogue",
+ "title_zh": "情景问答：表达观点（考试讨论）",
+ "title_sv": "Åsikter och diskussion",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-10-dialogue.mp3",
+ "duration": 185.75,
+ "turns": [
+  {
+   "prompt_sv": "Vad tycker du om att arbeta hemifrån?",
+   "model_sv": "Jag tycker det är bra ibland, men jag saknar kollegorna.",
+   "zh": "你怎么看在家工作？—有时好，但我想念同事。",
+   "en": "What do you think about working from home? — I think it's good sometimes, but I miss my colleagues."
+  },
+  {
+   "prompt_sv": "Är det bra att barn har mobiltelefoner i skolan?",
+   "model_sv": "Det finns både för- och nackdelar. Ibland stör de lektionen.",
+   "zh": "孩子在学校用手机好吗？—有好有坏，有时扰乱课堂。",
+   "en": "Is it good for children to have cell phones at school? — There are both pros and cons. Sometimes they disrupt the lesson."
+  },
+  {
+   "prompt_sv": "Ska man cykla eller åka bil till jobbet?",
+   "model_sv": "Att cykla är bättre för hälsan och miljön, tycker jag.",
+   "zh": "上班骑车还是开车？—我觉得骑车对健康环境更好。",
+   "en": "Should you cycle or drive to work? — Cycling is better for health and the environment, I think."
+  },
+  {
+   "prompt_sv": "Vad är viktigast när man väljer ett arbete?",
+   "model_sv": "För mig är bra kollegor och rimlig lön viktigast.",
+   "zh": "选工作最重要的是什么？—对我来说好同事和合理工资。",
+   "en": "What is most important when choosing a job? — For me, good colleagues and reasonable salary are most important."
+  },
+  {
+   "prompt_sv": "Tycker du att det är dyrt att bo i Sverige?",
+   "model_sv": "Ja, bostäder är dyra, men många saker fungerar bra.",
+   "zh": "你觉得在瑞典生活贵吗？—住房贵，但很多事运转良好。",
+   "en": "Do you think it is expensive to live in Sweden? — Yes, housing is expensive, but many things work well."
+  },
+  {
+   "prompt_sv": "Hur kan man lära sig svenska snabbare?",
+   "model_sv": "Man ska prata mycket, lyssna på radio och läsa varje dag.",
+   "zh": "怎样更快学瑞典语？—多说、听广播、每天阅读。",
+   "en": "How can you learn Swedish faster? — You should talk a lot, listen to the radio and read every day."
+  },
+  {
+   "prompt_sv": "Är det bra att handla på nätet?",
+   "model_sv": "Det är bekvämt, men jag tycker om att se varorna i affären.",
+   "zh": "网购好吗？—方便，但我喜欢在店里看商品。",
+   "en": "Is it good to shop online? — It's convenient, but I like to see the items in the store."
+  },
+  {
+   "prompt_sv": "Vad gör du för att må bra?",
+   "model_sv": "Jag promenerar, sover ordentligt och träffar vänner.",
+   "zh": "你做什么保持健康？—散步、好好睡觉、见朋友。",
+   "en": "What do you do to feel good? — I walk, sleep well and meet friends."
+  },
+  {
+   "prompt_sv": "Ska barn hjälpa till hemma?",
+   "model_sv": "Ja, det är bra att barn lär sig ansvar hemma.",
+   "zh": "孩子应该帮忙做家务吗？—应该，学会责任感。",
+   "en": "Should children help at home? — Yes, it is good for children to learn responsibility at home."
+  },
+  {
+   "prompt_sv": "Vad tycker du om vintern i Sverige?",
+   "model_sv": "Vintern är kall och mörk, men snön är vacker.",
+   "zh": "你怎么看瑞典冬天？—冷而黑，但雪很美。",
+   "en": "What do you think of winter in Sweden? — Winter is cold and dark, but the snow is beautiful."
+  },
+  {
+   "prompt_sv": "Är det viktigt att kunna engelska i Sverige?",
+   "model_sv": "Ja, många pratar engelska, men svenska är viktigast för jobb.",
+   "zh": "在瑞典会英语重要吗？—重要，但瑞典语对工作最重要。",
+   "en": "Is it important to know English in Sweden? — Yes, many people speak English, but Swedish is most important for jobs."
+  },
+  {
+   "prompt_sv": "Hur ser framtiden ut för dig?",
+   "model_sv": "Jag hoppas få ett fast jobb och fortsätta studera svenska.",
+   "zh": "你对未来有什么打算？—希望有固定工作，继续学瑞典语。",
+   "en": "What does the future look like for you? — I hope to get a permanent job and continue studying Swedish."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om att arbeta hemifrån?",
+   "answer_start": 9.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker det är bra ibland, men jag saknar kollegorna.",
+   "zh": "你怎么看在家工作？—有时好，但我想念同事。",
+   "end": 13.92,
+   "en": "What do you think about working from home? — I think it's good sometimes, but I miss my colleagues."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.42,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att barn har mobiltelefoner i skolan?",
+   "answer_start": 26.38,
+   "answer_lang": "sv",
+   "answer_text": "Det finns både för- och nackdelar. Ibland stör de lektionen.",
+   "zh": "孩子在学校用手机好吗？—有好有坏，有时扰乱课堂。",
+   "end": 32.93,
+   "en": "Is it good for children to have cell phones at school? — There are both pros and cons. Sometimes they disrupt the lesson."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 34.43,
+   "orig_lang": "sv",
+   "orig_text": "Ska man cykla eller åka bil till jobbet?",
+   "answer_start": 44.75,
+   "answer_lang": "sv",
+   "answer_text": "Att cykla är bättre för hälsan och miljön, tycker jag.",
+   "zh": "上班骑车还是开车？—我觉得骑车对健康环境更好。",
+   "end": 49.39,
+   "en": "Should you cycle or drive to work? — Cycling is better for health and the environment, I think."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 50.89,
+   "orig_lang": "sv",
+   "orig_text": "Vad är viktigast när man väljer ett arbete?",
+   "answer_start": 60.75,
+   "answer_lang": "sv",
+   "answer_text": "För mig är bra kollegor och rimlig lön viktigast.",
+   "zh": "选工作最重要的是什么？—对我来说好同事和合理工资。",
+   "end": 65.43,
+   "en": "What is most important when choosing a job? — For me, good colleagues and reasonable salary are most important."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.93,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du att det är dyrt att bo i Sverige?",
+   "answer_start": 76.28,
+   "answer_lang": "sv",
+   "answer_text": "Ja, bostäder är dyra, men många saker fungerar bra.",
+   "zh": "你觉得在瑞典生活贵吗？—住房贵，但很多事运转良好。",
+   "end": 81.65,
+   "en": "Do you think it is expensive to live in Sweden? — Yes, housing is expensive, but many things work well."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.15,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan man lära sig svenska snabbare?",
+   "answer_start": 92.05,
+   "answer_lang": "sv",
+   "answer_text": "Man ska prata mycket, lyssna på radio och läsa varje dag.",
+   "zh": "怎样更快学瑞典语？—多说、听广播、每天阅读。",
+   "end": 96.87,
+   "en": "How can you learn Swedish faster? — You should talk a lot, listen to the radio and read every day."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.37,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att handla på nätet?",
+   "answer_start": 106.29,
+   "answer_lang": "sv",
+   "answer_text": "Det är bekvämt, men jag tycker om att se varorna i affären.",
+   "zh": "网购好吗？—方便，但我喜欢在店里看商品。",
+   "end": 110.83,
+   "en": "Is it good to shop online? — It's convenient, but I like to see the items in the store."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.33,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du för att må bra?",
+   "answer_start": 119.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag promenerar, sover ordentligt och träffar vänner.",
+   "zh": "你做什么保持健康？—散步、好好睡觉、见朋友。",
+   "end": 124.74,
+   "en": "What do you do to feel good? — I walk, sleep well and meet friends."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 126.24,
+   "orig_lang": "sv",
+   "orig_text": "Ska barn hjälpa till hemma?",
+   "answer_start": 133.83,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är bra att barn lär sig ansvar hemma.",
+   "zh": "孩子应该帮忙做家务吗？—应该，学会责任感。",
+   "end": 137.84,
+   "en": "Should children help at home? — Yes, it is good for children to learn responsibility at home."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.34,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om vintern i Sverige?",
+   "answer_start": 147.78,
+   "answer_lang": "sv",
+   "answer_text": "Vintern är kall och mörk, men snön är vacker.",
+   "zh": "你怎么看瑞典冬天？—冷而黑，但雪很美。",
+   "end": 152.85,
+   "en": "What do you think of winter in Sweden? — Winter is cold and dark, but the snow is beautiful."
+  },
+  {
+   "turn": 11,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 154.35,
+   "orig_lang": "sv",
+   "orig_text": "Är det viktigt att kunna engelska i Sverige?",
+   "answer_start": 163.89,
+   "answer_lang": "sv",
+   "answer_text": "Ja, många pratar engelska, men svenska är viktigast för jobb.",
+   "zh": "在瑞典会英语重要吗？—重要，但瑞典语对工作最重要。",
+   "end": 169.57,
+   "en": "Is it important to know English in Sweden? — Yes, many people speak English, but Swedish is most important for jobs."
+  },
+  {
+   "turn": 12,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 171.07,
+   "orig_lang": "sv",
+   "orig_text": "Hur ser framtiden ut för dig?",
+   "answer_start": 179.19,
+   "answer_lang": "sv",
+   "answer_text": "Jag hoppas få ett fast jobb och fortsätta studera svenska.",
+   "zh": "你对未来有什么打算？—希望有固定工作，继续学瑞典语。",
+   "end": 183.7,
+   "en": "What does the future look like for you? — I hope to get a permanent job and continue studying Swedish."
+  }
+ ]
+}

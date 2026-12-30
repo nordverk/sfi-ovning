@@ -1,1 +1,254 @@
-{"timeline":[{"start":0.0,"answer_start":29.74,"end":37.59,"orig_text":"Anna vaknar klockan sex. Hon äter frukost och cyklar till jobbet. På kvällen tränar hon på gymmet.","answer_text":"Anna vaknar tidigt, äter frukost och cyklar till jobbet. På kvällen tränar hon.","zh":"安娜六点起床，吃早餐骑车上班，晚上健身。","speaker":"prompt","direction":"sv->sv"},{"start":39.09,"answer_start":68.9,"end":74.85,"orig_text":"På lördagen åkte familjen till skogen. De plockade svamp och åt lunch ute. Barnen tyckte det var roligt.","answer_text":"Familjen åkte till skogen på lördagen, plockade svamp och åt lunch ute.","zh":"周六全家去森林，采蘑菇、户外午餐。","speaker":"prompt","direction":"sv->sv"},{"start":76.35,"answer_start":105.16,"end":112.33,"orig_text":"Erik började ett nytt jobb i mars. Han trivs bra med kollegorna. Nu vill han lära sig mer.","answer_text":"Erik började nytt jobb i mars och trivs med kollegorna. Han vill lära sig mer.","zh":"埃里克三月开始新工作，和同事相处好。","speaker":"prompt","direction":"sv->sv"},{"start":113.83,"answer_start":143.67,"end":150.92,"orig_text":"Det regnade hela veckan. Därför stannade barnen inne och spelade spel. På söndagen blev det soligt igen.","answer_text":"Det regnade hela veckan, så barnen stannade inne. På söndagen blev det sol.","zh":"整周下雨，孩子在室内玩，周日放晴。","speaker":"prompt","direction":"sv->sv"},{"start":152.42,"answer_start":182.11,"end":189.76,"orig_text":"Maria studerar svenska på kvällarna. Hon övar med en kompis varje vecka. Snart ska hon göra provet.","answer_text":"Maria studerar svenska på kvällarna och övar med en kompis. Snart gör hon provet.","zh":"玛丽亚晚上学瑞典语，和朋友练习，快考试了。","speaker":"prompt","direction":"sv->sv"},{"start":191.26,"answer_start":220.36,"end":227.46,"orig_text":"Bussen var sen i morse. Jag kom för sent till mötet. Chefen förstod och var inte arg.","answer_text":"Bussen var sen, så jag kom för sent till mötet. Chefen var inte arg.","zh":"今早公交晚点，我开会迟到，老板没生气。","speaker":"prompt","direction":"sv->sv"},{"start":228.96,"answer_start":258.44,"end":263.52,"orig_text":"Vi flyttade till en större lägenhet i somras. Nu har barnen egna rum. Vi trivs mycket bra där.","answer_text":"Vi flyttade till en större lägenhet i somras och trivs mycket bra.","zh":"夏天我们搬到更大的公寓，很满意。","speaker":"prompt","direction":"sv->sv"},{"start":265.02,"answer_start":294.04,"end":298.51,"orig_text":"Min granne hjälper mig ibland med barnen. Jag hjälper henne med matlagning. Vi är goda vänner.","answer_text":"Min granne och jag hjälper varandra och är goda vänner.","zh":"邻居和我互相帮忙，是好朋友。","speaker":"prompt","direction":"sv->sv"},{"start":300.01,"answer_start":329.58,"end":334.84,"orig_text":"På semestern reste vi till Spanien. Vi badade varje dag och åt god mat. Det var en fin resa.","answer_text":"På semestern reste vi till Spanien, badade och åt god mat.","zh":"假期我们去西班牙，游泳吃美食。","speaker":"prompt","direction":"sv->sv"},{"start":336.34,"answer_start":365.88,"end":372.58,"orig_text":"Ahmed lärde sig cykla när han var trettio år. Först var det svårt. Nu cyklar han till jobbet varje dag.","answer_text":"Ahmed lärde sig cykla som vuxen. Nu cyklar han till jobbet varje dag.","zh":"艾哈迈德成年后学骑车，现在每天骑车上班。","speaker":"prompt","direction":"sv->sv"},{"start":374.08,"answer_start":403.6,"end":408.5,"orig_text":"Skolan ordnade en fest för föräldrarna. Barnen sjöng och visade sina teckningar. Alla var glada.","answer_text":"Skolan hade en fest där barnen sjöng och visade teckningar.","zh":"学校办家长聚会，孩子唱歌展示画作。","speaker":"prompt","direction":"sv->sv"},{"start":410.0,"answer_start":438.64,"end":443.61,"orig_text":"I vintras var det mycket snö. Vi åkte skidor på helgerna. Barnen lärde sig snabbt.","answer_text":"I vintras åkte vi skidor på helgerna eftersom det var mycket snö.","zh":"去年冬天雪多，我们周末滑雪。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-05-retelling",
+ "episode": 5,
+ "mode": "retelling",
+ "title_zh": "复述：安娜的一天",
+ "title_sv": "Annas dag",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-05-retelling.mp3",
+ "duration": 445.66,
+ "turns": [
+  {
+   "prompt_sv": "Anna vaknar klockan sex. Hon äter frukost och cyklar till jobbet. På kvällen tränar hon på gymmet.",
+   "model_sv": "Anna vaknar tidigt, äter frukost och cyklar till jobbet. På kvällen tränar hon.",
+   "zh": "安娜六点起床，吃早餐骑车上班，晚上健身。",
+   "en": "Anna wakes up at six o'clock. She eats breakfast and cycles to work. In the evening, she works out at the gym."
+  },
+  {
+   "prompt_sv": "På lördagen åkte familjen till skogen. De plockade svamp och åt lunch ute. Barnen tyckte det var roligt.",
+   "model_sv": "Familjen åkte till skogen på lördagen, plockade svamp och åt lunch ute.",
+   "zh": "周六全家去森林，采蘑菇、户外午餐。",
+   "en": "On Saturday, the family went to the forest. They picked mushrooms and had lunch outside. The kids thought it was fun."
+  },
+  {
+   "prompt_sv": "Erik började ett nytt jobb i mars. Han trivs bra med kollegorna. Nu vill han lära sig mer.",
+   "model_sv": "Erik började nytt jobb i mars och trivs med kollegorna. Han vill lära sig mer.",
+   "zh": "埃里克三月开始新工作，和同事相处好。",
+   "en": "Erik started a new job in March. He gets along well with his colleagues. Now he wants to learn more."
+  },
+  {
+   "prompt_sv": "Det regnade hela veckan. Därför stannade barnen inne och spelade spel. På söndagen blev det soligt igen.",
+   "model_sv": "Det regnade hela veckan, så barnen stannade inne. På söndagen blev det sol.",
+   "zh": "整周下雨，孩子在室内玩，周日放晴。",
+   "en": "It rained all week. Therefore, the children stayed inside and played games. On Sunday it was sunny again."
+  },
+  {
+   "prompt_sv": "Maria studerar svenska på kvällarna. Hon övar med en kompis varje vecka. Snart ska hon göra provet.",
+   "model_sv": "Maria studerar svenska på kvällarna och övar med en kompis. Snart gör hon provet.",
+   "zh": "玛丽亚晚上学瑞典语，和朋友练习，快考试了。",
+   "en": "Maria studies Swedish in the evenings. She practices with a friend every week. Soon she will take the test."
+  },
+  {
+   "prompt_sv": "Bussen var sen i morse. Jag kom för sent till mötet. Chefen förstod och var inte arg.",
+   "model_sv": "Bussen var sen, så jag kom för sent till mötet. Chefen var inte arg.",
+   "zh": "今早公交晚点，我开会迟到，老板没生气。",
+   "en": "The bus was late this morning. I was late for the meeting. The manager understood and was not angry."
+  },
+  {
+   "prompt_sv": "Vi flyttade till en större lägenhet i somras. Nu har barnen egna rum. Vi trivs mycket bra där.",
+   "model_sv": "Vi flyttade till en större lägenhet i somras och trivs mycket bra.",
+   "zh": "夏天我们搬到更大的公寓，很满意。",
+   "en": "We moved to a bigger apartment this summer. Now the children have their own rooms. We enjoy ourselves very well there."
+  },
+  {
+   "prompt_sv": "Min granne hjälper mig ibland med barnen. Jag hjälper henne med matlagning. Vi är goda vänner.",
+   "model_sv": "Min granne och jag hjälper varandra och är goda vänner.",
+   "zh": "邻居和我互相帮忙，是好朋友。",
+   "en": "My neighbor sometimes helps me with the children. I help her with cooking. We are good friends."
+  },
+  {
+   "prompt_sv": "På semestern reste vi till Spanien. Vi badade varje dag och åt god mat. Det var en fin resa.",
+   "model_sv": "På semestern reste vi till Spanien, badade och åt god mat.",
+   "zh": "假期我们去西班牙，游泳吃美食。",
+   "en": "On holiday we traveled to Spain. We swam every day and ate good food. It was a nice trip."
+  },
+  {
+   "prompt_sv": "Ahmed lärde sig cykla när han var trettio år. Först var det svårt. Nu cyklar han till jobbet varje dag.",
+   "model_sv": "Ahmed lärde sig cykla som vuxen. Nu cyklar han till jobbet varje dag.",
+   "zh": "艾哈迈德成年后学骑车，现在每天骑车上班。",
+   "en": "Ahmed learned to ride a bicycle when he was thirty years old. At first it was difficult. Now he cycles to work every day."
+  },
+  {
+   "prompt_sv": "Skolan ordnade en fest för föräldrarna. Barnen sjöng och visade sina teckningar. Alla var glada.",
+   "model_sv": "Skolan hade en fest där barnen sjöng och visade teckningar.",
+   "zh": "学校办家长聚会，孩子唱歌展示画作。",
+   "en": "The school organized a party for the parents. The children sang and showed their drawings. Everyone was happy."
+  },
+  {
+   "prompt_sv": "I vintras var det mycket snö. Vi åkte skidor på helgerna. Barnen lärde sig snabbt.",
+   "model_sv": "I vintras åkte vi skidor på helgerna eftersom det var mycket snö.",
+   "zh": "去年冬天雪多，我们周末滑雪。",
+   "en": "Last winter there was a lot of snow. We went skiing on the weekends. The children learned quickly."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Anna vaknar klockan sex. Hon äter frukost och cyklar till jobbet. På kvällen tränar hon på gymmet.",
+   "answer_start": 29.74,
+   "answer_lang": "sv",
+   "answer_text": "Anna vaknar tidigt, äter frukost och cyklar till jobbet. På kvällen tränar hon.",
+   "zh": "安娜六点起床，吃早餐骑车上班，晚上健身。",
+   "end": 37.59,
+   "en": "Anna wakes up at six o'clock. She eats breakfast and cycles to work. In the evening, she works out at the gym."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.09,
+   "orig_lang": "sv",
+   "orig_text": "På lördagen åkte familjen till skogen. De plockade svamp och åt lunch ute. Barnen tyckte det var roligt.",
+   "answer_start": 68.9,
+   "answer_lang": "sv",
+   "answer_text": "Familjen åkte till skogen på lördagen, plockade svamp och åt lunch ute.",
+   "zh": "周六全家去森林，采蘑菇、户外午餐。",
+   "end": 74.85,
+   "en": "On Saturday, the family went to the forest. They picked mushrooms and had lunch outside. The kids thought it was fun."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.35,
+   "orig_lang": "sv",
+   "orig_text": "Erik började ett nytt jobb i mars. Han trivs bra med kollegorna. Nu vill han lära sig mer.",
+   "answer_start": 105.16,
+   "answer_lang": "sv",
+   "answer_text": "Erik började nytt jobb i mars och trivs med kollegorna. Han vill lära sig mer.",
+   "zh": "埃里克三月开始新工作，和同事相处好。",
+   "end": 112.33,
+   "en": "Erik started a new job in March. He gets along well with his colleagues. Now he wants to learn more."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 113.83,
+   "orig_lang": "sv",
+   "orig_text": "Det regnade hela veckan. Därför stannade barnen inne och spelade spel. På söndagen blev det soligt igen.",
+   "answer_start": 143.67,
+   "answer_lang": "sv",
+   "answer_text": "Det regnade hela veckan, så barnen stannade inne. På söndagen blev det sol.",
+   "zh": "整周下雨，孩子在室内玩，周日放晴。",
+   "end": 150.92,
+   "en": "It rained all week. Therefore, the children stayed inside and played games. On Sunday it was sunny again."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 152.42,
+   "orig_lang": "sv",
+   "orig_text": "Maria studerar svenska på kvällarna. Hon övar med en kompis varje vecka. Snart ska hon göra provet.",
+   "answer_start": 182.11,
+   "answer_lang": "sv",
+   "answer_text": "Maria studerar svenska på kvällarna och övar med en kompis. Snart gör hon provet.",
+   "zh": "玛丽亚晚上学瑞典语，和朋友练习，快考试了。",
+   "end": 189.76,
+   "en": "Maria studies Swedish in the evenings. She practices with a friend every week. Soon she will take the test."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 191.26,
+   "orig_lang": "sv",
+   "orig_text": "Bussen var sen i morse. Jag kom för sent till mötet. Chefen förstod och var inte arg.",
+   "answer_start": 220.36,
+   "answer_lang": "sv",
+   "answer_text": "Bussen var sen, så jag kom för sent till mötet. Chefen var inte arg.",
+   "zh": "今早公交晚点，我开会迟到，老板没生气。",
+   "end": 227.46,
+   "en": "The bus was late this morning. I was late for the meeting. The manager understood and was not angry."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 228.96,
+   "orig_lang": "sv",
+   "orig_text": "Vi flyttade till en större lägenhet i somras. Nu har barnen egna rum. Vi trivs mycket bra där.",
+   "answer_start": 258.44,
+   "answer_lang": "sv",
+   "answer_text": "Vi flyttade till en större lägenhet i somras och trivs mycket bra.",
+   "zh": "夏天我们搬到更大的公寓，很满意。",
+   "end": 263.52,
+   "en": "We moved to a bigger apartment this summer. Now the children have their own rooms. We enjoy ourselves very well there."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 265.02,
+   "orig_lang": "sv",
+   "orig_text": "Min granne hjälper mig ibland med barnen. Jag hjälper henne med matlagning. Vi är goda vänner.",
+   "answer_start": 294.04,
+   "answer_lang": "sv",
+   "answer_text": "Min granne och jag hjälper varandra och är goda vänner.",
+   "zh": "邻居和我互相帮忙，是好朋友。",
+   "end": 298.51,
+   "en": "My neighbor sometimes helps me with the children. I help her with cooking. We are good friends."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 300.01,
+   "orig_lang": "sv",
+   "orig_text": "På semestern reste vi till Spanien. Vi badade varje dag och åt god mat. Det var en fin resa.",
+   "answer_start": 329.58,
+   "answer_lang": "sv",
+   "answer_text": "På semestern reste vi till Spanien, badade och åt god mat.",
+   "zh": "假期我们去西班牙，游泳吃美食。",
+   "end": 334.84,
+   "en": "On holiday we traveled to Spain. We swam every day and ate good food. It was a nice trip."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 336.34,
+   "orig_lang": "sv",
+   "orig_text": "Ahmed lärde sig cykla när han var trettio år. Först var det svårt. Nu cyklar han till jobbet varje dag.",
+   "answer_start": 365.88,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed lärde sig cykla som vuxen. Nu cyklar han till jobbet varje dag.",
+   "zh": "艾哈迈德成年后学骑车，现在每天骑车上班。",
+   "end": 372.58,
+   "en": "Ahmed learned to ride a bicycle when he was thirty years old. At first it was difficult. Now he cycles to work every day."
+  },
+  {
+   "turn": 11,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 374.08,
+   "orig_lang": "sv",
+   "orig_text": "Skolan ordnade en fest för föräldrarna. Barnen sjöng och visade sina teckningar. Alla var glada.",
+   "answer_start": 403.6,
+   "answer_lang": "sv",
+   "answer_text": "Skolan hade en fest där barnen sjöng och visade teckningar.",
+   "zh": "学校办家长聚会，孩子唱歌展示画作。",
+   "end": 408.5,
+   "en": "The school organized a party for the parents. The children sang and showed their drawings. Everyone was happy."
+  },
+  {
+   "turn": 12,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 410.0,
+   "orig_lang": "sv",
+   "orig_text": "I vintras var det mycket snö. Vi åkte skidor på helgerna. Barnen lärde sig snabbt.",
+   "answer_start": 438.64,
+   "answer_lang": "sv",
+   "answer_text": "I vintras åkte vi skidor på helgerna eftersom det var mycket snö.",
+   "zh": "去年冬天雪多，我们周末滑雪。",
+   "end": 443.61,
+   "en": "Last winter there was a lot of snow. We went skiing on the weekends. The children learned quickly."
+  }
+ ]
+}

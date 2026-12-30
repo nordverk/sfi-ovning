@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":11.81,"end":18.34,"orig_text":"Hej, jag ringer för att sjukanmäla min dotter i dag.","answer_text":"Hej! Tack för att du ringer. Vad har hon för symtom?","zh":"你好，我打电话给女儿请病假。—你好！谢谢来电。她有什么症状？","speaker":"prompt","direction":"sv->sv"},{"start":19.84,"answer_start":30.54,"end":37.17,"orig_text":"Hon har ont i magen och har kräkts en gång i natt.","answer_text":"Då ska hon stanna hemma. Ring igen i morgon om hon fortfarande är sjuk.","zh":"她肚子疼，夜里吐了一次。—那她应留在家。明天还病再打电话。","speaker":"prompt","direction":"sv->sv"},{"start":38.67,"answer_start":50.15,"end":56.51,"orig_text":"Kan jag sjukanmäla via appen i stället för att ringa?","answer_text":"Ja, det går bra. Anmäl före klockan åtta så vet läraren.","zh":"能用应用请病假代替打电话吗？—可以，八点前申报老师就知道。","speaker":"prompt","direction":"sv->sv"},{"start":58.01,"answer_start":75.27,"end":79.99,"orig_text":"Vi ska resa till vårt hemland i december. Kan hon få ledigt en vecka?","answer_text":"Du måste ansöka om ledighet hos rektorn i god tid.","zh":"我们12月要回国。她能请一周假吗？—必须提前向校长申请假期。","speaker":"prompt","direction":"sv->sv"},{"start":81.49,"answer_start":92.39,"end":97.65,"orig_text":"Var hittar jag blanketten för ledighetsansökan?","answer_text":"Den finns på skolans hemsida, och du lämnar den till mentorn.","zh":"请假申请表在哪里找？—在学校网站，交给班主任。","speaker":"prompt","direction":"sv->sv"},{"start":99.15,"answer_start":112.9,"end":118.76,"orig_text":"Får hon missa provet som är den veckan, eller måste hon göra det senare?","answer_text":"Hon får göra provet när hon kommer tillbaka, om läraren godkänner ledigheten.","zh":"她会错过那周考试，还是之后补考？—如果老师批准假期，回来后补考。","speaker":"prompt","direction":"sv->sv"},{"start":120.26,"answer_start":137.71,"end":143.23,"orig_text":"Min son har tandläkartid på torsdag förmiddag. Vem ska jag meddela?","answer_text":"Meddela mentorn via plattformen, så antecknar hen frånvaron.","zh":"我儿子周四上午看牙。通知谁？—通过平台通知班主任，会记录缺席。","speaker":"prompt","direction":"sv->sv"},{"start":144.73,"answer_start":156.21,"end":161.2,"orig_text":"Hur länge kan barnet vara hemma utan läkarintyg?","answer_text":"Vid sjukdom längre än en vecka vill skolan ofta ha ett intyg.","zh":"孩子在家多久不需要医生证明？—生病超过一周学校常要证明。","speaker":"prompt","direction":"sv->sv"},{"start":162.7,"answer_start":177.49,"end":183.97,"orig_text":"Tack för hjälpen. Jag skickar ansökan redan i kväll.","answer_text":"Bra, ju tidigare desto bättre. Krya på din dotter!","zh":"谢谢帮忙。我今晚就发申请。—好，越早越好。祝女儿康复！","speaker":"prompt","direction":"sv->sv"},{"start":185.47,"answer_start":198.77,"end":204.12,"orig_text":"Ursäkta, gäller samma regler för förskolan som för skolan?","answer_text":"Ungefär, men på förskolan ringer du direkt till avdelningen.","zh":"请问幼儿园和学校规则一样吗？—差不多，但幼儿园直接打给班级。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-46-dialogue",
+ "episode": 46,
+ "mode": "dialogue",
+ "title_zh": "情景问答：给孩子请假",
+ "title_sv": "Sjukanmälan och ledighet",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-46-dialogue.mp3",
+ "duration": 206.09,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag ringer för att sjukanmäla min dotter i dag.",
+   "model_sv": "Hej! Tack för att du ringer. Vad har hon för symtom?",
+   "zh": "你好，我打电话给女儿请病假。—你好！谢谢来电。她有什么症状？",
+   "en": "Hi, I'm calling to call my daughter in sick today. — Hello! Thank you for calling. What symptoms does she have?"
+  },
+  {
+   "prompt_sv": "Hon har ont i magen och har kräkts en gång i natt.",
+   "model_sv": "Då ska hon stanna hemma. Ring igen i morgon om hon fortfarande är sjuk.",
+   "zh": "她肚子疼，夜里吐了一次。—那她应留在家。明天还病再打电话。",
+   "en": "She has a stomach ache and has vomited once last night. — Then she will stay at home. Call again tomorrow if she's still sick."
+  },
+  {
+   "prompt_sv": "Kan jag sjukanmäla via appen i stället för att ringa?",
+   "model_sv": "Ja, det går bra. Anmäl före klockan åtta så vet läraren.",
+   "zh": "能用应用请病假代替打电话吗？—可以，八点前申报老师就知道。",
+   "en": "Can I report sick via the app instead of calling? — Yes, it's going well. Register before eight o'clock and the teacher will know."
+  },
+  {
+   "prompt_sv": "Vi ska resa till vårt hemland i december. Kan hon få ledigt en vecka?",
+   "model_sv": "Du måste ansöka om ledighet hos rektorn i god tid.",
+   "zh": "我们12月要回国。她能请一周假吗？—必须提前向校长申请假期。",
+   "en": "We are going to travel to our home country in December. Can she have a week off? — You must apply for leave to the rector in good time."
+  },
+  {
+   "prompt_sv": "Var hittar jag blanketten för ledighetsansökan?",
+   "model_sv": "Den finns på skolans hemsida, och du lämnar den till mentorn.",
+   "zh": "请假申请表在哪里找？—在学校网站，交给班主任。",
+   "en": "Where can I find the leave application form? — It can be found on the school's website, and you hand it to the mentor."
+  },
+  {
+   "prompt_sv": "Får hon missa provet som är den veckan, eller måste hon göra det senare?",
+   "model_sv": "Hon får göra provet när hon kommer tillbaka, om läraren godkänner ledigheten.",
+   "zh": "她会错过那周考试，还是之后补考？—如果老师批准假期，回来后补考。",
+   "en": "Can she miss the test that is that week, or does she have to do it later? — She can take the test when she returns, if the teacher approves the leave."
+  },
+  {
+   "prompt_sv": "Min son har tandläkartid på torsdag förmiddag. Vem ska jag meddela?",
+   "model_sv": "Meddela mentorn via plattformen, så antecknar hen frånvaron.",
+   "zh": "我儿子周四上午看牙。通知谁？—通过平台通知班主任，会记录缺席。",
+   "en": "My son has a dentist appointment on Thursday morning. Who should I notify? — Notify the mentor via the platform, and they will record the absence."
+  },
+  {
+   "prompt_sv": "Hur länge kan barnet vara hemma utan läkarintyg?",
+   "model_sv": "Vid sjukdom längre än en vecka vill skolan ofta ha ett intyg.",
+   "zh": "孩子在家多久不需要医生证明？—生病超过一周学校常要证明。",
+   "en": "How long can the child be at home without a medical certificate? — In case of illness longer than a week, the school often wants a certificate."
+  },
+  {
+   "prompt_sv": "Tack för hjälpen. Jag skickar ansökan redan i kväll.",
+   "model_sv": "Bra, ju tidigare desto bättre. Krya på din dotter!",
+   "zh": "谢谢帮忙。我今晚就发申请。—好，越早越好。祝女儿康复！",
+   "en": "Thanks for the help. I will send the application this evening. — Good, the sooner the better. Fuck your daughter!"
+  },
+  {
+   "prompt_sv": "Ursäkta, gäller samma regler för förskolan som för skolan?",
+   "model_sv": "Ungefär, men på förskolan ringer du direkt till avdelningen.",
+   "zh": "请问幼儿园和学校规则一样吗？—差不多，但幼儿园直接打给班级。",
+   "en": "Excuse me, do the same rules apply to preschool as to school? — Roughly, but at the preschool you call the department directly."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag ringer för att sjukanmäla min dotter i dag.",
+   "answer_start": 11.81,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Tack för att du ringer. Vad har hon för symtom?",
+   "zh": "你好，我打电话给女儿请病假。—你好！谢谢来电。她有什么症状？",
+   "end": 18.34,
+   "en": "Hi, I'm calling to call my daughter in sick today. — Hello! Thank you for calling. What symptoms does she have?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.84,
+   "orig_lang": "sv",
+   "orig_text": "Hon har ont i magen och har kräkts en gång i natt.",
+   "answer_start": 30.54,
+   "answer_lang": "sv",
+   "answer_text": "Då ska hon stanna hemma. Ring igen i morgon om hon fortfarande är sjuk.",
+   "zh": "她肚子疼，夜里吐了一次。—那她应留在家。明天还病再打电话。",
+   "end": 37.17,
+   "en": "She has a stomach ache and has vomited once last night. — Then she will stay at home. Call again tomorrow if she's still sick."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.67,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag sjukanmäla via appen i stället för att ringa?",
+   "answer_start": 50.15,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det går bra. Anmäl före klockan åtta så vet läraren.",
+   "zh": "能用应用请病假代替打电话吗？—可以，八点前申报老师就知道。",
+   "end": 56.51,
+   "en": "Can I report sick via the app instead of calling? — Yes, it's going well. Register before eight o'clock and the teacher will know."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.01,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska resa till vårt hemland i december. Kan hon få ledigt en vecka?",
+   "answer_start": 75.27,
+   "answer_lang": "sv",
+   "answer_text": "Du måste ansöka om ledighet hos rektorn i god tid.",
+   "zh": "我们12月要回国。她能请一周假吗？—必须提前向校长申请假期。",
+   "end": 79.99,
+   "en": "We are going to travel to our home country in December. Can she have a week off? — You must apply for leave to the rector in good time."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.49,
+   "orig_lang": "sv",
+   "orig_text": "Var hittar jag blanketten för ledighetsansökan?",
+   "answer_start": 92.39,
+   "answer_lang": "sv",
+   "answer_text": "Den finns på skolans hemsida, och du lämnar den till mentorn.",
+   "zh": "请假申请表在哪里找？—在学校网站，交给班主任。",
+   "end": 97.65,
+   "en": "Where can I find the leave application form? — It can be found on the school's website, and you hand it to the mentor."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.15,
+   "orig_lang": "sv",
+   "orig_text": "Får hon missa provet som är den veckan, eller måste hon göra det senare?",
+   "answer_start": 112.9,
+   "answer_lang": "sv",
+   "answer_text": "Hon får göra provet när hon kommer tillbaka, om läraren godkänner ledigheten.",
+   "zh": "她会错过那周考试，还是之后补考？—如果老师批准假期，回来后补考。",
+   "end": 118.76,
+   "en": "Can she miss the test that is that week, or does she have to do it later? — She can take the test when she returns, if the teacher approves the leave."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.26,
+   "orig_lang": "sv",
+   "orig_text": "Min son har tandläkartid på torsdag förmiddag. Vem ska jag meddela?",
+   "answer_start": 137.71,
+   "answer_lang": "sv",
+   "answer_text": "Meddela mentorn via plattformen, så antecknar hen frånvaron.",
+   "zh": "我儿子周四上午看牙。通知谁？—通过平台通知班主任，会记录缺席。",
+   "end": 143.23,
+   "en": "My son has a dentist appointment on Thursday morning. Who should I notify? — Notify the mentor via the platform, and they will record the absence."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 144.73,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge kan barnet vara hemma utan läkarintyg?",
+   "answer_start": 156.21,
+   "answer_lang": "sv",
+   "answer_text": "Vid sjukdom längre än en vecka vill skolan ofta ha ett intyg.",
+   "zh": "孩子在家多久不需要医生证明？—生病超过一周学校常要证明。",
+   "end": 161.2,
+   "en": "How long can the child be at home without a medical certificate? — In case of illness longer than a week, the school often wants a certificate."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 162.7,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen. Jag skickar ansökan redan i kväll.",
+   "answer_start": 177.49,
+   "answer_lang": "sv",
+   "answer_text": "Bra, ju tidigare desto bättre. Krya på din dotter!",
+   "zh": "谢谢帮忙。我今晚就发申请。—好，越早越好。祝女儿康复！",
+   "end": 183.97,
+   "en": "Thanks for the help. I will send the application this evening. — Good, the sooner the better. Fuck your daughter!"
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 185.47,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, gäller samma regler för förskolan som för skolan?",
+   "answer_start": 198.77,
+   "answer_lang": "sv",
+   "answer_text": "Ungefär, men på förskolan ringer du direkt till avdelningen.",
+   "zh": "请问幼儿园和学校规则一样吗？—差不多，但幼儿园直接打给班级。",
+   "end": 204.12,
+   "en": "Excuse me, do the same rules apply to preschool as to school? — Roughly, but at the preschool you call the department directly."
+  }
+ ]
+}

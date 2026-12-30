@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":12.07,"end":17.68,"orig_text":"Hej, det är fel på spisen, en platta fungerar inte.","answer_text":"Hej! Vilken adress och lägenhetsnummer gäller det?","zh":"你好，炉子坏了，一个灶头不工作。—地址和房号是？","speaker":"prompt","direction":"sv->sv"},{"start":19.18,"answer_start":31.19,"end":36.78,"orig_text":"Jag bor på Tallvägen åtta, lägenhet tjugoett.","answer_text":"Tack. Har du kontrollerat säkringen i elskåpet?","zh":"我住Tallvägen 8号21室。—检查过电箱保险丝吗？","speaker":"prompt","direction":"sv->sv"},{"start":38.28,"answer_start":51.25,"end":55.24,"orig_text":"Ja, säkringen är hel, men plattan blir inte varm.","answer_text":"Då skickar vi en tekniker på torsdag förmiddag.","zh":"保险丝没问题，但灶头不热。—周四上午派技术员。","speaker":"prompt","direction":"sv->sv"},{"start":56.74,"answer_start":63.95,"end":68.36,"orig_text":"Måste jag vara hemma då?","answer_text":"Ja, någon över arton år måste vara hemma.","zh":"我必须在家吗？—是，要有十八岁以上的人在家。","speaker":"prompt","direction":"sv->sv"},{"start":69.86,"answer_start":80.44,"end":86.63,"orig_text":"Dessutom läcker det vatten under diskbänken.","answer_text":"Det låter akut. Vi skickar en rörmokare redan i dag.","zh":"水槽下还漏水。—听起来紧急，今天就派水管工。","speaker":"prompt","direction":"sv->sv"},{"start":88.13,"answer_start":97.41,"end":102.45,"orig_text":"Ska jag stänga av vattnet under tiden?","answer_text":"Ja, stäng huvudkranen och lägg en handduk under läckan.","zh":"期间要关水吗？—关总阀，漏处垫毛巾。","speaker":"prompt","direction":"sv->sv"},{"start":103.95,"answer_start":114.4,"end":118.67,"orig_text":"Hur lång tid tar reparationen ungefär?","answer_text":"Oftast en timme, men det beror på felet.","zh":"修理大约多久？—通常一小时，看故障情况。","speaker":"prompt","direction":"sv->sv"},{"start":120.17,"answer_start":129.97,"end":135.18,"orig_text":"Kostar det något för mig som hyresgäst?","answer_text":"Nej, reparationer i lägenheten betalar hyresvärden.","zh":"租客要付钱吗？—不用，房东付维修费。","speaker":"prompt","direction":"sv->sv"},{"start":136.68,"answer_start":144.6,"end":149.38,"orig_text":"Kan ni ringa innan ni kommer?","answer_text":"Självklart, teknikern ringer trettio minuter före.","zh":"来之前能打电话吗？—当然，提前三十分钟打。","speaker":"prompt","direction":"sv->sv"},{"start":150.88,"answer_start":159.12,"end":164.81,"orig_text":"Tack så mycket för snabb hjälp!","answer_text":"Ingen orsak, det är vårt jobb. Ha en bra dag!","zh":"非常感谢快速帮忙！—不客气，这是我们工作。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-30-dialogue",
+ "episode": 30,
+ "mode": "dialogue",
+ "title_zh": "情景问答：电话报修",
+ "title_sv": "Felanmälan per telefon",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-30-dialogue.mp3",
+ "duration": 166.77,
+ "turns": [
+  {
+   "prompt_sv": "Hej, det är fel på spisen, en platta fungerar inte.",
+   "model_sv": "Hej! Vilken adress och lägenhetsnummer gäller det?",
+   "zh": "你好，炉子坏了，一个灶头不工作。—地址和房号是？",
+   "en": "Hi, there's something wrong with the stove, one plate doesn't work. — Hello! Which address and apartment number does it apply to?"
+  },
+  {
+   "prompt_sv": "Jag bor på Tallvägen åtta, lägenhet tjugoett.",
+   "model_sv": "Tack. Har du kontrollerat säkringen i elskåpet?",
+   "zh": "我住Tallvägen 8号21室。—检查过电箱保险丝吗？",
+   "en": "I live on Tallvägen eight, apartment twenty-one. — Thank you. Have you checked the fuse in the electrical cabinet?"
+  },
+  {
+   "prompt_sv": "Ja, säkringen är hel, men plattan blir inte varm.",
+   "model_sv": "Då skickar vi en tekniker på torsdag förmiddag.",
+   "zh": "保险丝没问题，但灶头不热。—周四上午派技术员。",
+   "en": "Yes, the fuse is good, but the plate doesn't get hot. — Then we will send a technician on Thursday morning."
+  },
+  {
+   "prompt_sv": "Måste jag vara hemma då?",
+   "model_sv": "Ja, någon över arton år måste vara hemma.",
+   "zh": "我必须在家吗？—是，要有十八岁以上的人在家。",
+   "en": "Do I have to be home then? — Yes, anyone over the age of eighteen must be at home."
+  },
+  {
+   "prompt_sv": "Dessutom läcker det vatten under diskbänken.",
+   "model_sv": "Det låter akut. Vi skickar en rörmokare redan i dag.",
+   "zh": "水槽下还漏水。—听起来紧急，今天就派水管工。",
+   "en": "Also, there is water leaking under the sink. — It sounds urgent. We will send a plumber today."
+  },
+  {
+   "prompt_sv": "Ska jag stänga av vattnet under tiden?",
+   "model_sv": "Ja, stäng huvudkranen och lägg en handduk under läckan.",
+   "zh": "期间要关水吗？—关总阀，漏处垫毛巾。",
+   "en": "Should I turn off the water in the meantime? — Yes, turn off the main faucet and put a towel under the leak."
+  },
+  {
+   "prompt_sv": "Hur lång tid tar reparationen ungefär?",
+   "model_sv": "Oftast en timme, men det beror på felet.",
+   "zh": "修理大约多久？—通常一小时，看故障情况。",
+   "en": "How long does the repair take approximately? — Usually an hour, but it depends on the error."
+  },
+  {
+   "prompt_sv": "Kostar det något för mig som hyresgäst?",
+   "model_sv": "Nej, reparationer i lägenheten betalar hyresvärden.",
+   "zh": "租客要付钱吗？—不用，房东付维修费。",
+   "en": "Does it cost anything for me as a tenant? — No, repairs in the apartment are paid by the landlord."
+  },
+  {
+   "prompt_sv": "Kan ni ringa innan ni kommer?",
+   "model_sv": "Självklart, teknikern ringer trettio minuter före.",
+   "zh": "来之前能打电话吗？—当然，提前三十分钟打。",
+   "en": "Can you call before you come? — Of course, the technician calls thirty minutes before."
+  },
+  {
+   "prompt_sv": "Tack så mycket för snabb hjälp!",
+   "model_sv": "Ingen orsak, det är vårt jobb. Ha en bra dag!",
+   "zh": "非常感谢快速帮忙！—不客气，这是我们工作。",
+   "en": "Thanks so much for the quick help! — No reason, it's our job. Have a great day!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, det är fel på spisen, en platta fungerar inte.",
+   "answer_start": 12.07,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Vilken adress och lägenhetsnummer gäller det?",
+   "zh": "你好，炉子坏了，一个灶头不工作。—地址和房号是？",
+   "end": 17.68,
+   "en": "Hi, there's something wrong with the stove, one plate doesn't work. — Hello! Which address and apartment number does it apply to?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.18,
+   "orig_lang": "sv",
+   "orig_text": "Jag bor på Tallvägen åtta, lägenhet tjugoett.",
+   "answer_start": 31.19,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Har du kontrollerat säkringen i elskåpet?",
+   "zh": "我住Tallvägen 8号21室。—检查过电箱保险丝吗？",
+   "end": 36.78,
+   "en": "I live on Tallvägen eight, apartment twenty-one. — Thank you. Have you checked the fuse in the electrical cabinet?"
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.28,
+   "orig_lang": "sv",
+   "orig_text": "Ja, säkringen är hel, men plattan blir inte varm.",
+   "answer_start": 51.25,
+   "answer_lang": "sv",
+   "answer_text": "Då skickar vi en tekniker på torsdag förmiddag.",
+   "zh": "保险丝没问题，但灶头不热。—周四上午派技术员。",
+   "end": 55.24,
+   "en": "Yes, the fuse is good, but the plate doesn't get hot. — Then we will send a technician on Thursday morning."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 56.74,
+   "orig_lang": "sv",
+   "orig_text": "Måste jag vara hemma då?",
+   "answer_start": 63.95,
+   "answer_lang": "sv",
+   "answer_text": "Ja, någon över arton år måste vara hemma.",
+   "zh": "我必须在家吗？—是，要有十八岁以上的人在家。",
+   "end": 68.36,
+   "en": "Do I have to be home then? — Yes, anyone over the age of eighteen must be at home."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 69.86,
+   "orig_lang": "sv",
+   "orig_text": "Dessutom läcker det vatten under diskbänken.",
+   "answer_start": 80.44,
+   "answer_lang": "sv",
+   "answer_text": "Det låter akut. Vi skickar en rörmokare redan i dag.",
+   "zh": "水槽下还漏水。—听起来紧急，今天就派水管工。",
+   "end": 86.63,
+   "en": "Also, there is water leaking under the sink. — It sounds urgent. We will send a plumber today."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.13,
+   "orig_lang": "sv",
+   "orig_text": "Ska jag stänga av vattnet under tiden?",
+   "answer_start": 97.41,
+   "answer_lang": "sv",
+   "answer_text": "Ja, stäng huvudkranen och lägg en handduk under läckan.",
+   "zh": "期间要关水吗？—关总阀，漏处垫毛巾。",
+   "end": 102.45,
+   "en": "Should I turn off the water in the meantime? — Yes, turn off the main faucet and put a towel under the leak."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.95,
+   "orig_lang": "sv",
+   "orig_text": "Hur lång tid tar reparationen ungefär?",
+   "answer_start": 114.4,
+   "answer_lang": "sv",
+   "answer_text": "Oftast en timme, men det beror på felet.",
+   "zh": "修理大约多久？—通常一小时，看故障情况。",
+   "end": 118.67,
+   "en": "How long does the repair take approximately? — Usually an hour, but it depends on the error."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.17,
+   "orig_lang": "sv",
+   "orig_text": "Kostar det något för mig som hyresgäst?",
+   "answer_start": 129.97,
+   "answer_lang": "sv",
+   "answer_text": "Nej, reparationer i lägenheten betalar hyresvärden.",
+   "zh": "租客要付钱吗？—不用，房东付维修费。",
+   "end": 135.18,
+   "en": "Does it cost anything for me as a tenant? — No, repairs in the apartment are paid by the landlord."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.68,
+   "orig_lang": "sv",
+   "orig_text": "Kan ni ringa innan ni kommer?",
+   "answer_start": 144.6,
+   "answer_lang": "sv",
+   "answer_text": "Självklart, teknikern ringer trettio minuter före.",
+   "zh": "来之前能打电话吗？—当然，提前三十分钟打。",
+   "end": 149.38,
+   "en": "Can you call before you come? — Of course, the technician calls thirty minutes before."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 150.88,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket för snabb hjälp!",
+   "answer_start": 159.12,
+   "answer_lang": "sv",
+   "answer_text": "Ingen orsak, det är vårt jobb. Ha en bra dag!",
+   "zh": "非常感谢快速帮忙！—不客气，这是我们工作。",
+   "end": 164.81,
+   "en": "Thanks so much for the quick help! — No reason, it's our job. Have a great day!"
+  }
+ ]
+}

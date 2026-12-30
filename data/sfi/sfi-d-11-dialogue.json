@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":7.73,"end":13.87,"orig_text":"Berätta lite om dig själv.","answer_text":"Jag heter Li Wei, jag har bott i Sverige i tre år och jag tycker om att arbeta med människor.","zh":"介绍一下你自己。—我叫李伟，在瑞典住了三年，喜欢和人打交道。","speaker":"prompt","direction":"sv->sv"},{"start":15.37,"answer_start":24.33,"end":30.76,"orig_text":"Varför söker du just det här jobbet?","answer_text":"Jag söker jobbet eftersom jag har erfarenhet från en mataffär och vill arbeta mer med kunder.","zh":"为什么申请这份工作？—我有食品店经验，想多服务顾客。","speaker":"prompt","direction":"sv->sv"},{"start":32.26,"answer_start":40.83,"end":45.44,"orig_text":"Vilka är dina starka sidor?","answer_text":"Jag är noggrann och lugn, även när det är mycket att göra.","zh":"你的优点是什么？—我细心、冷静，忙时也一样。","speaker":"prompt","direction":"sv->sv"},{"start":46.94,"answer_start":54.66,"end":60.66,"orig_text":"Har du någon svag sida?","answer_text":"Ibland vill jag göra allt perfekt, men jag lär mig att prioritera det viktigaste.","zh":"有缺点吗？—有时想做到完美，但我在学分清主次。","speaker":"prompt","direction":"sv->sv"},{"start":62.16,"answer_start":71.25,"end":77.71,"orig_text":"Kan du arbeta kvällar och helger?","answer_text":"Ja, det går bra. Jag kan arbeta både kvällar och varannan helg.","zh":"能晚上和周末上班吗？—可以，晚上和隔周周末都行。","speaker":"prompt","direction":"sv->sv"},{"start":79.21,"answer_start":88.23,"end":95.07,"orig_text":"Hur är din svenska, tycker du?","answer_text":"Jag klarar vardagssamtal bra och jag studerar på SFI D för att bli ännu bättre.","zh":"你瑞典语怎么样？—日常对话没问题，我在读SFI D。","speaker":"prompt","direction":"sv->sv"},{"start":96.57,"answer_start":104.1,"end":108.09,"orig_text":"När kan du börja arbeta?","answer_text":"Jag kan börja redan nästa måndag om det passar er.","zh":"何时能开始工作？—如果方便，下周一就能开始。","speaker":"prompt","direction":"sv->sv"},{"start":109.59,"answer_start":116.53,"end":121.48,"orig_text":"Har du körkort?","answer_text":"Ja, jag har svenskt körkort och jag har kört bil i fem år.","zh":"有驾照吗？—有瑞典驾照，开车五年了。","speaker":"prompt","direction":"sv->sv"},{"start":122.98,"answer_start":130.96,"end":136.29,"orig_text":"Har du några frågor till oss?","answer_text":"Ja, hur ser en vanlig arbetsdag ut och vem lär upp mig i början?","zh":"你有什么问题问我们吗？—平常一天怎样安排？谁带我？","speaker":"prompt","direction":"sv->sv"},{"start":137.79,"answer_start":146.68,"end":153.12,"orig_text":"Vi hör av oss inom en vecka.","answer_text":"Tack så mycket för intervjun. Jag ser fram emot att höra från er.","zh":"我们一周内联系你。—非常感谢面试，期待回复。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-11-dialogue",
+ "episode": 11,
+ "mode": "dialogue",
+ "title_zh": "情景问答：求职面试",
+ "title_sv": "Jobbintervju",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-11-dialogue.mp3",
+ "duration": 155.08,
+ "turns": [
+  {
+   "prompt_sv": "Berätta lite om dig själv.",
+   "model_sv": "Jag heter Li Wei, jag har bott i Sverige i tre år och jag tycker om att arbeta med människor.",
+   "zh": "介绍一下你自己。—我叫李伟，在瑞典住了三年，喜欢和人打交道。",
+   "en": "Tell us a little about yourself. — My name is Li Wei, I have lived in Sweden for three years and I enjoy working with people."
+  },
+  {
+   "prompt_sv": "Varför söker du just det här jobbet?",
+   "model_sv": "Jag söker jobbet eftersom jag har erfarenhet från en mataffär och vill arbeta mer med kunder.",
+   "zh": "为什么申请这份工作？—我有食品店经验，想多服务顾客。",
+   "en": "Why are you looking for this particular job? — I am looking for the job because I have experience from a grocery store and want to work more with customers."
+  },
+  {
+   "prompt_sv": "Vilka är dina starka sidor?",
+   "model_sv": "Jag är noggrann och lugn, även när det är mycket att göra.",
+   "zh": "你的优点是什么？—我细心、冷静，忙时也一样。",
+   "en": "What are your strengths? — I am thorough and calm, even when there is a lot to do."
+  },
+  {
+   "prompt_sv": "Har du någon svag sida?",
+   "model_sv": "Ibland vill jag göra allt perfekt, men jag lär mig att prioritera det viktigaste.",
+   "zh": "有缺点吗？—有时想做到完美，但我在学分清主次。",
+   "en": "Do you have a weak point? — Sometimes I want to make everything perfect, but I'm learning to prioritize the most important."
+  },
+  {
+   "prompt_sv": "Kan du arbeta kvällar och helger?",
+   "model_sv": "Ja, det går bra. Jag kan arbeta både kvällar och varannan helg.",
+   "zh": "能晚上和周末上班吗？—可以，晚上和隔周周末都行。",
+   "en": "Can you work evenings and weekends? — Yes, it's going well. I can work both evenings and every other weekend."
+  },
+  {
+   "prompt_sv": "Hur är din svenska, tycker du?",
+   "model_sv": "Jag klarar vardagssamtal bra och jag studerar på SFI D för att bli ännu bättre.",
+   "zh": "你瑞典语怎么样？—日常对话没问题，我在读SFI D。",
+   "en": "How is your Swedish, do you think? — I handle everyday conversations well and I am studying at SFI D to become even better."
+  },
+  {
+   "prompt_sv": "När kan du börja arbeta?",
+   "model_sv": "Jag kan börja redan nästa måndag om det passar er.",
+   "zh": "何时能开始工作？—如果方便，下周一就能开始。",
+   "en": "When can you start work? — I can start as early as next Monday if that suits you."
+  },
+  {
+   "prompt_sv": "Har du körkort?",
+   "model_sv": "Ja, jag har svenskt körkort och jag har kört bil i fem år.",
+   "zh": "有驾照吗？—有瑞典驾照，开车五年了。",
+   "en": "Do you have a driver's license? — Yes, I have a Swedish driving license and I have been driving for five years."
+  },
+  {
+   "prompt_sv": "Har du några frågor till oss?",
+   "model_sv": "Ja, hur ser en vanlig arbetsdag ut och vem lär upp mig i början?",
+   "zh": "你有什么问题问我们吗？—平常一天怎样安排？谁带我？",
+   "en": "Do you have any questions for us? — Yes, what does a typical working day look like and who will teach me at the beginning?"
+  },
+  {
+   "prompt_sv": "Vi hör av oss inom en vecka.",
+   "model_sv": "Tack så mycket för intervjun. Jag ser fram emot att höra från er.",
+   "zh": "我们一周内联系你。—非常感谢面试，期待回复。",
+   "en": "We will hear from you within a week. — Thank you so much for the interview. I look forward to hearing from you."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Berätta lite om dig själv.",
+   "answer_start": 7.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag heter Li Wei, jag har bott i Sverige i tre år och jag tycker om att arbeta med människor.",
+   "zh": "介绍一下你自己。—我叫李伟，在瑞典住了三年，喜欢和人打交道。",
+   "end": 13.87,
+   "en": "Tell us a little about yourself. — My name is Li Wei, I have lived in Sweden for three years and I enjoy working with people."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.37,
+   "orig_lang": "sv",
+   "orig_text": "Varför söker du just det här jobbet?",
+   "answer_start": 24.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker jobbet eftersom jag har erfarenhet från en mataffär och vill arbeta mer med kunder.",
+   "zh": "为什么申请这份工作？—我有食品店经验，想多服务顾客。",
+   "end": 30.76,
+   "en": "Why are you looking for this particular job? — I am looking for the job because I have experience from a grocery store and want to work more with customers."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 32.26,
+   "orig_lang": "sv",
+   "orig_text": "Vilka är dina starka sidor?",
+   "answer_start": 40.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag är noggrann och lugn, även när det är mycket att göra.",
+   "zh": "你的优点是什么？—我细心、冷静，忙时也一样。",
+   "end": 45.44,
+   "en": "What are your strengths? — I am thorough and calm, even when there is a lot to do."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.94,
+   "orig_lang": "sv",
+   "orig_text": "Har du någon svag sida?",
+   "answer_start": 54.66,
+   "answer_lang": "sv",
+   "answer_text": "Ibland vill jag göra allt perfekt, men jag lär mig att prioritera det viktigaste.",
+   "zh": "有缺点吗？—有时想做到完美，但我在学分清主次。",
+   "end": 60.66,
+   "en": "Do you have a weak point? — Sometimes I want to make everything perfect, but I'm learning to prioritize the most important."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.16,
+   "orig_lang": "sv",
+   "orig_text": "Kan du arbeta kvällar och helger?",
+   "answer_start": 71.25,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det går bra. Jag kan arbeta både kvällar och varannan helg.",
+   "zh": "能晚上和周末上班吗？—可以，晚上和隔周周末都行。",
+   "end": 77.71,
+   "en": "Can you work evenings and weekends? — Yes, it's going well. I can work both evenings and every other weekend."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.21,
+   "orig_lang": "sv",
+   "orig_text": "Hur är din svenska, tycker du?",
+   "answer_start": 88.23,
+   "answer_lang": "sv",
+   "answer_text": "Jag klarar vardagssamtal bra och jag studerar på SFI D för att bli ännu bättre.",
+   "zh": "你瑞典语怎么样？—日常对话没问题，我在读SFI D。",
+   "end": 95.07,
+   "en": "How is your Swedish, do you think? — I handle everyday conversations well and I am studying at SFI D to become even better."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 96.57,
+   "orig_lang": "sv",
+   "orig_text": "När kan du börja arbeta?",
+   "answer_start": 104.1,
+   "answer_lang": "sv",
+   "answer_text": "Jag kan börja redan nästa måndag om det passar er.",
+   "zh": "何时能开始工作？—如果方便，下周一就能开始。",
+   "end": 108.09,
+   "en": "When can you start work? — I can start as early as next Monday if that suits you."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.59,
+   "orig_lang": "sv",
+   "orig_text": "Har du körkort?",
+   "answer_start": 116.53,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag har svenskt körkort och jag har kört bil i fem år.",
+   "zh": "有驾照吗？—有瑞典驾照，开车五年了。",
+   "end": 121.48,
+   "en": "Do you have a driver's license? — Yes, I have a Swedish driving license and I have been driving for five years."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.98,
+   "orig_lang": "sv",
+   "orig_text": "Har du några frågor till oss?",
+   "answer_start": 130.96,
+   "answer_lang": "sv",
+   "answer_text": "Ja, hur ser en vanlig arbetsdag ut och vem lär upp mig i början?",
+   "zh": "你有什么问题问我们吗？—平常一天怎样安排？谁带我？",
+   "end": 136.29,
+   "en": "Do you have any questions for us? — Yes, what does a typical working day look like and who will teach me at the beginning?"
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 137.79,
+   "orig_lang": "sv",
+   "orig_text": "Vi hör av oss inom en vecka.",
+   "answer_start": 146.68,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket för intervjun. Jag ser fram emot att höra från er.",
+   "zh": "我们一周内联系你。—非常感谢面试，期待回复。",
+   "end": 153.12,
+   "en": "We will hear from you within a week. — Thank you so much for the interview. I look forward to hearing from you."
+  }
+ ]
+}

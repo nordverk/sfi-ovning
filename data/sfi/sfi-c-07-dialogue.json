@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":7.99,"end":10.79,"orig_text":"Ursäkta, vad är klockan?","answer_text":"Klockan är halv tre.","zh":"请问，现在几点？—两点半。","speaker":"prompt","direction":"sv->sv"},{"start":12.29,"answer_start":20.21,"end":23.53,"orig_text":"När börjar lektionen?","answer_text":"Lektionen börjar klockan nio.","zh":"课几点开始？—课九点开始。","speaker":"prompt","direction":"sv->sv"},{"start":25.03,"answer_start":32.43,"end":35.67,"orig_text":"Hur lång är rasten?","answer_text":"Rasten är tjugo minuter.","zh":"休息多长？—休息二十分钟。","speaker":"prompt","direction":"sv->sv"},{"start":37.17,"answer_start":44.12,"end":47.45,"orig_text":"När går bussen?","answer_text":"Bussen går om tio minuter.","zh":"公交几点发车？—公交十分钟后发车。","speaker":"prompt","direction":"sv->sv"},{"start":48.95,"answer_start":56.49,"end":60.13,"orig_text":"Är affären öppen nu?","answer_text":"Ja, den är öppen till klockan åtta.","zh":"商店现在开门吗？—开，开到八点。","speaker":"prompt","direction":"sv->sv"},{"start":61.63,"answer_start":69.88,"end":73.89,"orig_text":"När ska vi träffas i morgon?","answer_text":"Vi träffas klockan tio vid stationen.","zh":"明天我们几点见？—十点在车站见。","speaker":"prompt","direction":"sv->sv"},{"start":75.39,"answer_start":81.82,"end":85.01,"orig_text":"Kommer du i tid?","answer_text":"Ja, jag kommer alltid i tid.","zh":"你会准时吗？—会，我总是准时。","speaker":"prompt","direction":"sv->sv"},{"start":86.51,"answer_start":94.3,"end":97.11,"orig_text":"Hur länge tar resan?","answer_text":"Resan tar en timme.","zh":"路程要多久？—要一小时。","speaker":"prompt","direction":"sv->sv"},{"start":98.61,"answer_start":105.75,"end":109.06,"orig_text":"När äter du lunch?","answer_text":"Jag äter lunch klockan tolv.","zh":"你几点吃午饭？—我十二点吃午饭。","speaker":"prompt","direction":"sv->sv"},{"start":110.56,"answer_start":116.74,"end":120.07,"orig_text":"Är det sent nu?","answer_text":"Nej, klockan är bara sju.","zh":"现在晚了吗？—不，才七点。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-07-dialogue",
+ "episode": 7,
+ "mode": "dialogue",
+ "title_zh": "情景问答：时间",
+ "title_sv": "Klockan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-07-dialogue.mp3",
+ "duration": 122.03,
+ "turns": [
+  {
+   "prompt_sv": "Ursäkta, vad är klockan?",
+   "model_sv": "Klockan är halv tre.",
+   "zh": "请问，现在几点？—两点半。",
+   "en": "Excuse me, what time is it? — It's half past three."
+  },
+  {
+   "prompt_sv": "När börjar lektionen?",
+   "model_sv": "Lektionen börjar klockan nio.",
+   "zh": "课几点开始？—课九点开始。",
+   "en": "When does the lesson start? — The lesson starts at nine o'clock."
+  },
+  {
+   "prompt_sv": "Hur lång är rasten?",
+   "model_sv": "Rasten är tjugo minuter.",
+   "zh": "休息多长？—休息二十分钟。",
+   "en": "How long is the break? — The break is twenty minutes."
+  },
+  {
+   "prompt_sv": "När går bussen?",
+   "model_sv": "Bussen går om tio minuter.",
+   "zh": "公交几点发车？—公交十分钟后发车。",
+   "en": "When does the bus leave? — The bus leaves in ten minutes."
+  },
+  {
+   "prompt_sv": "Är affären öppen nu?",
+   "model_sv": "Ja, den är öppen till klockan åtta.",
+   "zh": "商店现在开门吗？—开，开到八点。",
+   "en": "Is the store open now? — Yes, it is open until eight o'clock."
+  },
+  {
+   "prompt_sv": "När ska vi träffas i morgon?",
+   "model_sv": "Vi träffas klockan tio vid stationen.",
+   "zh": "明天我们几点见？—十点在车站见。",
+   "en": "When will we meet tomorrow? — We meet at ten o'clock at the station."
+  },
+  {
+   "prompt_sv": "Kommer du i tid?",
+   "model_sv": "Ja, jag kommer alltid i tid.",
+   "zh": "你会准时吗？—会，我总是准时。",
+   "en": "Will you be on time? — Yes, I'm always on time."
+  },
+  {
+   "prompt_sv": "Hur länge tar resan?",
+   "model_sv": "Resan tar en timme.",
+   "zh": "路程要多久？—要一小时。",
+   "en": "How long does the journey take? — The journey takes one hour."
+  },
+  {
+   "prompt_sv": "När äter du lunch?",
+   "model_sv": "Jag äter lunch klockan tolv.",
+   "zh": "你几点吃午饭？—我十二点吃午饭。",
+   "en": "When do you eat lunch? — I eat lunch at twelve o'clock."
+  },
+  {
+   "prompt_sv": "Är det sent nu?",
+   "model_sv": "Nej, klockan är bara sju.",
+   "zh": "现在晚了吗？—不，才七点。",
+   "en": "Is it late now? — No, it's only seven o'clock."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, vad är klockan?",
+   "answer_start": 7.99,
+   "answer_lang": "sv",
+   "answer_text": "Klockan är halv tre.",
+   "zh": "请问，现在几点？—两点半。",
+   "end": 10.79,
+   "en": "Excuse me, what time is it? — It's half past three."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.29,
+   "orig_lang": "sv",
+   "orig_text": "När börjar lektionen?",
+   "answer_start": 20.21,
+   "answer_lang": "sv",
+   "answer_text": "Lektionen börjar klockan nio.",
+   "zh": "课几点开始？—课九点开始。",
+   "end": 23.53,
+   "en": "When does the lesson start? — The lesson starts at nine o'clock."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.03,
+   "orig_lang": "sv",
+   "orig_text": "Hur lång är rasten?",
+   "answer_start": 32.43,
+   "answer_lang": "sv",
+   "answer_text": "Rasten är tjugo minuter.",
+   "zh": "休息多长？—休息二十分钟。",
+   "end": 35.67,
+   "en": "How long is the break? — The break is twenty minutes."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.17,
+   "orig_lang": "sv",
+   "orig_text": "När går bussen?",
+   "answer_start": 44.12,
+   "answer_lang": "sv",
+   "answer_text": "Bussen går om tio minuter.",
+   "zh": "公交几点发车？—公交十分钟后发车。",
+   "end": 47.45,
+   "en": "When does the bus leave? — The bus leaves in ten minutes."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.95,
+   "orig_lang": "sv",
+   "orig_text": "Är affären öppen nu?",
+   "answer_start": 56.49,
+   "answer_lang": "sv",
+   "answer_text": "Ja, den är öppen till klockan åtta.",
+   "zh": "商店现在开门吗？—开，开到八点。",
+   "end": 60.13,
+   "en": "Is the store open now? — Yes, it is open until eight o'clock."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.63,
+   "orig_lang": "sv",
+   "orig_text": "När ska vi träffas i morgon?",
+   "answer_start": 69.88,
+   "answer_lang": "sv",
+   "answer_text": "Vi träffas klockan tio vid stationen.",
+   "zh": "明天我们几点见？—十点在车站见。",
+   "end": 73.89,
+   "en": "When will we meet tomorrow? — We meet at ten o'clock at the station."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.39,
+   "orig_lang": "sv",
+   "orig_text": "Kommer du i tid?",
+   "answer_start": 81.82,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag kommer alltid i tid.",
+   "zh": "你会准时吗？—会，我总是准时。",
+   "end": 85.01,
+   "en": "Will you be on time? — Yes, I'm always on time."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.51,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge tar resan?",
+   "answer_start": 94.3,
+   "answer_lang": "sv",
+   "answer_text": "Resan tar en timme.",
+   "zh": "路程要多久？—要一小时。",
+   "end": 97.11,
+   "en": "How long does the journey take? — The journey takes one hour."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.61,
+   "orig_lang": "sv",
+   "orig_text": "När äter du lunch?",
+   "answer_start": 105.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter lunch klockan tolv.",
+   "zh": "你几点吃午饭？—我十二点吃午饭。",
+   "end": 109.06,
+   "en": "When do you eat lunch? — I eat lunch at twelve o'clock."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.56,
+   "orig_lang": "sv",
+   "orig_text": "Är det sent nu?",
+   "answer_start": 116.74,
+   "answer_lang": "sv",
+   "answer_text": "Nej, klockan är bara sju.",
+   "zh": "现在晚了吗？—不，才七点。",
+   "end": 120.07,
+   "en": "Is it late now? — No, it's only seven o'clock."
+  }
+ ]
+}

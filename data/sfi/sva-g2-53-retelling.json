@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Tåget stannade plötsligt mitt på slätten, långt från närmaste station eller stad. Passagerarna såg frågande på varandra medan konduktören försvann mot loket.",
    "model_sv": "Tåget stannade mitt på slätten och passagerarna undrade vad som hade hänt.",
-   "zh": "火车突然停在平原中央，乘客疑惑发生了什么。"
+   "zh": "火车突然停在平原中央，乘客疑惑发生了什么。",
+   "en": "The train suddenly stopped in the middle of the plain, far from the nearest station or town. The passengers looked at each other questioningly while the conductor disappeared towards the locomotive."
   },
   {
    "prompt_sv": "Sam satt bredvid en äldre kvinna som höll en korg med äpplen i knät. Hon log lugnt och sade att tåg förr stannade oftare.",
    "model_sv": "Sam satt bredvid en lugn äldre kvinna med en korg äpplen i knät.",
-   "zh": "Sam 坐在一位抱着苹果篮的平静老妇人旁。"
+   "zh": "Sam 坐在一位抱着苹果篮的平静老妇人旁。",
+   "en": "Sam sat next to an elderly woman who held a basket of apples in her lap. She smiled calmly and said that trains used to stop more often."
   },
   {
    "prompt_sv": "Genom fönstret såg de kor beta på ängen och en ensam ek mitt i landskapet. Ingen visste hur länge de skulle behöva vänta där.",
    "model_sv": "Utanför betade kor på ängen, och ingen visste hur länge väntan skulle bli.",
-   "zh": "窗外牛在草地吃草，没人知道要等多久。"
+   "zh": "窗外牛在草地吃草，没人知道要等多久。",
+   "en": "Through the window they saw cows grazing in the meadow and a lone oak in the middle of the landscape. No one knew how long they would have to wait there."
   },
   {
    "prompt_sv": "Efter en stund började passagerarna prata med varandra, vilket sällan händer på vanliga resor. En man spelade gitarr och barnen sjöng med.",
    "model_sv": "Passagerarna började prata, en man spelade gitarr och barnen sjöng med under väntan.",
-   "zh": "乘客开始聊天，一人弹吉他，孩子跟唱。"
+   "zh": "乘客开始聊天，一人弹吉他，孩子跟唱。",
+   "en": "After a while, the passengers started talking to each other, which rarely happens on regular trips. A man played the guitar and the children sang along."
   },
   {
    "prompt_sv": "Kvinnan delade ut sina äpplen till alla i vagnen och berättade om sin barndoms resor. Sam lyssnade och glömde helt sin brådska.",
    "model_sv": "Kvinnan delade äpplen och berättade om barndomens resor, och Sam glömde sin brådska.",
-   "zh": "老妇人分苹果讲童年旅行，Sam 忘了匆忙。"
+   "zh": "老妇人分苹果讲童年旅行，Sam 忘了匆忙。",
+   "en": "The woman handed out her apples to everyone in the cart and told them about her childhood travels. Sam listened, completely forgetting his urgency."
   },
   {
    "prompt_sv": "Han hade varit på väg till ett viktigt möte och känt sig stressad hela morgonen. Nu verkade mötet plötsligt mindre viktigt än stunden här.",
    "model_sv": "Sam hade stressat till ett viktigt möte, men nu kändes stunden i tåget viktigare.",
-   "zh": "Sam 本赶重要会议，现在火车上的时光更重要。"
+   "zh": "Sam 本赶重要会议，现在火车上的时光更重要。",
+   "en": "He had been on his way to an important meeting and felt stressed all morning. Now the meeting suddenly seemed less important than the moment here."
   },
   {
    "prompt_sv": "När tåget äntligen rullade igen applåderade några passagerare, men andra såg nästan besvikna ut. Gemenskapen i vagnen skulle snart upplösas vid stationen.",
    "model_sv": "När tåget rullade igen var några glada, andra besvikna över att gemenskapen skulle upplösas.",
-   "zh": "火车再开时有人高兴，有人失望共同体将散。"
+   "zh": "火车再开时有人高兴，有人失望共同体将散。",
+   "en": "When the train finally rolled again, some passengers applauded, but others looked almost disappointed. The community in the carriage would soon dissolve at the station."
   },
   {
    "prompt_sv": "Kvinnan reste sig vid sin station och tryckte Sams hand innan hon gick. Hon bad honom minnas att pauser också hör till livet.",
    "model_sv": "Kvinnan tog Sams hand och bad honom minnas att pauser också hör till livet.",
-   "zh": "老妇人握 Sam 的手，请他记住停顿也是生活一部分。"
+   "zh": "老妇人握 Sam 的手，请他记住停顿也是生活一部分。",
+   "en": "The woman stood up at her station and shook Sam's hand before leaving. She asked him to remember that breaks are also a part of life."
   },
   {
    "prompt_sv": "Sam kom för sent till mötet, men chefen lyssnade förvånat på hans berättelse om tåget. Mötet gick bra ändå, kanske bättre än väntat.",
    "model_sv": "Sam kom sent till mötet, men berättelsen om tåget gjorde att det ändå gick bra.",
-   "zh": "Sam 开会迟到，但火车故事让会议仍顺利。"
+   "zh": "Sam 开会迟到，但火车故事让会议仍顺利。",
+   "en": "Sam was late for the meeting, but the manager listened in amazement to his story about the train. The meeting went well anyway, perhaps better than expected."
   },
   {
    "prompt_sv": "Efter den dagen slutade Sam att alltid ha bråttom och började se människor omkring sig. Ibland är omvägen den viktigaste delen av resan.",
    "model_sv": "Efteråt slutade Sam ha så bråttom; ibland är omvägen resans viktigaste del.",
-   "zh": "此后 Sam 不再总匆忙；有时绕路是旅程最重要部分。"
+   "zh": "此后 Sam 不再总匆忙；有时绕路是旅程最重要部分。",
+   "en": "After that day, Sam stopped always being in a hurry and started seeing people around him. Sometimes the detour is the most important part of the journey."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Tåget stannade mitt på slätten och passagerarna undrade vad som hade hänt.",
    "zh": "火车突然停在平原中央，乘客疑惑发生了什么。",
-   "end": 42.01
+   "end": 42.01,
+   "en": "The train suddenly stopped in the middle of the plain, far from the nearest station or town. The passengers looked at each other questioningly while the conductor disappeared towards the locomotive."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam satt bredvid en lugn äldre kvinna med en korg äpplen i knät.",
    "zh": "Sam 坐在一位抱着苹果篮的平静老妇人旁。",
-   "end": 79.63
+   "end": 79.63,
+   "en": "Sam sat next to an elderly woman who held a basket of apples in her lap. She smiled calmly and said that trains used to stop more often."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Utanför betade kor på ängen, och ingen visste hur länge väntan skulle bli.",
    "zh": "窗外牛在草地吃草，没人知道要等多久。",
-   "end": 118.3
+   "end": 118.3,
+   "en": "Through the window they saw cows grazing in the meadow and a lone oak in the middle of the landscape. No one knew how long they would have to wait there."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Passagerarna började prata, en man spelade gitarr och barnen sjöng med under väntan.",
    "zh": "乘客开始聊天，一人弹吉他，孩子跟唱。",
-   "end": 159.57
+   "end": 159.57,
+   "en": "After a while, the passengers started talking to each other, which rarely happens on regular trips. A man played the guitar and the children sang along."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Kvinnan delade äpplen och berättade om barndomens resor, och Sam glömde sin brådska.",
    "zh": "老妇人分苹果讲童年旅行，Sam 忘了匆忙。",
-   "end": 200.51
+   "end": 200.51,
+   "en": "The woman handed out her apples to everyone in the cart and told them about her childhood travels. Sam listened, completely forgetting his urgency."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam hade stressat till ett viktigt möte, men nu kändes stunden i tåget viktigare.",
    "zh": "Sam 本赶重要会议，现在火车上的时光更重要。",
-   "end": 240.6
+   "end": 240.6,
+   "en": "He had been on his way to an important meeting and felt stressed all morning. Now the meeting suddenly seemed less important than the moment here."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "När tåget rullade igen var några glada, andra besvikna över att gemenskapen skulle upplösas.",
    "zh": "火车再开时有人高兴，有人失望共同体将散。",
-   "end": 286.04
+   "end": 286.04,
+   "en": "When the train finally rolled again, some passengers applauded, but others looked almost disappointed. The community in the carriage would soon dissolve at the station."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Kvinnan tog Sams hand och bad honom minnas att pauser också hör till livet.",
    "zh": "老妇人握 Sam 的手，请他记住停顿也是生活一部分。",
-   "end": 324.42
+   "end": 324.42,
+   "en": "The woman stood up at her station and shook Sam's hand before leaving. She asked him to remember that breaks are also a part of life."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam kom sent till mötet, men berättelsen om tåget gjorde att det ändå gick bra.",
    "zh": "Sam 开会迟到，但火车故事让会议仍顺利。",
-   "end": 367.57
+   "end": 367.57,
+   "en": "Sam was late for the meeting, but the manager listened in amazement to his story about the train. The meeting went well anyway, perhaps better than expected."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Efteråt slutade Sam ha så bråttom; ibland är omvägen resans viktigaste del.",
    "zh": "此后 Sam 不再总匆忙；有时绕路是旅程最重要部分。",
-   "end": 408.96
+   "end": 408.96,
+   "en": "After that day, Sam stopped always being in a hurry and started seeing people around him. Sometimes the detour is the most important part of the journey."
   }
  ]
 }

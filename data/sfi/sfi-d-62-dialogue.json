@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":15.57,"end":24.95,"orig_text":"Hej, jag är sjuk och kan inte arbeta. Vad ska jag göra?","answer_text":"Du ska sjukanmäla dig till din arbetsgivare första dagen. Arbetsgivaren betalar sjuklön de första fjorton dagarna.","zh":"你好，我生病不能工作怎么办？—第一天向雇主请病假，前14天雇主付病假工资。","speaker":"prompt","direction":"sv->sv"},{"start":26.45,"answer_start":37.16,"end":45.34,"orig_text":"Och om jag fortfarande är sjuk efter två veckor?","answer_text":"Då kan du ansöka om sjukpenning hos Försäkringskassan. Du behöver oftast ett läkarintyg.","zh":"两周后还病着呢？—可向社保局申请疾病津贴，通常需医生证明。","speaker":"prompt","direction":"sv->sv"},{"start":46.84,"answer_start":56.45,"end":65.23,"orig_text":"Hur ansöker jag om föräldrapenning?","answer_text":"Du ansöker på vår webbplats med BankID när barnet är fött. Du kan också ringa oss om du behöver hjälp.","zh":"怎样申请父母津贴？—孩子出生后用 BankID 在网站申请，需要帮助也可打电话。","speaker":"prompt","direction":"sv->sv"},{"start":66.73,"answer_start":74.65,"end":81.06,"orig_text":"När kommer barnbidraget?","answer_text":"Barnbidraget betalas ut den tjugonde varje månad till den förälder som ni har anmält.","zh":"儿童津贴何时发？—每月20日发给你们登记的那位家长。","speaker":"prompt","direction":"sv->sv"},{"start":82.56,"answer_start":94.31,"end":99.68,"orig_text":"Mitt barn är sjukt och jag måste stanna hemma från jobbet.","answer_text":"Då kan du ansöka om ersättning för vård av barn, så kallad vab.","zh":"我孩子病了，我必须在家不上班。—可申请照顾病孩补助，叫 vab。","speaker":"prompt","direction":"sv->sv"},{"start":101.18,"answer_start":117.4,"end":125.77,"orig_text":"Jag har fått ett beslut som jag inte förstår. Kan någon förklara?","answer_text":"Ja, ring oss så förklarar handläggaren beslutet. Om du tycker att det är fel kan du begära omprövning.","zh":"我收到看不懂的决定，能有人解释吗？—打电话来，经办人会解释；觉得错了可要求复核。","speaker":"prompt","direction":"sv->sv"},{"start":127.27,"answer_start":137.98,"end":145.9,"orig_text":"Varför har jag fått mindre pengar den här månaden?","answer_text":"Det kan bero på att du arbetade färre dagar. Vi kan titta på din utbetalning tillsammans.","zh":"为什么这个月钱少了？—可能因为你工作天数少，我们一起查看。","speaker":"prompt","direction":"sv->sv"},{"start":147.4,"answer_start":157.59,"end":164.19,"orig_text":"Behöver jag meddela om jag börjar arbeta igen?","answer_text":"Ja, du ska alltid meddela ändringar, annars kan du bli tvungen att betala tillbaka pengar.","zh":"我重新上班要通知吗？—要，变化都要通知，否则可能要退钱。","speaker":"prompt","direction":"sv->sv"},{"start":165.69,"answer_start":175.04,"end":181.3,"orig_text":"Kan jag få information på mitt språk?","answer_text":"Vi har information på flera språk på webbplatsen, och du kan få tolk i telefon.","zh":"能用我的语言提供信息吗？—网站有多种语言信息，电话里可约翻译。","speaker":"prompt","direction":"sv->sv"},{"start":182.8,"answer_start":193.18,"end":200.09,"orig_text":"Tack, då ansöker jag på nätet i kväll.","answer_text":"Bra. Spara bekräftelsen som du får, så vet du att ansökan har kommit in.","zh":"谢谢，我今晚网上申请。—好，保存确认信息，证明申请已提交。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-62-dialogue",
+ "episode": 62,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在社保局 Försäkringskassan",
+ "title_sv": "Hos Försäkringskassan",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-62-dialogue.mp3",
+ "duration": 202.06,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag är sjuk och kan inte arbeta. Vad ska jag göra?",
+   "model_sv": "Du ska sjukanmäla dig till din arbetsgivare första dagen. Arbetsgivaren betalar sjuklön de första fjorton dagarna.",
+   "zh": "你好，我生病不能工作怎么办？—第一天向雇主请病假，前14天雇主付病假工资。",
+   "en": "Hi, I'm sick and can't work. What should I do? — You must report sick to your employer on the first day. The employer pays sick pay for the first fourteen days."
+  },
+  {
+   "prompt_sv": "Och om jag fortfarande är sjuk efter två veckor?",
+   "model_sv": "Då kan du ansöka om sjukpenning hos Försäkringskassan. Du behöver oftast ett läkarintyg.",
+   "zh": "两周后还病着呢？—可向社保局申请疾病津贴，通常需医生证明。",
+   "en": "And if I'm still sick after two weeks? — Then you can apply for sickness benefit from the Swedish Social Insurance Agency. You usually need a medical certificate."
+  },
+  {
+   "prompt_sv": "Hur ansöker jag om föräldrapenning?",
+   "model_sv": "Du ansöker på vår webbplats med BankID när barnet är fött. Du kan också ringa oss om du behöver hjälp.",
+   "zh": "怎样申请父母津贴？—孩子出生后用 BankID 在网站申请，需要帮助也可打电话。",
+   "en": "How do I apply for parental allowance? — You apply on our website with BankID when the child is born. You can also call us if you need help."
+  },
+  {
+   "prompt_sv": "När kommer barnbidraget?",
+   "model_sv": "Barnbidraget betalas ut den tjugonde varje månad till den förälder som ni har anmält.",
+   "zh": "儿童津贴何时发？—每月20日发给你们登记的那位家长。",
+   "en": "When does the child benefit come? — The child allowance is paid on the twentieth of each month to the parent you have registered."
+  },
+  {
+   "prompt_sv": "Mitt barn är sjukt och jag måste stanna hemma från jobbet.",
+   "model_sv": "Då kan du ansöka om ersättning för vård av barn, så kallad vab.",
+   "zh": "我孩子病了，我必须在家不上班。—可申请照顾病孩补助，叫 vab。",
+   "en": "My child is sick and I have to stay home from work. — Then you can apply for compensation for child care, so-called vab."
+  },
+  {
+   "prompt_sv": "Jag har fått ett beslut som jag inte förstår. Kan någon förklara?",
+   "model_sv": "Ja, ring oss så förklarar handläggaren beslutet. Om du tycker att det är fel kan du begära omprövning.",
+   "zh": "我收到看不懂的决定，能有人解释吗？—打电话来，经办人会解释；觉得错了可要求复核。",
+   "en": "I have received a decision that I do not understand. Can someone explain? — Yes, call us and the administrator will explain the decision. If you think it is wrong, you can request a reconsideration."
+  },
+  {
+   "prompt_sv": "Varför har jag fått mindre pengar den här månaden?",
+   "model_sv": "Det kan bero på att du arbetade färre dagar. Vi kan titta på din utbetalning tillsammans.",
+   "zh": "为什么这个月钱少了？—可能因为你工作天数少，我们一起查看。",
+   "en": "Why have I received less money this month? — It could be because you worked fewer days. We can look at your payout together."
+  },
+  {
+   "prompt_sv": "Behöver jag meddela om jag börjar arbeta igen?",
+   "model_sv": "Ja, du ska alltid meddela ändringar, annars kan du bli tvungen att betala tillbaka pengar.",
+   "zh": "我重新上班要通知吗？—要，变化都要通知，否则可能要退钱。",
+   "en": "Do I need to notify if I start work again? — Yes, you must always notify us of changes, otherwise you may have to pay back money."
+  },
+  {
+   "prompt_sv": "Kan jag få information på mitt språk?",
+   "model_sv": "Vi har information på flera språk på webbplatsen, och du kan få tolk i telefon.",
+   "zh": "能用我的语言提供信息吗？—网站有多种语言信息，电话里可约翻译。",
+   "en": "Can I get information in my language? — We have information in several languages on the website, and you can get an interpreter on the phone."
+  },
+  {
+   "prompt_sv": "Tack, då ansöker jag på nätet i kväll.",
+   "model_sv": "Bra. Spara bekräftelsen som du får, så vet du att ansökan har kommit in.",
+   "zh": "谢谢，我今晚网上申请。—好，保存确认信息，证明申请已提交。",
+   "en": "Thanks, I'll apply online tonight. — Good. Save the confirmation you receive, so you know the application has been received."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag är sjuk och kan inte arbeta. Vad ska jag göra?",
+   "answer_start": 15.57,
+   "answer_lang": "sv",
+   "answer_text": "Du ska sjukanmäla dig till din arbetsgivare första dagen. Arbetsgivaren betalar sjuklön de första fjorton dagarna.",
+   "zh": "你好，我生病不能工作怎么办？—第一天向雇主请病假，前14天雇主付病假工资。",
+   "end": 24.95,
+   "en": "Hi, I'm sick and can't work. What should I do? — You must report sick to your employer on the first day. The employer pays sick pay for the first fourteen days."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.45,
+   "orig_lang": "sv",
+   "orig_text": "Och om jag fortfarande är sjuk efter två veckor?",
+   "answer_start": 37.16,
+   "answer_lang": "sv",
+   "answer_text": "Då kan du ansöka om sjukpenning hos Försäkringskassan. Du behöver oftast ett läkarintyg.",
+   "zh": "两周后还病着呢？—可向社保局申请疾病津贴，通常需医生证明。",
+   "end": 45.34,
+   "en": "And if I'm still sick after two weeks? — Then you can apply for sickness benefit from the Swedish Social Insurance Agency. You usually need a medical certificate."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.84,
+   "orig_lang": "sv",
+   "orig_text": "Hur ansöker jag om föräldrapenning?",
+   "answer_start": 56.45,
+   "answer_lang": "sv",
+   "answer_text": "Du ansöker på vår webbplats med BankID när barnet är fött. Du kan också ringa oss om du behöver hjälp.",
+   "zh": "怎样申请父母津贴？—孩子出生后用 BankID 在网站申请，需要帮助也可打电话。",
+   "end": 65.23,
+   "en": "How do I apply for parental allowance? — You apply on our website with BankID when the child is born. You can also call us if you need help."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.73,
+   "orig_lang": "sv",
+   "orig_text": "När kommer barnbidraget?",
+   "answer_start": 74.65,
+   "answer_lang": "sv",
+   "answer_text": "Barnbidraget betalas ut den tjugonde varje månad till den förälder som ni har anmält.",
+   "zh": "儿童津贴何时发？—每月20日发给你们登记的那位家长。",
+   "end": 81.06,
+   "en": "When does the child benefit come? — The child allowance is paid on the twentieth of each month to the parent you have registered."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 82.56,
+   "orig_lang": "sv",
+   "orig_text": "Mitt barn är sjukt och jag måste stanna hemma från jobbet.",
+   "answer_start": 94.31,
+   "answer_lang": "sv",
+   "answer_text": "Då kan du ansöka om ersättning för vård av barn, så kallad vab.",
+   "zh": "我孩子病了，我必须在家不上班。—可申请照顾病孩补助，叫 vab。",
+   "end": 99.68,
+   "en": "My child is sick and I have to stay home from work. — Then you can apply for compensation for child care, so-called vab."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.18,
+   "orig_lang": "sv",
+   "orig_text": "Jag har fått ett beslut som jag inte förstår. Kan någon förklara?",
+   "answer_start": 117.4,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ring oss så förklarar handläggaren beslutet. Om du tycker att det är fel kan du begära omprövning.",
+   "zh": "我收到看不懂的决定，能有人解释吗？—打电话来，经办人会解释；觉得错了可要求复核。",
+   "end": 125.77,
+   "en": "I have received a decision that I do not understand. Can someone explain? — Yes, call us and the administrator will explain the decision. If you think it is wrong, you can request a reconsideration."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 127.27,
+   "orig_lang": "sv",
+   "orig_text": "Varför har jag fått mindre pengar den här månaden?",
+   "answer_start": 137.98,
+   "answer_lang": "sv",
+   "answer_text": "Det kan bero på att du arbetade färre dagar. Vi kan titta på din utbetalning tillsammans.",
+   "zh": "为什么这个月钱少了？—可能因为你工作天数少，我们一起查看。",
+   "end": 145.9,
+   "en": "Why have I received less money this month? — It could be because you worked fewer days. We can look at your payout together."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.4,
+   "orig_lang": "sv",
+   "orig_text": "Behöver jag meddela om jag börjar arbeta igen?",
+   "answer_start": 157.59,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du ska alltid meddela ändringar, annars kan du bli tvungen att betala tillbaka pengar.",
+   "zh": "我重新上班要通知吗？—要，变化都要通知，否则可能要退钱。",
+   "end": 164.19,
+   "en": "Do I need to notify if I start work again? — Yes, you must always notify us of changes, otherwise you may have to pay back money."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 165.69,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få information på mitt språk?",
+   "answer_start": 175.04,
+   "answer_lang": "sv",
+   "answer_text": "Vi har information på flera språk på webbplatsen, och du kan få tolk i telefon.",
+   "zh": "能用我的语言提供信息吗？—网站有多种语言信息，电话里可约翻译。",
+   "end": 181.3,
+   "en": "Can I get information in my language? — We have information in several languages on the website, and you can get an interpreter on the phone."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 182.8,
+   "orig_lang": "sv",
+   "orig_text": "Tack, då ansöker jag på nätet i kväll.",
+   "answer_start": 193.18,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Spara bekräftelsen som du får, så vet du att ansökan har kommit in.",
+   "zh": "谢谢，我今晚网上申请。—好，保存确认信息，证明申请已提交。",
+   "end": 200.09,
+   "en": "Thanks, I'll apply online tonight. — Good. Save the confirmation you receive, so you know the application has been received."
+  }
+ ]
+}

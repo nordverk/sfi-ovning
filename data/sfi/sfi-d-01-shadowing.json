@@ -1,1 +1,254 @@
-{"timeline":[{"start":0.0,"answer_start":10.13,"end":15.1,"orig_text":"Jag arbetar i en mataffär och börjar klockan sju på morgonen.","answer_text":"Jag arbetar i en mataffär och börjar klockan sju på morgonen.","zh":"我在食品店工作，早上七点上班。","speaker":"prompt","direction":"sv->sv"},{"start":16.6,"answer_start":25.87,"end":30.43,"orig_text":"På rasten brukar jag dricka kaffe och prata med mina kollegor.","answer_text":"På rasten brukar jag dricka kaffe och prata med mina kollegor.","zh":"休息时我常喝咖啡，和同事聊天。","speaker":"prompt","direction":"sv->sv"},{"start":31.93,"answer_start":40.6,"end":44.78,"orig_text":"I morgon ska jag träffa min chef och prata om mitt schema.","answer_text":"I morgon ska jag träffa min chef och prata om mitt schema.","zh":"明天我要见老板，谈我的排班。","speaker":"prompt","direction":"sv->sv"},{"start":46.28,"answer_start":56.97,"end":62.32,"orig_text":"Om jag blir sjuk måste jag ringa och sjukanmäla mig före klockan sex.","answer_text":"Om jag blir sjuk måste jag ringa och sjukanmäla mig före klockan sex.","zh":"如果生病，我必须在六点前打电话请病假。","speaker":"prompt","direction":"sv->sv"},{"start":63.82,"answer_start":73.55,"end":78.47,"orig_text":"Det är viktigt att komma i tid, annars blir de andra stressade.","answer_text":"Det är viktigt att komma i tid, annars blir de andra stressade.","zh":"准时很重要，不然其他人会很紧张。","speaker":"prompt","direction":"sv->sv"},{"start":79.97,"answer_start":88.43,"end":92.56,"orig_text":"Efter jobbet hämtar jag barnen och lagar middag hemma.","answer_text":"Efter jobbet hämtar jag barnen och lagar middag hemma.","zh":"下班后我接孩子，在家做晚饭。","speaker":"prompt","direction":"sv->sv"},{"start":94.06,"answer_start":103.89,"end":108.76,"orig_text":"På helgen brukar vi handla, städa och vila lite grann.","answer_text":"På helgen brukar vi handla, städa och vila lite grann.","zh":"周末我们通常购物、打扫、休息一下。","speaker":"prompt","direction":"sv->sv"},{"start":110.26,"answer_start":119.94,"end":124.69,"orig_text":"Jag tycker om mitt jobb eftersom jag träffar många trevliga kunder.","answer_text":"Jag tycker om mitt jobb eftersom jag träffar många trevliga kunder.","zh":"我喜欢我的工作，因为能遇到很多友好的顾客。","speaker":"prompt","direction":"sv->sv"},{"start":126.19,"answer_start":135.77,"end":140.4,"orig_text":"Ibland är det mycket att göra, men vi hjälper varandra.","answer_text":"Ibland är det mycket att göra, men vi hjälper varandra.","zh":"有时很忙，但我们互相帮助。","speaker":"prompt","direction":"sv->sv"},{"start":141.9,"answer_start":151.93,"end":156.66,"orig_text":"Nästa vecka ska jag gå en kurs för att lära mig mer om arbetet.","answer_text":"Nästa vecka ska jag gå en kurs för att lära mig mer om arbetet.","zh":"下周我要上培训课，多了解工作。","speaker":"prompt","direction":"sv->sv"},{"start":158.16,"answer_start":168.04,"end":172.55,"orig_text":"Jag vill bli bättre på svenska så att jag kan prata mer med kunderna.","answer_text":"Jag vill bli bättre på svenska så att jag kan prata mer med kunderna.","zh":"我想瑞典语更好，能多和顾客交流。","speaker":"prompt","direction":"sv->sv"},{"start":174.05,"answer_start":183.38,"end":188.01,"orig_text":"När jag kommer hem är jag trött, men jag är nöjd med dagen.","answer_text":"När jag kommer hem är jag trött, men jag är nöjd med dagen.","zh":"回家时我很累，但对这一天满意。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-01-shadowing",
+ "episode": 1,
+ "mode": "shadowing",
+ "title_zh": "跟读：日常与工作",
+ "title_sv": "Vardag och arbete",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-01-shadowing.mp3",
+ "duration": 190.06,
+ "turns": [
+  {
+   "prompt_sv": "Jag arbetar i en mataffär och börjar klockan sju på morgonen.",
+   "model_sv": "Jag arbetar i en mataffär och börjar klockan sju på morgonen.",
+   "zh": "我在食品店工作，早上七点上班。",
+   "en": "I work in a grocery store and start at seven in the morning."
+  },
+  {
+   "prompt_sv": "På rasten brukar jag dricka kaffe och prata med mina kollegor.",
+   "model_sv": "På rasten brukar jag dricka kaffe och prata med mina kollegor.",
+   "zh": "休息时我常喝咖啡，和同事聊天。",
+   "en": "During the break, I usually drink coffee and talk to my colleagues."
+  },
+  {
+   "prompt_sv": "I morgon ska jag träffa min chef och prata om mitt schema.",
+   "model_sv": "I morgon ska jag träffa min chef och prata om mitt schema.",
+   "zh": "明天我要见老板，谈我的排班。",
+   "en": "Tomorrow I will meet with my boss and talk about my schedule."
+  },
+  {
+   "prompt_sv": "Om jag blir sjuk måste jag ringa och sjukanmäla mig före klockan sex.",
+   "model_sv": "Om jag blir sjuk måste jag ringa och sjukanmäla mig före klockan sex.",
+   "zh": "如果生病，我必须在六点前打电话请病假。",
+   "en": "If I get sick, I have to call and report in sick before six o'clock."
+  },
+  {
+   "prompt_sv": "Det är viktigt att komma i tid, annars blir de andra stressade.",
+   "model_sv": "Det är viktigt att komma i tid, annars blir de andra stressade.",
+   "zh": "准时很重要，不然其他人会很紧张。",
+   "en": "It is important to arrive on time, otherwise the others will be stressed."
+  },
+  {
+   "prompt_sv": "Efter jobbet hämtar jag barnen och lagar middag hemma.",
+   "model_sv": "Efter jobbet hämtar jag barnen och lagar middag hemma.",
+   "zh": "下班后我接孩子，在家做晚饭。",
+   "en": "After work I pick up the kids and cook dinner at home."
+  },
+  {
+   "prompt_sv": "På helgen brukar vi handla, städa och vila lite grann.",
+   "model_sv": "På helgen brukar vi handla, städa och vila lite grann.",
+   "zh": "周末我们通常购物、打扫、休息一下。",
+   "en": "At the weekend we usually shop, clean and rest a bit."
+  },
+  {
+   "prompt_sv": "Jag tycker om mitt jobb eftersom jag träffar många trevliga kunder.",
+   "model_sv": "Jag tycker om mitt jobb eftersom jag träffar många trevliga kunder.",
+   "zh": "我喜欢我的工作，因为能遇到很多友好的顾客。",
+   "en": "I enjoy my job because I meet many nice customers."
+  },
+  {
+   "prompt_sv": "Ibland är det mycket att göra, men vi hjälper varandra.",
+   "model_sv": "Ibland är det mycket att göra, men vi hjälper varandra.",
+   "zh": "有时很忙，但我们互相帮助。",
+   "en": "Sometimes there is a lot to do, but we help each other."
+  },
+  {
+   "prompt_sv": "Nästa vecka ska jag gå en kurs för att lära mig mer om arbetet.",
+   "model_sv": "Nästa vecka ska jag gå en kurs för att lära mig mer om arbetet.",
+   "zh": "下周我要上培训课，多了解工作。",
+   "en": "Next week I will attend a course to learn more about the work."
+  },
+  {
+   "prompt_sv": "Jag vill bli bättre på svenska så att jag kan prata mer med kunderna.",
+   "model_sv": "Jag vill bli bättre på svenska så att jag kan prata mer med kunderna.",
+   "zh": "我想瑞典语更好，能多和顾客交流。",
+   "en": "I want to improve my Swedish so that I can talk more with customers."
+  },
+  {
+   "prompt_sv": "När jag kommer hem är jag trött, men jag är nöjd med dagen.",
+   "model_sv": "När jag kommer hem är jag trött, men jag är nöjd med dagen.",
+   "zh": "回家时我很累，但对这一天满意。",
+   "en": "When I get home I'm tired, but I'm happy with the day."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag arbetar i en mataffär och börjar klockan sju på morgonen.",
+   "answer_start": 10.13,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar i en mataffär och börjar klockan sju på morgonen.",
+   "zh": "我在食品店工作，早上七点上班。",
+   "end": 15.1,
+   "en": "I work in a grocery store and start at seven in the morning."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.6,
+   "orig_lang": "sv",
+   "orig_text": "På rasten brukar jag dricka kaffe och prata med mina kollegor.",
+   "answer_start": 25.87,
+   "answer_lang": "sv",
+   "answer_text": "På rasten brukar jag dricka kaffe och prata med mina kollegor.",
+   "zh": "休息时我常喝咖啡，和同事聊天。",
+   "end": 30.43,
+   "en": "During the break, I usually drink coffee and talk to my colleagues."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.93,
+   "orig_lang": "sv",
+   "orig_text": "I morgon ska jag träffa min chef och prata om mitt schema.",
+   "answer_start": 40.6,
+   "answer_lang": "sv",
+   "answer_text": "I morgon ska jag träffa min chef och prata om mitt schema.",
+   "zh": "明天我要见老板，谈我的排班。",
+   "end": 44.78,
+   "en": "Tomorrow I will meet with my boss and talk about my schedule."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.28,
+   "orig_lang": "sv",
+   "orig_text": "Om jag blir sjuk måste jag ringa och sjukanmäla mig före klockan sex.",
+   "answer_start": 56.97,
+   "answer_lang": "sv",
+   "answer_text": "Om jag blir sjuk måste jag ringa och sjukanmäla mig före klockan sex.",
+   "zh": "如果生病，我必须在六点前打电话请病假。",
+   "end": 62.32,
+   "en": "If I get sick, I have to call and report in sick before six o'clock."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.82,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att komma i tid, annars blir de andra stressade.",
+   "answer_start": 73.55,
+   "answer_lang": "sv",
+   "answer_text": "Det är viktigt att komma i tid, annars blir de andra stressade.",
+   "zh": "准时很重要，不然其他人会很紧张。",
+   "end": 78.47,
+   "en": "It is important to arrive on time, otherwise the others will be stressed."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.97,
+   "orig_lang": "sv",
+   "orig_text": "Efter jobbet hämtar jag barnen och lagar middag hemma.",
+   "answer_start": 88.43,
+   "answer_lang": "sv",
+   "answer_text": "Efter jobbet hämtar jag barnen och lagar middag hemma.",
+   "zh": "下班后我接孩子，在家做晚饭。",
+   "end": 92.56,
+   "en": "After work I pick up the kids and cook dinner at home."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 94.06,
+   "orig_lang": "sv",
+   "orig_text": "På helgen brukar vi handla, städa och vila lite grann.",
+   "answer_start": 103.89,
+   "answer_lang": "sv",
+   "answer_text": "På helgen brukar vi handla, städa och vila lite grann.",
+   "zh": "周末我们通常购物、打扫、休息一下。",
+   "end": 108.76,
+   "en": "At the weekend we usually shop, clean and rest a bit."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.26,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker om mitt jobb eftersom jag träffar många trevliga kunder.",
+   "answer_start": 119.94,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker om mitt jobb eftersom jag träffar många trevliga kunder.",
+   "zh": "我喜欢我的工作，因为能遇到很多友好的顾客。",
+   "end": 124.69,
+   "en": "I enjoy my job because I meet many nice customers."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 126.19,
+   "orig_lang": "sv",
+   "orig_text": "Ibland är det mycket att göra, men vi hjälper varandra.",
+   "answer_start": 135.77,
+   "answer_lang": "sv",
+   "answer_text": "Ibland är det mycket att göra, men vi hjälper varandra.",
+   "zh": "有时很忙，但我们互相帮助。",
+   "end": 140.4,
+   "en": "Sometimes there is a lot to do, but we help each other."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 141.9,
+   "orig_lang": "sv",
+   "orig_text": "Nästa vecka ska jag gå en kurs för att lära mig mer om arbetet.",
+   "answer_start": 151.93,
+   "answer_lang": "sv",
+   "answer_text": "Nästa vecka ska jag gå en kurs för att lära mig mer om arbetet.",
+   "zh": "下周我要上培训课，多了解工作。",
+   "end": 156.66,
+   "en": "Next week I will attend a course to learn more about the work."
+  },
+  {
+   "turn": 11,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 158.16,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill bli bättre på svenska så att jag kan prata mer med kunderna.",
+   "answer_start": 168.04,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill bli bättre på svenska så att jag kan prata mer med kunderna.",
+   "zh": "我想瑞典语更好，能多和顾客交流。",
+   "end": 172.55,
+   "en": "I want to improve my Swedish so that I can talk more with customers."
+  },
+  {
+   "turn": 12,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 174.05,
+   "orig_lang": "sv",
+   "orig_text": "När jag kommer hem är jag trött, men jag är nöjd med dagen.",
+   "answer_start": 183.38,
+   "answer_lang": "sv",
+   "answer_text": "När jag kommer hem är jag trött, men jag är nöjd med dagen.",
+   "zh": "回家时我很累，但对这一天满意。",
+   "end": 188.01,
+   "en": "When I get home I'm tired, but I'm happy with the day."
+  }
+ ]
+}

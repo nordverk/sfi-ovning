@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.71,"end":15.13,"orig_text":"Hej Anna, jag skriver för att säga upp min anställning.","answer_text":"Hej Anna, jag skriver för att säga upp min anställning.","zh":"你好Anna，我写信辞职。","speaker":"prompt","direction":"sv->sv"},{"start":16.63,"answer_start":26.14,"end":30.31,"orig_text":"Min sista arbetsdag blir den trettionde juni.","answer_text":"Min sista arbetsdag blir den trettionde juni.","zh":"我最后工作日是6月30日。","speaker":"prompt","direction":"sv->sv"},{"start":31.81,"answer_start":40.45,"end":43.98,"orig_text":"Jag har fått ett nytt jobb närmare mitt hem.","answer_text":"Jag har fått ett nytt jobb närmare mitt hem.","zh":"我找到了离家更近的新工作。","speaker":"prompt","direction":"sv->sv"},{"start":45.48,"answer_start":54.12,"end":58.01,"orig_text":"Tack för den här tiden och allt jag har lärt mig.","answer_text":"Tack för den här tiden och allt jag har lärt mig.","zh":"感谢这段时间和我学到的一切。","speaker":"prompt","direction":"sv->sv"},{"start":59.51,"answer_start":69.01,"end":72.9,"orig_text":"Jag hjälper gärna till att lära upp min ersättare.","answer_text":"Jag hjälper gärna till att lära upp min ersättare.","zh":"我乐意培训接替我的人。","speaker":"prompt","direction":"sv->sv"},{"start":74.4,"answer_start":84.48,"end":89.02,"orig_text":"Kan vi träffas nästa vecka och planera överlämningen?","answer_text":"Kan vi träffas nästa vecka och planera överlämningen?","zh":"下周能见面计划交接吗？","speaker":"prompt","direction":"sv->sv"},{"start":90.52,"answer_start":101.0,"end":105.54,"orig_text":"Jag lämnar tillbaka nycklar och passerkort sista dagen.","answer_text":"Jag lämnar tillbaka nycklar och passerkort sista dagen.","zh":"最后一天我归还钥匙和门卡。","speaker":"prompt","direction":"sv->sv"},{"start":107.04,"answer_start":116.66,"end":120.67,"orig_text":"Vänligen bekräfta att du har fått min uppsägning.","answer_text":"Vänligen bekräfta att du har fått min uppsägning.","zh":"请确认收到我的辞职信。","speaker":"prompt","direction":"sv->sv"},{"start":122.17,"answer_start":130.75,"end":134.09,"orig_text":"Jag önskar er lycka till i framtiden.","answer_text":"Jag önskar er lycka till i framtiden.","zh":"祝你们将来一切顺利。","speaker":"prompt","direction":"sv->sv"},{"start":135.59,"answer_start":144.86,"end":148.89,"orig_text":"Med vänliga hälsningar, Maria Svensson.","answer_text":"Med vänliga hälsningar, Maria Svensson.","zh":"此致，Maria Svensson。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-22-dictation",
+ "episode": 22,
+ "mode": "dictation",
+ "title_zh": "听写：辞职邮件",
+ "title_sv": "Mejl om uppsägning",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-22-dictation.mp3",
+ "duration": 150.86,
+ "turns": [
+  {
+   "prompt_sv": "Hej Anna, jag skriver för att säga upp min anställning.",
+   "model_sv": "Hej Anna, jag skriver för att säga upp min anställning.",
+   "zh": "你好Anna，我写信辞职。",
+   "en": "Hi Anna, I am writing to terminate my employment."
+  },
+  {
+   "prompt_sv": "Min sista arbetsdag blir den trettionde juni.",
+   "model_sv": "Min sista arbetsdag blir den trettionde juni.",
+   "zh": "我最后工作日是6月30日。",
+   "en": "My last day of work will be the thirtieth of June."
+  },
+  {
+   "prompt_sv": "Jag har fått ett nytt jobb närmare mitt hem.",
+   "model_sv": "Jag har fått ett nytt jobb närmare mitt hem.",
+   "zh": "我找到了离家更近的新工作。",
+   "en": "I got a new job closer to my home."
+  },
+  {
+   "prompt_sv": "Tack för den här tiden och allt jag har lärt mig.",
+   "model_sv": "Tack för den här tiden och allt jag har lärt mig.",
+   "zh": "感谢这段时间和我学到的一切。",
+   "en": "Thank you for this time and all I have learned."
+  },
+  {
+   "prompt_sv": "Jag hjälper gärna till att lära upp min ersättare.",
+   "model_sv": "Jag hjälper gärna till att lära upp min ersättare.",
+   "zh": "我乐意培训接替我的人。",
+   "en": "I am happy to help train my replacement."
+  },
+  {
+   "prompt_sv": "Kan vi träffas nästa vecka och planera överlämningen?",
+   "model_sv": "Kan vi träffas nästa vecka och planera överlämningen?",
+   "zh": "下周能见面计划交接吗？",
+   "en": "Can we meet next week and plan the handover?"
+  },
+  {
+   "prompt_sv": "Jag lämnar tillbaka nycklar och passerkort sista dagen.",
+   "model_sv": "Jag lämnar tillbaka nycklar och passerkort sista dagen.",
+   "zh": "最后一天我归还钥匙和门卡。",
+   "en": "I return the keys and access card on the last day."
+  },
+  {
+   "prompt_sv": "Vänligen bekräfta att du har fått min uppsägning.",
+   "model_sv": "Vänligen bekräfta att du har fått min uppsägning.",
+   "zh": "请确认收到我的辞职信。",
+   "en": "Please confirm that you have received my resignation."
+  },
+  {
+   "prompt_sv": "Jag önskar er lycka till i framtiden.",
+   "model_sv": "Jag önskar er lycka till i framtiden.",
+   "zh": "祝你们将来一切顺利。",
+   "en": "I wish you the best of luck in the future."
+  },
+  {
+   "prompt_sv": "Med vänliga hälsningar, Maria Svensson.",
+   "model_sv": "Med vänliga hälsningar, Maria Svensson.",
+   "zh": "此致，Maria Svensson。",
+   "en": "Best regards, Maria Svensson."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej Anna, jag skriver för att säga upp min anställning.",
+   "answer_start": 10.71,
+   "answer_lang": "sv",
+   "answer_text": "Hej Anna, jag skriver för att säga upp min anställning.",
+   "zh": "你好Anna，我写信辞职。",
+   "end": 15.13,
+   "en": "Hi Anna, I am writing to terminate my employment."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.63,
+   "orig_lang": "sv",
+   "orig_text": "Min sista arbetsdag blir den trettionde juni.",
+   "answer_start": 26.14,
+   "answer_lang": "sv",
+   "answer_text": "Min sista arbetsdag blir den trettionde juni.",
+   "zh": "我最后工作日是6月30日。",
+   "end": 30.31,
+   "en": "My last day of work will be the thirtieth of June."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.81,
+   "orig_lang": "sv",
+   "orig_text": "Jag har fått ett nytt jobb närmare mitt hem.",
+   "answer_start": 40.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag har fått ett nytt jobb närmare mitt hem.",
+   "zh": "我找到了离家更近的新工作。",
+   "end": 43.98,
+   "en": "I got a new job closer to my home."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.48,
+   "orig_lang": "sv",
+   "orig_text": "Tack för den här tiden och allt jag har lärt mig.",
+   "answer_start": 54.12,
+   "answer_lang": "sv",
+   "answer_text": "Tack för den här tiden och allt jag har lärt mig.",
+   "zh": "感谢这段时间和我学到的一切。",
+   "end": 58.01,
+   "en": "Thank you for this time and all I have learned."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.51,
+   "orig_lang": "sv",
+   "orig_text": "Jag hjälper gärna till att lära upp min ersättare.",
+   "answer_start": 69.01,
+   "answer_lang": "sv",
+   "answer_text": "Jag hjälper gärna till att lära upp min ersättare.",
+   "zh": "我乐意培训接替我的人。",
+   "end": 72.9,
+   "en": "I am happy to help train my replacement."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.4,
+   "orig_lang": "sv",
+   "orig_text": "Kan vi träffas nästa vecka och planera överlämningen?",
+   "answer_start": 84.48,
+   "answer_lang": "sv",
+   "answer_text": "Kan vi träffas nästa vecka och planera överlämningen?",
+   "zh": "下周能见面计划交接吗？",
+   "end": 89.02,
+   "en": "Can we meet next week and plan the handover?"
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.52,
+   "orig_lang": "sv",
+   "orig_text": "Jag lämnar tillbaka nycklar och passerkort sista dagen.",
+   "answer_start": 101.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag lämnar tillbaka nycklar och passerkort sista dagen.",
+   "zh": "最后一天我归还钥匙和门卡。",
+   "end": 105.54,
+   "en": "I return the keys and access card on the last day."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.04,
+   "orig_lang": "sv",
+   "orig_text": "Vänligen bekräfta att du har fått min uppsägning.",
+   "answer_start": 116.66,
+   "answer_lang": "sv",
+   "answer_text": "Vänligen bekräfta att du har fått min uppsägning.",
+   "zh": "请确认收到我的辞职信。",
+   "end": 120.67,
+   "en": "Please confirm that you have received my resignation."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.17,
+   "orig_lang": "sv",
+   "orig_text": "Jag önskar er lycka till i framtiden.",
+   "answer_start": 130.75,
+   "answer_lang": "sv",
+   "answer_text": "Jag önskar er lycka till i framtiden.",
+   "zh": "祝你们将来一切顺利。",
+   "end": 134.09,
+   "en": "I wish you the best of luck in the future."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.59,
+   "orig_lang": "sv",
+   "orig_text": "Med vänliga hälsningar, Maria Svensson.",
+   "answer_start": 144.86,
+   "answer_lang": "sv",
+   "answer_text": "Med vänliga hälsningar, Maria Svensson.",
+   "zh": "此致，Maria Svensson。",
+   "end": 148.89,
+   "en": "Best regards, Maria Svensson."
+  }
+ ]
+}

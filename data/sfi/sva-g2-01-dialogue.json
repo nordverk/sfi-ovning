@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vad tycker du om läxor efter skolan, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
    "model_sv": "När det gäller läxor efter skolan finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
-   "zh": "问：如何看待课后作业的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待课后作业的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "What do you think about homework after school, and what advantages or disadvantages do you see for people of different ages and life situations today? — When it comes to homework after school, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "prompt_sv": "Hur påverkar betyg i tidig ålder människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
    "model_sv": "Jag anser att betyg i tidig ålder kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
-   "zh": "问：低龄成绩如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：低龄成绩如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "How do grades at an early age affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — I believe that grades at an early age require clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "prompt_sv": "Vissa menar att mobiltelefoner i klassrummet främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
    "model_sv": "Trots att mobiltelefoner i klassrummet ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
-   "zh": "问：课堂手机是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：课堂手机是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "Some believe that cell phones in the classroom are primarily the individual's responsibility, while others require political decisions. How do you view that contradiction in the debate? — Although mobile phones in the classroom are often described as a problem, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "prompt_sv": "Vilka konsekvenser kan gratis skolmat för alla få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
    "model_sv": "Till exempel kan gratis skolmat för alla påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
-   "zh": "问：全免费校餐的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：全免费校餐的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "What are the long-term consequences of free school meals for all, and how can we avoid some groups being hit harder than others? — For example, free school meals for all can affect both finances and security, showing that the issue is more complicated than it first appears."
   },
   {
    "prompt_sv": "Är distansundervisning på gymnasiet en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
    "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar distansundervisning på gymnasiet, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
-   "zh": "问：高中远程教学关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：高中远程教学关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "Is distance education at upper secondary school a matter of freedom or responsibility, and where should the line be drawn between the individual's choice and society's rules? — In summary, we need to balance freedom and responsibility when we discuss distance learning in upper secondary school, because all people have different needs, resources and conditions in life."
   },
   {
    "prompt_sv": "Hur kan stöd till elever med svårigheter förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
    "model_sv": "Å andra sidan kan stöd till elever med svårigheter leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
-   "zh": "问：如何改善困难学生支持而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善困难学生支持而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "How can support for students with difficulties be improved without the costs becoming too high for taxpayers or for those with little resources in everyday life? — On the other hand, support for students with difficulties can lead to injustice if certain groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "prompt_sv": "Vad säger forskningen om lärare med olika bakgrund, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
    "model_sv": "Dessutom är det viktigt att fråga dem som berörs av lärare med olika bakgrund, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
-   "zh": "问：研究对不同背景教师有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对不同背景教师有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "What does the research say about teachers with different backgrounds, and why is it still difficult to agree on which measures work best? — In addition, it is important to ask those affected by teachers from different backgrounds, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "prompt_sv": "På vilket sätt förändrar praktiska ämnen i skolan relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
    "model_sv": "Om vi förändrar praktiska ämnen i skolan för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
-   "zh": "问：学校实践科目如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：学校实践科目如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "In what way do practical subjects in school change the relationship between generations, and what misunderstandings can arise when experiences and values differ? — If we change practical subjects in school too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "prompt_sv": "Om du fick bestämma om skolval och segregation under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
    "model_sv": "Vissa menar att skolval och segregation främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
-   "zh": "问：若你决定择校与隔离会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定择校与隔离会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "If you had to decide on school choice and segregation for one year, which change would you prioritize first and how would you justify it? — Some believe that school choice and segregation are primarily the individual's responsibility, but I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "prompt_sv": "Varför väcker livslångt lärande för vuxna så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
    "model_sv": "Slutligen bör vi komma ihåg att livslångt lärande för vuxna handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
-   "zh": "问：为何成人终身学习引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何成人终身学习引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "Why does lifelong learning for adults arouse such strong feelings in many people, and how can the debate be made more objective and respectful for all? — Finally, we should remember that lifelong learning for adults is about people's everyday lives, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "När det gäller läxor efter skolan finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
    "zh": "问：如何看待课后作业的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 31.68
+   "end": 31.68,
+   "en": "What do you think about homework after school, and what advantages or disadvantages do you see for people of different ages and life situations today? — When it comes to homework after school, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag anser att betyg i tidig ålder kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
    "zh": "问：低龄成绩如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 67.2
+   "end": 67.2,
+   "en": "How do grades at an early age affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — I believe that grades at an early age require clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att mobiltelefoner i klassrummet ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
    "zh": "问：课堂手机是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 110.26
+   "end": 110.26,
+   "en": "Some believe that cell phones in the classroom are primarily the individual's responsibility, while others require political decisions. How do you view that contradiction in the debate? — Although mobile phones in the classroom are often described as a problem, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan gratis skolmat för alla påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
    "zh": "问：全免费校餐的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 144.46
+   "end": 144.46,
+   "en": "What are the long-term consequences of free school meals for all, and how can we avoid some groups being hit harder than others? — For example, free school meals for all can affect both finances and security, showing that the issue is more complicated than it first appears."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar distansundervisning på gymnasiet, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
    "zh": "问：高中远程教学关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 183.45
+   "end": 183.45,
+   "en": "Is distance education at upper secondary school a matter of freedom or responsibility, and where should the line be drawn between the individual's choice and society's rules? — In summary, we need to balance freedom and responsibility when we discuss distance learning in upper secondary school, because all people have different needs, resources and conditions in life."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan kan stöd till elever med svårigheter leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
    "zh": "问：如何改善困难学生支持而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 218.44
+   "end": 218.44,
+   "en": "How can support for students with difficulties be improved without the costs becoming too high for taxpayers or for those with little resources in everyday life? — On the other hand, support for students with difficulties can lead to injustice if certain groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom är det viktigt att fråga dem som berörs av lärare med olika bakgrund, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
    "zh": "问：研究对不同背景教师有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 253.25
+   "end": 253.25,
+   "en": "What does the research say about teachers with different backgrounds, and why is it still difficult to agree on which measures work best? — In addition, it is important to ask those affected by teachers from different backgrounds, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi förändrar praktiska ämnen i skolan för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
    "zh": "问：学校实践科目如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 292.93
+   "end": 292.93,
+   "en": "In what way do practical subjects in school change the relationship between generations, and what misunderstandings can arise when experiences and values differ? — If we change practical subjects in school too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Vissa menar att skolval och segregation främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
    "zh": "问：若你决定择校与隔离会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 327.98
+   "end": 327.98,
+   "en": "If you had to decide on school choice and segregation for one year, which change would you prioritize first and how would you justify it? — Some believe that school choice and segregation are primarily the individual's responsibility, but I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen bör vi komma ihåg att livslångt lärande för vuxna handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
    "zh": "问：为何成人终身学习引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 364.33
+   "end": 364.33,
+   "en": "Why does lifelong learning for adults arouse such strong feelings in many people, and how can the debate be made more objective and respectful for all? — Finally, we should remember that lifelong learning for adults is about people's everyday lives, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   }
  ]
 }

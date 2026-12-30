@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Varje generation möter sparande varje månad på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
    "model_sv": "Varje generation möter sparande varje månad på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
-   "zh": "今天我将介绍每月储蓄，并说明它为何对我和许多人重要。"
+   "zh": "今天我将介绍每月储蓄，并说明它为何对我和许多人重要。",
+   "en": "Each generation faces saving every month in its own way, but the need for security, respect and faith in the future remains the same throughout our lives."
   },
   {
    "prompt_sv": "Genom berättelser om budget för hushållet kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
    "model_sv": "Genom berättelser om budget för hushållet kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
-   "zh": "想到家庭预算时，我意识到日常小改变对未来和社区意义重大。"
+   "zh": "想到家庭预算时，我意识到日常小改变对未来和社区意义重大。",
+   "en": "Through stories about the household budget, we can understand society better and at the same time see our own role in the larger whole around us."
   },
   {
    "prompt_sv": "Därför avslutar jag med en fråga om lån med eftertanke som jag hoppas att ni tar med er hem och diskuterar med andra.",
    "model_sv": "Därför avslutar jag med en fråga om lån med eftertanke som jag hoppas att ni tar med er hem och diskuterar med andra.",
-   "zh": "首先我用简单例子描述谨慎贷款，让听众能跟上演讲。"
+   "zh": "首先我用简单例子描述谨慎贷款，让听众能跟上演讲。",
+   "en": "Therefore, I conclude with a question about loans with reflection that I hope you will take home and discuss with others."
   },
   {
    "prompt_sv": "Med kunskap, mod och omtanke kan försäkringar för trygghet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
    "model_sv": "Med kunskap, mod och omtanke kan försäkringar för trygghet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
-   "zh": "我选择安全保险的重要原因是它影响我们的选择、习惯和关系。"
+   "zh": "我选择安全保险的重要原因是它影响我们的选择、习惯和关系。",
+   "en": "With knowledge, courage and consideration, insurance for security can become a force that strengthens both the individual and the community in the society we share."
   },
   {
    "prompt_sv": "I dag ska jag berätta om pension under många år och förklara varför ämnet är viktigt för både mig och många andra människor.",
    "model_sv": "I dag ska jag berätta om pension under många år och förklara varför ämnet är viktigt för både mig och många andra människor.",
-   "zh": "仔细看多年养老金，会看到需要知识、耐心与合作的机会和挑战。"
+   "zh": "仔细看多年养老金，会看到需要知识、耐心与合作的机会和挑战。",
+   "en": "Today I will talk about pensions for many years and explain why the topic is important to both me and many other people."
   },
   {
    "prompt_sv": "När jag tänker på konsumtion med ansvar minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
    "model_sv": "När jag tänker på konsumtion med ansvar minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
-   "zh": "日常生活中我多方面感受到负责任消费，尤其与不同背景的人相遇时。"
+   "zh": "日常生活中我多方面感受到负责任消费，尤其与不同背景的人相遇时。",
+   "en": "When I think about responsible consumption, I remember how small changes in everyday life can have a big impact on the future and on the community."
   },
   {
    "prompt_sv": "För det första vill jag beskriva investeringar med kunskap med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
    "model_sv": "För det första vill jag beskriva investeringar med kunskap med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
-   "zh": "此外知识投资能教会我们责任，因为决定常影响他人。"
+   "zh": "此外知识投资能教会我们责任，因为决定常影响他人。",
+   "en": "First, I want to describe investing with knowledge using simple examples, so that anyone listening can follow along with the presentation."
   },
   {
    "prompt_sv": "En viktig anledning till att jag valt priser som stiger är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
    "model_sv": "En viktig anledning till att jag valt priser som stiger är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
-   "zh": "一个普通日子的例子说明上涨价格的重要性，小选择带来大不同。"
+   "zh": "一个普通日子的例子说明上涨价格的重要性，小选择带来大不同。",
+   "en": "An important reason why I chose rising prices is that the subject affects our choices, our habits and our relationships every day."
   },
   {
    "prompt_sv": "Om vi tittar närmare på arbete och inkomst ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
    "model_sv": "Om vi tittar närmare på arbete och inkomst ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
-   "zh": "同时要记住工作收入各地不同，受地点、文化和条件影响。"
+   "zh": "同时要记住工作收入各地不同，受地点、文化和条件影响。",
+   "en": "If we look more closely at work and income, we see both opportunities and challenges that require knowledge, patience and cooperation between people."
   },
   {
    "prompt_sv": "I min vardag märker jag ekonomisk frihet i framtiden på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
    "model_sv": "I min vardag märker jag ekonomisk frihet i framtiden på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
-   "zh": "因此在决定对未来经济自由的看法前，应倾听不同声音。"
+   "zh": "因此在决定对未来经济自由的看法前，应倾听不同声音。",
+   "en": "In my everyday life, I notice financial freedom in the future in several ways, especially when I meet people with different experiences, ages and backgrounds in society."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Varje generation möter sparande varje månad på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
    "zh": "今天我将介绍每月储蓄，并说明它为何对我和许多人重要。",
-   "end": 31.1
+   "end": 31.1,
+   "en": "Each generation faces saving every month in its own way, but the need for security, respect and faith in the future remains the same throughout our lives."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Genom berättelser om budget för hushållet kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
    "zh": "想到家庭预算时，我意识到日常小改变对未来和社区意义重大。",
-   "end": 59.75
+   "end": 59.75,
+   "en": "Through stories about the household budget, we can understand society better and at the same time see our own role in the larger whole around us."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför avslutar jag med en fråga om lån med eftertanke som jag hoppas att ni tar med er hem och diskuterar med andra.",
    "zh": "首先我用简单例子描述谨慎贷款，让听众能跟上演讲。",
-   "end": 83.43
+   "end": 83.43,
+   "en": "Therefore, I conclude with a question about loans with reflection that I hope you will take home and discuss with others."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Med kunskap, mod och omtanke kan försäkringar för trygghet bli en kraft som stärker både individen och gemenskapen i det samhälle vi delar.",
    "zh": "我选择安全保险的重要原因是它影响我们的选择、习惯和关系。",
-   "end": 114.57
+   "end": 114.57,
+   "en": "With knowledge, courage and consideration, insurance for security can become a force that strengthens both the individual and the community in the society we share."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "I dag ska jag berätta om pension under många år och förklara varför ämnet är viktigt för både mig och många andra människor.",
    "zh": "仔细看多年养老金，会看到需要知识、耐心与合作的机会和挑战。",
-   "end": 140.34
+   "end": 140.34,
+   "en": "Today I will talk about pensions for many years and explain why the topic is important to both me and many other people."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "När jag tänker på konsumtion med ansvar minns jag hur små förändringar i vardagen kan få stor betydelse för framtiden och för gemenskapen.",
    "zh": "日常生活中我多方面感受到负责任消费，尤其与不同背景的人相遇时。",
-   "end": 168.74
+   "end": 168.74,
+   "en": "When I think about responsible consumption, I remember how small changes in everyday life can have a big impact on the future and on the community."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "För det första vill jag beskriva investeringar med kunskap med enkla exempel, så att alla som lyssnar kan följa med i presentationen.",
    "zh": "此外知识投资能教会我们责任，因为决定常影响他人。",
-   "end": 195.77
+   "end": 195.77,
+   "en": "First, I want to describe investing with knowledge using simple examples, so that anyone listening can follow along with the presentation."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "En viktig anledning till att jag valt priser som stiger är att ämnet påverkar våra val, våra vanor och våra relationer varje dag.",
    "zh": "一个普通日子的例子说明上涨价格的重要性，小选择带来大不同。",
-   "end": 223.41
+   "end": 223.41,
+   "en": "An important reason why I chose rising prices is that the subject affects our choices, our habits and our relationships every day."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi tittar närmare på arbete och inkomst ser vi både möjligheter och utmaningar som kräver kunskap, tålamod och samarbete mellan människor.",
    "zh": "同时要记住工作收入各地不同，受地点、文化和条件影响。",
-   "end": 254.55
+   "end": 254.55,
+   "en": "If we look more closely at work and income, we see both opportunities and challenges that require knowledge, patience and cooperation between people."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "I min vardag märker jag ekonomisk frihet i framtiden på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
    "zh": "因此在决定对未来经济自由的看法前，应倾听不同声音。",
-   "end": 288.61
+   "end": 288.61,
+   "en": "In my everyday life, I notice financial freedom in the future in several ways, especially when I meet people with different experiences, ages and backgrounds in society."
   }
  ]
 }

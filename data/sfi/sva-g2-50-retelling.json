@@ -11,52 +11,62 @@
   {
    "prompt_sv": "På biblioteket hjälper unga handledare äldre invånare att använda mobil, dator och banktjänster. Kurserna är gratis och hålls i små grupper varje vecka.",
    "model_sv": "Unga handledare lär äldre använda mobil, dator och banktjänster gratis i små grupper.",
-   "zh": "年轻指导员免费小班教老人用手机电脑银行服务。"
+   "zh": "年轻指导员免费小班教老人用手机电脑银行服务。",
+   "en": "At the library, young supervisors help older residents use mobile phones, computers and banking services. The courses are free and held in small groups every week."
   },
   {
    "prompt_sv": "Många deltagare vill kunna betala räkningar, boka läkartider och prata med barnbarn via videosamtal. Osäkerheten handlar ofta om lösenord och rädsla för bedrägerier.",
    "model_sv": "Deltagarna vill betala räkningar och videosamtala, men oroar sig för lösenord och bedrägerier.",
-   "zh": "学员想付账单视频通话，但担心密码和诈骗。"
+   "zh": "学员想付账单视频通话，但担心密码和诈骗。",
+   "en": "Many participants want to be able to pay bills, book doctor's appointments and talk to grandchildren via video call. The uncertainty is often about passwords and fear of fraud."
   },
   {
    "prompt_sv": "Handledaren Alex betonar att ingen fråga är för enkel och att tempot anpassas efter deltagarna. Upprepning och tålamod är viktigare än snabba resultat.",
    "model_sv": "Alex betonar tålamod och anpassat tempo, eftersom ingen fråga är för enkel.",
-   "zh": "Alex 强调耐心和适应节奏，没有问题太简单。"
+   "zh": "Alex 强调耐心和适应节奏，没有问题太简单。",
+   "en": "The supervisor Alex emphasizes that no question is too easy and that the pace is adapted to the participants. Repetition and patience are more important than quick results."
   },
   {
    "prompt_sv": "En deltagare berättar att hon nu läser tidningen digitalt och skickar bilder till familjen. Tidigare bad hon alltid grannen om hjälp med tekniken.",
    "model_sv": "En deltagare läser nu digital tidning och skickar bilder utan att be grannen om hjälp.",
-   "zh": "一位学员现在看电子报发照片，不用求邻居。"
+   "zh": "一位学员现在看电子报发照片，不用求邻居。",
+   "en": "One participant says that she now reads the newspaper digitally and sends pictures to her family. Previously, she always asked the neighbor for help with the technology."
   },
   {
    "prompt_sv": "Bankerna stänger kontor på mindre orter, vilket gör digitala tjänster nödvändiga för många äldre. Samtidigt kräver organisationer att alternativ på papper ska finnas kvar.",
    "model_sv": "Bankkontor stängs, så digitala tjänster behövs, men pappersalternativ bör finnas kvar enligt organisationer.",
-   "zh": "银行网点关闭需数字服务，但组织要求保留纸质选择。"
+   "zh": "银行网点关闭需数字服务，但组织要求保留纸质选择。",
+   "en": "The banks are closing offices in smaller towns, which makes digital services necessary for many elderly people. At the same time, organizations demand that alternatives on paper should remain."
   },
   {
    "prompt_sv": "Polisen deltar ibland och varnar för falska meddelanden som försöker stjäla pengar och uppgifter. Rådet är att aldrig lämna koder till okända personer.",
    "model_sv": "Polisen varnar för falska meddelanden och råder att aldrig lämna koder till okända.",
-   "zh": "警方警告假消息，建议永不把代码给陌生人。"
+   "zh": "警方警告假消息，建议永不把代码给陌生人。",
+   "en": "The police sometimes attend and warn of fake messages trying to steal money and information. The advice is never to give codes to unknown people."
   },
   {
    "prompt_sv": "Kommunen finansierar kurserna eftersom digital delaktighet ses som en fråga om demokrati och självständighet. Utan kunskap riskerar äldre att hamna utanför samhället.",
    "model_sv": "Kommunen finansierar kurserna för demokrati och självständighet, så äldre inte hamnar utanför.",
-   "zh": "市镇资助课程促进民主独立，避免老人被排除。"
+   "zh": "市镇资助课程促进民主独立，避免老人被排除。",
+   "en": "The municipality finances the courses because digital participation is seen as a matter of democracy and independence. Without knowledge, the elderly risk being excluded from society."
   },
   {
    "prompt_sv": "Deltagarna hjälper också varandra och delar tips mellan lektionerna över en kopp kaffe. Den sociala delen är minst lika viktig som tekniken.",
    "model_sv": "Deltagarna delar tips över kaffe, och den sociala delen är lika viktig som tekniken.",
-   "zh": "学员喝咖啡分享技巧，社交与技术同样重要。"
+   "zh": "学员喝咖啡分享技巧，社交与技术同样重要。",
+   "en": "Participants also help each other and share tips between lessons over a cup of coffee. The social part is at least as important as the technology."
   },
   {
    "prompt_sv": "Efter kursen får var och en en enkel manual med stora bokstäver och bilder att ta hem. Den gör det lättare att öva på egen hand.",
    "model_sv": "Deltagarna får en manual med stora bokstäver och bilder för att öva hemma.",
-   "zh": "学员获得大字图文手册在家练习。"
+   "zh": "学员获得大字图文手册在家练习。",
+   "en": "After the course, everyone gets a simple manual with large letters and pictures to take home. It makes it easier to practice on your own."
   },
   {
    "prompt_sv": "Intresset är så stort att biblioteket planerar fler kurser och även hembesök för dem som har svårt att ta sig dit. Målet är att ingen ska lämnas ensam med tekniken.",
    "model_sv": "Biblioteket planerar fler kurser och hembesök så att ingen lämnas ensam med tekniken.",
-   "zh": "图书馆计划更多课程和上门服务，不让任何人独自面对技术。"
+   "zh": "图书馆计划更多课程和上门服务，不让任何人独自面对技术。",
+   "en": "The interest is so great that the library is planning more courses and also home visits for those who find it difficult to get there. The goal is that no one should be left alone with the technology."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Unga handledare lär äldre använda mobil, dator och banktjänster gratis i små grupper.",
    "zh": "年轻指导员免费小班教老人用手机电脑银行服务。",
-   "end": 43.81
+   "end": 43.81,
+   "en": "At the library, young supervisors help older residents use mobile phones, computers and banking services. The courses are free and held in small groups every week."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Deltagarna vill betala räkningar och videosamtala, men oroar sig för lösenord och bedrägerier.",
    "zh": "学员想付账单视频通话，但担心密码和诈骗。",
-   "end": 90.42
+   "end": 90.42,
+   "en": "Many participants want to be able to pay bills, book doctor's appointments and talk to grandchildren via video call. The uncertainty is often about passwords and fear of fraud."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex betonar tålamod och anpassat tempo, eftersom ingen fråga är för enkel.",
    "zh": "Alex 强调耐心和适应节奏，没有问题太简单。",
-   "end": 134.53
+   "end": 134.53,
+   "en": "The supervisor Alex emphasizes that no question is too easy and that the pace is adapted to the participants. Repetition and patience are more important than quick results."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "En deltagare läser nu digital tidning och skickar bilder utan att be grannen om hjälp.",
    "zh": "一位学员现在看电子报发照片，不用求邻居。",
-   "end": 177.34
+   "end": 177.34,
+   "en": "One participant says that she now reads the newspaper digitally and sends pictures to her family. Previously, she always asked the neighbor for help with the technology."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Bankkontor stängs, så digitala tjänster behövs, men pappersalternativ bör finnas kvar enligt organisationer.",
    "zh": "银行网点关闭需数字服务，但组织要求保留纸质选择。",
-   "end": 225.17
+   "end": 225.17,
+   "en": "The banks are closing offices in smaller towns, which makes digital services necessary for many elderly people. At the same time, organizations demand that alternatives on paper should remain."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Polisen varnar för falska meddelanden och råder att aldrig lämna koder till okända.",
    "zh": "警方警告假消息，建议永不把代码给陌生人。",
-   "end": 269.05
+   "end": 269.05,
+   "en": "The police sometimes attend and warn of fake messages trying to steal money and information. The advice is never to give codes to unknown people."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Kommunen finansierar kurserna för demokrati och självständighet, så äldre inte hamnar utanför.",
    "zh": "市镇资助课程促进民主独立，避免老人被排除。",
-   "end": 315.82
+   "end": 315.82,
+   "en": "The municipality finances the courses because digital participation is seen as a matter of democracy and independence. Without knowledge, the elderly risk being excluded from society."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Deltagarna delar tips över kaffe, och den sociala delen är lika viktig som tekniken.",
    "zh": "学员喝咖啡分享技巧，社交与技术同样重要。",
-   "end": 357.71
+   "end": 357.71,
+   "en": "Participants also help each other and share tips between lessons over a cup of coffee. The social part is at least as important as the technology."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Deltagarna får en manual med stora bokstäver och bilder för att öva hemma.",
    "zh": "学员获得大字图文手册在家练习。",
-   "end": 398.04
+   "end": 398.04,
+   "en": "After the course, everyone gets a simple manual with large letters and pictures to take home. It makes it easier to practice on your own."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Biblioteket planerar fler kurser och hembesök så att ingen lämnas ensam med tekniken.",
    "zh": "图书馆计划更多课程和上门服务，不让任何人独自面对技术。",
-   "end": 442.83
+   "end": 442.83,
+   "en": "The interest is so great that the library is planning more courses and also home visits for those who find it difficult to get there. The goal is that no one should be left alone with the technology."
   }
  ]
 }

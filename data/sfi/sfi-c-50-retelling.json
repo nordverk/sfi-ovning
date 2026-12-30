@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Familjen flyttade till en ny lägenhet i maj. Barnen fick ett eget rum och en balkong mot gården.",
    "model_sv": "Familjen flyttade i maj. Barnen fick ett eget rum och balkong.",
-   "zh": "这家人五月搬新公寓，孩子有了自己的房间和阳台。"
+   "zh": "这家人五月搬新公寓，孩子有了自己的房间和阳台。",
+   "en": "The family moved to a new apartment in May. The children got their own room and a balcony facing the yard."
   },
   {
    "prompt_sv": "Grannen hjälpte Anna att bära lådor. Sedan drack de kaffe tillsammans i köket.",
    "model_sv": "Grannen hjälpte Anna med lådorna och de drack kaffe i köket.",
-   "zh": "邻居帮安娜搬箱子，然后在厨房喝咖啡。"
+   "zh": "邻居帮安娜搬箱子，然后在厨房喝咖啡。",
+   "en": "The neighbor helped Anna carry boxes. Then they drank coffee together in the kitchen."
   },
   {
    "prompt_sv": "Peter hade ont i ryggen och gick till vårdcentralen. Läkaren sa att han skulle promenera varje dag.",
    "model_sv": "Peter sökte vård för ryggont och skulle promenera varje dag.",
-   "zh": "彼得背疼去诊所，医生说每天散步。"
+   "zh": "彼得背疼去诊所，医生说每天散步。",
+   "en": "Peter had back pain and went to the health centre. The doctor said he should walk every day."
   },
   {
    "prompt_sv": "Lilla Mei började på förskolan i augusti. Först grät hon lite, men sedan lekte hon med nya vänner.",
    "model_sv": "Mei började på förskolan i augusti och fick nya vänner.",
-   "zh": "小梅八月上幼儿园，交了新朋友。"
+   "zh": "小梅八月上幼儿园，交了新朋友。",
+   "en": "Little Mei started preschool in August. At first she cried a little, but then she played with new friends."
   },
   {
    "prompt_sv": "Adam läser en bok varje kväll hemma. Hans lärare säger att han läser mycket bra nu.",
    "model_sv": "Adam läser varje kväll och läser mycket bra nu, säger läraren.",
-   "zh": "亚当每晚读书，老师说他现在读得很好。"
+   "zh": "亚当每晚读书，老师说他现在读得很好。",
+   "en": "Adam reads a book every night at home. His teacher says he reads very well now."
   },
   {
    "prompt_sv": "Sara var sjuk och stannade hemma från skolan. Hennes mamma stannade hemma med henne.",
    "model_sv": "Sara var sjuk hemma från skolan och mamman var hemma med henne.",
-   "zh": "萨拉生病没去学校，妈妈在家陪她。"
+   "zh": "萨拉生病没去学校，妈妈在家陪她。",
+   "en": "Sara was sick and stayed home from school. Her mother stayed home with her."
   },
   {
    "prompt_sv": "Chen började ett nytt jobb på måndagen. Kollegorna var snälla och visade honom allt.",
    "model_sv": "Chen började nytt jobb och kollegorna visade honom allt.",
-   "zh": "陈周一开始新工作，同事教他一切。"
+   "zh": "陈周一开始新工作，同事教他一切。",
+   "en": "Chen started a new job on Monday. The colleagues were kind and showed him everything."
   },
   {
    "prompt_sv": "Maria bytte pass med en kollega på fredagen. Då kunde hon hämta barnen tidigt.",
    "model_sv": "Maria bytte pass på fredagen och hämtade barnen tidigt.",
-   "zh": "玛丽亚周五换班，早接了孩子。"
+   "zh": "玛丽亚周五换班，早接了孩子。",
+   "en": "Maria exchanged passports with a colleague on Friday. Then she could pick up the children early."
   },
   {
    "prompt_sv": "På apoteket köpte Jonas hostmedicin till sin son. Han tog den på kvällen och sov bättre.",
    "model_sv": "Jonas köpte hostmedicin till sonen, som sov bättre på natten.",
-   "zh": "约纳斯给儿子买止咳药，儿子睡得更好了。"
+   "zh": "约纳斯给儿子买止咳药，儿子睡得更好了。",
+   "en": "At the pharmacy, Jonas bought cough medicine for his son. He took it in the evening and slept better."
   },
   {
    "prompt_sv": "På söndagen städade familjen hemma och lagade mat tillsammans. Alla var trötta men glada.",
    "model_sv": "Familjen städade och lagade mat tillsammans på söndagen.",
-   "zh": "周日全家打扫、一起做饭。"
+   "zh": "周日全家打扫、一起做饭。",
+   "en": "On Sunday, the family cleaned the house and cooked together. Everyone was tired but happy."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Familjen flyttade i maj. Barnen fick ett eget rum och balkong.",
    "zh": "这家人五月搬新公寓，孩子有了自己的房间和阳台。",
-   "end": 33.82
+   "end": 33.82,
+   "en": "The family moved to a new apartment in May. The children got their own room and a balcony facing the yard."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Grannen hjälpte Anna med lådorna och de drack kaffe i köket.",
    "zh": "邻居帮安娜搬箱子，然后在厨房喝咖啡。",
-   "end": 63.85
+   "end": 63.85,
+   "en": "The neighbor helped Anna carry boxes. Then they drank coffee together in the kitchen."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Peter sökte vård för ryggont och skulle promenera varje dag.",
    "zh": "彼得背疼去诊所，医生说每天散步。",
-   "end": 96.68
+   "end": 96.68,
+   "en": "Peter had back pain and went to the health centre. The doctor said he should walk every day."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Mei började på förskolan i augusti och fick nya vänner.",
    "zh": "小梅八月上幼儿园，交了新朋友。",
-   "end": 131.43
+   "end": 131.43,
+   "en": "Little Mei started preschool in August. At first she cried a little, but then she played with new friends."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Adam läser varje kväll och läser mycket bra nu, säger läraren.",
    "zh": "亚当每晚读书，老师说他现在读得很好。",
-   "end": 162.62
+   "end": 162.62,
+   "en": "Adam reads a book every night at home. His teacher says he reads very well now."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara var sjuk hemma från skolan och mamman var hemma med henne.",
    "zh": "萨拉生病没去学校，妈妈在家陪她。",
-   "end": 191.67
+   "end": 191.67,
+   "en": "Sara was sick and stayed home from school. Her mother stayed home with her."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Chen började nytt jobb och kollegorna visade honom allt.",
    "zh": "陈周一开始新工作，同事教他一切。",
-   "end": 221.58
+   "end": 221.58,
+   "en": "Chen started a new job on Monday. The colleagues were kind and showed him everything."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Maria bytte pass på fredagen och hämtade barnen tidigt.",
    "zh": "玛丽亚周五换班，早接了孩子。",
-   "end": 251.4
+   "end": 251.4,
+   "en": "Maria exchanged passports with a colleague on Friday. Then she could pick up the children early."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jonas köpte hostmedicin till sonen, som sov bättre på natten.",
    "zh": "约纳斯给儿子买止咳药，儿子睡得更好了。",
-   "end": 284.94
+   "end": 284.94,
+   "en": "At the pharmacy, Jonas bought cough medicine for his son. He took it in the evening and slept better."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Familjen städade och lagade mat tillsammans på söndagen.",
    "zh": "周日全家打扫、一起做饭。",
-   "end": 317.26
+   "end": 317.26,
+   "en": "On Sunday, the family cleaned the house and cooked together. Everyone was tired but happy."
   }
  ]
 }

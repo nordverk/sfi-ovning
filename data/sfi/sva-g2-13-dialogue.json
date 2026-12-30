@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Är övervakning på offentliga platser mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
    "model_sv": "Till exempel visar erfarenheter från mindre orter att övervakning på offentliga platser fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
-   "zh": "问：如何看待公共场所监控的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待公共场所监控的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "Is surveillance in public places mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — For example, experience from smaller towns shows that monitoring in public places works best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "prompt_sv": "Hur kan unga människor påverka utvecklingen kring straff för unga brottslingar, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
    "model_sv": "Trots att tekniken kan hjälpa till med straff för unga brottslingar, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
-   "zh": "问：青年犯罪处罚如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：青年犯罪处罚如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "How can young people influence the development of punishment for young criminals, and why does the adult world sometimes listen too little to their ideas and experiences? — Although technology can help with punishment for young offenders, it can never replace conversation, consideration and responsibility between people in a democratic society."
   },
   {
    "prompt_sv": "Vad betyder förebyggande arbete i skolor för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
    "model_sv": "Sammanfattningsvis är förebyggande arbete i skolor varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
-   "zh": "问：学校预防工作是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：学校预防工作是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "What does preventive work in schools mean for people from different backgrounds, and how can society avoid that certain voices are never heard in the debate? — In summary, preventive work in schools is neither completely positive nor completely negative, but the result depends on how we organize, finance and follow up the decisions."
   },
   {
    "prompt_sv": "Om vi jämför dagens situation med för tjugo år sedan, hur har polisens närvaro i områden förändrats och vilka lärdomar bör vi ta med oss?",
    "model_sv": "Däremot bör vi inte låta rädsla styra debatten om polisens närvaro i områden, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
-   "zh": "问：警察在社区的存在的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：警察在社区的存在的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "If we compare today's situation with twenty years ago, how has the police presence in areas changed and what lessons should we take with us? — However, we should not let fear rule the debate about police presence in areas, because fear often leads to simple answers to difficult social issues."
   },
   {
    "prompt_sv": "Vilka kompromisser är möjliga kring bedrägerier på internet, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
    "model_sv": "Därför föreslår jag att vi börjar med små försök kring bedrägerier på internet, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
-   "zh": "问：网络诈骗关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：网络诈骗关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "What compromises are possible around Internet fraud, so that different interests can meet without any group feeling completely overrun? — Therefore, I suggest that we start with small experiments around Internet fraud, compare the results openly, and then decide on major changes together."
   },
   {
    "prompt_sv": "Hur kan vi mäta om insatser för trygghet i kollektivtrafiken verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
    "model_sv": "Å andra sidan har individen ett eget ansvar för trygghet i kollektivtrafiken, men samhället måste göra det lätt att välja rätt i vardagen.",
-   "zh": "问：如何改善公共交通安全而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善公共交通安全而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "How can we measure whether efforts for safety in public transport really work, and which results should weigh the most when we evaluate them afterwards? — On the other hand, the individual has his own responsibility for safety in public transport, but society must make it easy to make the right choice in everyday life."
   },
   {
    "prompt_sv": "Vad tycker du om våld i nära relationer, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
    "model_sv": "Dessutom kan våld i nära relationer stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
-   "zh": "问：研究对亲密关系暴力有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对亲密关系暴力有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "What do you think about violence in close relationships, and what advantages or disadvantages do you see for people of different ages and life situations today? — In addition, violence in intimate relationships can strengthen the community if people meet across borders and learn to understand each other's experiences, needs and dreams in life."
   },
   {
    "prompt_sv": "Hur påverkar narkotika och ungdomar människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
    "model_sv": "Trots att alla inte kan få exakt vad de önskar kring narkotika och ungdomar, kan processen ändå upplevas som rättvis om den är öppen.",
-   "zh": "问：毒品与青少年如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：毒品与青少年如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "How do drugs and young people affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — Although not everyone can get exactly what they want regarding drugs and youth, the process can still be perceived as fair if it is open."
   },
   {
    "prompt_sv": "Vissa menar att grannsamverkan mot inbrott främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
    "model_sv": "Till exempel kan tydlig information om grannsamverkan mot inbrott minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
-   "zh": "问：若你决定邻里防盗会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定邻里防盗会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "Some believe that neighborhood cooperation against burglary is primarily the individual's responsibility, while others require political decisions. How do you view that contradiction in the debate? — For example, clear information about neighborhood co-operation against burglary can reduce anxiety and misunderstandings, especially when people are allowed to ask questions and influence decisions in time."
   },
   {
    "prompt_sv": "Vilka konsekvenser kan rehabilitering efter fängelse få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
    "model_sv": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att rehabilitering efter fängelse ska utvecklas på ett hållbart och mänskligt sätt framöver.",
-   "zh": "问：为何出狱康复引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何出狱康复引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "What long-term consequences can post-prison rehabilitation have, and how can we avoid some groups being hit harder than others? — In summary, it takes both political courage and everyday commitment for rehabilitation after prison to develop in a sustainable and humane way going forward."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel visar erfarenheter från mindre orter att övervakning på offentliga platser fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
    "zh": "问：如何看待公共场所监控的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 38.79
+   "end": 38.79,
+   "en": "Is surveillance in public places mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — For example, experience from smaller towns shows that monitoring in public places works best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att tekniken kan hjälpa till med straff för unga brottslingar, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
    "zh": "问：青年犯罪处罚如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 77.0
+   "end": 77.0,
+   "en": "How can young people influence the development of punishment for young criminals, and why does the adult world sometimes listen too little to their ideas and experiences? — Although technology can help with punishment for young offenders, it can never replace conversation, consideration and responsibility between people in a democratic society."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis är förebyggande arbete i skolor varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
    "zh": "问：学校预防工作是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 116.66
+   "end": 116.66,
+   "en": "What does preventive work in schools mean for people from different backgrounds, and how can society avoid that certain voices are never heard in the debate? — In summary, preventive work in schools is neither completely positive nor completely negative, but the result depends on how we organize, finance and follow up the decisions."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Däremot bör vi inte låta rädsla styra debatten om polisens närvaro i områden, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
    "zh": "问：警察在社区的存在的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 151.4
+   "end": 151.4,
+   "en": "If we compare today's situation with twenty years ago, how has the police presence in areas changed and what lessons should we take with us? — However, we should not let fear rule the debate about police presence in areas, because fear often leads to simple answers to difficult social issues."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför föreslår jag att vi börjar med små försök kring bedrägerier på internet, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
    "zh": "问：网络诈骗关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 187.46
+   "end": 187.46,
+   "en": "What compromises are possible around Internet fraud, so that different interests can meet without any group feeling completely overrun? — Therefore, I suggest that we start with small experiments around Internet fraud, compare the results openly, and then decide on major changes together."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan har individen ett eget ansvar för trygghet i kollektivtrafiken, men samhället måste göra det lätt att välja rätt i vardagen.",
    "zh": "问：如何改善公共交通安全而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 224.16
+   "end": 224.16,
+   "en": "How can we measure whether efforts for safety in public transport really work, and which results should weigh the most when we evaluate them afterwards? — On the other hand, the individual has his own responsibility for safety in public transport, but society must make it easy to make the right choice in everyday life."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom kan våld i nära relationer stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
    "zh": "问：研究对亲密关系暴力有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 260.36
+   "end": 260.36,
+   "en": "What do you think about violence in close relationships, and what advantages or disadvantages do you see for people of different ages and life situations today? — In addition, violence in intimate relationships can strengthen the community if people meet across borders and learn to understand each other's experiences, needs and dreams in life."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att alla inte kan få exakt vad de önskar kring narkotika och ungdomar, kan processen ändå upplevas som rättvis om den är öppen.",
    "zh": "问：毒品与青少年如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 295.74
+   "end": 295.74,
+   "en": "How do drugs and young people affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — Although not everyone can get exactly what they want regarding drugs and youth, the process can still be perceived as fair if it is open."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan tydlig information om grannsamverkan mot inbrott minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
    "zh": "问：若你决定邻里防盗会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 338.26
+   "end": 338.26,
+   "en": "Some believe that neighborhood cooperation against burglary is primarily the individual's responsibility, while others require political decisions. How do you view that contradiction in the debate? — For example, clear information about neighborhood co-operation against burglary can reduce anxiety and misunderstandings, especially when people are allowed to ask questions and influence decisions in time."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att rehabilitering efter fängelse ska utvecklas på ett hållbart och mänskligt sätt framöver.",
    "zh": "问：为何出狱康复引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 373.99
+   "end": 373.99,
+   "en": "What long-term consequences can post-prison rehabilitation have, and how can we avoid some groups being hit harder than others? — In summary, it takes both political courage and everyday commitment for rehabilitation after prison to develop in a sustainable and humane way going forward."
   }
  ]
 }

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Ett nytt bostadsområde med små lägenheter för unga byggs nära stationen och högskolan. Hyrorna ska hållas låga genom att lägenheterna är enkla och yteffektiva.",
    "model_sv": "Små, billiga lägenheter för unga byggs nära stationen och högskolan med enkla, yteffektiva planlösningar.",
-   "zh": "车站和高校附近建小户型青年公寓，租金低。"
+   "zh": "车站和高校附近建小户型青年公寓，租金低。",
+   "en": "A new residential area with small apartments for young people is being built near the station and the college. Rents must be kept low by keeping the apartments simple and space-efficient."
   },
   {
    "prompt_sv": "Kön till studentbostäder har vuxit kraftigt, och många tvingas bo långt från sin utbildning. Det skapar stress och långa resor varje dag.",
    "model_sv": "Långa köer till studentbostäder tvingar många att bo långt från utbildningen med stressiga resor.",
-   "zh": "学生住房排队长，许多人被迫远住、通勤压力大。"
+   "zh": "学生住房排队长，许多人被迫远住、通勤压力大。",
+   "en": "The queue for student housing has grown significantly, and many are forced to live far from their education. It creates stress and long journeys every day."
   },
   {
    "prompt_sv": "Byggbolaget lovar gemensamma kök, tvättstugor och studierum för att minska kostnaderna för de boende. Samtidigt ska varje lägenhet ha eget badrum och kokvrå.",
    "model_sv": "Gemensamma kök och studierum ska minska kostnaderna, medan varje lägenhet har eget badrum.",
-   "zh": "共用厨房学习室降成本，每户有独立浴室。"
+   "zh": "共用厨房学习室降成本，每户有独立浴室。",
+   "en": "The construction company promises shared kitchens, laundry rooms and study rooms to reduce costs for the residents. At the same time, each apartment must have its own bathroom and kitchenette."
   },
   {
    "prompt_sv": "Grannar i området oroar sig för buller och för att parkeringen inte ska räcka till. Kommunen svarar att de flesta unga reser kollektivt eller cyklar.",
    "model_sv": "Grannar oroar sig för buller och parkering, men kommunen tror att unga mest cyklar.",
-   "zh": "邻居担心噪音停车，市镇认为年轻人多骑车。"
+   "zh": "邻居担心噪音停车，市镇认为年轻人多骑车。",
+   "en": "Neighbors in the area worry about noise and that there won't be enough parking. The municipality replies that most young people travel by public transport or cycle."
   },
   {
    "prompt_sv": "En student berättar att hon delar rum med en okänd person för att ha råd att studera. Hon hoppas få en egen lägenhet nästa termin.",
    "model_sv": "En student delar rum med en okänd för att ha råd och hoppas på egen lägenhet.",
-   "zh": "一名学生与陌生人合住以负担学业，希望下学期有自己的房。"
+   "zh": "一名学生与陌生人合住以负担学业，希望下学期有自己的房。",
+   "en": "A student tells us that she shares a room with an unknown person in order to afford to study. She hopes to get her own apartment next semester."
   },
   {
    "prompt_sv": "Politikerna är överens om att fler bostäder behövs, men oense om hur mycket hyran får kosta. Oppositionen kräver ett tak för hyrorna i projektet.",
    "model_sv": "Politikerna vill ha fler bostäder men är oense om hyran, och oppositionen kräver hyrestak.",
-   "zh": "政界同意需更多住房，但租金有分歧，反对派要求上限。"
+   "zh": "政界同意需更多住房，但租金有分歧，反对派要求上限。",
+   "en": "The politicians agree that more housing is needed, but disagree on how much the rent can cost. The opposition demands a cap on rents in the project."
   },
   {
    "prompt_sv": "Byggnaderna ska värmas med bergvärme och ha solceller för att hålla energikostnaderna nere. Materialen väljs för att kunna återanvändas i framtiden.",
    "model_sv": "Bergvärme, solceller och återanvändbara material ska hålla energikostnaderna nere i byggnaderna på lång sikt.",
-   "zh": "地热、太阳能和可回收材料降低能耗成本。"
+   "zh": "地热、太阳能和可回收材料降低能耗成本。",
+   "en": "The buildings must be heated with geothermal energy and have solar cells to keep energy costs down. The materials are chosen to be able to be reused in the future."
   },
   {
    "prompt_sv": "Forskare varnar för att bostadsbrist gör det svårare för unga att flytta hemifrån och bilda familj. Det påverkar i längden hela samhällets utveckling.",
    "model_sv": "Forskare varnar för att bostadsbrist hindrar unga att flytta hemifrån och bilda familj.",
-   "zh": "研究者警告住房短缺阻碍年轻人离家成家。"
+   "zh": "研究者警告住房短缺阻碍年轻人离家成家。",
+   "en": "Researchers warn that housing shortages make it harder for young people to move away from home and start a family. In the long run, it affects the development of society as a whole."
   },
   {
    "prompt_sv": "Ansökningarna öppnar i vår, och förtur ges till studenter och unga med arbete i kommunen. Urvalet ska ske genom en öppen och rättvis kö.",
    "model_sv": "Ansökningarna öppnar i vår med förtur för studenter och unga som arbetar i kommunen.",
-   "zh": "春季开放申请，学生和本地工作青年优先。"
+   "zh": "春季开放申请，学生和本地工作青年优先。",
+   "en": "Applications open this spring, and priority is given to students and young people working in the municipality. The selection must take place through an open and fair queue."
   },
   {
    "prompt_sv": "Om projektet lyckas planeras liknande hus i andra delar av staden inom fem år. Avgörande blir om hyrorna verkligen förblir låga över tid.",
    "model_sv": "Lyckas projektet byggs liknande hus på fler platser, om hyrorna förblir låga.",
-   "zh": "若成功且租金保持低，将在更多地方建类似房屋。"
+   "zh": "若成功且租金保持低，将在更多地方建类似房屋。",
+   "en": "If the project is successful, similar houses are planned in other parts of the city within five years. The decisive factor will be whether the rents really remain low over time."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Små, billiga lägenheter för unga byggs nära stationen och högskolan med enkla, yteffektiva planlösningar.",
    "zh": "车站和高校附近建小户型青年公寓，租金低。",
-   "end": 45.52
+   "end": 45.52,
+   "en": "A new residential area with small apartments for young people is being built near the station and the college. Rents must be kept low by keeping the apartments simple and space-efficient."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Långa köer till studentbostäder tvingar många att bo långt från utbildningen med stressiga resor.",
    "zh": "学生住房排队长，许多人被迫远住、通勤压力大。",
-   "end": 88.05
+   "end": 88.05,
+   "en": "The queue for student housing has grown significantly, and many are forced to live far from their education. It creates stress and long journeys every day."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Gemensamma kök och studierum ska minska kostnaderna, medan varje lägenhet har eget badrum.",
    "zh": "共用厨房学习室降成本，每户有独立浴室。",
-   "end": 133.96
+   "end": 133.96,
+   "en": "The construction company promises shared kitchens, laundry rooms and study rooms to reduce costs for the residents. At the same time, each apartment must have its own bathroom and kitchenette."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Grannar oroar sig för buller och parkering, men kommunen tror att unga mest cyklar.",
    "zh": "邻居担心噪音停车，市镇认为年轻人多骑车。",
-   "end": 177.87
+   "end": 177.87,
+   "en": "Neighbors in the area worry about noise and that there won't be enough parking. The municipality replies that most young people travel by public transport or cycle."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "En student delar rum med en okänd för att ha råd och hoppas på egen lägenhet.",
    "zh": "一名学生与陌生人合住以负担学业，希望下学期有自己的房。",
-   "end": 217.48
+   "end": 217.48,
+   "en": "A student tells us that she shares a room with an unknown person in order to afford to study. She hopes to get her own apartment next semester."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Politikerna vill ha fler bostäder men är oense om hyran, och oppositionen kräver hyrestak.",
    "zh": "政界同意需更多住房，但租金有分歧，反对派要求上限。",
-   "end": 262.39
+   "end": 262.39,
+   "en": "The politicians agree that more housing is needed, but disagree on how much the rent can cost. The opposition demands a cap on rents in the project."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Bergvärme, solceller och återanvändbara material ska hålla energikostnaderna nere i byggnaderna på lång sikt.",
    "zh": "地热、太阳能和可回收材料降低能耗成本。",
-   "end": 306.99
+   "end": 306.99,
+   "en": "The buildings must be heated with geothermal energy and have solar cells to keep energy costs down. The materials are chosen to be able to be reused in the future."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Forskare varnar för att bostadsbrist hindrar unga att flytta hemifrån och bilda familj.",
    "zh": "研究者警告住房短缺阻碍年轻人离家成家。",
-   "end": 350.87
+   "end": 350.87,
+   "en": "Researchers warn that housing shortages make it harder for young people to move away from home and start a family. In the long run, it affects the development of society as a whole."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ansökningarna öppnar i vår med förtur för studenter och unga som arbetar i kommunen.",
    "zh": "春季开放申请，学生和本地工作青年优先。",
-   "end": 394.73
+   "end": 394.73,
+   "en": "Applications open this spring, and priority is given to students and young people working in the municipality. The selection must take place through an open and fair queue."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Lyckas projektet byggs liknande hus på fler platser, om hyrorna förblir låga.",
    "zh": "若成功且租金保持低，将在更多地方建类似房屋。",
-   "end": 439.1
+   "end": 439.1,
+   "en": "If the project is successful, similar houses are planned in other parts of the city within five years. The decisive factor will be whether the rents really remain low over time."
   }
  ]
 }

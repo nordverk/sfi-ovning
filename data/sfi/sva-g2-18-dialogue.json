@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hur kan vi mäta om insatser för handel mellan länder verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
    "model_sv": "Om vi förändrar handel mellan länder för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
-   "zh": "问：如何看待国家贸易的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待国家贸易的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "How can we measure whether efforts to trade between countries really work, and what results should weigh most when we evaluate them afterwards? — If we change trade between countries too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "prompt_sv": "Vad tycker du om migration över gränser, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
    "model_sv": "Vissa menar att migration över gränser främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
-   "zh": "问：跨境移民如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：跨境移民如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "What do you think about migration across borders, and what advantages or disadvantages do you see for people of different ages and life situations today? — Some believe that migration across borders is primarily the individual's responsibility, but I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "prompt_sv": "Hur påverkar internationellt bistånd till fattiga länder människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
    "model_sv": "Slutligen bör vi komma ihåg att internationellt bistånd till fattiga länder handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
-   "zh": "问：国际援助是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：国际援助是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "How does international aid to poor countries affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — Finally, we should remember that international aid to poor countries is about people's everyday lives, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "prompt_sv": "Vissa menar att globala företag och lokala jobb främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
    "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för globala företag och lokala jobb och överskattar hur snabbt människor kan ändra sina vanor.",
-   "zh": "问：全球企业与本地就业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：全球企业与本地就业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "Some believe that global companies and local jobs are primarily the responsibility of the individual, while others require political decisions. How do you view that contradiction in the debate? — I partly agree, but on the other hand, the costs of global companies and local jobs are often underestimated and overestimated how quickly people can change their habits."
   },
   {
    "prompt_sv": "Vilka konsekvenser kan pandemier och samarbete få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
    "model_sv": "Eftersom pandemier och samarbete berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
-   "zh": "问：疫情合作关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：疫情合作关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "What consequences can pandemics and cooperation have in the long term, and how can we avoid some groups being hit harder than others? — Because pandemics and cooperation affect so many different groups, the solution must be flexible and at the same time clear enough to build trust among citizens."
   },
   {
    "prompt_sv": "Är klimatavtal mellan länder en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
    "model_sv": "Till exempel visar erfarenheter från mindre orter att klimatavtal mellan länder fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
-   "zh": "问：如何改善国家气候协议而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善国家气候协议而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "Are climate agreements between countries a matter of freedom or responsibility, and where should the line be drawn between individual choices and society's rules? — For example, experiences from smaller towns show that climate agreements between countries work best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "prompt_sv": "Hur kan språk som försvinner i världen förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
    "model_sv": "Trots att tekniken kan hjälpa till med språk som försvinner i världen, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
-   "zh": "问：研究对濒危语言有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对濒危语言有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "How can languages that are disappearing in the world be improved without the costs being too high for taxpayers or for those with little resources in everyday life? — Although technology can help with languages that are disappearing in the world, it can never replace conversation, care and responsibility between people in a democratic society."
   },
   {
    "prompt_sv": "Vad säger forskningen om turism och kulturell påverkan, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
    "model_sv": "Sammanfattningsvis är turism och kulturell påverkan varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
-   "zh": "问：旅游文化影响如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：旅游文化影响如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "What does the research say about tourism and cultural impact, and why is it still difficult to agree on which measures work best? — In summary, tourism and cultural impact are neither completely positive nor completely negative, but the result depends on how we organize, finance and follow up on the decisions."
   },
   {
    "prompt_sv": "På vilket sätt förändrar mat från hela världen relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
    "model_sv": "Däremot bör vi inte låta rädsla styra debatten om mat från hela världen, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
-   "zh": "问：若你决定全球美食会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定全球美食会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "In what way does food from around the world change the relationship between generations, and what misunderstandings can arise when experiences and values differ? — However, we should not let fear rule the debate about food from around the world, because fear often leads to simple answers to difficult social issues."
   },
   {
    "prompt_sv": "Om du fick bestämma om studier utomlands för unga under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
    "model_sv": "Därför föreslår jag att vi börjar med små försök kring studier utomlands för unga, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
-   "zh": "问：为何青年出国留学引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何青年出国留学引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "If you had to decide on studies abroad for young people for a year, which change would you prioritize first and how would you justify it? — Therefore, I suggest that we start with small trials around studying abroad for young people, compare the results openly, and then decide on major changes together."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi förändrar handel mellan länder för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
    "zh": "问：如何看待国家贸易的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 34.44
+   "end": 34.44,
+   "en": "How can we measure whether efforts to trade between countries really work, and what results should weigh most when we evaluate them afterwards? — If we change trade between countries too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Vissa menar att migration över gränser främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
    "zh": "问：跨境移民如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 69.74
+   "end": 69.74,
+   "en": "What do you think about migration across borders, and what advantages or disadvantages do you see for people of different ages and life situations today? — Some believe that migration across borders is primarily the individual's responsibility, but I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen bör vi komma ihåg att internationellt bistånd till fattiga länder handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
    "zh": "问：国际援助是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 109.36
+   "end": 109.36,
+   "en": "How does international aid to poor countries affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — Finally, we should remember that international aid to poor countries is about people's everyday lives, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för globala företag och lokala jobb och överskattar hur snabbt människor kan ändra sina vanor.",
    "zh": "问：全球企业与本地就业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 152.66
+   "end": 152.66,
+   "en": "Some believe that global companies and local jobs are primarily the responsibility of the individual, while others require political decisions. How do you view that contradiction in the debate? — I partly agree, but on the other hand, the costs of global companies and local jobs are often underestimated and overestimated how quickly people can change their habits."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom pandemier och samarbete berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
    "zh": "问：疫情合作关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 187.72
+   "end": 187.72,
+   "en": "What consequences can pandemics and cooperation have in the long term, and how can we avoid some groups being hit harder than others? — Because pandemics and cooperation affect so many different groups, the solution must be flexible and at the same time clear enough to build trust among citizens."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel visar erfarenheter från mindre orter att klimatavtal mellan länder fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
    "zh": "问：如何改善国家气候协议而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 222.49
+   "end": 222.49,
+   "en": "Are climate agreements between countries a matter of freedom or responsibility, and where should the line be drawn between individual choices and society's rules? — For example, experiences from smaller towns show that climate agreements between countries work best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att tekniken kan hjälpa till med språk som försvinner i världen, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
    "zh": "问：研究对濒危语言有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 257.86
+   "end": 257.86,
+   "en": "How can languages that are disappearing in the world be improved without the costs being too high for taxpayers or for those with little resources in everyday life? — Although technology can help with languages that are disappearing in the world, it can never replace conversation, care and responsibility between people in a democratic society."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis är turism och kulturell påverkan varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
    "zh": "问：旅游文化影响如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 295.66
+   "end": 295.66,
+   "en": "What does the research say about tourism and cultural impact, and why is it still difficult to agree on which measures work best? — In summary, tourism and cultural impact are neither completely positive nor completely negative, but the result depends on how we organize, finance and follow up on the decisions."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Däremot bör vi inte låta rädsla styra debatten om mat från hela världen, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
    "zh": "问：若你决定全球美食会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 333.52
+   "end": 333.52,
+   "en": "In what way does food from around the world change the relationship between generations, and what misunderstandings can arise when experiences and values differ? — However, we should not let fear rule the debate about food from around the world, because fear often leads to simple answers to difficult social issues."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför föreslår jag att vi börjar med små försök kring studier utomlands för unga, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
    "zh": "问：为何青年出国留学引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 368.61
+   "end": 368.61,
+   "en": "If you had to decide on studies abroad for young people for a year, which change would you prioritize first and how would you justify it? — Therefore, I suggest that we start with small trials around studying abroad for young people, compare the results openly, and then decide on major changes together."
   }
  ]
 }

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":11.29,"end":16.55,"orig_text":"Hej, jag skulle vilja boka en tid hos en läkare.","answer_text":"Hej! Vad gäller det, och hur länge har du haft besvär?","zh":"你好，我想预约医生。—你好！是什么问题，持续多久了？","speaker":"prompt","direction":"sv->sv"},{"start":18.05,"answer_start":31.09,"end":35.72,"orig_text":"Jag har haft ont i ryggen i två veckor, särskilt på morgonen.","answer_text":"Då bokar jag en tid hos doktor Lind på torsdag klockan nio.","zh":"我背痛两周了，尤其早上。—那我约周四九点林德医生。","speaker":"prompt","direction":"sv->sv"},{"start":37.22,"answer_start":51.68,"end":57.01,"orig_text":"Finns det någon tidigare tid? Det gör ganska ont.","answer_text":"Tyvärr är det fullt i morgon, men det finns en tid på onsdag eftermiddag.","zh":"有更早的时间吗？挺疼的。—明天满了，但周三下午有空位。","speaker":"prompt","direction":"sv->sv"},{"start":58.51,"answer_start":71.29,"end":76.0,"orig_text":"Onsdag passar bra. Vad ska jag ta med mig?","answer_text":"Ta med legitimation och en lista på mediciner som du tar.","zh":"周三可以。我要带什么？—带身份证件和你服用的药物清单。","speaker":"prompt","direction":"sv->sv"},{"start":77.5,"answer_start":93.52,"end":98.87,"orig_text":"Kan jag få en tolk? Jag förstår inte alltid allt på svenska.","answer_text":"Ja, vi kan boka en telefontolk om du säger vilket språk du talar.","zh":"可以安排翻译吗？我瑞典语不全懂。—可以，告诉我们语言就能约电话翻译。","speaker":"prompt","direction":"sv->sv"},{"start":100.37,"answer_start":110.95,"end":116.08,"orig_text":"Behöver jag komma lite tidigare för att anmäla mig?","answer_text":"Ja, kom gärna tio minuter före och anmäl dig i receptionen.","zh":"我需要提前到登记吗？—是的，提前十分钟在前台登记。","speaker":"prompt","direction":"sv->sv"},{"start":117.58,"answer_start":128.49,"end":134.37,"orig_text":"Vad kostar besöket, och kan jag betala med kort?","answer_text":"Besöket kostar trehundra kronor och du kan betala med kort eller Swish.","zh":"看病多少钱，能刷卡吗？—300克朗，可刷卡或Swish。","speaker":"prompt","direction":"sv->sv"},{"start":135.87,"answer_start":146.57,"end":152.19,"orig_text":"Om jag måste avboka, hur sent kan jag göra det?","answer_text":"Avboka senast dagen före, annars måste du betala för tiden.","zh":"如果要取消，最晚什么时候？—最迟前一天，否则要付费。","speaker":"prompt","direction":"sv->sv"},{"start":153.69,"answer_start":164.66,"end":169.05,"orig_text":"Kan jag också förnya mitt recept vid samma besök?","answer_text":"Ja, säg till läkaren så hjälper hen dig med receptet.","zh":"同一次能续处方吗？—可以，告诉医生，医生会帮你。","speaker":"prompt","direction":"sv->sv"},{"start":170.55,"answer_start":183.39,"end":192.06,"orig_text":"Tack för hjälpen! Då ses vi på onsdag.","answer_text":"Varsågod. Du får en påminnelse via sms dagen före. Krya på dig!","zh":"谢谢！周三见。—不客气，前一天会短信提醒。祝早日康复！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-36-dialogue",
+ "episode": 36,
+ "mode": "dialogue",
+ "title_zh": "情景问答：预约看病",
+ "title_sv": "Boka tid på vårdcentralen",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-36-dialogue.mp3",
+ "duration": 194.02,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag skulle vilja boka en tid hos en läkare.",
+   "model_sv": "Hej! Vad gäller det, och hur länge har du haft besvär?",
+   "zh": "你好，我想预约医生。—你好！是什么问题，持续多久了？",
+   "en": "Hello, I would like to make an appointment with a doctor. — Hello! What about it, and how long have you had the problem?"
+  },
+  {
+   "prompt_sv": "Jag har haft ont i ryggen i två veckor, särskilt på morgonen.",
+   "model_sv": "Då bokar jag en tid hos doktor Lind på torsdag klockan nio.",
+   "zh": "我背痛两周了，尤其早上。—那我约周四九点林德医生。",
+   "en": "I have had back pain for two weeks, especially in the morning. — Then I book an appointment with Dr. Lind on Thursday at nine o'clock."
+  },
+  {
+   "prompt_sv": "Finns det någon tidigare tid? Det gör ganska ont.",
+   "model_sv": "Tyvärr är det fullt i morgon, men det finns en tid på onsdag eftermiddag.",
+   "zh": "有更早的时间吗？挺疼的。—明天满了，但周三下午有空位。",
+   "en": "Is there an earlier time? It hurts quite a bit. — Unfortunately, tomorrow is full, but there is an appointment on Wednesday afternoon."
+  },
+  {
+   "prompt_sv": "Onsdag passar bra. Vad ska jag ta med mig?",
+   "model_sv": "Ta med legitimation och en lista på mediciner som du tar.",
+   "zh": "周三可以。我要带什么？—带身份证件和你服用的药物清单。",
+   "en": "Wednesday fits well. What should I bring with me? — Bring identification and a list of medications you take."
+  },
+  {
+   "prompt_sv": "Kan jag få en tolk? Jag förstår inte alltid allt på svenska.",
+   "model_sv": "Ja, vi kan boka en telefontolk om du säger vilket språk du talar.",
+   "zh": "可以安排翻译吗？我瑞典语不全懂。—可以，告诉我们语言就能约电话翻译。",
+   "en": "Can I have an interpreter? I don't always understand everything in Swedish. — Yes, we can book a telephone interpreter if you tell us what language you speak."
+  },
+  {
+   "prompt_sv": "Behöver jag komma lite tidigare för att anmäla mig?",
+   "model_sv": "Ja, kom gärna tio minuter före och anmäl dig i receptionen.",
+   "zh": "我需要提前到登记吗？—是的，提前十分钟在前台登记。",
+   "en": "Do I need to come a little earlier to register? — Yes, please come ten minutes early and register at the reception."
+  },
+  {
+   "prompt_sv": "Vad kostar besöket, och kan jag betala med kort?",
+   "model_sv": "Besöket kostar trehundra kronor och du kan betala med kort eller Swish.",
+   "zh": "看病多少钱，能刷卡吗？—300克朗，可刷卡或Swish。",
+   "en": "How much does the visit cost, and can I pay by card? — The visit costs three hundred kroner and you can pay by card or Swish."
+  },
+  {
+   "prompt_sv": "Om jag måste avboka, hur sent kan jag göra det?",
+   "model_sv": "Avboka senast dagen före, annars måste du betala för tiden.",
+   "zh": "如果要取消，最晚什么时候？—最迟前一天，否则要付费。",
+   "en": "If I have to cancel, how late can I do it? — Cancel no later than the day before, otherwise you have to pay for the time."
+  },
+  {
+   "prompt_sv": "Kan jag också förnya mitt recept vid samma besök?",
+   "model_sv": "Ja, säg till läkaren så hjälper hen dig med receptet.",
+   "zh": "同一次能续处方吗？—可以，告诉医生，医生会帮你。",
+   "en": "Can I also renew my prescription at the same visit? — Yes, tell the doctor and he will help you with the prescription."
+  },
+  {
+   "prompt_sv": "Tack för hjälpen! Då ses vi på onsdag.",
+   "model_sv": "Varsågod. Du får en påminnelse via sms dagen före. Krya på dig!",
+   "zh": "谢谢！周三见。—不客气，前一天会短信提醒。祝早日康复！",
+   "en": "Thanks for the help! See you on Wednesday then. — Go ahead. You will receive a reminder via SMS the day before. Get well!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag skulle vilja boka en tid hos en läkare.",
+   "answer_start": 11.29,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Vad gäller det, och hur länge har du haft besvär?",
+   "zh": "你好，我想预约医生。—你好！是什么问题，持续多久了？",
+   "end": 16.55,
+   "en": "Hello, I would like to make an appointment with a doctor. — Hello! What about it, and how long have you had the problem?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.05,
+   "orig_lang": "sv",
+   "orig_text": "Jag har haft ont i ryggen i två veckor, särskilt på morgonen.",
+   "answer_start": 31.09,
+   "answer_lang": "sv",
+   "answer_text": "Då bokar jag en tid hos doktor Lind på torsdag klockan nio.",
+   "zh": "我背痛两周了，尤其早上。—那我约周四九点林德医生。",
+   "end": 35.72,
+   "en": "I have had back pain for two weeks, especially in the morning. — Then I book an appointment with Dr. Lind on Thursday at nine o'clock."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.22,
+   "orig_lang": "sv",
+   "orig_text": "Finns det någon tidigare tid? Det gör ganska ont.",
+   "answer_start": 51.68,
+   "answer_lang": "sv",
+   "answer_text": "Tyvärr är det fullt i morgon, men det finns en tid på onsdag eftermiddag.",
+   "zh": "有更早的时间吗？挺疼的。—明天满了，但周三下午有空位。",
+   "end": 57.01,
+   "en": "Is there an earlier time? It hurts quite a bit. — Unfortunately, tomorrow is full, but there is an appointment on Wednesday afternoon."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.51,
+   "orig_lang": "sv",
+   "orig_text": "Onsdag passar bra. Vad ska jag ta med mig?",
+   "answer_start": 71.29,
+   "answer_lang": "sv",
+   "answer_text": "Ta med legitimation och en lista på mediciner som du tar.",
+   "zh": "周三可以。我要带什么？—带身份证件和你服用的药物清单。",
+   "end": 76.0,
+   "en": "Wednesday fits well. What should I bring with me? — Bring identification and a list of medications you take."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 77.5,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få en tolk? Jag förstår inte alltid allt på svenska.",
+   "answer_start": 93.52,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi kan boka en telefontolk om du säger vilket språk du talar.",
+   "zh": "可以安排翻译吗？我瑞典语不全懂。—可以，告诉我们语言就能约电话翻译。",
+   "end": 98.87,
+   "en": "Can I have an interpreter? I don't always understand everything in Swedish. — Yes, we can book a telephone interpreter if you tell us what language you speak."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 100.37,
+   "orig_lang": "sv",
+   "orig_text": "Behöver jag komma lite tidigare för att anmäla mig?",
+   "answer_start": 110.95,
+   "answer_lang": "sv",
+   "answer_text": "Ja, kom gärna tio minuter före och anmäl dig i receptionen.",
+   "zh": "我需要提前到登记吗？—是的，提前十分钟在前台登记。",
+   "end": 116.08,
+   "en": "Do I need to come a little earlier to register? — Yes, please come ten minutes early and register at the reception."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.58,
+   "orig_lang": "sv",
+   "orig_text": "Vad kostar besöket, och kan jag betala med kort?",
+   "answer_start": 128.49,
+   "answer_lang": "sv",
+   "answer_text": "Besöket kostar trehundra kronor och du kan betala med kort eller Swish.",
+   "zh": "看病多少钱，能刷卡吗？—300克朗，可刷卡或Swish。",
+   "end": 134.37,
+   "en": "How much does the visit cost, and can I pay by card? — The visit costs three hundred kroner and you can pay by card or Swish."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.87,
+   "orig_lang": "sv",
+   "orig_text": "Om jag måste avboka, hur sent kan jag göra det?",
+   "answer_start": 146.57,
+   "answer_lang": "sv",
+   "answer_text": "Avboka senast dagen före, annars måste du betala för tiden.",
+   "zh": "如果要取消，最晚什么时候？—最迟前一天，否则要付费。",
+   "end": 152.19,
+   "en": "If I have to cancel, how late can I do it? — Cancel no later than the day before, otherwise you have to pay for the time."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 153.69,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag också förnya mitt recept vid samma besök?",
+   "answer_start": 164.66,
+   "answer_lang": "sv",
+   "answer_text": "Ja, säg till läkaren så hjälper hen dig med receptet.",
+   "zh": "同一次能续处方吗？—可以，告诉医生，医生会帮你。",
+   "end": 169.05,
+   "en": "Can I also renew my prescription at the same visit? — Yes, tell the doctor and he will help you with the prescription."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 170.55,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen! Då ses vi på onsdag.",
+   "answer_start": 183.39,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod. Du får en påminnelse via sms dagen före. Krya på dig!",
+   "zh": "谢谢！周三见。—不客气，前一天会短信提醒。祝早日康复！",
+   "end": 192.06,
+   "en": "Thanks for the help! See you on Wednesday then. — Go ahead. You will receive a reminder via SMS the day before. Get well!"
+  }
+ ]
+}

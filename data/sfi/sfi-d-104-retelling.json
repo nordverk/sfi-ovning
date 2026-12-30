@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":32.81,"end":43.61,"orig_text":"Familjen stod i bostadskö i fyra år innan de fick en trea nära skolan. Barnen fick äntligen egna rum. Hyran är högre men de slipper långa resor.","answer_text":"Efter fyra år i bostadskö fick familjen en trea nära skolan. Hyran är högre men resorna kortare och barnen har egna rum.","zh":"排队四年获学校附近三居，租金高但通勤短孩子有自己房间。","speaker":"prompt","direction":"sv->sv"},{"start":45.11,"answer_start":77.25,"end":87.0,"orig_text":"David köpte en bostadsrätt med hjälp av ett banklån. Han jämförde räntor hos flera banker. Nu betalar han amortering och avgift varje månad.","answer_text":"David köpte bostadsrätt med banklån efter att ha jämfört räntor. Han betalar amortering och avgift varje månad.","zh":"大卫比较利率后贷款买合作公寓，每月还本金和管理费。","speaker":"prompt","direction":"sv->sv"},{"start":88.5,"answer_start":119.12,"end":126.49,"orig_text":"När hyresvärden höjde hyran kontaktade hyresgästerna Hyresgästföreningen. Efter förhandling blev höjningen mindre än först föreslaget.","answer_text":"Hyresgästerna kontaktade Hyresgästföreningen när hyran höjdes och förhandlingen gav en mindre höjning.","zh":"房东涨租，租客联系租客协会，谈判后涨幅减小。","speaker":"prompt","direction":"sv->sv"},{"start":127.99,"answer_start":159.72,"end":167.81,"orig_text":"Anna flyttade till en mindre lägenhet när barnen flyttat hemifrån. Hon sålde möbler hon inte behövde. Nu har hon närmare till affärer och vänner.","answer_text":"Anna flyttade till mindre lägenhet när barnen flyttat ut, sålde möbler och bor nu närmare affärer och vänner.","zh":"孩子离家后安娜搬小公寓卖家具，离商店朋友更近。","speaker":"prompt","direction":"sv->sv"},{"start":169.31,"answer_start":201.0,"end":209.08,"orig_text":"Grannarna i huset ordnade en städdag på gården. Alla hjälpte till att rensa ogräs och plantera blommor. Efteråt grillade de tillsammans.","answer_text":"Grannarna hade städdag på gården, rensade ogräs och planterade blommor, och grillade sedan tillsammans.","zh":"邻居庭院清洁日除草种花，之后一起烧烤。","speaker":"prompt","direction":"sv->sv"},{"start":210.58,"answer_start":242.15,"end":251.56,"orig_text":"Vattnet stängdes av en hel dag på grund av en läcka i källaren. Hyresvärden ställde ut dunkar med vatten. På kvällen fungerade allt igen.","answer_text":"En läcka i källaren stängde vattnet en dag. Hyresvärden ställde ut vattendunkar och på kvällen fungerade det igen.","zh":"地下室漏水停水一天，房东放水桶，晚上恢复。","speaker":"prompt","direction":"sv->sv"},{"start":253.06,"answer_start":285.1,"end":294.46,"orig_text":"Paret renoverade badrummet själva men anlitade en elektriker för elarbetet. Det tog tre veckor. Resultatet blev ljust och modernt.","answer_text":"Paret renoverade badrummet själva men anlitade elektriker. Efter tre veckor blev det ljust och modernt.","zh":"夫妻自装浴室请电工做电，三周后明亮现代。","speaker":"prompt","direction":"sv->sv"},{"start":295.96,"answer_start":327.21,"end":335.66,"orig_text":"Studenten bodde i korridor med gemensamt kök. Hon lärde känna människor från många länder. Ibland var det stökigt men oftast trevligt.","answer_text":"Studenten bodde i korridor med gemensamt kök och lärde känna folk från många länder, oftast trevligt trots stök ibland.","zh":"学生住走廊宿舍共用厨房，结识各国人，偶吵但多愉快。","speaker":"prompt","direction":"sv->sv"},{"start":337.16,"answer_start":368.44,"end":375.35,"orig_text":"Efter stormen läckte taket på familjens hus. Försäkringen täckte en del av kostnaden. Taket reparerades innan vintern kom.","answer_text":"Stormen fick taket att läcka men försäkringen täckte en del och taket lagades före vintern.","zh":"风暴后屋顶漏水，保险赔部分，冬前修好。","speaker":"prompt","direction":"sv->sv"},{"start":376.85,"answer_start":406.64,"end":416.14,"orig_text":"De äldre makarna sålde villan och flyttade till en lägenhet med hiss. De saknar trädgården men uppskattar att slippa skotta snö.","answer_text":"De äldre makarna sålde villan och flyttade till lägenhet med hiss. De saknar trädgården men slipper skotta snö.","zh":"老夫妻卖别墅搬有电梯公寓，想念花园但免铲雪。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-104-retelling",
+ "episode": 104,
+ "mode": "retelling",
+ "title_zh": "综合复习·住房：找房与搬家故事",
+ "title_sv": "Bostad: att hitta och flytta",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-104-retelling.mp3",
+ "duration": 418.1,
+ "turns": [
+  {
+   "prompt_sv": "Familjen stod i bostadskö i fyra år innan de fick en trea nära skolan. Barnen fick äntligen egna rum. Hyran är högre men de slipper långa resor.",
+   "model_sv": "Efter fyra år i bostadskö fick familjen en trea nära skolan. Hyran är högre men resorna kortare och barnen har egna rum.",
+   "zh": "排队四年获学校附近三居，租金高但通勤短孩子有自己房间。",
+   "en": "The family queued for housing for four years before getting a third near the school. The children finally got their own rooms. The rent is higher, but they avoid long journeys."
+  },
+  {
+   "prompt_sv": "David köpte en bostadsrätt med hjälp av ett banklån. Han jämförde räntor hos flera banker. Nu betalar han amortering och avgift varje månad.",
+   "model_sv": "David köpte bostadsrätt med banklån efter att ha jämfört räntor. Han betalar amortering och avgift varje månad.",
+   "zh": "大卫比较利率后贷款买合作公寓，每月还本金和管理费。",
+   "en": "David bought a condominium with the help of a bank loan. He compared interest rates at several banks. Now he pays amortization and fees every month."
+  },
+  {
+   "prompt_sv": "När hyresvärden höjde hyran kontaktade hyresgästerna Hyresgästföreningen. Efter förhandling blev höjningen mindre än först föreslaget.",
+   "model_sv": "Hyresgästerna kontaktade Hyresgästföreningen när hyran höjdes och förhandlingen gav en mindre höjning.",
+   "zh": "房东涨租，租客联系租客协会，谈判后涨幅减小。",
+   "en": "When the landlord raised the rent, the tenants contacted the Tenant's Association. After negotiation, the increase was less than first proposed."
+  },
+  {
+   "prompt_sv": "Anna flyttade till en mindre lägenhet när barnen flyttat hemifrån. Hon sålde möbler hon inte behövde. Nu har hon närmare till affärer och vänner.",
+   "model_sv": "Anna flyttade till mindre lägenhet när barnen flyttat ut, sålde möbler och bor nu närmare affärer och vänner.",
+   "zh": "孩子离家后安娜搬小公寓卖家具，离商店朋友更近。",
+   "en": "Anna moved to a smaller apartment when the children left home. She sold furniture she didn't need. Now she has closer to business and friends."
+  },
+  {
+   "prompt_sv": "Grannarna i huset ordnade en städdag på gården. Alla hjälpte till att rensa ogräs och plantera blommor. Efteråt grillade de tillsammans.",
+   "model_sv": "Grannarna hade städdag på gården, rensade ogräs och planterade blommor, och grillade sedan tillsammans.",
+   "zh": "邻居庭院清洁日除草种花，之后一起烧烤。",
+   "en": "The neighbors in the house organized a cleaning day in the yard. Everyone helped clear weeds and plant flowers. Afterwards they had a barbecue together."
+  },
+  {
+   "prompt_sv": "Vattnet stängdes av en hel dag på grund av en läcka i källaren. Hyresvärden ställde ut dunkar med vatten. På kvällen fungerade allt igen.",
+   "model_sv": "En läcka i källaren stängde vattnet en dag. Hyresvärden ställde ut vattendunkar och på kvällen fungerade det igen.",
+   "zh": "地下室漏水停水一天，房东放水桶，晚上恢复。",
+   "en": "The water was shut off for a whole day due to a leak in the basement. The landlord put out cans of water. In the evening everything worked again."
+  },
+  {
+   "prompt_sv": "Paret renoverade badrummet själva men anlitade en elektriker för elarbetet. Det tog tre veckor. Resultatet blev ljust och modernt.",
+   "model_sv": "Paret renoverade badrummet själva men anlitade elektriker. Efter tre veckor blev det ljust och modernt.",
+   "zh": "夫妻自装浴室请电工做电，三周后明亮现代。",
+   "en": "The couple renovated the bathroom themselves but hired an electrician for the electrical work. It took three weeks. The result was bright and modern."
+  },
+  {
+   "prompt_sv": "Studenten bodde i korridor med gemensamt kök. Hon lärde känna människor från många länder. Ibland var det stökigt men oftast trevligt.",
+   "model_sv": "Studenten bodde i korridor med gemensamt kök och lärde känna folk från många länder, oftast trevligt trots stök ibland.",
+   "zh": "学生住走廊宿舍共用厨房，结识各国人，偶吵但多愉快。",
+   "en": "The student lived in a corridor with a shared kitchen. She got to know people from many countries. Sometimes it was noisy but mostly nice."
+  },
+  {
+   "prompt_sv": "Efter stormen läckte taket på familjens hus. Försäkringen täckte en del av kostnaden. Taket reparerades innan vintern kom.",
+   "model_sv": "Stormen fick taket att läcka men försäkringen täckte en del och taket lagades före vintern.",
+   "zh": "风暴后屋顶漏水，保险赔部分，冬前修好。",
+   "en": "After the storm, the roof of the family's house leaked. Insurance covered part of the cost. The roof was repaired before winter came."
+  },
+  {
+   "prompt_sv": "De äldre makarna sålde villan och flyttade till en lägenhet med hiss. De saknar trädgården men uppskattar att slippa skotta snö.",
+   "model_sv": "De äldre makarna sålde villan och flyttade till lägenhet med hiss. De saknar trädgården men slipper skotta snö.",
+   "zh": "老夫妻卖别墅搬有电梯公寓，想念花园但免铲雪。",
+   "en": "The elderly couple sold the villa and moved to an apartment with a lift. They miss the garden but appreciate not having to shovel snow."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Familjen stod i bostadskö i fyra år innan de fick en trea nära skolan. Barnen fick äntligen egna rum. Hyran är högre men de slipper långa resor.",
+   "answer_start": 32.81,
+   "answer_lang": "sv",
+   "answer_text": "Efter fyra år i bostadskö fick familjen en trea nära skolan. Hyran är högre men resorna kortare och barnen har egna rum.",
+   "zh": "排队四年获学校附近三居，租金高但通勤短孩子有自己房间。",
+   "end": 43.61,
+   "en": "The family queued for housing for four years before getting a third near the school. The children finally got their own rooms. The rent is higher, but they avoid long journeys."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.11,
+   "orig_lang": "sv",
+   "orig_text": "David köpte en bostadsrätt med hjälp av ett banklån. Han jämförde räntor hos flera banker. Nu betalar han amortering och avgift varje månad.",
+   "answer_start": 77.25,
+   "answer_lang": "sv",
+   "answer_text": "David köpte bostadsrätt med banklån efter att ha jämfört räntor. Han betalar amortering och avgift varje månad.",
+   "zh": "大卫比较利率后贷款买合作公寓，每月还本金和管理费。",
+   "end": 87.0,
+   "en": "David bought a condominium with the help of a bank loan. He compared interest rates at several banks. Now he pays amortization and fees every month."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.5,
+   "orig_lang": "sv",
+   "orig_text": "När hyresvärden höjde hyran kontaktade hyresgästerna Hyresgästföreningen. Efter förhandling blev höjningen mindre än först föreslaget.",
+   "answer_start": 119.12,
+   "answer_lang": "sv",
+   "answer_text": "Hyresgästerna kontaktade Hyresgästföreningen när hyran höjdes och förhandlingen gav en mindre höjning.",
+   "zh": "房东涨租，租客联系租客协会，谈判后涨幅减小。",
+   "end": 126.49,
+   "en": "When the landlord raised the rent, the tenants contacted the Tenant's Association. After negotiation, the increase was less than first proposed."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 127.99,
+   "orig_lang": "sv",
+   "orig_text": "Anna flyttade till en mindre lägenhet när barnen flyttat hemifrån. Hon sålde möbler hon inte behövde. Nu har hon närmare till affärer och vänner.",
+   "answer_start": 159.72,
+   "answer_lang": "sv",
+   "answer_text": "Anna flyttade till mindre lägenhet när barnen flyttat ut, sålde möbler och bor nu närmare affärer och vänner.",
+   "zh": "孩子离家后安娜搬小公寓卖家具，离商店朋友更近。",
+   "end": 167.81,
+   "en": "Anna moved to a smaller apartment when the children left home. She sold furniture she didn't need. Now she has closer to business and friends."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 169.31,
+   "orig_lang": "sv",
+   "orig_text": "Grannarna i huset ordnade en städdag på gården. Alla hjälpte till att rensa ogräs och plantera blommor. Efteråt grillade de tillsammans.",
+   "answer_start": 201.0,
+   "answer_lang": "sv",
+   "answer_text": "Grannarna hade städdag på gården, rensade ogräs och planterade blommor, och grillade sedan tillsammans.",
+   "zh": "邻居庭院清洁日除草种花，之后一起烧烤。",
+   "end": 209.08,
+   "en": "The neighbors in the house organized a cleaning day in the yard. Everyone helped clear weeds and plant flowers. Afterwards they had a barbecue together."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 210.58,
+   "orig_lang": "sv",
+   "orig_text": "Vattnet stängdes av en hel dag på grund av en läcka i källaren. Hyresvärden ställde ut dunkar med vatten. På kvällen fungerade allt igen.",
+   "answer_start": 242.15,
+   "answer_lang": "sv",
+   "answer_text": "En läcka i källaren stängde vattnet en dag. Hyresvärden ställde ut vattendunkar och på kvällen fungerade det igen.",
+   "zh": "地下室漏水停水一天，房东放水桶，晚上恢复。",
+   "end": 251.56,
+   "en": "The water was shut off for a whole day due to a leak in the basement. The landlord put out cans of water. In the evening everything worked again."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 253.06,
+   "orig_lang": "sv",
+   "orig_text": "Paret renoverade badrummet själva men anlitade en elektriker för elarbetet. Det tog tre veckor. Resultatet blev ljust och modernt.",
+   "answer_start": 285.1,
+   "answer_lang": "sv",
+   "answer_text": "Paret renoverade badrummet själva men anlitade elektriker. Efter tre veckor blev det ljust och modernt.",
+   "zh": "夫妻自装浴室请电工做电，三周后明亮现代。",
+   "end": 294.46,
+   "en": "The couple renovated the bathroom themselves but hired an electrician for the electrical work. It took three weeks. The result was bright and modern."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 295.96,
+   "orig_lang": "sv",
+   "orig_text": "Studenten bodde i korridor med gemensamt kök. Hon lärde känna människor från många länder. Ibland var det stökigt men oftast trevligt.",
+   "answer_start": 327.21,
+   "answer_lang": "sv",
+   "answer_text": "Studenten bodde i korridor med gemensamt kök och lärde känna folk från många länder, oftast trevligt trots stök ibland.",
+   "zh": "学生住走廊宿舍共用厨房，结识各国人，偶吵但多愉快。",
+   "end": 335.66,
+   "en": "The student lived in a corridor with a shared kitchen. She got to know people from many countries. Sometimes it was noisy but mostly nice."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 337.16,
+   "orig_lang": "sv",
+   "orig_text": "Efter stormen läckte taket på familjens hus. Försäkringen täckte en del av kostnaden. Taket reparerades innan vintern kom.",
+   "answer_start": 368.44,
+   "answer_lang": "sv",
+   "answer_text": "Stormen fick taket att läcka men försäkringen täckte en del och taket lagades före vintern.",
+   "zh": "风暴后屋顶漏水，保险赔部分，冬前修好。",
+   "end": 375.35,
+   "en": "After the storm, the roof of the family's house leaked. Insurance covered part of the cost. The roof was repaired before winter came."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 376.85,
+   "orig_lang": "sv",
+   "orig_text": "De äldre makarna sålde villan och flyttade till en lägenhet med hiss. De saknar trädgården men uppskattar att slippa skotta snö.",
+   "answer_start": 406.64,
+   "answer_lang": "sv",
+   "answer_text": "De äldre makarna sålde villan och flyttade till lägenhet med hiss. De saknar trädgården men slipper skotta snö.",
+   "zh": "老夫妻卖别墅搬有电梯公寓，想念花园但免铲雪。",
+   "end": 416.14,
+   "en": "The elderly couple sold the villa and moved to an apartment with a lift. They miss the garden but appreciate not having to shovel snow."
+  }
+ ]
+}

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "I dag har jag en röd tröja på mig.",
    "model_sv": "I dag har jag en röd tröja på mig.",
-   "zh": "今天我穿一件红毛衣。"
+   "zh": "今天我穿一件红毛衣。",
+   "en": "Today I am wearing a red shirt."
   },
   {
    "prompt_sv": "På vintern har jag en varm jacka.",
    "model_sv": "På vintern har jag en varm jacka.",
-   "zh": "冬天我穿暖和的外套。"
+   "zh": "冬天我穿暖和的外套。",
+   "en": "In winter I have a warm jacket."
   },
   {
    "prompt_sv": "Jag har också mössa och vantar.",
    "model_sv": "Jag har också mössa och vantar.",
-   "zh": "我还戴帽子和手套。"
+   "zh": "我还戴帽子和手套。",
+   "en": "I also have a hat and mittens."
   },
   {
    "prompt_sv": "Mina skor är svarta och bekväma.",
    "model_sv": "Mina skor är svarta och bekväma.",
-   "zh": "我的鞋是黑色的，很舒服。"
+   "zh": "我的鞋是黑色的，很舒服。",
+   "en": "My shoes are black and comfortable."
   },
   {
    "prompt_sv": "I går köpte jag en ny klänning.",
    "model_sv": "I går köpte jag en ny klänning.",
-   "zh": "昨天我买了一条新裙子。"
+   "zh": "昨天我买了一条新裙子。",
+   "en": "Yesterday I bought a new dress."
   },
   {
    "prompt_sv": "Klänningen är grön och lång.",
    "model_sv": "Klänningen är grön och lång.",
-   "zh": "裙子是绿色的，长款。"
+   "zh": "裙子是绿色的，长款。",
+   "en": "The dress is green and long."
   },
   {
    "prompt_sv": "Min son har blå byxor i dag.",
    "model_sv": "Min son har blå byxor i dag.",
-   "zh": "我儿子今天穿蓝裤子。"
+   "zh": "我儿子今天穿蓝裤子。",
+   "en": "My son is wearing blue pants today."
   },
   {
    "prompt_sv": "Barnen behöver nya stövlar till vintern.",
    "model_sv": "Barnen behöver nya stövlar till vintern.",
-   "zh": "孩子冬天需要新靴子。"
+   "zh": "孩子冬天需要新靴子。",
+   "en": "The children need new boots for the winter."
   },
   {
    "prompt_sv": "Jag tvättar kläder på söndagar.",
    "model_sv": "Jag tvättar kläder på söndagar.",
-   "zh": "我周日洗衣服。"
+   "zh": "我周日洗衣服。",
+   "en": "I wash clothes on Sundays."
   },
   {
    "prompt_sv": "Rena kläder luktar gott.",
    "model_sv": "Rena kläder luktar gott.",
-   "zh": "干净衣服闻起来香。"
+   "zh": "干净衣服闻起来香。",
+   "en": "Clean clothes smell good."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "I dag har jag en röd tröja på mig.",
    "zh": "今天我穿一件红毛衣。",
-   "end": 10.12
+   "end": 10.12,
+   "en": "Today I am wearing a red shirt."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "På vintern har jag en varm jacka.",
    "zh": "冬天我穿暖和的外套。",
-   "end": 21.56
+   "end": 21.56,
+   "en": "In winter I have a warm jacket."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har också mössa och vantar.",
    "zh": "我还戴帽子和手套。",
-   "end": 33.07
+   "end": 33.07,
+   "en": "I also have a hat and mittens."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Mina skor är svarta och bekväma.",
    "zh": "我的鞋是黑色的，很舒服。",
-   "end": 45.45
+   "end": 45.45,
+   "en": "My shoes are black and comfortable."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "I går köpte jag en ny klänning.",
    "zh": "昨天我买了一条新裙子。",
-   "end": 56.72
+   "end": 56.72,
+   "en": "Yesterday I bought a new dress."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Klänningen är grön och lång.",
    "zh": "裙子是绿色的，长款。",
-   "end": 67.99
+   "end": 67.99,
+   "en": "The dress is green and long."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Min son har blå byxor i dag.",
    "zh": "我儿子今天穿蓝裤子。",
-   "end": 79.76
+   "end": 79.76,
+   "en": "My son is wearing blue pants today."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen behöver nya stövlar till vintern.",
    "zh": "孩子冬天需要新靴子。",
-   "end": 92.79
+   "end": 92.79,
+   "en": "The children need new boots for the winter."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tvättar kläder på söndagar.",
    "zh": "我周日洗衣服。",
-   "end": 104.85
+   "end": 104.85,
+   "en": "I wash clothes on Sundays."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Rena kläder luktar gott.",
    "zh": "干净衣服闻起来香。",
-   "end": 115.79
+   "end": 115.79,
+   "en": "Clean clothes smell good."
   }
  ]
 }

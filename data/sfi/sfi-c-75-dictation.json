@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag ansöker om förskola hos kommunen.",
    "model_sv": "Jag ansöker om förskola hos kommunen.",
-   "zh": "我向市政府申请幼儿园。"
+   "zh": "我向市政府申请幼儿园。",
+   "en": "I am applying for preschool with the municipality."
   },
   {
    "prompt_sv": "Han söker jobb hos Arbetsförmedlingen.",
    "model_sv": "Han söker jobb hos Arbetsförmedlingen.",
-   "zh": "他在就业局找工作。"
+   "zh": "他在就业局找工作。",
+   "en": "He is looking for a job at Arbetsförmedlingen."
   },
   {
    "prompt_sv": "Hon ansöker om barnbidrag hos Försäkringskassan.",
    "model_sv": "Hon ansöker om barnbidrag hos Försäkringskassan.",
-   "zh": "她向社保局申请儿童津贴。"
+   "zh": "她向社保局申请儿童津贴。",
+   "en": "She applies for child support with the Swedish Social Insurance Agency."
   },
   {
    "prompt_sv": "Skolan börjar klockan nio på måndag.",
    "model_sv": "Skolan börjar klockan nio på måndag.",
-   "zh": "学校周一9点开始。"
+   "zh": "学校周一9点开始。",
+   "en": "School starts at nine o'clock on Monday."
   },
   {
    "prompt_sv": "Jag lånar böcker på biblioteket.",
    "model_sv": "Jag lånar böcker på biblioteket.",
-   "zh": "我在图书馆借书。"
+   "zh": "我在图书馆借书。",
+   "en": "I borrow books from the library."
   },
   {
    "prompt_sv": "På fritiden läser jag och lyssnar på musik.",
    "model_sv": "På fritiden läser jag och lyssnar på musik.",
-   "zh": "业余时间我看书、听音乐。"
+   "zh": "业余时间我看书、听音乐。",
+   "en": "In my spare time I read and listen to music."
   },
   {
    "prompt_sv": "Vi spelar fotboll på söndagar.",
    "model_sv": "Vi spelar fotboll på söndagar.",
-   "zh": "我们周日踢足球。"
+   "zh": "我们周日踢足球。",
+   "en": "We play football on Sundays."
   },
   {
    "prompt_sv": "Hon simmar i simhallen två gånger i veckan.",
    "model_sv": "Hon simmar i simhallen två gånger i veckan.",
-   "zh": "她一周在游泳馆游泳两次。"
+   "zh": "她一周在游泳馆游泳两次。",
+   "en": "She swims in the swimming pool twice a week."
   },
   {
    "prompt_sv": "Jag cyklar till skolan varje dag.",
    "model_sv": "Jag cyklar till skolan varje dag.",
-   "zh": "我每天骑车去学校。"
+   "zh": "我每天骑车去学校。",
+   "en": "I cycle to school every day."
   },
   {
    "prompt_sv": "Träning och vänner gör mig glad.",
    "model_sv": "Träning och vänner gör mig glad.",
-   "zh": "锻炼和朋友让我开心。"
+   "zh": "锻炼和朋友让我开心。",
+   "en": "Exercise and friends make me happy."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ansöker om förskola hos kommunen.",
    "zh": "我向市政府申请幼儿园。",
-   "end": 13.37
+   "end": 13.37,
+   "en": "I am applying for preschool with the municipality."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Han söker jobb hos Arbetsförmedlingen.",
    "zh": "他在就业局找工作。",
-   "end": 27.24
+   "end": 27.24,
+   "en": "He is looking for a job at Arbetsförmedlingen."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon ansöker om barnbidrag hos Försäkringskassan.",
    "zh": "她向社保局申请儿童津贴。",
-   "end": 43.93
+   "end": 43.93,
+   "en": "She applies for child support with the Swedish Social Insurance Agency."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Skolan börjar klockan nio på måndag.",
    "zh": "学校周一9点开始。",
-   "end": 57.39
+   "end": 57.39,
+   "en": "School starts at nine o'clock on Monday."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag lånar böcker på biblioteket.",
    "zh": "我在图书馆借书。",
-   "end": 70.53
+   "end": 70.53,
+   "en": "I borrow books from the library."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "På fritiden läser jag och lyssnar på musik.",
    "zh": "业余时间我看书、听音乐。",
-   "end": 85.37
+   "end": 85.37,
+   "en": "In my spare time I read and listen to music."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi spelar fotboll på söndagar.",
    "zh": "我们周日踢足球。",
-   "end": 98.52
+   "end": 98.52,
+   "en": "We play football on Sundays."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon simmar i simhallen två gånger i veckan.",
    "zh": "她一周在游泳馆游泳两次。",
-   "end": 113.11
+   "end": 113.11,
+   "en": "She swims in the swimming pool twice a week."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag cyklar till skolan varje dag.",
    "zh": "我每天骑车去学校。",
-   "end": 125.8
+   "end": 125.8,
+   "en": "I cycle to school every day."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Träning och vänner gör mig glad.",
    "zh": "锻炼和朋友让我开心。",
-   "end": 138.67
+   "end": 138.67,
+   "en": "Exercise and friends make me happy."
   }
  ]
 }

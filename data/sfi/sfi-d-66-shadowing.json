@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.37,"end":12.4,"orig_text":"Jag skulle vilja boka en tid hos en handläggare.","answer_text":"Jag skulle vilja boka en tid hos en handläggare.","zh":"我想预约一位经办人。","speaker":"prompt","direction":"sv->sv"},{"start":13.9,"answer_start":21.96,"end":26.0,"orig_text":"Kan du förklara det lite långsammare, tack?","answer_text":"Kan du förklara det lite långsammare, tack?","zh":"能解释得慢一点吗，谢谢？","speaker":"prompt","direction":"sv->sv"},{"start":27.5,"answer_start":37.88,"end":42.63,"orig_text":"Jag har skickat in ansökan, men jag har inte fått något svar ännu.","answer_text":"Jag har skickat in ansökan, men jag har inte fått något svar ännu.","zh":"我已提交申请，但还没收到回复。","speaker":"prompt","direction":"sv->sv"},{"start":44.13,"answer_start":52.65,"end":56.8,"orig_text":"Vilka dokument behöver jag ta med mig till mötet?","answer_text":"Vilka dokument behöver jag ta med mig till mötet?","zh":"开会我需要带哪些文件？","speaker":"prompt","direction":"sv->sv"},{"start":58.3,"answer_start":69.44,"end":74.77,"orig_text":"Det är viktigt att ansöka i tid, annars kan man förlora sin ersättning.","answer_text":"Det är viktigt att ansöka i tid, annars kan man förlora sin ersättning.","zh":"按时申请很重要，否则可能失去补助。","speaker":"prompt","direction":"sv->sv"},{"start":76.27,"answer_start":85.85,"end":90.36,"orig_text":"Jag förstår inte beslutet och vill gärna få det förklarat.","answer_text":"Jag förstår inte beslutet och vill gärna få det förklarat.","zh":"我看不懂决定，希望有人解释。","speaker":"prompt","direction":"sv->sv"},{"start":91.86,"answer_start":101.08,"end":105.52,"orig_text":"Om min situation förändras ska jag meddela det direkt.","answer_text":"Om min situation förändras ska jag meddela det direkt.","zh":"如果我的情况变化，我要马上通知。","speaker":"prompt","direction":"sv->sv"},{"start":107.02,"answer_start":116.9,"end":121.53,"orig_text":"Kan jag få informationen skickad till min digitala brevlåda?","answer_text":"Kan jag få informationen skickad till min digitala brevlåda?","zh":"能把信息发到我的数字邮箱吗？","speaker":"prompt","direction":"sv->sv"},{"start":123.03,"answer_start":131.55,"end":135.94,"orig_text":"Jag sparar alla brev och kvitton i en pärm hemma.","answer_text":"Jag sparar alla brev och kvitton i en pärm hemma.","zh":"我把所有信和收据保存在家里的文件夹里。","speaker":"prompt","direction":"sv->sv"},{"start":137.44,"answer_start":145.56,"end":149.71,"orig_text":"Tack för hjälpen, nu förstår jag vad jag ska göra.","answer_text":"Tack för hjälpen, nu förstår jag vad jag ska göra.","zh":"谢谢帮助，我现在知道该做什么了。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-66-shadowing",
+ "episode": 66,
+ "mode": "shadowing",
+ "title_zh": "跟读：与机构打交道常用句",
+ "title_sv": "Meningar hos myndigheter",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-66-shadowing.mp3",
+ "duration": 151.67,
+ "turns": [
+  {
+   "prompt_sv": "Jag skulle vilja boka en tid hos en handläggare.",
+   "model_sv": "Jag skulle vilja boka en tid hos en handläggare.",
+   "zh": "我想预约一位经办人。",
+   "en": "I would like to book an appointment with a case manager."
+  },
+  {
+   "prompt_sv": "Kan du förklara det lite långsammare, tack?",
+   "model_sv": "Kan du förklara det lite långsammare, tack?",
+   "zh": "能解释得慢一点吗，谢谢？",
+   "en": "Could you explain it a little more slowly, please?"
+  },
+  {
+   "prompt_sv": "Jag har skickat in ansökan, men jag har inte fått något svar ännu.",
+   "model_sv": "Jag har skickat in ansökan, men jag har inte fått något svar ännu.",
+   "zh": "我已提交申请，但还没收到回复。",
+   "en": "I have submitted the application, but I have not received a response yet."
+  },
+  {
+   "prompt_sv": "Vilka dokument behöver jag ta med mig till mötet?",
+   "model_sv": "Vilka dokument behöver jag ta med mig till mötet?",
+   "zh": "开会我需要带哪些文件？",
+   "en": "What documents do I need to bring to the meeting?"
+  },
+  {
+   "prompt_sv": "Det är viktigt att ansöka i tid, annars kan man förlora sin ersättning.",
+   "model_sv": "Det är viktigt att ansöka i tid, annars kan man förlora sin ersättning.",
+   "zh": "按时申请很重要，否则可能失去补助。",
+   "en": "It is important to apply in time, otherwise you may lose your allowance."
+  },
+  {
+   "prompt_sv": "Jag förstår inte beslutet och vill gärna få det förklarat.",
+   "model_sv": "Jag förstår inte beslutet och vill gärna få det förklarat.",
+   "zh": "我看不懂决定，希望有人解释。",
+   "en": "I do not understand the decision and would like to have it explained."
+  },
+  {
+   "prompt_sv": "Om min situation förändras ska jag meddela det direkt.",
+   "model_sv": "Om min situation förändras ska jag meddela det direkt.",
+   "zh": "如果我的情况变化，我要马上通知。",
+   "en": "If my situation changes, I will let you know immediately."
+  },
+  {
+   "prompt_sv": "Kan jag få informationen skickad till min digitala brevlåda?",
+   "model_sv": "Kan jag få informationen skickad till min digitala brevlåda?",
+   "zh": "能把信息发到我的数字邮箱吗？",
+   "en": "Can I have the information sent to my digital mailbox?"
+  },
+  {
+   "prompt_sv": "Jag sparar alla brev och kvitton i en pärm hemma.",
+   "model_sv": "Jag sparar alla brev och kvitton i en pärm hemma.",
+   "zh": "我把所有信和收据保存在家里的文件夹里。",
+   "en": "I keep all letters and receipts in a folder at home."
+  },
+  {
+   "prompt_sv": "Tack för hjälpen, nu förstår jag vad jag ska göra.",
+   "model_sv": "Tack för hjälpen, nu förstår jag vad jag ska göra.",
+   "zh": "谢谢帮助，我现在知道该做什么了。",
+   "en": "Thanks for the help, now I understand what to do."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag skulle vilja boka en tid hos en handläggare.",
+   "answer_start": 8.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag skulle vilja boka en tid hos en handläggare.",
+   "zh": "我想预约一位经办人。",
+   "end": 12.4,
+   "en": "I would like to book an appointment with a case manager."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.9,
+   "orig_lang": "sv",
+   "orig_text": "Kan du förklara det lite långsammare, tack?",
+   "answer_start": 21.96,
+   "answer_lang": "sv",
+   "answer_text": "Kan du förklara det lite långsammare, tack?",
+   "zh": "能解释得慢一点吗，谢谢？",
+   "end": 26.0,
+   "en": "Could you explain it a little more slowly, please?"
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 27.5,
+   "orig_lang": "sv",
+   "orig_text": "Jag har skickat in ansökan, men jag har inte fått något svar ännu.",
+   "answer_start": 37.88,
+   "answer_lang": "sv",
+   "answer_text": "Jag har skickat in ansökan, men jag har inte fått något svar ännu.",
+   "zh": "我已提交申请，但还没收到回复。",
+   "end": 42.63,
+   "en": "I have submitted the application, but I have not received a response yet."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.13,
+   "orig_lang": "sv",
+   "orig_text": "Vilka dokument behöver jag ta med mig till mötet?",
+   "answer_start": 52.65,
+   "answer_lang": "sv",
+   "answer_text": "Vilka dokument behöver jag ta med mig till mötet?",
+   "zh": "开会我需要带哪些文件？",
+   "end": 56.8,
+   "en": "What documents do I need to bring to the meeting?"
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.3,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att ansöka i tid, annars kan man förlora sin ersättning.",
+   "answer_start": 69.44,
+   "answer_lang": "sv",
+   "answer_text": "Det är viktigt att ansöka i tid, annars kan man förlora sin ersättning.",
+   "zh": "按时申请很重要，否则可能失去补助。",
+   "end": 74.77,
+   "en": "It is important to apply in time, otherwise you may lose your allowance."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.27,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår inte beslutet och vill gärna få det förklarat.",
+   "answer_start": 85.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår inte beslutet och vill gärna få det förklarat.",
+   "zh": "我看不懂决定，希望有人解释。",
+   "end": 90.36,
+   "en": "I do not understand the decision and would like to have it explained."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.86,
+   "orig_lang": "sv",
+   "orig_text": "Om min situation förändras ska jag meddela det direkt.",
+   "answer_start": 101.08,
+   "answer_lang": "sv",
+   "answer_text": "Om min situation förändras ska jag meddela det direkt.",
+   "zh": "如果我的情况变化，我要马上通知。",
+   "end": 105.52,
+   "en": "If my situation changes, I will let you know immediately."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.02,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få informationen skickad till min digitala brevlåda?",
+   "answer_start": 116.9,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få informationen skickad till min digitala brevlåda?",
+   "zh": "能把信息发到我的数字邮箱吗？",
+   "end": 121.53,
+   "en": "Can I have the information sent to my digital mailbox?"
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.03,
+   "orig_lang": "sv",
+   "orig_text": "Jag sparar alla brev och kvitton i en pärm hemma.",
+   "answer_start": 131.55,
+   "answer_lang": "sv",
+   "answer_text": "Jag sparar alla brev och kvitton i en pärm hemma.",
+   "zh": "我把所有信和收据保存在家里的文件夹里。",
+   "end": 135.94,
+   "en": "I keep all letters and receipts in a folder at home."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 137.44,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen, nu förstår jag vad jag ska göra.",
+   "answer_start": 145.56,
+   "answer_lang": "sv",
+   "answer_text": "Tack för hjälpen, nu förstår jag vad jag ska göra.",
+   "zh": "谢谢帮助，我现在知道该做什么了。",
+   "end": 149.71,
+   "en": "Thanks for the help, now I understand what to do."
+  }
+ ]
+}

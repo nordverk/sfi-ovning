@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":16.67,"end":24.28,"orig_text":"Hej, mitt uppehållstillstånd går snart ut. Vad ska jag göra?","answer_text":"Du ska ansöka om förlängning innan tillståndet går ut. Det är viktigt att ansöka i tid.","zh":"你好，我的居留许可快到期了怎么办？—要在到期前申请延期，按时申请很重要。","speaker":"prompt","direction":"sv->sv"},{"start":25.78,"answer_start":33.57,"end":43.12,"orig_text":"Kan jag ansöka på nätet?","answer_text":"Ja, de flesta ansökningar kan göras på webbplatsen. Du behöver en e-postadress och kan betala avgiften med kort.","zh":"能网上申请吗？—可以，大多数申请可在网站做，需邮箱，可刷卡付费。","speaker":"prompt","direction":"sv->sv"},{"start":44.62,"answer_start":54.23,"end":62.12,"orig_text":"Vilka dokument behöver jag skicka med?","answer_text":"Det beror på vilken typ av tillstånd du har. På webbplatsen finns en lista för just din ansökan.","zh":"需要附哪些文件？—看许可类型，网站上有针对你申请的清单。","speaker":"prompt","direction":"sv->sv"},{"start":63.62,"answer_start":73.62,"end":79.16,"orig_text":"Varför ska jag besöka er efter ansökan?","answer_text":"Du ska visa ditt pass och lämna foto och fingeravtryck till ditt uppehållskort.","zh":"申请后为什么要来你们这？—出示护照，为居留卡拍照和录指纹。","speaker":"prompt","direction":"sv->sv"},{"start":80.66,"answer_start":90.01,"end":98.98,"orig_text":"Hur lång tid tar det att få ett beslut?","answer_text":"Handläggningstiden varierar. Du kan se ungefärliga tider på webbplatsen, men vi kan inte lova ett datum.","zh":"决定要等多久？—处理时间不一，网站有大概时间，但不能保证日期。","speaker":"prompt","direction":"sv->sv"},{"start":100.48,"answer_start":110.93,"end":120.03,"orig_text":"Kan jag arbeta medan jag väntar på beslutet?","answer_text":"Om du ansökte i tid får du oftast fortsätta arbeta på samma villkor som förut. Kontrollera vad som gäller för dig.","zh":"等决定期间能工作吗？—如果按时申请，通常可按原条件继续工作，请确认你的情况。","speaker":"prompt","direction":"sv->sv"},{"start":121.53,"answer_start":136.83,"end":144.97,"orig_text":"Jag har fått ett brev om komplettering. Vad betyder det?","answer_text":"Det betyder att vi behöver mer information från dig. Skicka in den före datumet som står i brevet.","zh":"我收到补件信，什么意思？—我们需要你提供更多信息，在信上日期前提交。","speaker":"prompt","direction":"sv->sv"},{"start":146.47,"answer_start":161.52,"end":166.82,"orig_text":"Min adress har ändrats. Hur meddelar jag det?","answer_text":"Du kan ändra adressen på Mina sidor eller skicka en blankett till oss.","zh":"我地址变了，怎么通知？—在 Mina sidor 修改或寄表格给我们。","speaker":"prompt","direction":"sv->sv"},{"start":168.32,"answer_start":176.57,"end":182.4,"orig_text":"Vad händer om jag får avslag?","answer_text":"Då står det i beslutet hur du kan överklaga och inom vilken tid du måste göra det.","zh":"如果被拒绝怎么办？—决定书会写如何上诉及期限。","speaker":"prompt","direction":"sv->sv"},{"start":183.9,"answer_start":195.77,"end":202.11,"orig_text":"Tack. Kan jag få hjälp på mitt språk?","answer_text":"Ja, du kan ringa oss med tolk, och det finns information på flera språk på webbplatsen.","zh":"谢谢，能用我的语言得到帮助吗？—可以，打电话可带翻译，网站有多语言信息。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-64-dialogue",
+ "episode": 64,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在移民局 Migrationsverket",
+ "title_sv": "Hos Migrationsverket",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-64-dialogue.mp3",
+ "duration": 204.07,
+ "turns": [
+  {
+   "prompt_sv": "Hej, mitt uppehållstillstånd går snart ut. Vad ska jag göra?",
+   "model_sv": "Du ska ansöka om förlängning innan tillståndet går ut. Det är viktigt att ansöka i tid.",
+   "zh": "你好，我的居留许可快到期了怎么办？—要在到期前申请延期，按时申请很重要。",
+   "en": "Hello, my residence permit will expire soon. What should I do? — You must apply for an extension before the permit expires. It is important to apply on time."
+  },
+  {
+   "prompt_sv": "Kan jag ansöka på nätet?",
+   "model_sv": "Ja, de flesta ansökningar kan göras på webbplatsen. Du behöver en e-postadress och kan betala avgiften med kort.",
+   "zh": "能网上申请吗？—可以，大多数申请可在网站做，需邮箱，可刷卡付费。",
+   "en": "Can I apply online? — Yes, most applications can be made on the website. You need an email address and can pay the fee by card."
+  },
+  {
+   "prompt_sv": "Vilka dokument behöver jag skicka med?",
+   "model_sv": "Det beror på vilken typ av tillstånd du har. På webbplatsen finns en lista för just din ansökan.",
+   "zh": "需要附哪些文件？—看许可类型，网站上有针对你申请的清单。",
+   "en": "What documents do I need to send? — It depends on the type of condition you have. On the website there is a list for your particular application."
+  },
+  {
+   "prompt_sv": "Varför ska jag besöka er efter ansökan?",
+   "model_sv": "Du ska visa ditt pass och lämna foto och fingeravtryck till ditt uppehållskort.",
+   "zh": "申请后为什么要来你们这？—出示护照，为居留卡拍照和录指纹。",
+   "en": "Why should I visit you after the application? — You must show your passport and leave a photo and fingerprints for your residence card."
+  },
+  {
+   "prompt_sv": "Hur lång tid tar det att få ett beslut?",
+   "model_sv": "Handläggningstiden varierar. Du kan se ungefärliga tider på webbplatsen, men vi kan inte lova ett datum.",
+   "zh": "决定要等多久？—处理时间不一，网站有大概时间，但不能保证日期。",
+   "en": "How long does it take to get a decision? — The processing time varies. You can see approximate times on the website, but we cannot promise a date."
+  },
+  {
+   "prompt_sv": "Kan jag arbeta medan jag väntar på beslutet?",
+   "model_sv": "Om du ansökte i tid får du oftast fortsätta arbeta på samma villkor som förut. Kontrollera vad som gäller för dig.",
+   "zh": "等决定期间能工作吗？—如果按时申请，通常可按原条件继续工作，请确认你的情况。",
+   "en": "Can I work while waiting for the decision? — If you applied in time, you can usually continue working under the same conditions as before. Check what applies to you."
+  },
+  {
+   "prompt_sv": "Jag har fått ett brev om komplettering. Vad betyder det?",
+   "model_sv": "Det betyder att vi behöver mer information från dig. Skicka in den före datumet som står i brevet.",
+   "zh": "我收到补件信，什么意思？—我们需要你提供更多信息，在信上日期前提交。",
+   "en": "I have received a letter about completion. What does this mean? — This means we need more information from you. Submit it before the date stated in the letter."
+  },
+  {
+   "prompt_sv": "Min adress har ändrats. Hur meddelar jag det?",
+   "model_sv": "Du kan ändra adressen på Mina sidor eller skicka en blankett till oss.",
+   "zh": "我地址变了，怎么通知？—在 Mina sidor 修改或寄表格给我们。",
+   "en": "My address has changed. How do I notify? — You can change the address on My Pages or send us a form."
+  },
+  {
+   "prompt_sv": "Vad händer om jag får avslag?",
+   "model_sv": "Då står det i beslutet hur du kan överklaga och inom vilken tid du måste göra det.",
+   "zh": "如果被拒绝怎么办？—决定书会写如何上诉及期限。",
+   "en": "What happens if I get rejected? — Then it is stated in the decision how you can appeal and within which time you must do so."
+  },
+  {
+   "prompt_sv": "Tack. Kan jag få hjälp på mitt språk?",
+   "model_sv": "Ja, du kan ringa oss med tolk, och det finns information på flera språk på webbplatsen.",
+   "zh": "谢谢，能用我的语言得到帮助吗？—可以，打电话可带翻译，网站有多语言信息。",
+   "en": "Thank you. Can I get help in my language? — Yes, you can call us with an interpreter, and there is information in several languages on the website."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, mitt uppehållstillstånd går snart ut. Vad ska jag göra?",
+   "answer_start": 16.67,
+   "answer_lang": "sv",
+   "answer_text": "Du ska ansöka om förlängning innan tillståndet går ut. Det är viktigt att ansöka i tid.",
+   "zh": "你好，我的居留许可快到期了怎么办？—要在到期前申请延期，按时申请很重要。",
+   "end": 24.28,
+   "en": "Hello, my residence permit will expire soon. What should I do? — You must apply for an extension before the permit expires. It is important to apply on time."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.78,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag ansöka på nätet?",
+   "answer_start": 33.57,
+   "answer_lang": "sv",
+   "answer_text": "Ja, de flesta ansökningar kan göras på webbplatsen. Du behöver en e-postadress och kan betala avgiften med kort.",
+   "zh": "能网上申请吗？—可以，大多数申请可在网站做，需邮箱，可刷卡付费。",
+   "end": 43.12,
+   "en": "Can I apply online? — Yes, most applications can be made on the website. You need an email address and can pay the fee by card."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.62,
+   "orig_lang": "sv",
+   "orig_text": "Vilka dokument behöver jag skicka med?",
+   "answer_start": 54.23,
+   "answer_lang": "sv",
+   "answer_text": "Det beror på vilken typ av tillstånd du har. På webbplatsen finns en lista för just din ansökan.",
+   "zh": "需要附哪些文件？—看许可类型，网站上有针对你申请的清单。",
+   "end": 62.12,
+   "en": "What documents do I need to send? — It depends on the type of condition you have. On the website there is a list for your particular application."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.62,
+   "orig_lang": "sv",
+   "orig_text": "Varför ska jag besöka er efter ansökan?",
+   "answer_start": 73.62,
+   "answer_lang": "sv",
+   "answer_text": "Du ska visa ditt pass och lämna foto och fingeravtryck till ditt uppehållskort.",
+   "zh": "申请后为什么要来你们这？—出示护照，为居留卡拍照和录指纹。",
+   "end": 79.16,
+   "en": "Why should I visit you after the application? — You must show your passport and leave a photo and fingerprints for your residence card."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 80.66,
+   "orig_lang": "sv",
+   "orig_text": "Hur lång tid tar det att få ett beslut?",
+   "answer_start": 90.01,
+   "answer_lang": "sv",
+   "answer_text": "Handläggningstiden varierar. Du kan se ungefärliga tider på webbplatsen, men vi kan inte lova ett datum.",
+   "zh": "决定要等多久？—处理时间不一，网站有大概时间，但不能保证日期。",
+   "end": 98.98,
+   "en": "How long does it take to get a decision? — The processing time varies. You can see approximate times on the website, but we cannot promise a date."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 100.48,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag arbeta medan jag väntar på beslutet?",
+   "answer_start": 110.93,
+   "answer_lang": "sv",
+   "answer_text": "Om du ansökte i tid får du oftast fortsätta arbeta på samma villkor som förut. Kontrollera vad som gäller för dig.",
+   "zh": "等决定期间能工作吗？—如果按时申请，通常可按原条件继续工作，请确认你的情况。",
+   "end": 120.03,
+   "en": "Can I work while waiting for the decision? — If you applied in time, you can usually continue working under the same conditions as before. Check what applies to you."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 121.53,
+   "orig_lang": "sv",
+   "orig_text": "Jag har fått ett brev om komplettering. Vad betyder det?",
+   "answer_start": 136.83,
+   "answer_lang": "sv",
+   "answer_text": "Det betyder att vi behöver mer information från dig. Skicka in den före datumet som står i brevet.",
+   "zh": "我收到补件信，什么意思？—我们需要你提供更多信息，在信上日期前提交。",
+   "end": 144.97,
+   "en": "I have received a letter about completion. What does this mean? — This means we need more information from you. Submit it before the date stated in the letter."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 146.47,
+   "orig_lang": "sv",
+   "orig_text": "Min adress har ändrats. Hur meddelar jag det?",
+   "answer_start": 161.52,
+   "answer_lang": "sv",
+   "answer_text": "Du kan ändra adressen på Mina sidor eller skicka en blankett till oss.",
+   "zh": "我地址变了，怎么通知？—在 Mina sidor 修改或寄表格给我们。",
+   "end": 166.82,
+   "en": "My address has changed. How do I notify? — You can change the address on My Pages or send us a form."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 168.32,
+   "orig_lang": "sv",
+   "orig_text": "Vad händer om jag får avslag?",
+   "answer_start": 176.57,
+   "answer_lang": "sv",
+   "answer_text": "Då står det i beslutet hur du kan överklaga och inom vilken tid du måste göra det.",
+   "zh": "如果被拒绝怎么办？—决定书会写如何上诉及期限。",
+   "end": 182.4,
+   "en": "What happens if I get rejected? — Then it is stated in the decision how you can appeal and within which time you must do so."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 183.9,
+   "orig_lang": "sv",
+   "orig_text": "Tack. Kan jag få hjälp på mitt språk?",
+   "answer_start": 195.77,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du kan ringa oss med tolk, och det finns information på flera språk på webbplatsen.",
+   "zh": "谢谢，能用我的语言得到帮助吗？—可以，打电话可带翻译，网站有多语言信息。",
+   "end": 202.11,
+   "en": "Thank you. Can I get help in my language? — Yes, you can call us with an interpreter, and there is information in several languages on the website."
+  }
+ ]
+}

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":15.57,"end":21.83,"orig_text":"Hej! Jag söker jobb. Kan ni hjälpa mig?","answer_text":"Hej och välkommen! Ja, först ska du skriva in dig här.","zh":"你好！我在找工作，你们能帮我吗？—欢迎！先在这里登记。","speaker":"prompt","direction":"sv->sv"},{"start":23.33,"answer_start":30.47,"end":35.71,"orig_text":"Vad behöver jag ta med mig?","answer_text":"Ta med legitimation, till exempel ditt id-kort eller pass.","zh":"我需要带什么？—带身份证件，比如身份证或护照。","speaker":"prompt","direction":"sv->sv"},{"start":37.21,"answer_start":54.52,"end":60.81,"orig_text":"Jag vill arbeta som kock. Jag har arbetat som kock i tio år.","answer_text":"Bra! Då skriver vi det i din profil, så kan du söka kockjobb.","zh":"我想当厨师，我做厨师十年了。—好！我们写进你的资料，你就可以找厨师工作。","speaker":"prompt","direction":"sv->sv"},{"start":62.31,"answer_start":69.78,"end":74.05,"orig_text":"Var hittar jag lediga jobb?","answer_text":"Du kan söka jobb på vår webbplats, Platsbanken.","zh":"我在哪里找空缺工作？—可以在我们的网站 Platsbanken 上找。","speaker":"prompt","direction":"sv->sv"},{"start":75.55,"answer_start":84.64,"end":88.79,"orig_text":"Kan jag få hjälp att skriva ett cv?","answer_text":"Ja, vi har kurser och personal som kan hjälpa dig.","zh":"我能得到写简历的帮助吗？—能，我们有课程，也有工作人员帮你。","speaker":"prompt","direction":"sv->sv"},{"start":90.29,"answer_start":97.3,"end":101.89,"orig_text":"Vad är en handläggare?","answer_text":"En handläggare är en person här som hjälper dig att söka jobb.","zh":"handläggare 是什么？—是这里帮你找工作的工作人员（经办人）。","speaker":"prompt","direction":"sv->sv"},{"start":103.39,"answer_start":111.76,"end":117.88,"orig_text":"När ska jag träffa min handläggare?","answer_text":"Du får en tid. Mötet är nästa tisdag klockan tio.","zh":"我什么时候见我的经办人？—你会得到一个时间，下周二10点开会。","speaker":"prompt","direction":"sv->sv"},{"start":119.38,"answer_start":128.21,"end":132.7,"orig_text":"Måste jag söka jobb varje månad?","answer_text":"Ja, du ska söka jobb och berätta för oss varje månad.","zh":"我每月都要找工作吗？—对，你要找工作并每月向我们汇报。","speaker":"prompt","direction":"sv->sv"},{"start":134.2,"answer_start":145.23,"end":150.65,"orig_text":"Kan jag studera svenska och söka jobb samtidigt?","answer_text":"Ja, det går bra. Berätta det för din handläggare.","zh":"我能一边学瑞典语一边找工作吗？—可以，告诉你的经办人。","speaker":"prompt","direction":"sv->sv"},{"start":152.15,"answer_start":163.51,"end":168.64,"orig_text":"Tack! Då ses vi på tisdag.","answer_text":"Ja, välkommen på tisdag. Lycka till!","zh":"谢谢！周二见。—好，欢迎周二来，祝你顺利！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-53-dialogue",
+ "episode": 53,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在就业局 Arbetsförmedlingen 入门",
+ "title_sv": "Hos Arbetsförmedlingen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-53-dialogue.mp3",
+ "duration": 170.61,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Jag söker jobb. Kan ni hjälpa mig?",
+   "model_sv": "Hej och välkommen! Ja, först ska du skriva in dig här.",
+   "zh": "你好！我在找工作，你们能帮我吗？—欢迎！先在这里登记。",
+   "en": "Hello! I am looking for a job. Can you help me? — Hello and welcome! Yes, you must first register here."
+  },
+  {
+   "prompt_sv": "Vad behöver jag ta med mig?",
+   "model_sv": "Ta med legitimation, till exempel ditt id-kort eller pass.",
+   "zh": "我需要带什么？—带身份证件，比如身份证或护照。",
+   "en": "What do I need to bring with me? — Bring identification, for example your ID card or passport."
+  },
+  {
+   "prompt_sv": "Jag vill arbeta som kock. Jag har arbetat som kock i tio år.",
+   "model_sv": "Bra! Då skriver vi det i din profil, så kan du söka kockjobb.",
+   "zh": "我想当厨师，我做厨师十年了。—好！我们写进你的资料，你就可以找厨师工作。",
+   "en": "I want to work as a cook. I have worked as a chef for ten years. — Great! Then we write it in your profile, so you can apply for a chef job."
+  },
+  {
+   "prompt_sv": "Var hittar jag lediga jobb?",
+   "model_sv": "Du kan söka jobb på vår webbplats, Platsbanken.",
+   "zh": "我在哪里找空缺工作？—可以在我们的网站 Platsbanken 上找。",
+   "en": "Where can I find job vacancies? — You can search for jobs on our website, Platsbanken."
+  },
+  {
+   "prompt_sv": "Kan jag få hjälp att skriva ett cv?",
+   "model_sv": "Ja, vi har kurser och personal som kan hjälpa dig.",
+   "zh": "我能得到写简历的帮助吗？—能，我们有课程，也有工作人员帮你。",
+   "en": "Can I get help writing a CV? — Yes, we have courses and staff to help you."
+  },
+  {
+   "prompt_sv": "Vad är en handläggare?",
+   "model_sv": "En handläggare är en person här som hjälper dig att söka jobb.",
+   "zh": "handläggare 是什么？—是这里帮你找工作的工作人员（经办人）。",
+   "en": "What is an administrator? — A case manager is a person here who helps you look for a job."
+  },
+  {
+   "prompt_sv": "När ska jag träffa min handläggare?",
+   "model_sv": "Du får en tid. Mötet är nästa tisdag klockan tio.",
+   "zh": "我什么时候见我的经办人？—你会得到一个时间，下周二10点开会。",
+   "en": "When should I meet with my case manager? — You get an appointment. The meeting is next Tuesday at ten o'clock."
+  },
+  {
+   "prompt_sv": "Måste jag söka jobb varje månad?",
+   "model_sv": "Ja, du ska söka jobb och berätta för oss varje månad.",
+   "zh": "我每月都要找工作吗？—对，你要找工作并每月向我们汇报。",
+   "en": "Do I have to apply for a job every month? — Yes, you must apply for a job and tell us every month."
+  },
+  {
+   "prompt_sv": "Kan jag studera svenska och söka jobb samtidigt?",
+   "model_sv": "Ja, det går bra. Berätta det för din handläggare.",
+   "zh": "我能一边学瑞典语一边找工作吗？—可以，告诉你的经办人。",
+   "en": "Can I study Swedish and look for a job at the same time? — Yes, it's going well. Tell your manager."
+  },
+  {
+   "prompt_sv": "Tack! Då ses vi på tisdag.",
+   "model_sv": "Ja, välkommen på tisdag. Lycka till!",
+   "zh": "谢谢！周二见。—好，欢迎周二来，祝你顺利！",
+   "en": "Thank you! See you on Tuesday then. — Yes, welcome on Tuesday. Good luck!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Jag söker jobb. Kan ni hjälpa mig?",
+   "answer_start": 15.57,
+   "answer_lang": "sv",
+   "answer_text": "Hej och välkommen! Ja, först ska du skriva in dig här.",
+   "zh": "你好！我在找工作，你们能帮我吗？—欢迎！先在这里登记。",
+   "end": 21.83,
+   "en": "Hello! I am looking for a job. Can you help me? — Hello and welcome! Yes, you must first register here."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.33,
+   "orig_lang": "sv",
+   "orig_text": "Vad behöver jag ta med mig?",
+   "answer_start": 30.47,
+   "answer_lang": "sv",
+   "answer_text": "Ta med legitimation, till exempel ditt id-kort eller pass.",
+   "zh": "我需要带什么？—带身份证件，比如身份证或护照。",
+   "end": 35.71,
+   "en": "What do I need to bring with me? — Bring identification, for example your ID card or passport."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.21,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill arbeta som kock. Jag har arbetat som kock i tio år.",
+   "answer_start": 54.52,
+   "answer_lang": "sv",
+   "answer_text": "Bra! Då skriver vi det i din profil, så kan du söka kockjobb.",
+   "zh": "我想当厨师，我做厨师十年了。—好！我们写进你的资料，你就可以找厨师工作。",
+   "end": 60.81,
+   "en": "I want to work as a cook. I have worked as a chef for ten years. — Great! Then we write it in your profile, so you can apply for a chef job."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.31,
+   "orig_lang": "sv",
+   "orig_text": "Var hittar jag lediga jobb?",
+   "answer_start": 69.78,
+   "answer_lang": "sv",
+   "answer_text": "Du kan söka jobb på vår webbplats, Platsbanken.",
+   "zh": "我在哪里找空缺工作？—可以在我们的网站 Platsbanken 上找。",
+   "end": 74.05,
+   "en": "Where can I find job vacancies? — You can search for jobs on our website, Platsbanken."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.55,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få hjälp att skriva ett cv?",
+   "answer_start": 84.64,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi har kurser och personal som kan hjälpa dig.",
+   "zh": "我能得到写简历的帮助吗？—能，我们有课程，也有工作人员帮你。",
+   "end": 88.79,
+   "en": "Can I get help writing a CV? — Yes, we have courses and staff to help you."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.29,
+   "orig_lang": "sv",
+   "orig_text": "Vad är en handläggare?",
+   "answer_start": 97.3,
+   "answer_lang": "sv",
+   "answer_text": "En handläggare är en person här som hjälper dig att söka jobb.",
+   "zh": "handläggare 是什么？—是这里帮你找工作的工作人员（经办人）。",
+   "end": 101.89,
+   "en": "What is an administrator? — A case manager is a person here who helps you look for a job."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.39,
+   "orig_lang": "sv",
+   "orig_text": "När ska jag träffa min handläggare?",
+   "answer_start": 111.76,
+   "answer_lang": "sv",
+   "answer_text": "Du får en tid. Mötet är nästa tisdag klockan tio.",
+   "zh": "我什么时候见我的经办人？—你会得到一个时间，下周二10点开会。",
+   "end": 117.88,
+   "en": "When should I meet with my case manager? — You get an appointment. The meeting is next Tuesday at ten o'clock."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.38,
+   "orig_lang": "sv",
+   "orig_text": "Måste jag söka jobb varje månad?",
+   "answer_start": 128.21,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du ska söka jobb och berätta för oss varje månad.",
+   "zh": "我每月都要找工作吗？—对，你要找工作并每月向我们汇报。",
+   "end": 132.7,
+   "en": "Do I have to apply for a job every month? — Yes, you must apply for a job and tell us every month."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 134.2,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag studera svenska och söka jobb samtidigt?",
+   "answer_start": 145.23,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det går bra. Berätta det för din handläggare.",
+   "zh": "我能一边学瑞典语一边找工作吗？—可以，告诉你的经办人。",
+   "end": 150.65,
+   "en": "Can I study Swedish and look for a job at the same time? — Yes, it's going well. Tell your manager."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 152.15,
+   "orig_lang": "sv",
+   "orig_text": "Tack! Då ses vi på tisdag.",
+   "answer_start": 163.51,
+   "answer_lang": "sv",
+   "answer_text": "Ja, välkommen på tisdag. Lycka till!",
+   "zh": "谢谢！周二见。—好，欢迎周二来，祝你顺利！",
+   "end": 168.64,
+   "en": "Thank you! See you on Tuesday then. — Yes, welcome on Tuesday. Good luck!"
+  }
+ ]
+}

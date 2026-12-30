@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.03,"end":15.05,"orig_text":"Jag planerar att repetera grammatik en halvtimme varje kväll.","answer_text":"Jag planerar att repetera grammatik en halvtimme varje kväll.","zh":"我计划每晚复习半小时语法。","speaker":"prompt","direction":"sv->sv"},{"start":16.55,"answer_start":26.22,"end":30.9,"orig_text":"Inför provet är det viktigt att sova ordentligt natten före.","answer_text":"Inför provet är det viktigt att sova ordentligt natten före.","zh":"考试前一晚好好睡觉重要。","speaker":"prompt","direction":"sv->sv"},{"start":32.4,"answer_start":42.89,"end":48.31,"orig_text":"Man lär sig bäst när man använder språket i verkliga situationer.","answer_text":"Man lär sig bäst när man använder språket i verkliga situationer.","zh":"在真实情境用语言学得最好。","speaker":"prompt","direction":"sv->sv"},{"start":49.81,"answer_start":60.4,"end":65.68,"orig_text":"Läraren ger återkoppling så att eleverna vet vad de ska förbättra.","answer_text":"Läraren ger återkoppling så att eleverna vet vad de ska förbättra.","zh":"老师反馈让学生知道改进什么。","speaker":"prompt","direction":"sv->sv"},{"start":67.18,"answer_start":76.05,"end":80.22,"orig_text":"Om man inte förstår en uppgift ska man fråga direkt.","answer_text":"Om man inte förstår en uppgift ska man fråga direkt.","zh":"不懂题目应立即问。","speaker":"prompt","direction":"sv->sv"},{"start":81.72,"answer_start":90.8,"end":95.55,"orig_text":"Att skriva dagbok på svenska är ett bra sätt att öva.","answer_text":"Att skriva dagbok på svenska är ett bra sätt att öva.","zh":"用瑞典语写日记是好练习。","speaker":"prompt","direction":"sv->sv"},{"start":97.05,"answer_start":107.23,"end":112.58,"orig_text":"Grupparbete lär elever att samarbeta och lyssna på varandra.","answer_text":"Grupparbete lär elever att samarbeta och lyssna på varandra.","zh":"小组作业教合作倾听。","speaker":"prompt","direction":"sv->sv"},{"start":114.08,"answer_start":123.86,"end":128.81,"orig_text":"Kursen avslutas med ett nationellt prov i fyra delar.","answer_text":"Kursen avslutas med ett nationellt prov i fyra delar.","zh":"课程以四部分全国考试结束。","speaker":"prompt","direction":"sv->sv"},{"start":130.31,"answer_start":139.43,"end":143.87,"orig_text":"Man kan ansöka till komvux om man vill läsa vidare.","answer_text":"Man kan ansöka till komvux om man vill läsa vidare.","zh":"想继续学习可申请成人教育。","speaker":"prompt","direction":"sv->sv"},{"start":145.37,"answer_start":155.8,"end":160.63,"orig_text":"Varje litet framsteg räknas när man lär sig ett nytt språk.","answer_text":"Varje litet framsteg räknas när man lär sig ett nytt språk.","zh":"学新语言每点进步都重要。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-106-shadowing",
+ "episode": 106,
+ "mode": "shadowing",
+ "title_zh": "综合复习·学校：学习计划与考试",
+ "title_sv": "Skola: studier och prov",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-106-shadowing.mp3",
+ "duration": 162.59,
+ "turns": [
+  {
+   "prompt_sv": "Jag planerar att repetera grammatik en halvtimme varje kväll.",
+   "model_sv": "Jag planerar att repetera grammatik en halvtimme varje kväll.",
+   "zh": "我计划每晚复习半小时语法。",
+   "en": "I plan to revise grammar for half an hour every evening."
+  },
+  {
+   "prompt_sv": "Inför provet är det viktigt att sova ordentligt natten före.",
+   "model_sv": "Inför provet är det viktigt att sova ordentligt natten före.",
+   "zh": "考试前一晚好好睡觉重要。",
+   "en": "Before the exam, it is important to sleep properly the night before."
+  },
+  {
+   "prompt_sv": "Man lär sig bäst när man använder språket i verkliga situationer.",
+   "model_sv": "Man lär sig bäst när man använder språket i verkliga situationer.",
+   "zh": "在真实情境用语言学得最好。",
+   "en": "You learn best when you use the language in real situations."
+  },
+  {
+   "prompt_sv": "Läraren ger återkoppling så att eleverna vet vad de ska förbättra.",
+   "model_sv": "Läraren ger återkoppling så att eleverna vet vad de ska förbättra.",
+   "zh": "老师反馈让学生知道改进什么。",
+   "en": "The teacher gives feedback so that the students know what to improve."
+  },
+  {
+   "prompt_sv": "Om man inte förstår en uppgift ska man fråga direkt.",
+   "model_sv": "Om man inte förstår en uppgift ska man fråga direkt.",
+   "zh": "不懂题目应立即问。",
+   "en": "If you do not understand a task, you must ask directly."
+  },
+  {
+   "prompt_sv": "Att skriva dagbok på svenska är ett bra sätt att öva.",
+   "model_sv": "Att skriva dagbok på svenska är ett bra sätt att öva.",
+   "zh": "用瑞典语写日记是好练习。",
+   "en": "Writing a diary in Swedish is a good way to practice."
+  },
+  {
+   "prompt_sv": "Grupparbete lär elever att samarbeta och lyssna på varandra.",
+   "model_sv": "Grupparbete lär elever att samarbeta och lyssna på varandra.",
+   "zh": "小组作业教合作倾听。",
+   "en": "Group work teaches students to cooperate and listen to each other."
+  },
+  {
+   "prompt_sv": "Kursen avslutas med ett nationellt prov i fyra delar.",
+   "model_sv": "Kursen avslutas med ett nationellt prov i fyra delar.",
+   "zh": "课程以四部分全国考试结束。",
+   "en": "The course ends with a national exam in four parts."
+  },
+  {
+   "prompt_sv": "Man kan ansöka till komvux om man vill läsa vidare.",
+   "model_sv": "Man kan ansöka till komvux om man vill läsa vidare.",
+   "zh": "想继续学习可申请成人教育。",
+   "en": "You can apply to komvux if you want to study further."
+  },
+  {
+   "prompt_sv": "Varje litet framsteg räknas när man lär sig ett nytt språk.",
+   "model_sv": "Varje litet framsteg räknas när man lär sig ett nytt språk.",
+   "zh": "学新语言每点进步都重要。",
+   "en": "Every little progress counts when learning a new language."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag planerar att repetera grammatik en halvtimme varje kväll.",
+   "answer_start": 10.03,
+   "answer_lang": "sv",
+   "answer_text": "Jag planerar att repetera grammatik en halvtimme varje kväll.",
+   "zh": "我计划每晚复习半小时语法。",
+   "end": 15.05,
+   "en": "I plan to revise grammar for half an hour every evening."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.55,
+   "orig_lang": "sv",
+   "orig_text": "Inför provet är det viktigt att sova ordentligt natten före.",
+   "answer_start": 26.22,
+   "answer_lang": "sv",
+   "answer_text": "Inför provet är det viktigt att sova ordentligt natten före.",
+   "zh": "考试前一晚好好睡觉重要。",
+   "end": 30.9,
+   "en": "Before the exam, it is important to sleep properly the night before."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 32.4,
+   "orig_lang": "sv",
+   "orig_text": "Man lär sig bäst när man använder språket i verkliga situationer.",
+   "answer_start": 42.89,
+   "answer_lang": "sv",
+   "answer_text": "Man lär sig bäst när man använder språket i verkliga situationer.",
+   "zh": "在真实情境用语言学得最好。",
+   "end": 48.31,
+   "en": "You learn best when you use the language in real situations."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.81,
+   "orig_lang": "sv",
+   "orig_text": "Läraren ger återkoppling så att eleverna vet vad de ska förbättra.",
+   "answer_start": 60.4,
+   "answer_lang": "sv",
+   "answer_text": "Läraren ger återkoppling så att eleverna vet vad de ska förbättra.",
+   "zh": "老师反馈让学生知道改进什么。",
+   "end": 65.68,
+   "en": "The teacher gives feedback so that the students know what to improve."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.18,
+   "orig_lang": "sv",
+   "orig_text": "Om man inte förstår en uppgift ska man fråga direkt.",
+   "answer_start": 76.05,
+   "answer_lang": "sv",
+   "answer_text": "Om man inte förstår en uppgift ska man fråga direkt.",
+   "zh": "不懂题目应立即问。",
+   "end": 80.22,
+   "en": "If you do not understand a task, you must ask directly."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.72,
+   "orig_lang": "sv",
+   "orig_text": "Att skriva dagbok på svenska är ett bra sätt att öva.",
+   "answer_start": 90.8,
+   "answer_lang": "sv",
+   "answer_text": "Att skriva dagbok på svenska är ett bra sätt att öva.",
+   "zh": "用瑞典语写日记是好练习。",
+   "end": 95.55,
+   "en": "Writing a diary in Swedish is a good way to practice."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 97.05,
+   "orig_lang": "sv",
+   "orig_text": "Grupparbete lär elever att samarbeta och lyssna på varandra.",
+   "answer_start": 107.23,
+   "answer_lang": "sv",
+   "answer_text": "Grupparbete lär elever att samarbeta och lyssna på varandra.",
+   "zh": "小组作业教合作倾听。",
+   "end": 112.58,
+   "en": "Group work teaches students to cooperate and listen to each other."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.08,
+   "orig_lang": "sv",
+   "orig_text": "Kursen avslutas med ett nationellt prov i fyra delar.",
+   "answer_start": 123.86,
+   "answer_lang": "sv",
+   "answer_text": "Kursen avslutas med ett nationellt prov i fyra delar.",
+   "zh": "课程以四部分全国考试结束。",
+   "end": 128.81,
+   "en": "The course ends with a national exam in four parts."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 130.31,
+   "orig_lang": "sv",
+   "orig_text": "Man kan ansöka till komvux om man vill läsa vidare.",
+   "answer_start": 139.43,
+   "answer_lang": "sv",
+   "answer_text": "Man kan ansöka till komvux om man vill läsa vidare.",
+   "zh": "想继续学习可申请成人教育。",
+   "end": 143.87,
+   "en": "You can apply to komvux if you want to study further."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 145.37,
+   "orig_lang": "sv",
+   "orig_text": "Varje litet framsteg räknas när man lär sig ett nytt språk.",
+   "answer_start": 155.8,
+   "answer_lang": "sv",
+   "answer_text": "Varje litet framsteg räknas när man lär sig ett nytt språk.",
+   "zh": "学新语言每点进步都重要。",
+   "end": 160.63,
+   "en": "Every little progress counts when learning a new language."
+  }
+ ]
+}

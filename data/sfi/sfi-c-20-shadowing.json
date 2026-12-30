@@ -11,52 +11,62 @@
   {
    "prompt_sv": "På lördag sover jag länge.",
    "model_sv": "På lördag sover jag länge.",
-   "zh": "周六我睡懒觉。"
+   "zh": "周六我睡懒觉。",
+   "en": "On Saturday I sleep a long time."
   },
   {
    "prompt_sv": "Vi äter frukost tillsammans klockan nio.",
    "model_sv": "Vi äter frukost tillsammans klockan nio.",
-   "zh": "我们九点一起吃早餐。"
+   "zh": "我们九点一起吃早餐。",
+   "en": "We eat breakfast together at nine o'clock."
   },
   {
    "prompt_sv": "Sedan städar vi lägenheten.",
    "model_sv": "Sedan städar vi lägenheten.",
-   "zh": "然后我们打扫公寓。"
+   "zh": "然后我们打扫公寓。",
+   "en": "Then we clean the apartment."
   },
   {
    "prompt_sv": "Barnen leker i parken på eftermiddagen.",
    "model_sv": "Barnen leker i parken på eftermiddagen.",
-   "zh": "下午孩子在公园玩。"
+   "zh": "下午孩子在公园玩。",
+   "en": "The children play in the park in the afternoon."
   },
   {
    "prompt_sv": "I lördags gick vi till sjön.",
    "model_sv": "I lördags gick vi till sjön.",
-   "zh": "上周六我们去了湖边。"
+   "zh": "上周六我们去了湖边。",
+   "en": "Last Saturday we went to the lake."
   },
   {
    "prompt_sv": "Vädret var fint och solen sken.",
    "model_sv": "Vädret var fint och solen sken.",
-   "zh": "天气好，阳光明媚。"
+   "zh": "天气好，阳光明媚。",
+   "en": "The weather was nice and the sun was shining."
   },
   {
    "prompt_sv": "Vi åt glass och drack kaffe.",
    "model_sv": "Vi åt glass och drack kaffe.",
-   "zh": "我们吃了冰淇淋，喝了咖啡。"
+   "zh": "我们吃了冰淇淋，喝了咖啡。",
+   "en": "We ate ice cream and drank coffee."
   },
   {
    "prompt_sv": "På söndag handlar vi mat för veckan.",
    "model_sv": "På söndag handlar vi mat för veckan.",
-   "zh": "周日我们买一周的食物。"
+   "zh": "周日我们买一周的食物。",
+   "en": "On Sunday we shop for food for the week."
   },
   {
    "prompt_sv": "Jag ringer mina föräldrar på söndag kväll.",
    "model_sv": "Jag ringer mina föräldrar på söndag kväll.",
-   "zh": "周日晚我给父母打电话。"
+   "zh": "周日晚我给父母打电话。",
+   "en": "I'll call my parents on Sunday night."
   },
   {
    "prompt_sv": "Helgen går fort, men den är skön.",
    "model_sv": "Helgen går fort, men den är skön.",
-   "zh": "周末过得快，但很舒服。"
+   "zh": "周末过得快，但很舒服。",
+   "en": "The weekend goes by fast, but it's nice."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "På lördag sover jag länge.",
    "zh": "周六我睡懒觉。",
-   "end": 9.0
+   "end": 9.0,
+   "en": "On Saturday I sleep a long time."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi äter frukost tillsammans klockan nio.",
    "zh": "我们九点一起吃早餐。",
-   "end": 22.92
+   "end": 22.92,
+   "en": "We eat breakfast together at nine o'clock."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Sedan städar vi lägenheten.",
    "zh": "然后我们打扫公寓。",
-   "end": 34.79
+   "end": 34.79,
+   "en": "Then we clean the apartment."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen leker i parken på eftermiddagen.",
    "zh": "下午孩子在公园玩。",
-   "end": 48.11
+   "end": 48.11,
+   "en": "The children play in the park in the afternoon."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "I lördags gick vi till sjön.",
    "zh": "上周六我们去了湖边。",
-   "end": 58.89
+   "end": 58.89,
+   "en": "Last Saturday we went to the lake."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Vädret var fint och solen sken.",
    "zh": "天气好，阳光明媚。",
-   "end": 71.14
+   "end": 71.14,
+   "en": "The weather was nice and the sun was shining."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi åt glass och drack kaffe.",
    "zh": "我们吃了冰淇淋，喝了咖啡。",
-   "end": 82.14
+   "end": 82.14,
+   "en": "We ate ice cream and drank coffee."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "På söndag handlar vi mat för veckan.",
    "zh": "周日我们买一周的食物。",
-   "end": 94.3
+   "end": 94.3,
+   "en": "On Sunday we shop for food for the week."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ringer mina föräldrar på söndag kväll.",
    "zh": "周日晚我给父母打电话。",
-   "end": 106.74
+   "end": 106.74,
+   "en": "I'll call my parents on Sunday night."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Helgen går fort, men den är skön.",
    "zh": "周末过得快，但很舒服。",
-   "end": 120.09
+   "end": 120.09,
+   "en": "The weekend goes by fast, but it's nice."
   }
  ]
 }

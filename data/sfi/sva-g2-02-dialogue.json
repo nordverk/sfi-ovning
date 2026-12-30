@@ -11,52 +11,62 @@
   {
    "prompt_sv": "På vilket sätt förändrar distansarbete hemifrån relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
    "model_sv": "Eftersom distansarbete hemifrån berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
-   "zh": "问：如何看待居家远程工作的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待居家远程工作的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "In what way does remote work from home change the relationship between generations, and what misunderstandings can arise when experiences and values differ? — Since remote work from home affects so many different groups, the solution must be flexible and at the same time clear enough to create trust among citizens."
   },
   {
    "prompt_sv": "Om du fick bestämma om fyradagars arbetsvecka under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
    "model_sv": "Till exempel visar erfarenheter från mindre orter att fyradagars arbetsvecka fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
-   "zh": "问：四天工作周如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：四天工作周如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "If you had to decide on a four-day work week for a year, which change would you prioritize first and how would you justify it? — For example, experience from smaller towns shows that a four-day work week works best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "prompt_sv": "Varför väcker automatisering och robotar så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
    "model_sv": "Trots att tekniken kan hjälpa till med automatisering och robotar, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
-   "zh": "问：自动化与机器人是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：自动化与机器人是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "Why do automation and robots evoke such strong emotions in many people, and how can the debate be made more objective and respectful for everyone? — Although technology can help with automation and robots, it can never replace conversation, care and responsibility between people in a democratic society."
   },
   {
    "prompt_sv": "Alex hävdar att löner och jämställdhet kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
    "model_sv": "Sammanfattningsvis är löner och jämställdhet varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
-   "zh": "问：工资与性别平等的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：工资与性别平等的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "Alex argues that wages and equality require quick decisions, while Sara wants to wait for more knowledge. Who do you think has the strongest argument? — In summary, wages and gender equality are neither completely positive nor completely negative, but the result depends on how we organize, finance and follow up on the decisions."
   },
   {
    "prompt_sv": "Hur skiljer sig synen på stress på arbetsplatsen mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
    "model_sv": "Däremot bör vi inte låta rädsla styra debatten om stress på arbetsplatsen, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
-   "zh": "问：职场压力关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：职场压力关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "How do views of workplace stress differ between urban and rural areas, and why is it important to properly understand both perspectives? — However, we should not let fear rule the debate about stress in the workplace, because fear often leads to simple answers to difficult social issues."
   },
   {
    "prompt_sv": "Vilka grupper vinner på utbildning under arbetstid i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
    "model_sv": "Därför föreslår jag att vi börjar med små försök kring utbildning under arbetstid, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
-   "zh": "问：如何改善工作时间培训而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善工作时间培训而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "Which groups are gaining from education during working hours today, which are losing, and how can policy reduce disparities without creating new problems? — Therefore, I suggest that we start with small trials around training during working hours, compare the results openly, and then decide on major changes together."
   },
   {
    "prompt_sv": "Sam frågar om unga på arbetsmarknaden verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
    "model_sv": "Å andra sidan har individen ett eget ansvar för unga på arbetsmarknaden, men samhället måste göra det lätt att välja rätt i vardagen.",
-   "zh": "问：研究对青年就业有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对青年就业有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "Sam asks if young people in the labor market can really be solved with technology, or if it is mainly about habits, values and shared responsibility. — On the other hand, the individual has his own responsibility for young people in the labor market, but society must make it easy to make the right choice in everyday life."
   },
   {
    "prompt_sv": "Vad skulle hända om pension vid högre ålder helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
    "model_sv": "Dessutom kan pension vid högre ålder stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
-   "zh": "问：延迟退休如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：延迟退休如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "What would happen if old age pensions were left entirely to the market, and what risks or opportunities would that present to ordinary people? — In addition, retirement at an older age can strengthen the community if people meet across borders and learn to understand each other's experiences, needs and dreams in life."
   },
   {
    "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för fackföreningars roll i samhället, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
    "model_sv": "Trots att alla inte kan få exakt vad de önskar kring fackföreningars roll i samhället, kan processen ändå upplevas som rättvis om den är öppen.",
-   "zh": "问：若你决定工会作用会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定工会作用会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "How can school and working life prepare people for the role of trade unions in society, so that more people feel involved instead of worried about the future? — Although not everyone can get exactly what they want regarding the role of unions in society, the process can still be perceived as fair if it is open."
   },
   {
    "prompt_sv": "Är det rättvist att alla betalar lika mycket för balans mellan arbete och fritid, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
    "model_sv": "Till exempel kan tydlig information om balans mellan arbete och fritid minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
-   "zh": "问：为何工作休闲平衡引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何工作休闲平衡引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "Is it fair that everyone pays the same amount for work-life balance, or should costs be distributed according to income, need and actual use? — For example, clear information about work-leisure balance can reduce anxiety and misunderstandings, especially when people are allowed to ask questions and influence decisions in a timely manner."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom distansarbete hemifrån berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
    "zh": "问：如何看待居家远程工作的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 38.22
+   "end": 38.22,
+   "en": "In what way does remote work from home change the relationship between generations, and what misunderstandings can arise when experiences and values differ? — Since remote work from home affects so many different groups, the solution must be flexible and at the same time clear enough to create trust among citizens."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel visar erfarenheter från mindre orter att fyradagars arbetsvecka fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
    "zh": "问：四天工作周如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 73.14
+   "end": 73.14,
+   "en": "If you had to decide on a four-day work week for a year, which change would you prioritize first and how would you justify it? — For example, experience from smaller towns shows that a four-day work week works best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att tekniken kan hjälpa till med automatisering och robotar, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
    "zh": "问：自动化与机器人是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 109.7
+   "end": 109.7,
+   "en": "Why do automation and robots evoke such strong emotions in many people, and how can the debate be made more objective and respectful for everyone? — Although technology can help with automation and robots, it can never replace conversation, care and responsibility between people in a democratic society."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis är löner och jämställdhet varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
    "zh": "问：工资与性别平等的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 151.98
+   "end": 151.98,
+   "en": "Alex argues that wages and equality require quick decisions, while Sara wants to wait for more knowledge. Who do you think has the strongest argument? — In summary, wages and gender equality are neither completely positive nor completely negative, but the result depends on how we organize, finance and follow up on the decisions."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Däremot bör vi inte låta rädsla styra debatten om stress på arbetsplatsen, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
    "zh": "问：职场压力关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 186.82
+   "end": 186.82,
+   "en": "How do views of workplace stress differ between urban and rural areas, and why is it important to properly understand both perspectives? — However, we should not let fear rule the debate about stress in the workplace, because fear often leads to simple answers to difficult social issues."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför föreslår jag att vi börjar med små försök kring utbildning under arbetstid, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
    "zh": "问：如何改善工作时间培训而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 223.69
+   "end": 223.69,
+   "en": "Which groups are gaining from education during working hours today, which are losing, and how can policy reduce disparities without creating new problems? — Therefore, I suggest that we start with small trials around training during working hours, compare the results openly, and then decide on major changes together."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan har individen ett eget ansvar för unga på arbetsmarknaden, men samhället måste göra det lätt att välja rätt i vardagen.",
    "zh": "问：研究对青年就业有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 259.12
+   "end": 259.12,
+   "en": "Sam asks if young people in the labor market can really be solved with technology, or if it is mainly about habits, values and shared responsibility. — On the other hand, the individual has his own responsibility for young people in the labor market, but society must make it easy to make the right choice in everyday life."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom kan pension vid högre ålder stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
    "zh": "问：延迟退休如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 295.73
+   "end": 295.73,
+   "en": "What would happen if old age pensions were left entirely to the market, and what risks or opportunities would that present to ordinary people? — In addition, retirement at an older age can strengthen the community if people meet across borders and learn to understand each other's experiences, needs and dreams in life."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att alla inte kan få exakt vad de önskar kring fackföreningars roll i samhället, kan processen ändå upplevas som rättvis om den är öppen.",
    "zh": "问：若你决定工会作用会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 333.34
+   "end": 333.34,
+   "en": "How can school and working life prepare people for the role of trade unions in society, so that more people feel involved instead of worried about the future? — Although not everyone can get exactly what they want regarding the role of unions in society, the process can still be perceived as fair if it is open."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan tydlig information om balans mellan arbete och fritid minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
    "zh": "问：为何工作休闲平衡引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 373.2
+   "end": 373.2,
+   "en": "Is it fair that everyone pays the same amount for work-life balance, or should costs be distributed according to income, need and actual use? — For example, clear information about work-leisure balance can reduce anxiety and misunderstandings, especially when people are allowed to ask questions and influence decisions in a timely manner."
   }
  ]
 }

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.08,"end":14.83,"orig_text":"Jag skulle vilja ansöka om ledighet under vecka trettiotvå.","answer_text":"Jag skulle vilja ansöka om ledighet under vecka trettiotvå.","zh":"我想申请第32周休假。","speaker":"prompt","direction":"sv->sv"},{"start":16.33,"answer_start":26.21,"end":31.06,"orig_text":"Skulle ni kunna skicka blanketten till min e-postadress, tack?","answer_text":"Skulle ni kunna skicka blanketten till min e-postadress, tack?","zh":"能把表格发到我邮箱吗，谢谢？","speaker":"prompt","direction":"sv->sv"},{"start":32.56,"answer_start":41.28,"end":45.43,"orig_text":"Jag ber om ursäkt för det sena svaret på ert mejl.","answer_text":"Jag ber om ursäkt för det sena svaret på ert mejl.","zh":"抱歉这么晚回复您的邮件。","speaker":"prompt","direction":"sv->sv"},{"start":46.93,"answer_start":57.37,"end":62.48,"orig_text":"Med hänvisning till vårt samtal i går bifogar jag dokumenten.","answer_text":"Med hänvisning till vårt samtal i går bifogar jag dokumenten.","zh":"根据昨天的谈话，我附上文件。","speaker":"prompt","direction":"sv->sv"},{"start":63.98,"answer_start":72.9,"end":76.96,"orig_text":"Jag undrar om det finns möjlighet att boka om tiden.","answer_text":"Jag undrar om det finns möjlighet att boka om tiden.","zh":"我想问能否改约时间。","speaker":"prompt","direction":"sv->sv"},{"start":78.46,"answer_start":88.18,"end":92.84,"orig_text":"Vänligen kontakta mig om ni behöver ytterligare information.","answer_text":"Vänligen kontakta mig om ni behöver ytterligare information.","zh":"如需更多信息请联系我。","speaker":"prompt","direction":"sv->sv"},{"start":94.34,"answer_start":103.51,"end":107.76,"orig_text":"Jag är tacksam för möjligheten att få komma på intervju.","answer_text":"Jag är tacksam för möjligheten att få komma på intervju.","zh":"感谢给我面试机会。","speaker":"prompt","direction":"sv->sv"},{"start":109.26,"answer_start":118.99,"end":123.91,"orig_text":"Tyvärr måste jag tacka nej till erbjudandet av personliga skäl.","answer_text":"Tyvärr måste jag tacka nej till erbjudandet av personliga skäl.","zh":"遗憾因个人原因我必须谢绝提议。","speaker":"prompt","direction":"sv->sv"},{"start":125.41,"answer_start":133.78,"end":137.71,"orig_text":"Jag ser fram emot att höra från er inom kort.","answer_text":"Jag ser fram emot att höra från er inom kort.","zh":"期待很快收到您的回复。","speaker":"prompt","direction":"sv->sv"},{"start":139.21,"answer_start":147.33,"end":151.41,"orig_text":"Med vänliga hälsningar och tack för er förståelse.","answer_text":"Med vänliga hälsningar och tack för er förståelse.","zh":"此致敬意，感谢理解。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-94-shadowing",
+ "episode": 94,
+ "mode": "shadowing",
+ "title_zh": "跟读：正式礼貌表达",
+ "title_sv": "Formella uttryck",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-94-shadowing.mp3",
+ "duration": 153.37,
+ "turns": [
+  {
+   "prompt_sv": "Jag skulle vilja ansöka om ledighet under vecka trettiotvå.",
+   "model_sv": "Jag skulle vilja ansöka om ledighet under vecka trettiotvå.",
+   "zh": "我想申请第32周休假。",
+   "en": "I would like to apply for leave during week thirty-two."
+  },
+  {
+   "prompt_sv": "Skulle ni kunna skicka blanketten till min e-postadress, tack?",
+   "model_sv": "Skulle ni kunna skicka blanketten till min e-postadress, tack?",
+   "zh": "能把表格发到我邮箱吗，谢谢？",
+   "en": "Could you send the form to my email address, please?"
+  },
+  {
+   "prompt_sv": "Jag ber om ursäkt för det sena svaret på ert mejl.",
+   "model_sv": "Jag ber om ursäkt för det sena svaret på ert mejl.",
+   "zh": "抱歉这么晚回复您的邮件。",
+   "en": "I apologize for the late response to your email."
+  },
+  {
+   "prompt_sv": "Med hänvisning till vårt samtal i går bifogar jag dokumenten.",
+   "model_sv": "Med hänvisning till vårt samtal i går bifogar jag dokumenten.",
+   "zh": "根据昨天的谈话，我附上文件。",
+   "en": "With reference to our conversation yesterday, I am attaching the documents."
+  },
+  {
+   "prompt_sv": "Jag undrar om det finns möjlighet att boka om tiden.",
+   "model_sv": "Jag undrar om det finns möjlighet att boka om tiden.",
+   "zh": "我想问能否改约时间。",
+   "en": "I wonder if it is possible to rebook the time."
+  },
+  {
+   "prompt_sv": "Vänligen kontakta mig om ni behöver ytterligare information.",
+   "model_sv": "Vänligen kontakta mig om ni behöver ytterligare information.",
+   "zh": "如需更多信息请联系我。",
+   "en": "Please contact me if you need further information."
+  },
+  {
+   "prompt_sv": "Jag är tacksam för möjligheten att få komma på intervju.",
+   "model_sv": "Jag är tacksam för möjligheten att få komma på intervju.",
+   "zh": "感谢给我面试机会。",
+   "en": "I am grateful for the opportunity to come for an interview."
+  },
+  {
+   "prompt_sv": "Tyvärr måste jag tacka nej till erbjudandet av personliga skäl.",
+   "model_sv": "Tyvärr måste jag tacka nej till erbjudandet av personliga skäl.",
+   "zh": "遗憾因个人原因我必须谢绝提议。",
+   "en": "Unfortunately, I have to decline the offer for personal reasons."
+  },
+  {
+   "prompt_sv": "Jag ser fram emot att höra från er inom kort.",
+   "model_sv": "Jag ser fram emot att höra från er inom kort.",
+   "zh": "期待很快收到您的回复。",
+   "en": "I look forward to hearing from you soon."
+  },
+  {
+   "prompt_sv": "Med vänliga hälsningar och tack för er förståelse.",
+   "model_sv": "Med vänliga hälsningar och tack för er förståelse.",
+   "zh": "此致敬意，感谢理解。",
+   "en": "Best regards and thank you for your understanding."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag skulle vilja ansöka om ledighet under vecka trettiotvå.",
+   "answer_start": 10.08,
+   "answer_lang": "sv",
+   "answer_text": "Jag skulle vilja ansöka om ledighet under vecka trettiotvå.",
+   "zh": "我想申请第32周休假。",
+   "end": 14.83,
+   "en": "I would like to apply for leave during week thirty-two."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.33,
+   "orig_lang": "sv",
+   "orig_text": "Skulle ni kunna skicka blanketten till min e-postadress, tack?",
+   "answer_start": 26.21,
+   "answer_lang": "sv",
+   "answer_text": "Skulle ni kunna skicka blanketten till min e-postadress, tack?",
+   "zh": "能把表格发到我邮箱吗，谢谢？",
+   "end": 31.06,
+   "en": "Could you send the form to my email address, please?"
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 32.56,
+   "orig_lang": "sv",
+   "orig_text": "Jag ber om ursäkt för det sena svaret på ert mejl.",
+   "answer_start": 41.28,
+   "answer_lang": "sv",
+   "answer_text": "Jag ber om ursäkt för det sena svaret på ert mejl.",
+   "zh": "抱歉这么晚回复您的邮件。",
+   "end": 45.43,
+   "en": "I apologize for the late response to your email."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.93,
+   "orig_lang": "sv",
+   "orig_text": "Med hänvisning till vårt samtal i går bifogar jag dokumenten.",
+   "answer_start": 57.37,
+   "answer_lang": "sv",
+   "answer_text": "Med hänvisning till vårt samtal i går bifogar jag dokumenten.",
+   "zh": "根据昨天的谈话，我附上文件。",
+   "end": 62.48,
+   "en": "With reference to our conversation yesterday, I am attaching the documents."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.98,
+   "orig_lang": "sv",
+   "orig_text": "Jag undrar om det finns möjlighet att boka om tiden.",
+   "answer_start": 72.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag undrar om det finns möjlighet att boka om tiden.",
+   "zh": "我想问能否改约时间。",
+   "end": 76.96,
+   "en": "I wonder if it is possible to rebook the time."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 78.46,
+   "orig_lang": "sv",
+   "orig_text": "Vänligen kontakta mig om ni behöver ytterligare information.",
+   "answer_start": 88.18,
+   "answer_lang": "sv",
+   "answer_text": "Vänligen kontakta mig om ni behöver ytterligare information.",
+   "zh": "如需更多信息请联系我。",
+   "end": 92.84,
+   "en": "Please contact me if you need further information."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 94.34,
+   "orig_lang": "sv",
+   "orig_text": "Jag är tacksam för möjligheten att få komma på intervju.",
+   "answer_start": 103.51,
+   "answer_lang": "sv",
+   "answer_text": "Jag är tacksam för möjligheten att få komma på intervju.",
+   "zh": "感谢给我面试机会。",
+   "end": 107.76,
+   "en": "I am grateful for the opportunity to come for an interview."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.26,
+   "orig_lang": "sv",
+   "orig_text": "Tyvärr måste jag tacka nej till erbjudandet av personliga skäl.",
+   "answer_start": 118.99,
+   "answer_lang": "sv",
+   "answer_text": "Tyvärr måste jag tacka nej till erbjudandet av personliga skäl.",
+   "zh": "遗憾因个人原因我必须谢绝提议。",
+   "end": 123.91,
+   "en": "Unfortunately, I have to decline the offer for personal reasons."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 125.41,
+   "orig_lang": "sv",
+   "orig_text": "Jag ser fram emot att höra från er inom kort.",
+   "answer_start": 133.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag ser fram emot att höra från er inom kort.",
+   "zh": "期待很快收到您的回复。",
+   "end": 137.71,
+   "en": "I look forward to hearing from you soon."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.21,
+   "orig_lang": "sv",
+   "orig_text": "Med vänliga hälsningar och tack för er förståelse.",
+   "answer_start": 147.33,
+   "answer_lang": "sv",
+   "answer_text": "Med vänliga hälsningar och tack för er förståelse.",
+   "zh": "此致敬意，感谢理解。",
+   "end": 151.41,
+   "en": "Best regards and thank you for your understanding."
+  }
+ ]
+}

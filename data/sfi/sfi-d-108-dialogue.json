@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.93,"end":16.89,"orig_text":"Hej, hur gör jag för att låna böcker här?","answer_text":"Du behöver ett lånekort. Det är gratis och du får det direkt med legitimation.","zh":"你好，怎样借书？—需借书卡，免费，带证件立即办。","speaker":"prompt","direction":"sv->sv"},{"start":18.39,"answer_start":26.89,"end":31.81,"orig_text":"Hur länge får jag behålla boken?","answer_text":"Lånetiden är fyra veckor och du kan låna om på nätet.","zh":"书能借多久？—四周，可网上续借。","speaker":"prompt","direction":"sv->sv"},{"start":33.31,"answer_start":41.88,"end":48.43,"orig_text":"Finns det böcker på mitt hemspråk?","answer_text":"Ja, på andra våningen finns böcker på många språk. Jag visar dig.","zh":"有我母语的书吗？—二楼有多语种书，我带你去。","speaker":"prompt","direction":"sv->sv"},{"start":49.93,"answer_start":60.12,"end":65.31,"orig_text":"Kan jag använda datorerna här för att söka jobb?","answer_text":"Självklart, du bokar en dator vid disken för en timme i taget.","zh":"能用这里电脑找工作吗？—当然，前台订每次一小时。","speaker":"prompt","direction":"sv->sv"},{"start":66.81,"answer_start":82.37,"end":88.18,"orig_text":"Jag vill anmäla mitt barn till simskola. Var gör jag det?","answer_text":"Anmälan görs på kommunens hemsida eller här i medborgarkontoret.","zh":"想给孩子报游泳课，哪里报？—市镇网站或市民办公室。","speaker":"prompt","direction":"sv->sv"},{"start":89.68,"answer_start":99.42,"end":105.15,"orig_text":"När töms sopkärlen i vårt område?","answer_text":"Varannan tisdag. Ställ ut kärlet kvällen före.","zh":"我们区何时清垃圾桶？—隔周周二，前晚推出。","speaker":"prompt","direction":"sv->sv"},{"start":106.65,"answer_start":122.74,"end":127.68,"orig_text":"Gatan utanför huset är full av hål. Vem kontaktar jag?","answer_text":"Du kan felanmäla via kommunens app så lagas den snart.","zh":"屋外街道坑洼，联系谁？—经市镇App报修，很快修。","speaker":"prompt","direction":"sv->sv"},{"start":129.18,"answer_start":140.86,"end":147.25,"orig_text":"Finns det aktiviteter för pensionärer i kommunen?","answer_text":"Ja, träffpunkten ordnar gymnastik, sång och utflykter varje vecka.","zh":"市镇有退休人员活动吗？—聚会点每周体操唱歌郊游。","speaker":"prompt","direction":"sv->sv"},{"start":148.75,"answer_start":160.23,"end":165.78,"orig_text":"Hur ansöker jag om förskoleplats till min dotter?","answer_text":"Du ansöker på hemsidan senast fyra månader innan du behöver platsen.","zh":"怎样申请女儿幼儿园名额？—网站申请，至少提前四月。","speaker":"prompt","direction":"sv->sv"},{"start":167.28,"answer_start":178.31,"end":183.92,"orig_text":"Tack för all hjälp, nu förstår jag hur det fungerar.","answer_text":"Vad bra. Välkommen tillbaka om du har fler frågor.","zh":"谢谢帮助，现在懂了。—很好，有问题再来。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-108-dialogue",
+ "episode": 108,
+ "mode": "dialogue",
+ "title_zh": "综合复习·社会：图书馆与 kommun 服务",
+ "title_sv": "Samhälle: bibliotek och kommun",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-108-dialogue.mp3",
+ "duration": 185.89,
+ "turns": [
+  {
+   "prompt_sv": "Hej, hur gör jag för att låna böcker här?",
+   "model_sv": "Du behöver ett lånekort. Det är gratis och du får det direkt med legitimation.",
+   "zh": "你好，怎样借书？—需借书卡，免费，带证件立即办。",
+   "en": "Hi, how do I borrow books here? — You need a library card. It's free and you get it instantly with ID."
+  },
+  {
+   "prompt_sv": "Hur länge får jag behålla boken?",
+   "model_sv": "Lånetiden är fyra veckor och du kan låna om på nätet.",
+   "zh": "书能借多久？—四周，可网上续借。",
+   "en": "How long can I keep the book? — The loan period is four weeks and you can re-borrow online."
+  },
+  {
+   "prompt_sv": "Finns det böcker på mitt hemspråk?",
+   "model_sv": "Ja, på andra våningen finns böcker på många språk. Jag visar dig.",
+   "zh": "有我母语的书吗？—二楼有多语种书，我带你去。",
+   "en": "Are there books in my home language? — Yes, on the second floor there are books in many languages. I'll show you."
+  },
+  {
+   "prompt_sv": "Kan jag använda datorerna här för att söka jobb?",
+   "model_sv": "Självklart, du bokar en dator vid disken för en timme i taget.",
+   "zh": "能用这里电脑找工作吗？—当然，前台订每次一小时。",
+   "en": "Can I use the computers here to apply for a job? — Of course, you book a computer at the counter for an hour at a time."
+  },
+  {
+   "prompt_sv": "Jag vill anmäla mitt barn till simskola. Var gör jag det?",
+   "model_sv": "Anmälan görs på kommunens hemsida eller här i medborgarkontoret.",
+   "zh": "想给孩子报游泳课，哪里报？—市镇网站或市民办公室。",
+   "en": "I want to enroll my child in swimming school. Where do I do it? — Registration is done on the municipality's website or here in the citizen's office."
+  },
+  {
+   "prompt_sv": "När töms sopkärlen i vårt område?",
+   "model_sv": "Varannan tisdag. Ställ ut kärlet kvällen före.",
+   "zh": "我们区何时清垃圾桶？—隔周周二，前晚推出。",
+   "en": "When are the bins emptied in our area? — Every other Tuesday. Set the container out the night before."
+  },
+  {
+   "prompt_sv": "Gatan utanför huset är full av hål. Vem kontaktar jag?",
+   "model_sv": "Du kan felanmäla via kommunens app så lagas den snart.",
+   "zh": "屋外街道坑洼，联系谁？—经市镇App报修，很快修。",
+   "en": "The street outside the house is full of potholes. Who do I contact? — You can report a fault via the municipality's app and it will be fixed soon."
+  },
+  {
+   "prompt_sv": "Finns det aktiviteter för pensionärer i kommunen?",
+   "model_sv": "Ja, träffpunkten ordnar gymnastik, sång och utflykter varje vecka.",
+   "zh": "市镇有退休人员活动吗？—聚会点每周体操唱歌郊游。",
+   "en": "Are there activities for pensioners in the municipality? — Yes, the meeting point organizes gymnastics, singing and excursions every week."
+  },
+  {
+   "prompt_sv": "Hur ansöker jag om förskoleplats till min dotter?",
+   "model_sv": "Du ansöker på hemsidan senast fyra månader innan du behöver platsen.",
+   "zh": "怎样申请女儿幼儿园名额？—网站申请，至少提前四月。",
+   "en": "How do I apply for a preschool place for my daughter? — You apply on the website no later than four months before you need the place."
+  },
+  {
+   "prompt_sv": "Tack för all hjälp, nu förstår jag hur det fungerar.",
+   "model_sv": "Vad bra. Välkommen tillbaka om du har fler frågor.",
+   "zh": "谢谢帮助，现在懂了。—很好，有问题再来。",
+   "en": "Thanks for all the help, now I understand how it works. — How good. Welcome back if you have more questions."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, hur gör jag för att låna böcker här?",
+   "answer_start": 9.93,
+   "answer_lang": "sv",
+   "answer_text": "Du behöver ett lånekort. Det är gratis och du får det direkt med legitimation.",
+   "zh": "你好，怎样借书？—需借书卡，免费，带证件立即办。",
+   "end": 16.89,
+   "en": "Hi, how do I borrow books here? — You need a library card. It's free and you get it instantly with ID."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.39,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge får jag behålla boken?",
+   "answer_start": 26.89,
+   "answer_lang": "sv",
+   "answer_text": "Lånetiden är fyra veckor och du kan låna om på nätet.",
+   "zh": "书能借多久？—四周，可网上续借。",
+   "end": 31.81,
+   "en": "How long can I keep the book? — The loan period is four weeks and you can re-borrow online."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.31,
+   "orig_lang": "sv",
+   "orig_text": "Finns det böcker på mitt hemspråk?",
+   "answer_start": 41.88,
+   "answer_lang": "sv",
+   "answer_text": "Ja, på andra våningen finns böcker på många språk. Jag visar dig.",
+   "zh": "有我母语的书吗？—二楼有多语种书，我带你去。",
+   "end": 48.43,
+   "en": "Are there books in my home language? — Yes, on the second floor there are books in many languages. I'll show you."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.93,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag använda datorerna här för att söka jobb?",
+   "answer_start": 60.12,
+   "answer_lang": "sv",
+   "answer_text": "Självklart, du bokar en dator vid disken för en timme i taget.",
+   "zh": "能用这里电脑找工作吗？—当然，前台订每次一小时。",
+   "end": 65.31,
+   "en": "Can I use the computers here to apply for a job? — Of course, you book a computer at the counter for an hour at a time."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 66.81,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill anmäla mitt barn till simskola. Var gör jag det?",
+   "answer_start": 82.37,
+   "answer_lang": "sv",
+   "answer_text": "Anmälan görs på kommunens hemsida eller här i medborgarkontoret.",
+   "zh": "想给孩子报游泳课，哪里报？—市镇网站或市民办公室。",
+   "end": 88.18,
+   "en": "I want to enroll my child in swimming school. Where do I do it? — Registration is done on the municipality's website or here in the citizen's office."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.68,
+   "orig_lang": "sv",
+   "orig_text": "När töms sopkärlen i vårt område?",
+   "answer_start": 99.42,
+   "answer_lang": "sv",
+   "answer_text": "Varannan tisdag. Ställ ut kärlet kvällen före.",
+   "zh": "我们区何时清垃圾桶？—隔周周二，前晚推出。",
+   "end": 105.15,
+   "en": "When are the bins emptied in our area? — Every other Tuesday. Set the container out the night before."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.65,
+   "orig_lang": "sv",
+   "orig_text": "Gatan utanför huset är full av hål. Vem kontaktar jag?",
+   "answer_start": 122.74,
+   "answer_lang": "sv",
+   "answer_text": "Du kan felanmäla via kommunens app så lagas den snart.",
+   "zh": "屋外街道坑洼，联系谁？—经市镇App报修，很快修。",
+   "end": 127.68,
+   "en": "The street outside the house is full of potholes. Who do I contact? — You can report a fault via the municipality's app and it will be fixed soon."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 129.18,
+   "orig_lang": "sv",
+   "orig_text": "Finns det aktiviteter för pensionärer i kommunen?",
+   "answer_start": 140.86,
+   "answer_lang": "sv",
+   "answer_text": "Ja, träffpunkten ordnar gymnastik, sång och utflykter varje vecka.",
+   "zh": "市镇有退休人员活动吗？—聚会点每周体操唱歌郊游。",
+   "end": 147.25,
+   "en": "Are there activities for pensioners in the municipality? — Yes, the meeting point organizes gymnastics, singing and excursions every week."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.75,
+   "orig_lang": "sv",
+   "orig_text": "Hur ansöker jag om förskoleplats till min dotter?",
+   "answer_start": 160.23,
+   "answer_lang": "sv",
+   "answer_text": "Du ansöker på hemsidan senast fyra månader innan du behöver platsen.",
+   "zh": "怎样申请女儿幼儿园名额？—网站申请，至少提前四月。",
+   "end": 165.78,
+   "en": "How do I apply for a preschool place for my daughter? — You apply on the website no later than four months before you need the place."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 167.28,
+   "orig_lang": "sv",
+   "orig_text": "Tack för all hjälp, nu förstår jag hur det fungerar.",
+   "answer_start": 178.31,
+   "answer_lang": "sv",
+   "answer_text": "Vad bra. Välkommen tillbaka om du har fler frågor.",
+   "zh": "谢谢帮助，现在懂了。—很好，有问题再来。",
+   "end": 183.92,
+   "en": "Thanks for all the help, now I understand how it works. — How good. Welcome back if you have more questions."
+  }
+ ]
+}

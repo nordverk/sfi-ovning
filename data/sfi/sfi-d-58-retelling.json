@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":30.7,"end":38.4,"orig_text":"Layla blev sjuk med influensa i januari. Hon låg hemma en vecka med feber och hosta. Grannen handlade mat åt henne.","answer_text":"Layla hade influensa i januari och låg hemma en vecka. Grannen hjälpte henne med mat.","zh":"莱拉一月得流感，在家躺一周，邻居帮买菜。","speaker":"prompt","direction":"sv->sv"},{"start":39.9,"answer_start":69.16,"end":74.83,"orig_text":"Efter operationen behövde Omar vila i tre veckor. Han promenerade lite varje dag och blev starkare för varje vecka.","answer_text":"Omar vilade tre veckor efter operationen och promenerade lite varje dag.","zh":"奥马尔手术后休息三周，每天散步一点。","speaker":"prompt","direction":"sv->sv"},{"start":76.33,"answer_start":106.16,"end":112.02,"orig_text":"Sofia gick till vårdcentralen eftersom hon hade ont i magen. Läkaren tog prover och sa att hon skulle undvika stark mat.","answer_text":"Sofia sökte vård för magont och fick rådet att undvika stark mat.","zh":"索菲亚因胃痛就医，医生建议避免辛辣食物。","speaker":"prompt","direction":"sv->sv"},{"start":113.52,"answer_start":140.85,"end":145.58,"orig_text":"När barnen var sjuka turades föräldrarna om att stanna hemma. På så sätt missade ingen för mycket arbete.","answer_text":"Föräldrarna turades om att vara hemma med de sjuka barnen.","zh":"孩子生病时父母轮流在家，工作耽误较少。","speaker":"prompt","direction":"sv->sv"},{"start":147.08,"answer_start":175.72,"end":181.6,"orig_text":"Erik började träna efter att läkaren varnat för högt blodtryck. Efter sex månader var värdena mycket bättre.","answer_text":"Erik började träna på grund av högt blodtryck, och värdena blev bättre.","zh":"埃里克因高血压开始锻炼，指标改善。","speaker":"prompt","direction":"sv->sv"},{"start":183.1,"answer_start":207.66,"end":212.77,"orig_text":"Mormor ramlade hemma och bröt armen. Hon fick hjälp av hemtjänsten tills armen läkte.","answer_text":"Mormor bröt armen och fick hjälp av hemtjänsten tills den läkte.","zh":"外婆摔断手臂，居家护理帮忙直到愈合。","speaker":"prompt","direction":"sv->sv"},{"start":214.27,"answer_start":241.35,"end":246.08,"orig_text":"Ali var stressad och sov dåligt under hösten. Han pratade med en kurator och lärde sig att koppla av.","answer_text":"Ali var stressad på hösten men fick hjälp av en kurator.","zh":"阿里秋天压力大睡不好，社工帮助了他。","speaker":"prompt","direction":"sv->sv"},{"start":247.58,"answer_start":275.0,"end":280.76,"orig_text":"Familjen vaccinerade sig mot influensa på vårdcentralen. Ingen blev allvarligt sjuk den vintern.","answer_text":"Familjen vaccinerade sig, och ingen blev allvarligt sjuk på vintern.","zh":"全家接种流感疫苗，冬天没人重病。","speaker":"prompt","direction":"sv->sv"},{"start":282.26,"answer_start":308.28,"end":313.52,"orig_text":"Hanna fick ont i tanden på semestern. Hon hittade en tandläkare som kunde laga tanden samma dag.","answer_text":"Hanna fick tandvärk på semestern men fick tanden lagad samma dag.","zh":"汉娜假期牙痛，当天就补好了。","speaker":"prompt","direction":"sv->sv"},{"start":315.02,"answer_start":343.57,"end":349.09,"orig_text":"Efter förkylningen var Peter trött länge. Han började långsamt på jobbet igen och vilade på eftermiddagarna.","answer_text":"Peter var trött efter förkylningen och började långsamt arbeta igen.","zh":"彼得感冒后疲倦很久，慢慢恢复工作。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-58-retelling",
+ "episode": 58,
+ "mode": "retelling",
+ "title_zh": "复述：生病与康复",
+ "title_sv": "Sjuk och frisk igen",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-58-retelling.mp3",
+ "duration": 351.05,
+ "turns": [
+  {
+   "prompt_sv": "Layla blev sjuk med influensa i januari. Hon låg hemma en vecka med feber och hosta. Grannen handlade mat åt henne.",
+   "model_sv": "Layla hade influensa i januari och låg hemma en vecka. Grannen hjälpte henne med mat.",
+   "zh": "莱拉一月得流感，在家躺一周，邻居帮买菜。",
+   "en": "Layla got sick with the flu in January. She was at home for a week with fever and cough. The neighbor bought food for her."
+  },
+  {
+   "prompt_sv": "Efter operationen behövde Omar vila i tre veckor. Han promenerade lite varje dag och blev starkare för varje vecka.",
+   "model_sv": "Omar vilade tre veckor efter operationen och promenerade lite varje dag.",
+   "zh": "奥马尔手术后休息三周，每天散步一点。",
+   "en": "After the operation, Omar needed to rest for three weeks. He walked a little every day and got stronger every week."
+  },
+  {
+   "prompt_sv": "Sofia gick till vårdcentralen eftersom hon hade ont i magen. Läkaren tog prover och sa att hon skulle undvika stark mat.",
+   "model_sv": "Sofia sökte vård för magont och fick rådet att undvika stark mat.",
+   "zh": "索菲亚因胃痛就医，医生建议避免辛辣食物。",
+   "en": "Sofia went to the health center because she had a stomach ache. The doctor took samples and told her to avoid strong food."
+  },
+  {
+   "prompt_sv": "När barnen var sjuka turades föräldrarna om att stanna hemma. På så sätt missade ingen för mycket arbete.",
+   "model_sv": "Föräldrarna turades om att vara hemma med de sjuka barnen.",
+   "zh": "孩子生病时父母轮流在家，工作耽误较少。",
+   "en": "When the children were sick, the parents took turns staying at home. That way, no one missed too much work."
+  },
+  {
+   "prompt_sv": "Erik började träna efter att läkaren varnat för högt blodtryck. Efter sex månader var värdena mycket bättre.",
+   "model_sv": "Erik började träna på grund av högt blodtryck, och värdena blev bättre.",
+   "zh": "埃里克因高血压开始锻炼，指标改善。",
+   "en": "Erik started working out after the doctor warned of high blood pressure. After six months the values ​​were much better."
+  },
+  {
+   "prompt_sv": "Mormor ramlade hemma och bröt armen. Hon fick hjälp av hemtjänsten tills armen läkte.",
+   "model_sv": "Mormor bröt armen och fick hjälp av hemtjänsten tills den läkte.",
+   "zh": "外婆摔断手臂，居家护理帮忙直到愈合。",
+   "en": "Grandma fell at home and broke her arm. She received help from home care until her arm healed."
+  },
+  {
+   "prompt_sv": "Ali var stressad och sov dåligt under hösten. Han pratade med en kurator och lärde sig att koppla av.",
+   "model_sv": "Ali var stressad på hösten men fick hjälp av en kurator.",
+   "zh": "阿里秋天压力大睡不好，社工帮助了他。",
+   "en": "Ali was stressed and slept poorly during the fall. He talked to a counselor and learned to relax."
+  },
+  {
+   "prompt_sv": "Familjen vaccinerade sig mot influensa på vårdcentralen. Ingen blev allvarligt sjuk den vintern.",
+   "model_sv": "Familjen vaccinerade sig, och ingen blev allvarligt sjuk på vintern.",
+   "zh": "全家接种流感疫苗，冬天没人重病。",
+   "en": "The family got vaccinated against influenza at the health centre. No one got seriously ill that winter."
+  },
+  {
+   "prompt_sv": "Hanna fick ont i tanden på semestern. Hon hittade en tandläkare som kunde laga tanden samma dag.",
+   "model_sv": "Hanna fick tandvärk på semestern men fick tanden lagad samma dag.",
+   "zh": "汉娜假期牙痛，当天就补好了。",
+   "en": "Hanna had a toothache on holiday. She found a dentist who could fix the tooth the same day."
+  },
+  {
+   "prompt_sv": "Efter förkylningen var Peter trött länge. Han började långsamt på jobbet igen och vilade på eftermiddagarna.",
+   "model_sv": "Peter var trött efter förkylningen och började långsamt arbeta igen.",
+   "zh": "彼得感冒后疲倦很久，慢慢恢复工作。",
+   "en": "After the cold, Peter was tired for a long time. He slowly returned to work and rested in the afternoons."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Layla blev sjuk med influensa i januari. Hon låg hemma en vecka med feber och hosta. Grannen handlade mat åt henne.",
+   "answer_start": 30.7,
+   "answer_lang": "sv",
+   "answer_text": "Layla hade influensa i januari och låg hemma en vecka. Grannen hjälpte henne med mat.",
+   "zh": "莱拉一月得流感，在家躺一周，邻居帮买菜。",
+   "end": 38.4,
+   "en": "Layla got sick with the flu in January. She was at home for a week with fever and cough. The neighbor bought food for her."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.9,
+   "orig_lang": "sv",
+   "orig_text": "Efter operationen behövde Omar vila i tre veckor. Han promenerade lite varje dag och blev starkare för varje vecka.",
+   "answer_start": 69.16,
+   "answer_lang": "sv",
+   "answer_text": "Omar vilade tre veckor efter operationen och promenerade lite varje dag.",
+   "zh": "奥马尔手术后休息三周，每天散步一点。",
+   "end": 74.83,
+   "en": "After the operation, Omar needed to rest for three weeks. He walked a little every day and got stronger every week."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.33,
+   "orig_lang": "sv",
+   "orig_text": "Sofia gick till vårdcentralen eftersom hon hade ont i magen. Läkaren tog prover och sa att hon skulle undvika stark mat.",
+   "answer_start": 106.16,
+   "answer_lang": "sv",
+   "answer_text": "Sofia sökte vård för magont och fick rådet att undvika stark mat.",
+   "zh": "索菲亚因胃痛就医，医生建议避免辛辣食物。",
+   "end": 112.02,
+   "en": "Sofia went to the health center because she had a stomach ache. The doctor took samples and told her to avoid strong food."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 113.52,
+   "orig_lang": "sv",
+   "orig_text": "När barnen var sjuka turades föräldrarna om att stanna hemma. På så sätt missade ingen för mycket arbete.",
+   "answer_start": 140.85,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrarna turades om att vara hemma med de sjuka barnen.",
+   "zh": "孩子生病时父母轮流在家，工作耽误较少。",
+   "end": 145.58,
+   "en": "When the children were sick, the parents took turns staying at home. That way, no one missed too much work."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.08,
+   "orig_lang": "sv",
+   "orig_text": "Erik började träna efter att läkaren varnat för högt blodtryck. Efter sex månader var värdena mycket bättre.",
+   "answer_start": 175.72,
+   "answer_lang": "sv",
+   "answer_text": "Erik började träna på grund av högt blodtryck, och värdena blev bättre.",
+   "zh": "埃里克因高血压开始锻炼，指标改善。",
+   "end": 181.6,
+   "en": "Erik started working out after the doctor warned of high blood pressure. After six months the values ​​were much better."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 183.1,
+   "orig_lang": "sv",
+   "orig_text": "Mormor ramlade hemma och bröt armen. Hon fick hjälp av hemtjänsten tills armen läkte.",
+   "answer_start": 207.66,
+   "answer_lang": "sv",
+   "answer_text": "Mormor bröt armen och fick hjälp av hemtjänsten tills den läkte.",
+   "zh": "外婆摔断手臂，居家护理帮忙直到愈合。",
+   "end": 212.77,
+   "en": "Grandma fell at home and broke her arm. She received help from home care until her arm healed."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 214.27,
+   "orig_lang": "sv",
+   "orig_text": "Ali var stressad och sov dåligt under hösten. Han pratade med en kurator och lärde sig att koppla av.",
+   "answer_start": 241.35,
+   "answer_lang": "sv",
+   "answer_text": "Ali var stressad på hösten men fick hjälp av en kurator.",
+   "zh": "阿里秋天压力大睡不好，社工帮助了他。",
+   "end": 246.08,
+   "en": "Ali was stressed and slept poorly during the fall. He talked to a counselor and learned to relax."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 247.58,
+   "orig_lang": "sv",
+   "orig_text": "Familjen vaccinerade sig mot influensa på vårdcentralen. Ingen blev allvarligt sjuk den vintern.",
+   "answer_start": 275.0,
+   "answer_lang": "sv",
+   "answer_text": "Familjen vaccinerade sig, och ingen blev allvarligt sjuk på vintern.",
+   "zh": "全家接种流感疫苗，冬天没人重病。",
+   "end": 280.76,
+   "en": "The family got vaccinated against influenza at the health centre. No one got seriously ill that winter."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 282.26,
+   "orig_lang": "sv",
+   "orig_text": "Hanna fick ont i tanden på semestern. Hon hittade en tandläkare som kunde laga tanden samma dag.",
+   "answer_start": 308.28,
+   "answer_lang": "sv",
+   "answer_text": "Hanna fick tandvärk på semestern men fick tanden lagad samma dag.",
+   "zh": "汉娜假期牙痛，当天就补好了。",
+   "end": 313.52,
+   "en": "Hanna had a toothache on holiday. She found a dentist who could fix the tooth the same day."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 315.02,
+   "orig_lang": "sv",
+   "orig_text": "Efter förkylningen var Peter trött länge. Han började långsamt på jobbet igen och vilade på eftermiddagarna.",
+   "answer_start": 343.57,
+   "answer_lang": "sv",
+   "answer_text": "Peter var trött efter förkylningen och började långsamt arbeta igen.",
+   "zh": "彼得感冒后疲倦很久，慢慢恢复工作。",
+   "end": 349.09,
+   "en": "After the cold, Peter was tired for a long time. He slowly returned to work and rested in the afternoons."
+  }
+ ]
+}

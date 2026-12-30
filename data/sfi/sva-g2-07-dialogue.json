@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vilka grupper vinner på rösträtt vid sexton år i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
    "model_sv": "Dessutom är det viktigt att fråga dem som berörs av rösträtt vid sexton år, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
-   "zh": "问：如何看待十六岁投票权的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待十六岁投票权的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "Which groups are gaining voting rights at sixteen today, which are losing, and how can policy reduce the disparities without creating new problems? — In addition, it is important to ask those affected by the right to vote at sixteen, as their experiences may reveal problems that politicians and pundits otherwise miss."
   },
   {
    "prompt_sv": "Sam frågar om demonstrationer i demokratin verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
    "model_sv": "Om vi förändrar demonstrationer i demokratin för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
-   "zh": "问：民主示威如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：民主示威如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "Sam asks if demonstrations in democracy can really be solved with technology, or if it is mainly about habits, values and shared responsibility. — If we change demonstrations in democracy too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "prompt_sv": "Vad skulle hända om yttrandefrihet på nätet helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
    "model_sv": "Vissa menar att yttrandefrihet på nätet främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
-   "zh": "问：网络言论自由是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：网络言论自由是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "What would happen if freedom of speech online were completely left to the market, and what risks or opportunities would that pose to ordinary people? — Some believe that freedom of expression online is primarily the responsibility of the individual, however I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för politisk debatt i skolan, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
    "model_sv": "Slutligen bör vi komma ihåg att politisk debatt i skolan handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
-   "zh": "问：学校政治讨论的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：学校政治讨论的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "How can school and working life prepare people for political debate at school, so that more people feel involved instead of worried about the future? — Finally, we should remember that political debate in school is about people's everyday life, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "prompt_sv": "Är det rättvist att alla betalar lika mycket för korruption i offentlig sektor, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
    "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för korruption i offentlig sektor och överskattar hur snabbt människor kan ändra sina vanor.",
-   "zh": "问：公共部门腐败关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：公共部门腐败关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "Is it fair that everyone pays the same amount for corruption in the public sector, or should the costs be distributed according to income, need and actual use? — I partially agree, but on the other hand, the costs of corruption in the public sector are often underestimated and overestimated how quickly people can change their habits."
   },
   {
    "prompt_sv": "Vilken roll spelar medierna för bilden av medborgarförslag i kommunen, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
    "model_sv": "Eftersom medborgarförslag i kommunen berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
-   "zh": "问：如何改善市镇公民提案而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善市镇公民提案而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "What role does the media play in the image of citizens' proposals in the municipality, and how can we as readers review claims before we share them further? — Since citizens' proposals in the municipality affect so many different groups, the solution must be flexible and at the same time clear enough to create trust among the citizens."
   },
   {
    "prompt_sv": "Om förtroende för myndigheter blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
    "model_sv": "Till exempel visar erfarenheter från mindre orter att förtroende för myndigheter fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
-   "zh": "问：研究对对机构信任有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对对机构信任有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "If trust in authorities becomes more important in the future, what skills and characteristics will people need to develop in the next ten years? — For example, experiences from smaller towns show that trust in authorities works best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "prompt_sv": "Hur kan vi diskutera minoriteters rättigheter i samhället med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
    "model_sv": "Trots att tekniken kan hjälpa till med minoriteters rättigheter i samhället, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
-   "zh": "问：少数群体权利如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：少数群体权利如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "How can we discuss the rights of minorities in society with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — Although technology can help with the rights of minorities in society, it never replaces conversation, consideration and responsibility between people in a democratic society."
   },
   {
    "prompt_sv": "Vad är det starkaste argumentet för valkampanjer på sociala medier, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
    "model_sv": "Sammanfattningsvis är valkampanjer på sociala medier varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
-   "zh": "问：若你决定社交媒体竞选会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定社交媒体竞选会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "What is the strongest argument for election campaigning on social media, what is the strongest argument against, and which weighs more heavily on you personally? — In summary, election campaigns on social media are neither entirely positive nor entirely negative, but the outcome depends on how we organize, finance and follow up on the decisions."
   },
   {
    "prompt_sv": "På vilket sätt hänger engagemang i föreningslivet ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
    "model_sv": "Däremot bör vi inte låta rädsla styra debatten om engagemang i föreningslivet, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
-   "zh": "问：为何社团参与引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何社团参与引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "In what way is involvement in association life connected to democracy and trust, and why can small decisions have big consequences for society? — However, we should not let fear rule the debate about involvement in association life, because fear often leads to simple answers to difficult social issues."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom är det viktigt att fråga dem som berörs av rösträtt vid sexton år, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
    "zh": "问：如何看待十六岁投票权的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 34.5
+   "end": 34.5,
+   "en": "Which groups are gaining voting rights at sixteen today, which are losing, and how can policy reduce the disparities without creating new problems? — In addition, it is important to ask those affected by the right to vote at sixteen, as their experiences may reveal problems that politicians and pundits otherwise miss."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi förändrar demonstrationer i demokratin för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
    "zh": "问：民主示威如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 73.85
+   "end": 73.85,
+   "en": "Sam asks if demonstrations in democracy can really be solved with technology, or if it is mainly about habits, values and shared responsibility. — If we change demonstrations in democracy too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Vissa menar att yttrandefrihet på nätet främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
    "zh": "问：网络言论自由是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 110.07
+   "end": 110.07,
+   "en": "What would happen if freedom of speech online were completely left to the market, and what risks or opportunities would that pose to ordinary people? — Some believe that freedom of expression online is primarily the responsibility of the individual, however I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen bör vi komma ihåg att politisk debatt i skolan handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
    "zh": "问：学校政治讨论的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 148.24
+   "end": 148.24,
+   "en": "How can school and working life prepare people for political debate at school, so that more people feel involved instead of worried about the future? — Finally, we should remember that political debate in school is about people's everyday life, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för korruption i offentlig sektor och överskattar hur snabbt människor kan ändra sina vanor.",
    "zh": "问：公共部门腐败关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 186.15
+   "end": 186.15,
+   "en": "Is it fair that everyone pays the same amount for corruption in the public sector, or should the costs be distributed according to income, need and actual use? — I partially agree, but on the other hand, the costs of corruption in the public sector are often underestimated and overestimated how quickly people can change their habits."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom medborgarförslag i kommunen berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
    "zh": "问：如何改善市镇公民提案而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 222.33
+   "end": 222.33,
+   "en": "What role does the media play in the image of citizens' proposals in the municipality, and how can we as readers review claims before we share them further? — Since citizens' proposals in the municipality affect so many different groups, the solution must be flexible and at the same time clear enough to create trust among the citizens."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel visar erfarenheter från mindre orter att förtroende för myndigheter fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
    "zh": "问：研究对对机构信任有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 260.96
+   "end": 260.96,
+   "en": "If trust in authorities becomes more important in the future, what skills and characteristics will people need to develop in the next ten years? — For example, experiences from smaller towns show that trust in authorities works best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att tekniken kan hjälpa till med minoriteters rättigheter i samhället, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
    "zh": "问：少数群体权利如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 299.47
+   "end": 299.47,
+   "en": "How can we discuss the rights of minorities in society with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — Although technology can help with the rights of minorities in society, it never replaces conversation, consideration and responsibility between people in a democratic society."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis är valkampanjer på sociala medier varken helt positivt eller helt negativt, utan resultatet beror på hur vi organiserar, finansierar och följer upp besluten.",
    "zh": "问：若你决定社交媒体竞选会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 338.98
+   "end": 338.98,
+   "en": "What is the strongest argument for election campaigning on social media, what is the strongest argument against, and which weighs more heavily on you personally? — In summary, election campaigns on social media are neither entirely positive nor entirely negative, but the outcome depends on how we organize, finance and follow up on the decisions."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Däremot bör vi inte låta rädsla styra debatten om engagemang i föreningslivet, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
    "zh": "问：为何社团参与引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 375.71
+   "end": 375.71,
+   "en": "In what way is involvement in association life connected to democracy and trust, and why can small decisions have big consequences for society? — However, we should not let fear rule the debate about involvement in association life, because fear often leads to simple answers to difficult social issues."
   }
  ]
 }

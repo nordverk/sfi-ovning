@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":11.74,"end":18.78,"orig_text":"Hej! Vad gör Försäkringskassan?","answer_text":"Hej! Vi betalar ut pengar, till exempel barnbidrag och föräldrapenning.","zh":"你好！社保局是做什么的？—我们发放补助，比如儿童津贴和父母津贴。","speaker":"prompt","direction":"sv->sv"},{"start":20.28,"answer_start":33.45,"end":38.27,"orig_text":"Jag har fått ett barn. Kan jag få barnbidrag?","answer_text":"Ja, föräldrar i Sverige får barnbidrag varje månad.","zh":"我生了孩子，能领儿童津贴吗？—能，在瑞典的父母每月领儿童津贴。","speaker":"prompt","direction":"sv->sv"},{"start":39.77,"answer_start":49.38,"end":53.48,"orig_text":"Hur ansöker jag om föräldrapenning?","answer_text":"Du ansöker på vår webbplats med BankID.","zh":"我怎样申请父母津贴？—用 BankID 在我们的网站申请。","speaker":"prompt","direction":"sv->sv"},{"start":54.98,"answer_start":69.12,"end":76.54,"orig_text":"Jag är sjuk och kan inte arbeta. Vad ska jag göra?","answer_text":"Först ringer du din arbetsgivare. Sedan kan du ansöka om sjukpenning hos oss.","zh":"我生病不能工作，怎么办？—先打给雇主，然后可向我们申请疾病津贴。","speaker":"prompt","direction":"sv->sv"},{"start":78.04,"answer_start":91.47,"end":96.07,"orig_text":"Mitt barn är sjukt. Jag måste stanna hemma.","answer_text":"Då kan du ansöka om vab, pengar för vård av barn.","zh":"我孩子病了，我必须待在家里。—那你可以申请 vab，照顾病孩的补助。","speaker":"prompt","direction":"sv->sv"},{"start":97.57,"answer_start":111.97,"end":118.77,"orig_text":"Jag förstår inte brevet från er. Kan du förklara?","answer_text":"Ja, vi läser brevet tillsammans. Det handlar om din ansökan.","zh":"我看不懂你们的信，你能解释吗？—好，我们一起看，是关于你的申请。","speaker":"prompt","direction":"sv->sv"},{"start":120.27,"answer_start":127.02,"end":131.27,"orig_text":"När kommer pengarna?","answer_text":"Pengarna kommer till ditt bankkonto den tjugofemte.","zh":"钱什么时候到？—25号打到你的银行账户。","speaker":"prompt","direction":"sv->sv"},{"start":132.77,"answer_start":145.74,"end":150.18,"orig_text":"Jag har bytt bankkonto. Vad ska jag göra?","answer_text":"Du ska anmäla det nya kontot till oss på webbplatsen.","zh":"我换了银行账户，怎么办？—在网站上向我们申报新账户。","speaker":"prompt","direction":"sv->sv"},{"start":151.68,"answer_start":161.03,"end":165.81,"orig_text":"Kan jag få information på mitt språk?","answer_text":"Ja, på webbplatsen finns information på många språk.","zh":"我能用我的语言看信息吗？—能，网站上有多种语言的信息。","speaker":"prompt","direction":"sv->sv"},{"start":167.31,"answer_start":174.9,"end":180.16,"orig_text":"Tack så mycket för hjälpen!","answer_text":"Varsågod! Ring oss om du har fler frågor.","zh":"非常感谢帮助！—不客气！有问题再打给我们。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-54-dialogue",
+ "episode": 54,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在社保局 Försäkringskassan 入门",
+ "title_sv": "Hos Försäkringskassan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-54-dialogue.mp3",
+ "duration": 182.12,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Vad gör Försäkringskassan?",
+   "model_sv": "Hej! Vi betalar ut pengar, till exempel barnbidrag och föräldrapenning.",
+   "zh": "你好！社保局是做什么的？—我们发放补助，比如儿童津贴和父母津贴。",
+   "en": "Hello! What does the Swedish Social Insurance Agency do? — Hello! We pay out money, for example child support and parental allowance."
+  },
+  {
+   "prompt_sv": "Jag har fått ett barn. Kan jag få barnbidrag?",
+   "model_sv": "Ja, föräldrar i Sverige får barnbidrag varje månad.",
+   "zh": "我生了孩子，能领儿童津贴吗？—能，在瑞典的父母每月领儿童津贴。",
+   "en": "I have had a child. Can I receive child support? — Yes, parents in Sweden receive child support every month."
+  },
+  {
+   "prompt_sv": "Hur ansöker jag om föräldrapenning?",
+   "model_sv": "Du ansöker på vår webbplats med BankID.",
+   "zh": "我怎样申请父母津贴？—用 BankID 在我们的网站申请。",
+   "en": "How do I apply for parental allowance? — You apply on our website with BankID."
+  },
+  {
+   "prompt_sv": "Jag är sjuk och kan inte arbeta. Vad ska jag göra?",
+   "model_sv": "Först ringer du din arbetsgivare. Sedan kan du ansöka om sjukpenning hos oss.",
+   "zh": "我生病不能工作，怎么办？—先打给雇主，然后可向我们申请疾病津贴。",
+   "en": "I'm sick and can't work. What should I do? — First, you call your employer. Then you can apply for sickness benefit with us."
+  },
+  {
+   "prompt_sv": "Mitt barn är sjukt. Jag måste stanna hemma.",
+   "model_sv": "Då kan du ansöka om vab, pengar för vård av barn.",
+   "zh": "我孩子病了，我必须待在家里。—那你可以申请 vab，照顾病孩的补助。",
+   "en": "My child is sick. I have to stay at home. — Then you can apply for vab, money for childcare."
+  },
+  {
+   "prompt_sv": "Jag förstår inte brevet från er. Kan du förklara?",
+   "model_sv": "Ja, vi läser brevet tillsammans. Det handlar om din ansökan.",
+   "zh": "我看不懂你们的信，你能解释吗？—好，我们一起看，是关于你的申请。",
+   "en": "I don't understand your letter. Can you explain? — Yes, we read the letter together. It is about your application."
+  },
+  {
+   "prompt_sv": "När kommer pengarna?",
+   "model_sv": "Pengarna kommer till ditt bankkonto den tjugofemte.",
+   "zh": "钱什么时候到？—25号打到你的银行账户。",
+   "en": "When will the money arrive? — The money will arrive in your bank account on the twenty-fifth."
+  },
+  {
+   "prompt_sv": "Jag har bytt bankkonto. Vad ska jag göra?",
+   "model_sv": "Du ska anmäla det nya kontot till oss på webbplatsen.",
+   "zh": "我换了银行账户，怎么办？—在网站上向我们申报新账户。",
+   "en": "I have changed bank accounts. What should I do? — You must report the new account to us on the website."
+  },
+  {
+   "prompt_sv": "Kan jag få information på mitt språk?",
+   "model_sv": "Ja, på webbplatsen finns information på många språk.",
+   "zh": "我能用我的语言看信息吗？—能，网站上有多种语言的信息。",
+   "en": "Can I get information in my language? — Yes, the website has information in many languages."
+  },
+  {
+   "prompt_sv": "Tack så mycket för hjälpen!",
+   "model_sv": "Varsågod! Ring oss om du har fler frågor.",
+   "zh": "非常感谢帮助！—不客气！有问题再打给我们。",
+   "en": "Thanks so much for the help! — Go ahead! Call us if you have more questions."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Vad gör Försäkringskassan?",
+   "answer_start": 11.74,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Vi betalar ut pengar, till exempel barnbidrag och föräldrapenning.",
+   "zh": "你好！社保局是做什么的？—我们发放补助，比如儿童津贴和父母津贴。",
+   "end": 18.78,
+   "en": "Hello! What does the Swedish Social Insurance Agency do? — Hello! We pay out money, for example child support and parental allowance."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 20.28,
+   "orig_lang": "sv",
+   "orig_text": "Jag har fått ett barn. Kan jag få barnbidrag?",
+   "answer_start": 33.45,
+   "answer_lang": "sv",
+   "answer_text": "Ja, föräldrar i Sverige får barnbidrag varje månad.",
+   "zh": "我生了孩子，能领儿童津贴吗？—能，在瑞典的父母每月领儿童津贴。",
+   "end": 38.27,
+   "en": "I have had a child. Can I receive child support? — Yes, parents in Sweden receive child support every month."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.77,
+   "orig_lang": "sv",
+   "orig_text": "Hur ansöker jag om föräldrapenning?",
+   "answer_start": 49.38,
+   "answer_lang": "sv",
+   "answer_text": "Du ansöker på vår webbplats med BankID.",
+   "zh": "我怎样申请父母津贴？—用 BankID 在我们的网站申请。",
+   "end": 53.48,
+   "en": "How do I apply for parental allowance? — You apply on our website with BankID."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 54.98,
+   "orig_lang": "sv",
+   "orig_text": "Jag är sjuk och kan inte arbeta. Vad ska jag göra?",
+   "answer_start": 69.12,
+   "answer_lang": "sv",
+   "answer_text": "Först ringer du din arbetsgivare. Sedan kan du ansöka om sjukpenning hos oss.",
+   "zh": "我生病不能工作，怎么办？—先打给雇主，然后可向我们申请疾病津贴。",
+   "end": 76.54,
+   "en": "I'm sick and can't work. What should I do? — First, you call your employer. Then you can apply for sickness benefit with us."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 78.04,
+   "orig_lang": "sv",
+   "orig_text": "Mitt barn är sjukt. Jag måste stanna hemma.",
+   "answer_start": 91.47,
+   "answer_lang": "sv",
+   "answer_text": "Då kan du ansöka om vab, pengar för vård av barn.",
+   "zh": "我孩子病了，我必须待在家里。—那你可以申请 vab，照顾病孩的补助。",
+   "end": 96.07,
+   "en": "My child is sick. I have to stay at home. — Then you can apply for vab, money for childcare."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 97.57,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår inte brevet från er. Kan du förklara?",
+   "answer_start": 111.97,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi läser brevet tillsammans. Det handlar om din ansökan.",
+   "zh": "我看不懂你们的信，你能解释吗？—好，我们一起看，是关于你的申请。",
+   "end": 118.77,
+   "en": "I don't understand your letter. Can you explain? — Yes, we read the letter together. It is about your application."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.27,
+   "orig_lang": "sv",
+   "orig_text": "När kommer pengarna?",
+   "answer_start": 127.02,
+   "answer_lang": "sv",
+   "answer_text": "Pengarna kommer till ditt bankkonto den tjugofemte.",
+   "zh": "钱什么时候到？—25号打到你的银行账户。",
+   "end": 131.27,
+   "en": "When will the money arrive? — The money will arrive in your bank account on the twenty-fifth."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.77,
+   "orig_lang": "sv",
+   "orig_text": "Jag har bytt bankkonto. Vad ska jag göra?",
+   "answer_start": 145.74,
+   "answer_lang": "sv",
+   "answer_text": "Du ska anmäla det nya kontot till oss på webbplatsen.",
+   "zh": "我换了银行账户，怎么办？—在网站上向我们申报新账户。",
+   "end": 150.18,
+   "en": "I have changed bank accounts. What should I do? — You must report the new account to us on the website."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 151.68,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få information på mitt språk?",
+   "answer_start": 161.03,
+   "answer_lang": "sv",
+   "answer_text": "Ja, på webbplatsen finns information på många språk.",
+   "zh": "我能用我的语言看信息吗？—能，网站上有多种语言的信息。",
+   "end": 165.81,
+   "en": "Can I get information in my language? — Yes, the website has information in many languages."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 167.31,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket för hjälpen!",
+   "answer_start": 174.9,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod! Ring oss om du har fler frågor.",
+   "zh": "非常感谢帮助！—不客气！有问题再打给我们。",
+   "end": 180.16,
+   "en": "Thanks so much for the help! — Go ahead! Call us if you have more questions."
+  }
+ ]
+}

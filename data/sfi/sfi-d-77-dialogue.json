@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":13.36,"end":19.51,"orig_text":"Vi ska ha middag hemma på lördag. Vill du komma?","answer_text":"Tack, gärna! Vilken tid ska jag komma och ska jag ta med något?","zh":"我们周六在家办晚餐，你来吗？—谢谢，很乐意！几点来，要带什么吗？","speaker":"prompt","direction":"sv->sv"},{"start":21.01,"answer_start":32.69,"end":38.83,"orig_text":"Jag fyller år nästa vecka och bjuder på fika på jobbet.","answer_text":"Grattis i förväg! Jag kommer gärna och tar med en blomma.","zh":"我下周生日，在单位请喝咖啡吃点心。—提前祝贺！我乐意来，带一束花。","speaker":"prompt","direction":"sv->sv"},{"start":40.33,"answer_start":51.49,"end":59.41,"orig_text":"Vill du följa med och promenera i skogen på söndag?","answer_text":"Det låter trevligt, men tyvärr arbetar jag på söndag. Kan vi gå nästa helg i stället?","zh":"周日一起去森林散步吗？—听起来不错，但我周日上班，下周末行吗？","speaker":"prompt","direction":"sv->sv"},{"start":60.91,"answer_start":72.2,"end":78.3,"orig_text":"Tack för inbjudan, men jag kan tyvärr inte komma.","answer_text":"Det är ingen fara. Vi hittar en annan gång som passar bättre.","zh":"谢谢邀请，但我来不了。—没关系，我们找更合适的时间。","speaker":"prompt","direction":"sv->sv"},{"start":79.8,"answer_start":90.44,"end":96.61,"orig_text":"Ska vi ta en kaffe efter lektionen i morgon?","answer_text":"Ja, det gör vi. Det finns ett mysigt kafé nära skolan.","zh":"明天下课后喝咖啡吗？—好，学校附近有家温馨咖啡馆。","speaker":"prompt","direction":"sv->sv"},{"start":98.11,"answer_start":115.1,"end":121.97,"orig_text":"Jag är allergisk mot nötter. Är det okej om jag säger det i förväg?","answer_text":"Självklart, tack för att du berättar. Då lagar jag mat utan nötter.","zh":"我对坚果过敏，提前说可以吗？—当然，谢谢告知，我做不含坚果的菜。","speaker":"prompt","direction":"sv->sv"},{"start":123.47,"answer_start":133.01,"end":138.41,"orig_text":"Tack för en trevlig kväll och god mat!","answer_text":"Tack själv för att du kom. Det var roligt att träffas.","zh":"谢谢愉快的夜晚和美食！—谢谢你来，见面很开心。","speaker":"prompt","direction":"sv->sv"},{"start":139.91,"answer_start":150.03,"end":156.42,"orig_text":"Vill du komma hem till oss och fira midsommar?","answer_text":"Gärna! Jag har aldrig firat midsommar och vill lära mig traditionerna.","zh":"来我们家庆祝仲夏节吗？—乐意！我从没庆祝过，想学传统。","speaker":"prompt","direction":"sv->sv"},{"start":157.92,"answer_start":169.66,"end":174.94,"orig_text":"Jag måste tyvärr gå hem tidigt i kväll, barnen ska sova.","answer_text":"Jag förstår. Tack för att du kom en stund i alla fall.","zh":"今晚我得早回家，孩子要睡觉。—理解，谢谢你还是来了一会儿。","speaker":"prompt","direction":"sv->sv"},{"start":176.44,"answer_start":187.47,"end":194.77,"orig_text":"Vi ses på lördag klockan sex hemma hos mig, då.","answer_text":"Perfekt, jag ser fram emot det. Hör av dig om du behöver hjälp med maten.","zh":"那周六六点我家见。—太好了，我很期待，需要帮忙做饭就告诉我。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-77-dialogue",
+ "episode": 77,
+ "mode": "dialogue",
+ "title_zh": "情景问答：邀请与回复",
+ "title_sv": "Bjuda in och svara",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-77-dialogue.mp3",
+ "duration": 196.73,
+ "turns": [
+  {
+   "prompt_sv": "Vi ska ha middag hemma på lördag. Vill du komma?",
+   "model_sv": "Tack, gärna! Vilken tid ska jag komma och ska jag ta med något?",
+   "zh": "我们周六在家办晚餐，你来吗？—谢谢，很乐意！几点来，要带什么吗？",
+   "en": "We will have dinner at home on Saturday. Do you want to come? — Thank you, please! What time should I come and should I bring anything?"
+  },
+  {
+   "prompt_sv": "Jag fyller år nästa vecka och bjuder på fika på jobbet.",
+   "model_sv": "Grattis i förväg! Jag kommer gärna och tar med en blomma.",
+   "zh": "我下周生日，在单位请喝咖啡吃点心。—提前祝贺！我乐意来，带一束花。",
+   "en": "It's my birthday next week and I'm having coffee at work. — Congratulations in advance! I will gladly come and bring a flower."
+  },
+  {
+   "prompt_sv": "Vill du följa med och promenera i skogen på söndag?",
+   "model_sv": "Det låter trevligt, men tyvärr arbetar jag på söndag. Kan vi gå nästa helg i stället?",
+   "zh": "周日一起去森林散步吗？—听起来不错，但我周日上班，下周末行吗？",
+   "en": "Do you want to go for a walk in the forest on Sunday? — It sounds nice, but unfortunately I work on Sunday. Can we go next weekend instead?"
+  },
+  {
+   "prompt_sv": "Tack för inbjudan, men jag kan tyvärr inte komma.",
+   "model_sv": "Det är ingen fara. Vi hittar en annan gång som passar bättre.",
+   "zh": "谢谢邀请，但我来不了。—没关系，我们找更合适的时间。",
+   "en": "Thanks for the invitation, but unfortunately I can't come. — There is no danger. We will find another time that suits better."
+  },
+  {
+   "prompt_sv": "Ska vi ta en kaffe efter lektionen i morgon?",
+   "model_sv": "Ja, det gör vi. Det finns ett mysigt kafé nära skolan.",
+   "zh": "明天下课后喝咖啡吗？—好，学校附近有家温馨咖啡馆。",
+   "en": "Shall we have a coffee after class tomorrow? — Yes, we do. There is a cozy cafe near the school."
+  },
+  {
+   "prompt_sv": "Jag är allergisk mot nötter. Är det okej om jag säger det i förväg?",
+   "model_sv": "Självklart, tack för att du berättar. Då lagar jag mat utan nötter.",
+   "zh": "我对坚果过敏，提前说可以吗？—当然，谢谢告知，我做不含坚果的菜。",
+   "en": "I am allergic to nuts. Is it okay if I tell you in advance? — Of course, thanks for telling me. Then I cook without nuts."
+  },
+  {
+   "prompt_sv": "Tack för en trevlig kväll och god mat!",
+   "model_sv": "Tack själv för att du kom. Det var roligt att träffas.",
+   "zh": "谢谢愉快的夜晚和美食！—谢谢你来，见面很开心。",
+   "en": "Thanks for a nice evening and good food! — Thank yourself for coming. It was fun to meet."
+  },
+  {
+   "prompt_sv": "Vill du komma hem till oss och fira midsommar?",
+   "model_sv": "Gärna! Jag har aldrig firat midsommar och vill lära mig traditionerna.",
+   "zh": "来我们家庆祝仲夏节吗？—乐意！我从没庆祝过，想学传统。",
+   "en": "Do you want to come to our house and celebrate Midsummer? — Please! I have never celebrated Midsummer and want to learn the traditions."
+  },
+  {
+   "prompt_sv": "Jag måste tyvärr gå hem tidigt i kväll, barnen ska sova.",
+   "model_sv": "Jag förstår. Tack för att du kom en stund i alla fall.",
+   "zh": "今晚我得早回家，孩子要睡觉。—理解，谢谢你还是来了一会儿。",
+   "en": "Unfortunately I have to go home early tonight, the children are going to sleep. — I understand. Thanks for coming for a while anyway."
+  },
+  {
+   "prompt_sv": "Vi ses på lördag klockan sex hemma hos mig, då.",
+   "model_sv": "Perfekt, jag ser fram emot det. Hör av dig om du behöver hjälp med maten.",
+   "zh": "那周六六点我家见。—太好了，我很期待，需要帮忙做饭就告诉我。",
+   "en": "See you on Saturday at six o'clock at my house, then. — Perfect, I'm looking forward to it. Get in touch if you need help with the food."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska ha middag hemma på lördag. Vill du komma?",
+   "answer_start": 13.36,
+   "answer_lang": "sv",
+   "answer_text": "Tack, gärna! Vilken tid ska jag komma och ska jag ta med något?",
+   "zh": "我们周六在家办晚餐，你来吗？—谢谢，很乐意！几点来，要带什么吗？",
+   "end": 19.51,
+   "en": "We will have dinner at home on Saturday. Do you want to come? — Thank you, please! What time should I come and should I bring anything?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.01,
+   "orig_lang": "sv",
+   "orig_text": "Jag fyller år nästa vecka och bjuder på fika på jobbet.",
+   "answer_start": 32.69,
+   "answer_lang": "sv",
+   "answer_text": "Grattis i förväg! Jag kommer gärna och tar med en blomma.",
+   "zh": "我下周生日，在单位请喝咖啡吃点心。—提前祝贺！我乐意来，带一束花。",
+   "end": 38.83,
+   "en": "It's my birthday next week and I'm having coffee at work. — Congratulations in advance! I will gladly come and bring a flower."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.33,
+   "orig_lang": "sv",
+   "orig_text": "Vill du följa med och promenera i skogen på söndag?",
+   "answer_start": 51.49,
+   "answer_lang": "sv",
+   "answer_text": "Det låter trevligt, men tyvärr arbetar jag på söndag. Kan vi gå nästa helg i stället?",
+   "zh": "周日一起去森林散步吗？—听起来不错，但我周日上班，下周末行吗？",
+   "end": 59.41,
+   "en": "Do you want to go for a walk in the forest on Sunday? — It sounds nice, but unfortunately I work on Sunday. Can we go next weekend instead?"
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.91,
+   "orig_lang": "sv",
+   "orig_text": "Tack för inbjudan, men jag kan tyvärr inte komma.",
+   "answer_start": 72.2,
+   "answer_lang": "sv",
+   "answer_text": "Det är ingen fara. Vi hittar en annan gång som passar bättre.",
+   "zh": "谢谢邀请，但我来不了。—没关系，我们找更合适的时间。",
+   "end": 78.3,
+   "en": "Thanks for the invitation, but unfortunately I can't come. — There is no danger. We will find another time that suits better."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.8,
+   "orig_lang": "sv",
+   "orig_text": "Ska vi ta en kaffe efter lektionen i morgon?",
+   "answer_start": 90.44,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det gör vi. Det finns ett mysigt kafé nära skolan.",
+   "zh": "明天下课后喝咖啡吗？—好，学校附近有家温馨咖啡馆。",
+   "end": 96.61,
+   "en": "Shall we have a coffee after class tomorrow? — Yes, we do. There is a cozy cafe near the school."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.11,
+   "orig_lang": "sv",
+   "orig_text": "Jag är allergisk mot nötter. Är det okej om jag säger det i förväg?",
+   "answer_start": 115.1,
+   "answer_lang": "sv",
+   "answer_text": "Självklart, tack för att du berättar. Då lagar jag mat utan nötter.",
+   "zh": "我对坚果过敏，提前说可以吗？—当然，谢谢告知，我做不含坚果的菜。",
+   "end": 121.97,
+   "en": "I am allergic to nuts. Is it okay if I tell you in advance? — Of course, thanks for telling me. Then I cook without nuts."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.47,
+   "orig_lang": "sv",
+   "orig_text": "Tack för en trevlig kväll och god mat!",
+   "answer_start": 133.01,
+   "answer_lang": "sv",
+   "answer_text": "Tack själv för att du kom. Det var roligt att träffas.",
+   "zh": "谢谢愉快的夜晚和美食！—谢谢你来，见面很开心。",
+   "end": 138.41,
+   "en": "Thanks for a nice evening and good food! — Thank yourself for coming. It was fun to meet."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.91,
+   "orig_lang": "sv",
+   "orig_text": "Vill du komma hem till oss och fira midsommar?",
+   "answer_start": 150.03,
+   "answer_lang": "sv",
+   "answer_text": "Gärna! Jag har aldrig firat midsommar och vill lära mig traditionerna.",
+   "zh": "来我们家庆祝仲夏节吗？—乐意！我从没庆祝过，想学传统。",
+   "end": 156.42,
+   "en": "Do you want to come to our house and celebrate Midsummer? — Please! I have never celebrated Midsummer and want to learn the traditions."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 157.92,
+   "orig_lang": "sv",
+   "orig_text": "Jag måste tyvärr gå hem tidigt i kväll, barnen ska sova.",
+   "answer_start": 169.66,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår. Tack för att du kom en stund i alla fall.",
+   "zh": "今晚我得早回家，孩子要睡觉。—理解，谢谢你还是来了一会儿。",
+   "end": 174.94,
+   "en": "Unfortunately I have to go home early tonight, the children are going to sleep. — I understand. Thanks for coming for a while anyway."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 176.44,
+   "orig_lang": "sv",
+   "orig_text": "Vi ses på lördag klockan sex hemma hos mig, då.",
+   "answer_start": 187.47,
+   "answer_lang": "sv",
+   "answer_text": "Perfekt, jag ser fram emot det. Hör av dig om du behöver hjälp med maten.",
+   "zh": "那周六六点我家见。—太好了，我很期待，需要帮忙做饭就告诉我。",
+   "end": 194.77,
+   "en": "See you on Saturday at six o'clock at my house, then. — Perfect, I'm looking forward to it. Get in touch if you need help with the food."
+  }
+ ]
+}

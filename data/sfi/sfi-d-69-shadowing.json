@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.77,"end":12.95,"orig_text":"Jag loggar in med BankID för att läsa min post.","answer_text":"Jag loggar in med BankID för att läsa min post.","zh":"我用 BankID 登录看邮件。","speaker":"prompt","direction":"sv->sv"},{"start":14.45,"answer_start":25.79,"end":31.5,"orig_text":"Min digitala brevlåda heter Kivra och där får jag brev från myndigheter.","answer_text":"Min digitala brevlåda heter Kivra och där får jag brev från myndigheter.","zh":"我的数字邮箱叫 Kivra，在那里收机构来信。","speaker":"prompt","direction":"sv->sv"},{"start":33.0,"answer_start":42.43,"end":47.06,"orig_text":"Innan jag godkänner något läser jag texten noggrant.","answer_text":"Innan jag godkänner något läser jag texten noggrant.","zh":"批准任何事之前，我仔细读文字。","speaker":"prompt","direction":"sv->sv"},{"start":48.56,"answer_start":58.23,"end":63.03,"orig_text":"Jag betalar mina räkningar i bankens app varje månad.","answer_text":"Jag betalar mina räkningar i bankens app varje månad.","zh":"我每月在银行应用付账单。","speaker":"prompt","direction":"sv->sv"},{"start":64.53,"answer_start":73.0,"end":77.01,"orig_text":"Om jag glömmer lösenordet kan jag beställa ett nytt.","answer_text":"Om jag glömmer lösenordet kan jag beställa ett nytt.","zh":"如果忘密码，我可以申请新的。","speaker":"prompt","direction":"sv->sv"},{"start":78.51,"answer_start":87.48,"end":91.99,"orig_text":"Det är praktiskt att boka tider på nätet när det passar mig.","answer_text":"Det är praktiskt att boka tider på nätet när det passar mig.","zh":"在方便的时候网上预约很实用。","speaker":"prompt","direction":"sv->sv"},{"start":93.49,"answer_start":102.72,"end":107.33,"orig_text":"Jag använder samma lösenord aldrig på flera sidor.","answer_text":"Jag använder samma lösenord aldrig på flera sidor.","zh":"我从不在多个网站用同一密码。","speaker":"prompt","direction":"sv->sv"},{"start":108.83,"answer_start":118.56,"end":123.36,"orig_text":"På biblioteket kan man få hjälp med datorer och internet.","answer_text":"På biblioteket kan man få hjälp med datorer och internet.","zh":"在图书馆可以得到电脑和网络帮助。","speaker":"prompt","direction":"sv->sv"},{"start":124.86,"answer_start":134.63,"end":139.55,"orig_text":"Jag sparar viktiga dokument både digitalt och på papper.","answer_text":"Jag sparar viktiga dokument både digitalt och på papper.","zh":"重要文件我数字和纸质都保存。","speaker":"prompt","direction":"sv->sv"},{"start":141.05,"answer_start":151.18,"end":156.49,"orig_text":"Digitala tjänster sparar tid, men man måste vara försiktig.","answer_text":"Digitala tjänster sparar tid, men man måste vara försiktig.","zh":"数字服务省时间，但必须小心。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-69-shadowing",
+ "episode": 69,
+ "mode": "shadowing",
+ "title_zh": "跟读：数字服务常用句",
+ "title_sv": "Digitala tjänster",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-69-shadowing.mp3",
+ "duration": 158.45,
+ "turns": [
+  {
+   "prompt_sv": "Jag loggar in med BankID för att läsa min post.",
+   "model_sv": "Jag loggar in med BankID för att läsa min post.",
+   "zh": "我用 BankID 登录看邮件。",
+   "en": "I log in with BankID to read my mail."
+  },
+  {
+   "prompt_sv": "Min digitala brevlåda heter Kivra och där får jag brev från myndigheter.",
+   "model_sv": "Min digitala brevlåda heter Kivra och där får jag brev från myndigheter.",
+   "zh": "我的数字邮箱叫 Kivra，在那里收机构来信。",
+   "en": "My digital mailbox is called Kivra and there I receive letters from authorities."
+  },
+  {
+   "prompt_sv": "Innan jag godkänner något läser jag texten noggrant.",
+   "model_sv": "Innan jag godkänner något läser jag texten noggrant.",
+   "zh": "批准任何事之前，我仔细读文字。",
+   "en": "Before I approve something, I read the text carefully."
+  },
+  {
+   "prompt_sv": "Jag betalar mina räkningar i bankens app varje månad.",
+   "model_sv": "Jag betalar mina räkningar i bankens app varje månad.",
+   "zh": "我每月在银行应用付账单。",
+   "en": "I pay my bills in the bank's app every month."
+  },
+  {
+   "prompt_sv": "Om jag glömmer lösenordet kan jag beställa ett nytt.",
+   "model_sv": "Om jag glömmer lösenordet kan jag beställa ett nytt.",
+   "zh": "如果忘密码，我可以申请新的。",
+   "en": "If I forget the password, I can order a new one."
+  },
+  {
+   "prompt_sv": "Det är praktiskt att boka tider på nätet när det passar mig.",
+   "model_sv": "Det är praktiskt att boka tider på nätet när det passar mig.",
+   "zh": "在方便的时候网上预约很实用。",
+   "en": "It is convenient to book appointments online when it suits me."
+  },
+  {
+   "prompt_sv": "Jag använder samma lösenord aldrig på flera sidor.",
+   "model_sv": "Jag använder samma lösenord aldrig på flera sidor.",
+   "zh": "我从不在多个网站用同一密码。",
+   "en": "I never use the same password on multiple pages."
+  },
+  {
+   "prompt_sv": "På biblioteket kan man få hjälp med datorer och internet.",
+   "model_sv": "På biblioteket kan man få hjälp med datorer och internet.",
+   "zh": "在图书馆可以得到电脑和网络帮助。",
+   "en": "At the library, you can get help with computers and the internet."
+  },
+  {
+   "prompt_sv": "Jag sparar viktiga dokument både digitalt och på papper.",
+   "model_sv": "Jag sparar viktiga dokument både digitalt och på papper.",
+   "zh": "重要文件我数字和纸质都保存。",
+   "en": "I save important documents both digitally and on paper."
+  },
+  {
+   "prompt_sv": "Digitala tjänster sparar tid, men man måste vara försiktig.",
+   "model_sv": "Digitala tjänster sparar tid, men man måste vara försiktig.",
+   "zh": "数字服务省时间，但必须小心。",
+   "en": "Digital services save time, but one must be careful."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag loggar in med BankID för att läsa min post.",
+   "answer_start": 8.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag loggar in med BankID för att läsa min post.",
+   "zh": "我用 BankID 登录看邮件。",
+   "end": 12.95,
+   "en": "I log in with BankID to read my mail."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.45,
+   "orig_lang": "sv",
+   "orig_text": "Min digitala brevlåda heter Kivra och där får jag brev från myndigheter.",
+   "answer_start": 25.79,
+   "answer_lang": "sv",
+   "answer_text": "Min digitala brevlåda heter Kivra och där får jag brev från myndigheter.",
+   "zh": "我的数字邮箱叫 Kivra，在那里收机构来信。",
+   "end": 31.5,
+   "en": "My digital mailbox is called Kivra and there I receive letters from authorities."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.0,
+   "orig_lang": "sv",
+   "orig_text": "Innan jag godkänner något läser jag texten noggrant.",
+   "answer_start": 42.43,
+   "answer_lang": "sv",
+   "answer_text": "Innan jag godkänner något läser jag texten noggrant.",
+   "zh": "批准任何事之前，我仔细读文字。",
+   "end": 47.06,
+   "en": "Before I approve something, I read the text carefully."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.56,
+   "orig_lang": "sv",
+   "orig_text": "Jag betalar mina räkningar i bankens app varje månad.",
+   "answer_start": 58.23,
+   "answer_lang": "sv",
+   "answer_text": "Jag betalar mina räkningar i bankens app varje månad.",
+   "zh": "我每月在银行应用付账单。",
+   "end": 63.03,
+   "en": "I pay my bills in the bank's app every month."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.53,
+   "orig_lang": "sv",
+   "orig_text": "Om jag glömmer lösenordet kan jag beställa ett nytt.",
+   "answer_start": 73.0,
+   "answer_lang": "sv",
+   "answer_text": "Om jag glömmer lösenordet kan jag beställa ett nytt.",
+   "zh": "如果忘密码，我可以申请新的。",
+   "end": 77.01,
+   "en": "If I forget the password, I can order a new one."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 78.51,
+   "orig_lang": "sv",
+   "orig_text": "Det är praktiskt att boka tider på nätet när det passar mig.",
+   "answer_start": 87.48,
+   "answer_lang": "sv",
+   "answer_text": "Det är praktiskt att boka tider på nätet när det passar mig.",
+   "zh": "在方便的时候网上预约很实用。",
+   "end": 91.99,
+   "en": "It is convenient to book appointments online when it suits me."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 93.49,
+   "orig_lang": "sv",
+   "orig_text": "Jag använder samma lösenord aldrig på flera sidor.",
+   "answer_start": 102.72,
+   "answer_lang": "sv",
+   "answer_text": "Jag använder samma lösenord aldrig på flera sidor.",
+   "zh": "我从不在多个网站用同一密码。",
+   "end": 107.33,
+   "en": "I never use the same password on multiple pages."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.83,
+   "orig_lang": "sv",
+   "orig_text": "På biblioteket kan man få hjälp med datorer och internet.",
+   "answer_start": 118.56,
+   "answer_lang": "sv",
+   "answer_text": "På biblioteket kan man få hjälp med datorer och internet.",
+   "zh": "在图书馆可以得到电脑和网络帮助。",
+   "end": 123.36,
+   "en": "At the library, you can get help with computers and the internet."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 124.86,
+   "orig_lang": "sv",
+   "orig_text": "Jag sparar viktiga dokument både digitalt och på papper.",
+   "answer_start": 134.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag sparar viktiga dokument både digitalt och på papper.",
+   "zh": "重要文件我数字和纸质都保存。",
+   "end": 139.55,
+   "en": "I save important documents both digitally and on paper."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 141.05,
+   "orig_lang": "sv",
+   "orig_text": "Digitala tjänster sparar tid, men man måste vara försiktig.",
+   "answer_start": 151.18,
+   "answer_lang": "sv",
+   "answer_text": "Digitala tjänster sparar tid, men man måste vara försiktig.",
+   "zh": "数字服务省时间，但必须小心。",
+   "end": 156.49,
+   "en": "Digital services save time, but one must be careful."
+  }
+ ]
+}

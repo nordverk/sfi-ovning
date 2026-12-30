@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":33.08,"end":43.2,"orig_text":"Meteorologerna varnar för kraftigt regn under helgen. På vissa håll kan det komma upp till femtio millimeter. Bilister uppmanas att köra försiktigt eftersom vägarna blir hala.","answer_text":"Det väntas kraftigt regn i helgen, upp till femtio millimeter. Bilister ska köra försiktigt eftersom vägarna blir hala.","zh":"气象部门警告周末暴雨，局部50毫米，司机需小心路滑。","speaker":"prompt","direction":"sv->sv"},{"start":44.7,"answer_start":77.54,"end":87.55,"orig_text":"Tågtrafiken mellan städerna stoppades i morse på grund av ett signalfel. Resenärerna fick åka ersättningsbuss. Vid lunchtid gick tågen som vanligt igen.","answer_text":"Tågen stoppades i morse på grund av signalfel och resenärerna fick ersättningsbuss. Vid lunch gick trafiken normalt igen.","zh":"今早信号故障停运，乘客改乘替代公交，中午恢复正常。","speaker":"prompt","direction":"sv->sv"},{"start":89.05,"answer_start":122.68,"end":133.79,"orig_text":"I helgen ordnas en stor marknad i centrum med mat, musik och hantverk. Arrangörerna räknar med tiotusen besökare. Gatorna runt torget stängs av för bilar.","answer_text":"I helgen blir det stor marknad i centrum med mat, musik och hantverk. Tiotusen besökare väntas och gatorna runt torget stängs.","zh":"周末市中心大集市，有美食音乐手工艺，预计一万访客，广场周边封路。","speaker":"prompt","direction":"sv->sv"},{"start":135.29,"answer_start":165.72,"end":174.58,"orig_text":"Temperaturen sjunker under nollan nästa vecka och det kan bli snö. Kommunen påminner husägare om att skotta trottoaren utanför sitt hus.","answer_text":"Nästa vecka blir det minusgrader och kanske snö. Husägare ska skotta trottoaren utanför huset.","zh":"下周降到零下可能下雪，房主需铲门前人行道。","speaker":"prompt","direction":"sv->sv"},{"start":176.08,"answer_start":208.72,"end":218.59,"orig_text":"En ny gångbro över älven invigdes i går. Bron gör det lättare att gå mellan bostadsområdet och skolan. Tidigare tog promenaden tjugo minuter längre.","answer_text":"En ny gångbro över älven invigdes i går. Den gör vägen mellan bostadsområdet och skolan tjugo minuter kortare.","zh":"昨天新步行桥开通，住宅区到学校少走20分钟。","speaker":"prompt","direction":"sv->sv"},{"start":220.09,"answer_start":252.71,"end":262.86,"orig_text":"Fotbollslaget vann matchen med tre mot ett trots att de spelade med en man mindre. Tränaren berömde spelarnas kämpaglöd. Nästa match spelas på bortaplan.","answer_text":"Fotbollslaget vann med tre mot ett trots en man mindre. Tränaren berömde kämpaglöden; nästa match är borta.","zh":"足球队少一人仍3比1获胜，教练称赞斗志，下场客场。","speaker":"prompt","direction":"sv->sv"},{"start":264.36,"answer_start":295.28,"end":305.98,"orig_text":"På grund av vägarbete blir det köer på motorvägen under rusningstid. Trafikverket rekommenderar att man åker tidigare eller väljer en annan väg.","answer_text":"Vägarbete orsakar köer på motorvägen i rusningstid. Trafikverket rekommenderar att åka tidigare eller välja annan väg.","zh":"道路施工致高速高峰拥堵，建议早出发或改道。","speaker":"prompt","direction":"sv->sv"},{"start":307.48,"answer_start":338.42,"end":347.64,"orig_text":"Sjöarna i området har frusit och isen är tillräckligt tjock för skridskoåkning. Kommunen kontrollerar isen varje vecka och sätter upp skyltar vid stränderna.","answer_text":"Isen på sjöarna är tillräckligt tjock för skridskor. Kommunen kontrollerar den varje vecka och sätter upp skyltar.","zh":"湖面冰层够厚可滑冰，市镇每周检查并立牌。","speaker":"prompt","direction":"sv->sv"},{"start":349.14,"answer_start":381.13,"end":389.53,"orig_text":"Färjan till ön går nu oftare under sommaren, en gång i timmen. Det beror på att många turister vill besöka ön. Biljetterna kan köpas i appen.","answer_text":"Sommarfärjan till ön går nu varje timme eftersom många turister kommer. Biljetter köps i appen.","zh":"夏季渡轮每小时一班，因游客多，票可在App买。","speaker":"prompt","direction":"sv->sv"},{"start":391.03,"answer_start":422.0,"end":431.52,"orig_text":"En storm drog in över kusten i natt och flera träd föll över vägar. Ingen person skadades, men elen försvann i några hundra hushåll under morgonen.","answer_text":"En storm fällde träd över vägar i natt. Ingen skadades, men några hundra hushåll blev utan el på morgonen.","zh":"昨夜风暴吹倒树木压路，无人受伤，几百户早上停电。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-89-retelling",
+ "episode": 89,
+ "mode": "retelling",
+ "title_zh": "新闻复述：天气、交通与 fritidsaktiviteter",
+ "title_sv": "Nyheter: väder och trafik",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-89-retelling.mp3",
+ "duration": 433.49,
+ "turns": [
+  {
+   "prompt_sv": "Meteorologerna varnar för kraftigt regn under helgen. På vissa håll kan det komma upp till femtio millimeter. Bilister uppmanas att köra försiktigt eftersom vägarna blir hala.",
+   "model_sv": "Det väntas kraftigt regn i helgen, upp till femtio millimeter. Bilister ska köra försiktigt eftersom vägarna blir hala.",
+   "zh": "气象部门警告周末暴雨，局部50毫米，司机需小心路滑。",
+   "en": "The meteorologists warn of heavy rain during the weekend. In some places it can reach fifty millimeters. Motorists are advised to drive carefully as the roads become slippery."
+  },
+  {
+   "prompt_sv": "Tågtrafiken mellan städerna stoppades i morse på grund av ett signalfel. Resenärerna fick åka ersättningsbuss. Vid lunchtid gick tågen som vanligt igen.",
+   "model_sv": "Tågen stoppades i morse på grund av signalfel och resenärerna fick ersättningsbuss. Vid lunch gick trafiken normalt igen.",
+   "zh": "今早信号故障停运，乘客改乘替代公交，中午恢复正常。",
+   "en": "Train services between the cities were stopped this morning due to a signal failure. The travelers had to take a replacement bus. At lunchtime the trains ran as usual again."
+  },
+  {
+   "prompt_sv": "I helgen ordnas en stor marknad i centrum med mat, musik och hantverk. Arrangörerna räknar med tiotusen besökare. Gatorna runt torget stängs av för bilar.",
+   "model_sv": "I helgen blir det stor marknad i centrum med mat, musik och hantverk. Tiotusen besökare väntas och gatorna runt torget stängs.",
+   "zh": "周末市中心大集市，有美食音乐手工艺，预计一万访客，广场周边封路。",
+   "en": "This weekend, a large market is organized in the center with food, music and crafts. The organizers expect ten thousand visitors. The streets around the square are closed to cars."
+  },
+  {
+   "prompt_sv": "Temperaturen sjunker under nollan nästa vecka och det kan bli snö. Kommunen påminner husägare om att skotta trottoaren utanför sitt hus.",
+   "model_sv": "Nästa vecka blir det minusgrader och kanske snö. Husägare ska skotta trottoaren utanför huset.",
+   "zh": "下周降到零下可能下雪，房主需铲门前人行道。",
+   "en": "The temperature will drop below zero next week and there may be snow. The municipality reminds homeowners to shovel the sidewalk outside their house."
+  },
+  {
+   "prompt_sv": "En ny gångbro över älven invigdes i går. Bron gör det lättare att gå mellan bostadsområdet och skolan. Tidigare tog promenaden tjugo minuter längre.",
+   "model_sv": "En ny gångbro över älven invigdes i går. Den gör vägen mellan bostadsområdet och skolan tjugo minuter kortare.",
+   "zh": "昨天新步行桥开通，住宅区到学校少走20分钟。",
+   "en": "A new footbridge over the river was inaugurated yesterday. The bridge makes it easier to walk between the residential area and the school. Previously, the walk took twenty minutes longer."
+  },
+  {
+   "prompt_sv": "Fotbollslaget vann matchen med tre mot ett trots att de spelade med en man mindre. Tränaren berömde spelarnas kämpaglöd. Nästa match spelas på bortaplan.",
+   "model_sv": "Fotbollslaget vann med tre mot ett trots en man mindre. Tränaren berömde kämpaglöden; nästa match är borta.",
+   "zh": "足球队少一人仍3比1获胜，教练称赞斗志，下场客场。",
+   "en": "The soccer team won the match three to one despite playing with one less man. The coach praised the players' fighting spirit. The next match will be played away from home."
+  },
+  {
+   "prompt_sv": "På grund av vägarbete blir det köer på motorvägen under rusningstid. Trafikverket rekommenderar att man åker tidigare eller väljer en annan väg.",
+   "model_sv": "Vägarbete orsakar köer på motorvägen i rusningstid. Trafikverket rekommenderar att åka tidigare eller välja annan väg.",
+   "zh": "道路施工致高速高峰拥堵，建议早出发或改道。",
+   "en": "Due to roadworks, there will be queues on the motorway during rush hour. The Swedish Transport Administration recommends that you leave earlier or choose another route."
+  },
+  {
+   "prompt_sv": "Sjöarna i området har frusit och isen är tillräckligt tjock för skridskoåkning. Kommunen kontrollerar isen varje vecka och sätter upp skyltar vid stränderna.",
+   "model_sv": "Isen på sjöarna är tillräckligt tjock för skridskor. Kommunen kontrollerar den varje vecka och sätter upp skyltar.",
+   "zh": "湖面冰层够厚可滑冰，市镇每周检查并立牌。",
+   "en": "The lakes in the area have frozen and the ice is thick enough for skating. The municipality checks the ice every week and puts up signs at the beaches."
+  },
+  {
+   "prompt_sv": "Färjan till ön går nu oftare under sommaren, en gång i timmen. Det beror på att många turister vill besöka ön. Biljetterna kan köpas i appen.",
+   "model_sv": "Sommarfärjan till ön går nu varje timme eftersom många turister kommer. Biljetter köps i appen.",
+   "zh": "夏季渡轮每小时一班，因游客多，票可在App买。",
+   "en": "The ferry to the island now runs more frequently during the summer, once an hour. This is because many tourists want to visit the island. The tickets can be purchased in the app."
+  },
+  {
+   "prompt_sv": "En storm drog in över kusten i natt och flera träd föll över vägar. Ingen person skadades, men elen försvann i några hundra hushåll under morgonen.",
+   "model_sv": "En storm fällde träd över vägar i natt. Ingen skadades, men några hundra hushåll blev utan el på morgonen.",
+   "zh": "昨夜风暴吹倒树木压路，无人受伤，几百户早上停电。",
+   "en": "A storm moved in over the coast last night and several trees fell across roads. No one was injured, but electricity went out in a few hundred households during the morning."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Meteorologerna varnar för kraftigt regn under helgen. På vissa håll kan det komma upp till femtio millimeter. Bilister uppmanas att köra försiktigt eftersom vägarna blir hala.",
+   "answer_start": 33.08,
+   "answer_lang": "sv",
+   "answer_text": "Det väntas kraftigt regn i helgen, upp till femtio millimeter. Bilister ska köra försiktigt eftersom vägarna blir hala.",
+   "zh": "气象部门警告周末暴雨，局部50毫米，司机需小心路滑。",
+   "end": 43.2,
+   "en": "The meteorologists warn of heavy rain during the weekend. In some places it can reach fifty millimeters. Motorists are advised to drive carefully as the roads become slippery."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.7,
+   "orig_lang": "sv",
+   "orig_text": "Tågtrafiken mellan städerna stoppades i morse på grund av ett signalfel. Resenärerna fick åka ersättningsbuss. Vid lunchtid gick tågen som vanligt igen.",
+   "answer_start": 77.54,
+   "answer_lang": "sv",
+   "answer_text": "Tågen stoppades i morse på grund av signalfel och resenärerna fick ersättningsbuss. Vid lunch gick trafiken normalt igen.",
+   "zh": "今早信号故障停运，乘客改乘替代公交，中午恢复正常。",
+   "end": 87.55,
+   "en": "Train services between the cities were stopped this morning due to a signal failure. The travelers had to take a replacement bus. At lunchtime the trains ran as usual again."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.05,
+   "orig_lang": "sv",
+   "orig_text": "I helgen ordnas en stor marknad i centrum med mat, musik och hantverk. Arrangörerna räknar med tiotusen besökare. Gatorna runt torget stängs av för bilar.",
+   "answer_start": 122.68,
+   "answer_lang": "sv",
+   "answer_text": "I helgen blir det stor marknad i centrum med mat, musik och hantverk. Tiotusen besökare väntas och gatorna runt torget stängs.",
+   "zh": "周末市中心大集市，有美食音乐手工艺，预计一万访客，广场周边封路。",
+   "end": 133.79,
+   "en": "This weekend, a large market is organized in the center with food, music and crafts. The organizers expect ten thousand visitors. The streets around the square are closed to cars."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.29,
+   "orig_lang": "sv",
+   "orig_text": "Temperaturen sjunker under nollan nästa vecka och det kan bli snö. Kommunen påminner husägare om att skotta trottoaren utanför sitt hus.",
+   "answer_start": 165.72,
+   "answer_lang": "sv",
+   "answer_text": "Nästa vecka blir det minusgrader och kanske snö. Husägare ska skotta trottoaren utanför huset.",
+   "zh": "下周降到零下可能下雪，房主需铲门前人行道。",
+   "end": 174.58,
+   "en": "The temperature will drop below zero next week and there may be snow. The municipality reminds homeowners to shovel the sidewalk outside their house."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 176.08,
+   "orig_lang": "sv",
+   "orig_text": "En ny gångbro över älven invigdes i går. Bron gör det lättare att gå mellan bostadsområdet och skolan. Tidigare tog promenaden tjugo minuter längre.",
+   "answer_start": 208.72,
+   "answer_lang": "sv",
+   "answer_text": "En ny gångbro över älven invigdes i går. Den gör vägen mellan bostadsområdet och skolan tjugo minuter kortare.",
+   "zh": "昨天新步行桥开通，住宅区到学校少走20分钟。",
+   "end": 218.59,
+   "en": "A new footbridge over the river was inaugurated yesterday. The bridge makes it easier to walk between the residential area and the school. Previously, the walk took twenty minutes longer."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 220.09,
+   "orig_lang": "sv",
+   "orig_text": "Fotbollslaget vann matchen med tre mot ett trots att de spelade med en man mindre. Tränaren berömde spelarnas kämpaglöd. Nästa match spelas på bortaplan.",
+   "answer_start": 252.71,
+   "answer_lang": "sv",
+   "answer_text": "Fotbollslaget vann med tre mot ett trots en man mindre. Tränaren berömde kämpaglöden; nästa match är borta.",
+   "zh": "足球队少一人仍3比1获胜，教练称赞斗志，下场客场。",
+   "end": 262.86,
+   "en": "The soccer team won the match three to one despite playing with one less man. The coach praised the players' fighting spirit. The next match will be played away from home."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 264.36,
+   "orig_lang": "sv",
+   "orig_text": "På grund av vägarbete blir det köer på motorvägen under rusningstid. Trafikverket rekommenderar att man åker tidigare eller väljer en annan väg.",
+   "answer_start": 295.28,
+   "answer_lang": "sv",
+   "answer_text": "Vägarbete orsakar köer på motorvägen i rusningstid. Trafikverket rekommenderar att åka tidigare eller välja annan väg.",
+   "zh": "道路施工致高速高峰拥堵，建议早出发或改道。",
+   "end": 305.98,
+   "en": "Due to roadworks, there will be queues on the motorway during rush hour. The Swedish Transport Administration recommends that you leave earlier or choose another route."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 307.48,
+   "orig_lang": "sv",
+   "orig_text": "Sjöarna i området har frusit och isen är tillräckligt tjock för skridskoåkning. Kommunen kontrollerar isen varje vecka och sätter upp skyltar vid stränderna.",
+   "answer_start": 338.42,
+   "answer_lang": "sv",
+   "answer_text": "Isen på sjöarna är tillräckligt tjock för skridskor. Kommunen kontrollerar den varje vecka och sätter upp skyltar.",
+   "zh": "湖面冰层够厚可滑冰，市镇每周检查并立牌。",
+   "end": 347.64,
+   "en": "The lakes in the area have frozen and the ice is thick enough for skating. The municipality checks the ice every week and puts up signs at the beaches."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 349.14,
+   "orig_lang": "sv",
+   "orig_text": "Färjan till ön går nu oftare under sommaren, en gång i timmen. Det beror på att många turister vill besöka ön. Biljetterna kan köpas i appen.",
+   "answer_start": 381.13,
+   "answer_lang": "sv",
+   "answer_text": "Sommarfärjan till ön går nu varje timme eftersom många turister kommer. Biljetter köps i appen.",
+   "zh": "夏季渡轮每小时一班，因游客多，票可在App买。",
+   "end": 389.53,
+   "en": "The ferry to the island now runs more frequently during the summer, once an hour. This is because many tourists want to visit the island. The tickets can be purchased in the app."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 391.03,
+   "orig_lang": "sv",
+   "orig_text": "En storm drog in över kusten i natt och flera träd föll över vägar. Ingen person skadades, men elen försvann i några hundra hushåll under morgonen.",
+   "answer_start": 422.0,
+   "answer_lang": "sv",
+   "answer_text": "En storm fällde träd över vägar i natt. Ingen skadades, men några hundra hushåll blev utan el på morgonen.",
+   "zh": "昨夜风暴吹倒树木压路，无人受伤，几百户早上停电。",
+   "end": 431.52,
+   "en": "A storm moved in over the coast last night and several trees fell across roads. No one was injured, but electricity went out in a few hundred households during the morning."
+  }
+ ]
+}

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":29.84,"end":35.45,"orig_text":"Yusuf började i en ny skola i augusti. Först kände han ingen, men en klasskamrat bjöd med honom på fotboll på rasten.","answer_text":"Yusuf var ny i skolan men fick snabbt en vän genom fotbollen på rasten.","zh":"优素福新到学校，通过休息踢足球很快交到朋友。","speaker":"prompt","direction":"sv->sv"},{"start":36.95,"answer_start":66.36,"end":71.61,"orig_text":"Läraren satte Amina bredvid en snäll elev som hjälpte henne med svenskan. Efter några månader pratade Amina mycket mer.","answer_text":"Amina fick hjälp av en klasskamrat och lärde sig svenska snabbare.","zh":"阿米娜得到同学帮助，瑞典语进步更快。","speaker":"prompt","direction":"sv->sv"},{"start":73.11,"answer_start":100.61,"end":106.15,"orig_text":"Klassen arbetade med ett projekt om miljön. Eleverna gjorde affischer och presenterade för föräldrarna.","answer_text":"Klassen gjorde ett miljöprojekt med affischer som visades för föräldrarna.","zh":"班级做环保项目，海报展示给家长。","speaker":"prompt","direction":"sv->sv"},{"start":107.65,"answer_start":135.88,"end":140.99,"orig_text":"När skolan fick en ny rektor ordnade hon ett möte med föräldrarna. Hon berättade om sina planer för skolan.","answer_text":"Den nya rektorn träffade föräldrarna och berättade om sina planer.","zh":"新校长见家长，讲述学校计划。","speaker":"prompt","direction":"sv->sv"},{"start":142.49,"answer_start":171.35,"end":177.06,"orig_text":"Eleverna i fyran läste en bok tillsammans varje vecka. Sedan diskuterade de vad de tyckte om berättelsen.","answer_text":"Fjärdeklassarna läste en bok tillsammans och diskuterade den varje vecka.","zh":"四年级每周共读一本书并讨论。","speaker":"prompt","direction":"sv->sv"},{"start":178.56,"answer_start":206.05,"end":211.28,"orig_text":"På fritids byggde barnen en stor koja i skogen. Personalen hjälpte till med verktyg och material.","answer_text":"Barnen på fritids byggde en koja i skogen med personalens hjälp.","zh":"课后托管孩子在工作人员帮助下在森林搭小屋。","speaker":"prompt","direction":"sv->sv"},{"start":212.78,"answer_start":240.93,"end":247.05,"orig_text":"Skolans kör övade hela terminen inför vårkonserten. Många föräldrar kom och lyssnade i aulan.","answer_text":"Skolkören övade hela terminen och sjöng på vårkonserten inför föräldrarna.","zh":"校合唱团练一学期，春季音乐会表演。","speaker":"prompt","direction":"sv->sv"},{"start":248.55,"answer_start":277.4,"end":283.93,"orig_text":"En elev blev retad för sina kläder. Läraren pratade med klassen om respekt, och det blev bättre efteråt.","answer_text":"Efter att en elev blivit retad pratade läraren om respekt, och läget blev bättre.","zh":"一学生因衣服被嘲笑，老师谈尊重后改善。","speaker":"prompt","direction":"sv->sv"},{"start":285.43,"answer_start":312.52,"end":318.11,"orig_text":"Föräldrarna startade en grupp som hjälpte till vid skolans fester. Det gjorde att fler lärde känna varandra.","answer_text":"Föräldrar bildade en grupp som hjälpte vid fester och lärde känna varandra.","zh":"家长组团帮忙学校庆典，彼此更熟悉。","speaker":"prompt","direction":"sv->sv"},{"start":319.61,"answer_start":346.94,"end":352.3,"orig_text":"Vid terminens slut fick eleverna visa sina arbeten. Alla var stolta över vad de hade lärt sig.","answer_text":"Vid terminsslutet visade eleverna sina arbeten och var stolta.","zh":"学期末学生展示作品，为所学自豪。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-59-retelling",
+ "episode": 59,
+ "mode": "retelling",
+ "title_zh": "复述：新学校与新朋友",
+ "title_sv": "Ny skola, nya vänner",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-59-retelling.mp3",
+ "duration": 354.26,
+ "turns": [
+  {
+   "prompt_sv": "Yusuf började i en ny skola i augusti. Först kände han ingen, men en klasskamrat bjöd med honom på fotboll på rasten.",
+   "model_sv": "Yusuf var ny i skolan men fick snabbt en vän genom fotbollen på rasten.",
+   "zh": "优素福新到学校，通过休息踢足球很快交到朋友。",
+   "en": "Yusuf started in a new school in August. At first he didn't know anyone, but a classmate invited him to play soccer at recess."
+  },
+  {
+   "prompt_sv": "Läraren satte Amina bredvid en snäll elev som hjälpte henne med svenskan. Efter några månader pratade Amina mycket mer.",
+   "model_sv": "Amina fick hjälp av en klasskamrat och lärde sig svenska snabbare.",
+   "zh": "阿米娜得到同学帮助，瑞典语进步更快。",
+   "en": "The teacher put Amina next to a kind student who helped her with her Swedish. After a few months, Amina talked a lot more."
+  },
+  {
+   "prompt_sv": "Klassen arbetade med ett projekt om miljön. Eleverna gjorde affischer och presenterade för föräldrarna.",
+   "model_sv": "Klassen gjorde ett miljöprojekt med affischer som visades för föräldrarna.",
+   "zh": "班级做环保项目，海报展示给家长。",
+   "en": "The class worked on a project about the environment. The students made posters and presented to the parents."
+  },
+  {
+   "prompt_sv": "När skolan fick en ny rektor ordnade hon ett möte med föräldrarna. Hon berättade om sina planer för skolan.",
+   "model_sv": "Den nya rektorn träffade föräldrarna och berättade om sina planer.",
+   "zh": "新校长见家长，讲述学校计划。",
+   "en": "When the school got a new principal, she arranged a meeting with the parents. She told me about her plans for school."
+  },
+  {
+   "prompt_sv": "Eleverna i fyran läste en bok tillsammans varje vecka. Sedan diskuterade de vad de tyckte om berättelsen.",
+   "model_sv": "Fjärdeklassarna läste en bok tillsammans och diskuterade den varje vecka.",
+   "zh": "四年级每周共读一本书并讨论。",
+   "en": "The students in the fourth grade read a book together every week. Then they discussed what they thought of the story."
+  },
+  {
+   "prompt_sv": "På fritids byggde barnen en stor koja i skogen. Personalen hjälpte till med verktyg och material.",
+   "model_sv": "Barnen på fritids byggde en koja i skogen med personalens hjälp.",
+   "zh": "课后托管孩子在工作人员帮助下在森林搭小屋。",
+   "en": "In their spare time, the children built a large hut in the forest. The staff helped with tools and materials."
+  },
+  {
+   "prompt_sv": "Skolans kör övade hela terminen inför vårkonserten. Många föräldrar kom och lyssnade i aulan.",
+   "model_sv": "Skolkören övade hela terminen och sjöng på vårkonserten inför föräldrarna.",
+   "zh": "校合唱团练一学期，春季音乐会表演。",
+   "en": "The school's choir practiced all semester before the spring concert. Many parents came and listened in the auditorium."
+  },
+  {
+   "prompt_sv": "En elev blev retad för sina kläder. Läraren pratade med klassen om respekt, och det blev bättre efteråt.",
+   "model_sv": "Efter att en elev blivit retad pratade läraren om respekt, och läget blev bättre.",
+   "zh": "一学生因衣服被嘲笑，老师谈尊重后改善。",
+   "en": "A student was teased for his clothes. The teacher talked to the class about respect, and things got better afterwards."
+  },
+  {
+   "prompt_sv": "Föräldrarna startade en grupp som hjälpte till vid skolans fester. Det gjorde att fler lärde känna varandra.",
+   "model_sv": "Föräldrar bildade en grupp som hjälpte vid fester och lärde känna varandra.",
+   "zh": "家长组团帮忙学校庆典，彼此更熟悉。",
+   "en": "The parents started a group that helped out at school parties. It meant that more people got to know each other."
+  },
+  {
+   "prompt_sv": "Vid terminens slut fick eleverna visa sina arbeten. Alla var stolta över vad de hade lärt sig.",
+   "model_sv": "Vid terminsslutet visade eleverna sina arbeten och var stolta.",
+   "zh": "学期末学生展示作品，为所学自豪。",
+   "en": "At the end of the semester, the students had to show their work. Everyone was proud of what they had learned."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Yusuf började i en ny skola i augusti. Först kände han ingen, men en klasskamrat bjöd med honom på fotboll på rasten.",
+   "answer_start": 29.84,
+   "answer_lang": "sv",
+   "answer_text": "Yusuf var ny i skolan men fick snabbt en vän genom fotbollen på rasten.",
+   "zh": "优素福新到学校，通过休息踢足球很快交到朋友。",
+   "end": 35.45,
+   "en": "Yusuf started in a new school in August. At first he didn't know anyone, but a classmate invited him to play soccer at recess."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.95,
+   "orig_lang": "sv",
+   "orig_text": "Läraren satte Amina bredvid en snäll elev som hjälpte henne med svenskan. Efter några månader pratade Amina mycket mer.",
+   "answer_start": 66.36,
+   "answer_lang": "sv",
+   "answer_text": "Amina fick hjälp av en klasskamrat och lärde sig svenska snabbare.",
+   "zh": "阿米娜得到同学帮助，瑞典语进步更快。",
+   "end": 71.61,
+   "en": "The teacher put Amina next to a kind student who helped her with her Swedish. After a few months, Amina talked a lot more."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.11,
+   "orig_lang": "sv",
+   "orig_text": "Klassen arbetade med ett projekt om miljön. Eleverna gjorde affischer och presenterade för föräldrarna.",
+   "answer_start": 100.61,
+   "answer_lang": "sv",
+   "answer_text": "Klassen gjorde ett miljöprojekt med affischer som visades för föräldrarna.",
+   "zh": "班级做环保项目，海报展示给家长。",
+   "end": 106.15,
+   "en": "The class worked on a project about the environment. The students made posters and presented to the parents."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.65,
+   "orig_lang": "sv",
+   "orig_text": "När skolan fick en ny rektor ordnade hon ett möte med föräldrarna. Hon berättade om sina planer för skolan.",
+   "answer_start": 135.88,
+   "answer_lang": "sv",
+   "answer_text": "Den nya rektorn träffade föräldrarna och berättade om sina planer.",
+   "zh": "新校长见家长，讲述学校计划。",
+   "end": 140.99,
+   "en": "When the school got a new principal, she arranged a meeting with the parents. She told me about her plans for school."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 142.49,
+   "orig_lang": "sv",
+   "orig_text": "Eleverna i fyran läste en bok tillsammans varje vecka. Sedan diskuterade de vad de tyckte om berättelsen.",
+   "answer_start": 171.35,
+   "answer_lang": "sv",
+   "answer_text": "Fjärdeklassarna läste en bok tillsammans och diskuterade den varje vecka.",
+   "zh": "四年级每周共读一本书并讨论。",
+   "end": 177.06,
+   "en": "The students in the fourth grade read a book together every week. Then they discussed what they thought of the story."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 178.56,
+   "orig_lang": "sv",
+   "orig_text": "På fritids byggde barnen en stor koja i skogen. Personalen hjälpte till med verktyg och material.",
+   "answer_start": 206.05,
+   "answer_lang": "sv",
+   "answer_text": "Barnen på fritids byggde en koja i skogen med personalens hjälp.",
+   "zh": "课后托管孩子在工作人员帮助下在森林搭小屋。",
+   "end": 211.28,
+   "en": "In their spare time, the children built a large hut in the forest. The staff helped with tools and materials."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 212.78,
+   "orig_lang": "sv",
+   "orig_text": "Skolans kör övade hela terminen inför vårkonserten. Många föräldrar kom och lyssnade i aulan.",
+   "answer_start": 240.93,
+   "answer_lang": "sv",
+   "answer_text": "Skolkören övade hela terminen och sjöng på vårkonserten inför föräldrarna.",
+   "zh": "校合唱团练一学期，春季音乐会表演。",
+   "end": 247.05,
+   "en": "The school's choir practiced all semester before the spring concert. Many parents came and listened in the auditorium."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 248.55,
+   "orig_lang": "sv",
+   "orig_text": "En elev blev retad för sina kläder. Läraren pratade med klassen om respekt, och det blev bättre efteråt.",
+   "answer_start": 277.4,
+   "answer_lang": "sv",
+   "answer_text": "Efter att en elev blivit retad pratade läraren om respekt, och läget blev bättre.",
+   "zh": "一学生因衣服被嘲笑，老师谈尊重后改善。",
+   "end": 283.93,
+   "en": "A student was teased for his clothes. The teacher talked to the class about respect, and things got better afterwards."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 285.43,
+   "orig_lang": "sv",
+   "orig_text": "Föräldrarna startade en grupp som hjälpte till vid skolans fester. Det gjorde att fler lärde känna varandra.",
+   "answer_start": 312.52,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrar bildade en grupp som hjälpte vid fester och lärde känna varandra.",
+   "zh": "家长组团帮忙学校庆典，彼此更熟悉。",
+   "end": 318.11,
+   "en": "The parents started a group that helped out at school parties. It meant that more people got to know each other."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 319.61,
+   "orig_lang": "sv",
+   "orig_text": "Vid terminens slut fick eleverna visa sina arbeten. Alla var stolta över vad de hade lärt sig.",
+   "answer_start": 346.94,
+   "answer_lang": "sv",
+   "answer_text": "Vid terminsslutet visade eleverna sina arbeten och var stolta.",
+   "zh": "学期末学生展示作品，为所学自豪。",
+   "end": 352.3,
+   "en": "At the end of the semester, the students had to show their work. Everyone was proud of what they had learned."
+  }
+ ]
+}

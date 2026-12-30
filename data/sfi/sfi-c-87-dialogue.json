@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Var bor du?",
    "model_sv": "Jag bor i en lägenhet nära centrum. Det är nära till bussen.",
-   "zh": "你住哪里？—市中心附近公寓，离公交近。"
+   "zh": "你住哪里？—市中心附近公寓，离公交近。",
+   "en": "Where do you live? — I live in an apartment near the city center. It is close to the bus."
   },
   {
    "prompt_sv": "Hur många rum har lägenheten?",
    "model_sv": "Den har tre rum och kök. Barnen har ett eget rum.",
-   "zh": "公寓几间房？—三室一厨，孩子有自己房间。"
+   "zh": "公寓几间房？—三室一厨，孩子有自己房间。",
+   "en": "How many rooms does the apartment have? — It has three rooms and a kitchen. The children have their own room."
   },
   {
    "prompt_sv": "Vad betalar du i hyra?",
    "model_sv": "Jag betalar sju tusen kronor i månaden. El ingår inte.",
-   "zh": "你房租多少？—每月7000克朗，不含电费。"
+   "zh": "你房租多少？—每月7000克朗，不含电费。",
+   "en": "What do you pay in rent? — I pay seven thousand kroner a month. Electricity is not included."
   },
   {
    "prompt_sv": "Vad gör du om kranen läcker?",
    "model_sv": "Jag ringer hyresvärden och berättar om problemet.",
-   "zh": "水龙头漏水怎么办？—打电话给房东说明问题。"
+   "zh": "水龙头漏水怎么办？—打电话给房东说明问题。",
+   "en": "What do you do if the faucet leaks? — I call the landlord and tell him about the problem."
   },
   {
    "prompt_sv": "Var tvättar du kläder?",
    "model_sv": "Jag tvättar i tvättstugan i källaren. Jag bokar tid på tavlan.",
-   "zh": "你在哪里洗衣服？—地下室洗衣房，在板上预约。"
+   "zh": "你在哪里洗衣服？—地下室洗衣房，在板上预约。",
+   "en": "Where do you wash clothes? — I do laundry in the laundry room in the basement. I book an appointment on the board."
   },
   {
    "prompt_sv": "Är det lugnt i området?",
    "model_sv": "Ja, det är lugnt. Det finns en park och en lekplats nära.",
-   "zh": "小区安静吗？—安静，附近有公园游乐场。"
+   "zh": "小区安静吗？—安静，附近有公园游乐场。",
+   "en": "Is it quiet in the area? — Yes, it's calm. There is a park and a playground nearby."
   },
   {
    "prompt_sv": "Vad finns i köket?",
    "model_sv": "Det finns spis, kylskåp och ett litet bord.",
-   "zh": "厨房有什么？—炉灶、冰箱和小桌子。"
+   "zh": "厨房有什么？—炉灶、冰箱和小桌子。",
+   "en": "What's in the kitchen? — There is a stove, fridge and a small table."
   },
   {
    "prompt_sv": "När flyttade du hit?",
    "model_sv": "Jag flyttade hit för två år sedan. Jag trivs bra här.",
-   "zh": "你何时搬来？—两年前，很喜欢这里。"
+   "zh": "你何时搬来？—两年前，很喜欢这里。",
+   "en": "When did you move here? — I moved here two years ago. I feel good here."
   },
   {
    "prompt_sv": "Vad gör du med soporna?",
    "model_sv": "Jag sorterar soporna och lägger dem i olika kärl.",
-   "zh": "你如何处理垃圾？—分类放入不同容器。"
+   "zh": "你如何处理垃圾？—分类放入不同容器。",
+   "en": "What do you do with the garbage? — I sort the rubbish and put it in different bins."
   },
   {
    "prompt_sv": "Vill du flytta till ett större boende?",
    "model_sv": "Kanske senare. Nu är lägenheten lagom för oss.",
-   "zh": "你想搬到更大住房吗？—也许以后，现在正合适。"
+   "zh": "你想搬到更大住房吗？—也许以后，现在正合适。",
+   "en": "Do you want to move to a larger accommodation? — Maybe later. Now the apartment is just right for us."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag bor i en lägenhet nära centrum. Det är nära till bussen.",
    "zh": "你住哪里？—市中心附近公寓，离公交近。",
-   "end": 12.78
+   "end": 12.78,
+   "en": "Where do you live? — I live in an apartment near the city center. It is close to the bus."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Den har tre rum och kök. Barnen har ett eget rum.",
    "zh": "公寓几间房？—三室一厨，孩子有自己房间。",
-   "end": 29.19
+   "end": 29.19,
+   "en": "How many rooms does the apartment have? — It has three rooms and a kitchen. The children have their own room."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag betalar sju tusen kronor i månaden. El ingår inte.",
    "zh": "你房租多少？—每月7000克朗，不含电费。",
-   "end": 44.79
+   "end": 44.79,
+   "en": "What do you pay in rent? — I pay seven thousand kroner a month. Electricity is not included."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ringer hyresvärden och berättar om problemet.",
    "zh": "水龙头漏水怎么办？—打电话给房东说明问题。",
-   "end": 58.87
+   "end": 58.87,
+   "en": "What do you do if the faucet leaks? — I call the landlord and tell him about the problem."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tvättar i tvättstugan i källaren. Jag bokar tid på tavlan.",
    "zh": "你在哪里洗衣服？—地下室洗衣房，在板上预约。",
-   "end": 74.61
+   "end": 74.61,
+   "en": "Where do you wash clothes? — I do laundry in the laundry room in the basement. I book an appointment on the board."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, det är lugnt. Det finns en park och en lekplats nära.",
    "zh": "小区安静吗？—安静，附近有公园游乐场。",
-   "end": 89.85
+   "end": 89.85,
+   "en": "Is it quiet in the area? — Yes, it's calm. There is a park and a playground nearby."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det finns spis, kylskåp och ett litet bord.",
    "zh": "厨房有什么？—炉灶、冰箱和小桌子。",
-   "end": 102.88
+   "end": 102.88,
+   "en": "What's in the kitchen? — There is a stove, fridge and a small table."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag flyttade hit för två år sedan. Jag trivs bra här.",
    "zh": "你何时搬来？—两年前，很喜欢这里。",
-   "end": 117.85
+   "end": 117.85,
+   "en": "When did you move here? — I moved here two years ago. I feel good here."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag sorterar soporna och lägger dem i olika kärl.",
    "zh": "你如何处理垃圾？—分类放入不同容器。",
-   "end": 130.87
+   "end": 130.87,
+   "en": "What do you do with the garbage? — I sort the rubbish and put it in different bins."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Kanske senare. Nu är lägenheten lagom för oss.",
    "zh": "你想搬到更大住房吗？—也许以后，现在正合适。",
-   "end": 147.32
+   "end": 147.32,
+   "en": "Do you want to move to a larger accommodation? — Maybe later. Now the apartment is just right for us."
   }
  ]
 }

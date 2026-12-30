@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.31,"end":13.33,"orig_text":"Hej, hur mår du i dag?","answer_text":"Inte så bra. Jag har ont i huvudet.","zh":"你好，你今天怎么样？—不太好。我头疼。","speaker":"prompt","direction":"sv->sv"},{"start":14.83,"answer_start":21.77,"end":25.3,"orig_text":"Har du feber också?","answer_text":"Ja, jag har lite feber och är trött.","zh":"你也发烧吗？—是的，有点发烧，很累。","speaker":"prompt","direction":"sv->sv"},{"start":26.8,"answer_start":34.01,"end":37.83,"orig_text":"Har du ont i halsen?","answer_text":"Ja, halsen gör ont och jag hostar.","zh":"你喉咙疼吗？—疼，还咳嗽。","speaker":"prompt","direction":"sv->sv"},{"start":39.33,"answer_start":46.53,"end":50.52,"orig_text":"Dricker du mycket vatten?","answer_text":"Ja, jag dricker te och vatten hela dagen.","zh":"你多喝水吗？—是的，我整天喝茶和水。","speaker":"prompt","direction":"sv->sv"},{"start":52.02,"answer_start":60.39,"end":63.99,"orig_text":"Ska du gå till jobbet i morgon?","answer_text":"Nej, jag ska stanna hemma och vila.","zh":"你明天去上班吗？—不，我在家休息。","speaker":"prompt","direction":"sv->sv"},{"start":65.49,"answer_start":73.93,"end":77.58,"orig_text":"Har du tagit någon medicin?","answer_text":"Ja, jag tog en tablett mot febern.","zh":"你吃药了吗？—吃了退烧药片。","speaker":"prompt","direction":"sv->sv"},{"start":79.08,"answer_start":85.9,"end":89.12,"orig_text":"Mår din mage bra?","answer_text":"Nej, jag har ont i magen också.","zh":"你肚子好吗？—不好，肚子也疼。","speaker":"prompt","direction":"sv->sv"},{"start":90.62,"answer_start":99.57,"end":103.46,"orig_text":"Du ska kanske ringa vårdcentralen.","answer_text":"Ja, jag ringer i morgon om jag inte mår bättre.","zh":"你也许该给诊所打电话。—是的，明天不好就打。","speaker":"prompt","direction":"sv->sv"},{"start":104.96,"answer_start":113.6,"end":119.72,"orig_text":"Vill du att jag handlar mat åt dig?","answer_text":"Ja tack, det vore snällt. Jag behöver soppa och bröd.","zh":"要我帮你买吃的吗？—好，谢谢，太好了。我需要汤和面包。","speaker":"prompt","direction":"sv->sv"},{"start":121.22,"answer_start":133.61,"end":137.9,"orig_text":"Krya på dig! Vila mycket i dag.","answer_text":"Tack! Jag ska sova tidigt i kväll.","zh":"祝早日康复！今天多休息。—谢谢！我今晚早睡。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-34-dialogue",
+ "episode": 34,
+ "mode": "dialogue",
+ "title_zh": "情景问答：我不舒服",
+ "title_sv": "Jag mår inte bra",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-34-dialogue.mp3",
+ "duration": 139.87,
+ "turns": [
+  {
+   "prompt_sv": "Hej, hur mår du i dag?",
+   "model_sv": "Inte så bra. Jag har ont i huvudet.",
+   "zh": "你好，你今天怎么样？—不太好。我头疼。",
+   "en": "Hello, how are you today? — Not so good. I have a headache."
+  },
+  {
+   "prompt_sv": "Har du feber också?",
+   "model_sv": "Ja, jag har lite feber och är trött.",
+   "zh": "你也发烧吗？—是的，有点发烧，很累。",
+   "en": "Do you have a fever too? — Yes, I have a little fever and I'm tired."
+  },
+  {
+   "prompt_sv": "Har du ont i halsen?",
+   "model_sv": "Ja, halsen gör ont och jag hostar.",
+   "zh": "你喉咙疼吗？—疼，还咳嗽。",
+   "en": "Do you have a sore throat? — Yes, my throat hurts and I'm coughing."
+  },
+  {
+   "prompt_sv": "Dricker du mycket vatten?",
+   "model_sv": "Ja, jag dricker te och vatten hela dagen.",
+   "zh": "你多喝水吗？—是的，我整天喝茶和水。",
+   "en": "Do you drink a lot of water? — Yes, I drink tea and water all day."
+  },
+  {
+   "prompt_sv": "Ska du gå till jobbet i morgon?",
+   "model_sv": "Nej, jag ska stanna hemma och vila.",
+   "zh": "你明天去上班吗？—不，我在家休息。",
+   "en": "Are you going to work tomorrow? — No, I'm going to stay home and rest."
+  },
+  {
+   "prompt_sv": "Har du tagit någon medicin?",
+   "model_sv": "Ja, jag tog en tablett mot febern.",
+   "zh": "你吃药了吗？—吃了退烧药片。",
+   "en": "Have you taken any medication? — Yes, I took a tablet for the fever."
+  },
+  {
+   "prompt_sv": "Mår din mage bra?",
+   "model_sv": "Nej, jag har ont i magen också.",
+   "zh": "你肚子好吗？—不好，肚子也疼。",
+   "en": "Is your stomach feeling good? — No, I have a stomach ache too."
+  },
+  {
+   "prompt_sv": "Du ska kanske ringa vårdcentralen.",
+   "model_sv": "Ja, jag ringer i morgon om jag inte mår bättre.",
+   "zh": "你也许该给诊所打电话。—是的，明天不好就打。",
+   "en": "Maybe you should call the health center. — Yes, I'll call tomorrow if I don't feel better."
+  },
+  {
+   "prompt_sv": "Vill du att jag handlar mat åt dig?",
+   "model_sv": "Ja tack, det vore snällt. Jag behöver soppa och bröd.",
+   "zh": "要我帮你买吃的吗？—好，谢谢，太好了。我需要汤和面包。",
+   "en": "Do you want me to buy food for you? — Yes, thank you, that would be nice. I need soup and bread."
+  },
+  {
+   "prompt_sv": "Krya på dig! Vila mycket i dag.",
+   "model_sv": "Tack! Jag ska sova tidigt i kväll.",
+   "zh": "祝早日康复！今天多休息。—谢谢！我今晚早睡。",
+   "en": "Get well! Rest a lot today. — Thank you! I'm going to sleep early tonight."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, hur mår du i dag?",
+   "answer_start": 8.31,
+   "answer_lang": "sv",
+   "answer_text": "Inte så bra. Jag har ont i huvudet.",
+   "zh": "你好，你今天怎么样？—不太好。我头疼。",
+   "end": 13.33,
+   "en": "Hello, how are you today? — Not so good. I have a headache."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.83,
+   "orig_lang": "sv",
+   "orig_text": "Har du feber också?",
+   "answer_start": 21.77,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag har lite feber och är trött.",
+   "zh": "你也发烧吗？—是的，有点发烧，很累。",
+   "end": 25.3,
+   "en": "Do you have a fever too? — Yes, I have a little fever and I'm tired."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.8,
+   "orig_lang": "sv",
+   "orig_text": "Har du ont i halsen?",
+   "answer_start": 34.01,
+   "answer_lang": "sv",
+   "answer_text": "Ja, halsen gör ont och jag hostar.",
+   "zh": "你喉咙疼吗？—疼，还咳嗽。",
+   "end": 37.83,
+   "en": "Do you have a sore throat? — Yes, my throat hurts and I'm coughing."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.33,
+   "orig_lang": "sv",
+   "orig_text": "Dricker du mycket vatten?",
+   "answer_start": 46.53,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag dricker te och vatten hela dagen.",
+   "zh": "你多喝水吗？—是的，我整天喝茶和水。",
+   "end": 50.52,
+   "en": "Do you drink a lot of water? — Yes, I drink tea and water all day."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.02,
+   "orig_lang": "sv",
+   "orig_text": "Ska du gå till jobbet i morgon?",
+   "answer_start": 60.39,
+   "answer_lang": "sv",
+   "answer_text": "Nej, jag ska stanna hemma och vila.",
+   "zh": "你明天去上班吗？—不，我在家休息。",
+   "end": 63.99,
+   "en": "Are you going to work tomorrow? — No, I'm going to stay home and rest."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.49,
+   "orig_lang": "sv",
+   "orig_text": "Har du tagit någon medicin?",
+   "answer_start": 73.93,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tog en tablett mot febern.",
+   "zh": "你吃药了吗？—吃了退烧药片。",
+   "end": 77.58,
+   "en": "Have you taken any medication? — Yes, I took a tablet for the fever."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.08,
+   "orig_lang": "sv",
+   "orig_text": "Mår din mage bra?",
+   "answer_start": 85.9,
+   "answer_lang": "sv",
+   "answer_text": "Nej, jag har ont i magen också.",
+   "zh": "你肚子好吗？—不好，肚子也疼。",
+   "end": 89.12,
+   "en": "Is your stomach feeling good? — No, I have a stomach ache too."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.62,
+   "orig_lang": "sv",
+   "orig_text": "Du ska kanske ringa vårdcentralen.",
+   "answer_start": 99.57,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag ringer i morgon om jag inte mår bättre.",
+   "zh": "你也许该给诊所打电话。—是的，明天不好就打。",
+   "end": 103.46,
+   "en": "Maybe you should call the health center. — Yes, I'll call tomorrow if I don't feel better."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 104.96,
+   "orig_lang": "sv",
+   "orig_text": "Vill du att jag handlar mat åt dig?",
+   "answer_start": 113.6,
+   "answer_lang": "sv",
+   "answer_text": "Ja tack, det vore snällt. Jag behöver soppa och bröd.",
+   "zh": "要我帮你买吃的吗？—好，谢谢，太好了。我需要汤和面包。",
+   "end": 119.72,
+   "en": "Do you want me to buy food for you? — Yes, thank you, that would be nice. I need soup and bread."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 121.22,
+   "orig_lang": "sv",
+   "orig_text": "Krya på dig! Vila mycket i dag.",
+   "answer_start": 133.61,
+   "answer_lang": "sv",
+   "answer_text": "Tack! Jag ska sova tidigt i kväll.",
+   "zh": "祝早日康复！今天多休息。—谢谢！我今晚早睡。",
+   "end": 137.9,
+   "en": "Get well! Rest a lot today. — Thank you! I'm going to sleep early tonight."
+  }
+ ]
+}

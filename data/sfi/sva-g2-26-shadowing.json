@@ -11,52 +11,62 @@
   {
    "prompt_sv": "I min vardag märker jag val vart fjärde år på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
    "model_sv": "I min vardag märker jag val vart fjärde år på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
-   "zh": "今天我将介绍四年选举，并说明它为何对我和许多人重要。"
+   "zh": "今天我将介绍四年选举，并说明它为何对我和许多人重要。",
+   "en": "In my everyday life, I notice elections every four years in several ways, especially when I meet people of different experiences, ages and backgrounds in society."
   },
   {
    "prompt_sv": "Dessutom kan partier och program lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
    "model_sv": "Dessutom kan partier och program lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
-   "zh": "想到政党纲领时，我意识到日常小改变对未来和社区意义重大。"
+   "zh": "想到政党纲领时，我意识到日常小改变对未来和社区意义重大。",
+   "en": "In addition, parties and programs can teach us something about responsibility, because our decisions often affect other people more than we first realize."
   },
   {
    "prompt_sv": "Ett exempel som visar betydelsen av debatter i medier kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
    "model_sv": "Ett exempel som visar betydelsen av debatter i medier kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
-   "zh": "首先我用简单例子描述媒体辩论，让听众能跟上演讲。"
+   "zh": "首先我用简单例子描述媒体辩论，让听众能跟上演讲。",
+   "en": "An example that shows the importance of debates in the media comes from an ordinary day, when a small choice made a big difference for many."
   },
   {
    "prompt_sv": "Samtidigt måste vi komma ihåg att kommunens beslut inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
    "model_sv": "Samtidigt måste vi komma ihåg att kommunens beslut inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
-   "zh": "我选择市镇决定的重要原因是它影响我们的选择、习惯和关系。"
+   "zh": "我选择市镇决定的重要原因是它影响我们的选择、习惯和关系。",
+   "en": "At the same time, we must remember that the municipality's decisions do not look the same everywhere, but are shaped by place, culture and people's conditions."
   },
   {
    "prompt_sv": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om medborgarnas röster i framtiden.",
    "model_sv": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om medborgarnas röster i framtiden.",
-   "zh": "仔细看公民声音，会看到需要知识、耐心与合作的机会和挑战。"
+   "zh": "仔细看公民声音，会看到需要知识、耐心与合作的机会和挑战。",
+   "en": "Therefore, it is wise to listen to different voices before deciding what we think of citizens' voices in the future."
   },
   {
    "prompt_sv": "När jag förberedde den här presentationen om föreningar och engagemang upptäckte jag fakta som överraskade mig och väckte nya frågor att fundera över.",
    "model_sv": "När jag förberedde den här presentationen om föreningar och engagemang upptäckte jag fakta som överraskade mig och väckte nya frågor att fundera över.",
-   "zh": "日常生活中我多方面感受到社团参与，尤其与不同背景的人相遇时。"
+   "zh": "日常生活中我多方面感受到社团参与，尤其与不同背景的人相遇时。",
+   "en": "While preparing this presentation on associations and engagement, I discovered facts that surprised me and raised new questions to ponder."
   },
   {
    "prompt_sv": "För många människor handlar yttrandefrihet för alla om trygghet och hopp, medan andra främst tänker på kostnader, tid och praktiska problem i vardagen.",
    "model_sv": "För många människor handlar yttrandefrihet för alla om trygghet och hopp, medan andra främst tänker på kostnader, tid och praktiska problem i vardagen.",
-   "zh": "此外全民言论自由能教会我们责任，因为决定常影响他人。"
+   "zh": "此外全民言论自由能教会我们责任，因为决定常影响他人。",
+   "en": "For many people, freedom of speech for all is about safety and hope, while others think mainly about costs, time and practical problems in everyday life."
   },
   {
    "prompt_sv": "Om vi arbetar tillsammans med lagar som skyddar rättigheter kan vi skapa lösningar som är både hållbara och rättvisa för barn, vuxna och äldre.",
    "model_sv": "Om vi arbetar tillsammans med lagar som skyddar rättigheter kan vi skapa lösningar som är både hållbara och rättvisa för barn, vuxna och äldre.",
-   "zh": "一个普通日子的例子说明保护权利法律的重要性，小选择带来大不同。"
+   "zh": "一个普通日子的例子说明保护权利法律的重要性，小选择带来大不同。",
+   "en": "If we work together with laws that protect rights, we can create solutions that are both sustainable and fair for children, adults and the elderly."
   },
   {
    "prompt_sv": "Jag tror att framtiden för skolor som lär demokrati beror på vår vilja att lära oss, samarbeta och våga pröva nya idéer tillsammans.",
    "model_sv": "Jag tror att framtiden för skolor som lär demokrati beror på vår vilja att lära oss, samarbeta och våga pröva nya idéer tillsammans.",
-   "zh": "同时要记住学校民主教育各地不同，受地点、文化和条件影响。"
+   "zh": "同时要记住学校民主教育各地不同，受地点、文化和条件影响。",
+   "en": "I believe that the future of schools that teach democracy depends on our willingness to learn, collaborate and dare to try new ideas together."
   },
   {
    "prompt_sv": "En annan viktig punkt är att ansvar för gemensamma beslut kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
    "model_sv": "En annan viktig punkt är att ansvar för gemensamma beslut kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
-   "zh": "因此在决定对共同决定责任的看法前，应倾听不同声音。"
+   "zh": "因此在决定对共同决定责任的看法前，应倾听不同声音。",
+   "en": "Another important point is that responsibility for joint decisions requires long-term thinking, as quick decisions sometimes create problems that will be difficult to solve later."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "I min vardag märker jag val vart fjärde år på flera sätt, särskilt när jag möter människor med olika erfarenheter, åldrar och bakgrunder i samhället.",
    "zh": "今天我将介绍四年选举，并说明它为何对我和许多人重要。",
-   "end": 29.86
+   "end": 29.86,
+   "en": "In my everyday life, I notice elections every four years in several ways, especially when I meet people of different experiences, ages and backgrounds in society."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom kan partier och program lära oss något om ansvar, eftersom våra beslut ofta påverkar andra människor mer än vi först förstår.",
    "zh": "想到政党纲领时，我意识到日常小改变对未来和社区意义重大。",
-   "end": 59.37
+   "end": 59.37,
+   "en": "In addition, parties and programs can teach us something about responsibility, because our decisions often affect other people more than we first realize."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Ett exempel som visar betydelsen av debatter i medier kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
    "zh": "首先我用简单例子描述媒体辩论，让听众能跟上演讲。",
-   "end": 86.65
+   "end": 86.65,
+   "en": "An example that shows the importance of debates in the media comes from an ordinary day, when a small choice made a big difference for many."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Samtidigt måste vi komma ihåg att kommunens beslut inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
    "zh": "我选择市镇决定的重要原因是它影响我们的选择、习惯和关系。",
-   "end": 119.42
+   "end": 119.42,
+   "en": "At the same time, we must remember that the municipality's decisions do not look the same everywhere, but are shaped by place, culture and people's conditions."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om medborgarnas röster i framtiden.",
    "zh": "仔细看公民声音，会看到需要知识、耐心与合作的机会和挑战。",
-   "end": 144.68
+   "end": 144.68,
+   "en": "Therefore, it is wise to listen to different voices before deciding what we think of citizens' voices in the future."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "När jag förberedde den här presentationen om föreningar och engagemang upptäckte jag fakta som överraskade mig och väckte nya frågor att fundera över.",
    "zh": "日常生活中我多方面感受到社团参与，尤其与不同背景的人相遇时。",
-   "end": 174.13
+   "end": 174.13,
+   "en": "While preparing this presentation on associations and engagement, I discovered facts that surprised me and raised new questions to ponder."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "För många människor handlar yttrandefrihet för alla om trygghet och hopp, medan andra främst tänker på kostnader, tid och praktiska problem i vardagen.",
    "zh": "此外全民言论自由能教会我们责任，因为决定常影响他人。",
-   "end": 206.07
+   "end": 206.07,
+   "en": "For many people, freedom of speech for all is about safety and hope, while others think mainly about costs, time and practical problems in everyday life."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi arbetar tillsammans med lagar som skyddar rättigheter kan vi skapa lösningar som är både hållbara och rättvisa för barn, vuxna och äldre.",
    "zh": "一个普通日子的例子说明保护权利法律的重要性，小选择带来大不同。",
-   "end": 235.84
+   "end": 235.84,
+   "en": "If we work together with laws that protect rights, we can create solutions that are both sustainable and fair for children, adults and the elderly."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tror att framtiden för skolor som lär demokrati beror på vår vilja att lära oss, samarbeta och våga pröva nya idéer tillsammans.",
    "zh": "同时要记住学校民主教育各地不同，受地点、文化和条件影响。",
-   "end": 264.9
+   "end": 264.9,
+   "en": "I believe that the future of schools that teach democracy depends on our willingness to learn, collaborate and dare to try new ideas together."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "En annan viktig punkt är att ansvar för gemensamma beslut kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
    "zh": "因此在决定对共同决定责任的看法前，应倾听不同声音。",
-   "end": 298.96
+   "end": 298.96,
+   "en": "Another important point is that responsibility for joint decisions requires long-term thinking, as quick decisions sometimes create problems that will be difficult to solve later."
   }
  ]
 }

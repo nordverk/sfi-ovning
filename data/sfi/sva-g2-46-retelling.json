@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hundratals volontärer samlades på lördagen för att städa stränderna längs kusten från plast och skräp. Tillsammans samlade de in flera ton avfall på en dag.",
    "model_sv": "Hundratals volontärer städade stränderna på lördagen och samlade in flera ton skräp.",
-   "zh": "数百志愿者周六清理海滩，收集数吨垃圾。"
+   "zh": "数百志愿者周六清理海滩，收集数吨垃圾。",
+   "en": "Hundreds of volunteers gathered on Saturday to clean the beaches along the coast from plastic and trash. Together they collected several tons of waste in one day."
   },
   {
    "prompt_sv": "Bland fynden fanns flaskor, fiskenät, gamla däck och små plastbitar som hotar djurlivet i havet. Särskilt nät kan skada sälar och fåglar allvarligt.",
    "model_sv": "Volontärerna hittade flaskor, nät och däck, och särskilt nät hotar sälar och fåglar.",
-   "zh": "发现瓶子、渔网和轮胎，渔网尤其威胁海豹和鸟。"
+   "zh": "发现瓶子、渔网和轮胎，渔网尤其威胁海豹和鸟。",
+   "en": "Among the finds were bottles, fishing nets, old tires and small pieces of plastic that threaten animal life in the sea. Nets in particular can seriously injure seals and birds."
   },
   {
    "prompt_sv": "Skolklasser deltog i städningen och lärde sig samtidigt hur plast bryts ner mycket långsamt i naturen. Lärarna kopplade dagen till undervisningen om miljö och hållbarhet.",
    "model_sv": "Skolklasser deltog och lärde sig att plast bryts ner långsamt i naturen.",
-   "zh": "学校班级参加并学到塑料在自然中分解很慢。"
+   "zh": "学校班级参加并学到塑料在自然中分解很慢。",
+   "en": "School classes participated in the cleanup and at the same time learned how plastic breaks down very slowly in nature. The teachers linked the day to teaching about the environment and sustainability."
   },
   {
    "prompt_sv": "Arrangören Alex betonar att städning bara är en tillfällig lösning på ett större problem. Produktionen och användningen av engångsplast måste minska kraftigt.",
    "model_sv": "Alex menar att städning är tillfällig och att engångsplast måste minska kraftigt.",
-   "zh": "Alex 认为清理只是临时办法，一次性塑料须大减。"
+   "zh": "Alex 认为清理只是临时办法，一次性塑料须大减。",
+   "en": "Organizer Alex emphasizes that cleaning is only a temporary solution to a bigger problem. The production and use of single-use plastics must be greatly reduced."
   },
   {
    "prompt_sv": "Kommunen ställde upp containrar och bjöd deltagarna på lunch som tack för insatsen. Lokala företag sponsrade handskar, påsar och transporter av avfallet.",
    "model_sv": "Kommunen och lokala företag stödde städningen med containrar, lunch, handskar och transporter.",
-   "zh": "市镇和本地企业提供集装箱、午餐、手套和运输。"
+   "zh": "市镇和本地企业提供集装箱、午餐、手套和运输。",
+   "en": "The municipality set up containers and invited the participants to lunch as a thank you for the effort. Local companies sponsored gloves, bags and transport of the waste."
   },
   {
    "prompt_sv": "En fiskare berättade att han allt oftare får upp plast i stället för fisk i näten. Det påverkar både hans inkomst och havets ekosystem negativt.",
    "model_sv": "En fiskare får allt oftare plast i näten, vilket skadar inkomsten och ekosystemet.",
-   "zh": "一位渔民网中塑料越来越多，损害收入和生态。"
+   "zh": "一位渔民网中塑料越来越多，损害收入和生态。",
+   "en": "A fisherman told us that he increasingly catches plastic instead of fish in his nets. It negatively affects both his income and the ocean's ecosystem."
   },
   {
    "prompt_sv": "Forskare ska analysera skräpet för att ta reda på varifrån det kommer och vilka produkter som dominerar. Resultaten kan påverka framtida regler om förpackningar.",
    "model_sv": "Forskare analyserar skräpets ursprung, och resultaten kan påverka framtida förpackningsregler i samhället.",
-   "zh": "研究者分析垃圾来源，结果可能影响包装法规。"
+   "zh": "研究者分析垃圾来源，结果可能影响包装法规。",
+   "en": "Scientists must analyze the trash to find out where it comes from and which products dominate. The results may influence future regulations on packaging."
   },
   {
    "prompt_sv": "Många deltagare sade att dagen gav gemenskap och hopp trots de dystra fynden på stranden. Flera familjer lovade att återvända nästa år igen.",
    "model_sv": "Deltagarna kände gemenskap och hopp och många familjer vill återvända nästa år.",
-   "zh": "参与者感到团结和希望，许多家庭明年再来。"
+   "zh": "参与者感到团结和希望，许多家庭明年再来。",
+   "en": "Many participants said the day brought community and hope despite the grim findings on the beach. Several families promised to return again next year."
   },
   {
    "prompt_sv": "Samtidigt uppmanas besökare att ta med sitt skräp hem och sortera det på rätt sätt. Små vanor hos många gör stor skillnad för havet.",
    "model_sv": "Besökare uppmanas att ta med skräpet hem och sortera det för havets skull.",
-   "zh": "呼吁访客带走垃圾并分类，保护海洋。"
+   "zh": "呼吁访客带走垃圾并分类，保护海洋。",
+   "en": "At the same time, visitors are encouraged to take their rubbish home and sort it properly. Small habits of many people make a big difference to the ocean."
   },
   {
    "prompt_sv": "Nästa städning planeras till hösten, och då ska även hamnen och klipporna rensas noggrant. Målet är att hela kusten ska vara ren före vintern.",
    "model_sv": "Nästa städning i höst omfattar även hamnen och klipporna längs hela kusten.",
-   "zh": "秋季下次清理包括港口和岩石，赶在冬天前。"
+   "zh": "秋季下次清理包括港口和岩石，赶在冬天前。",
+   "en": "The next cleaning is planned for the autumn, and then the harbor and the rocks must also be thoroughly cleaned. The goal is for the entire coast to be clean before winter."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hundratals volontärer städade stränderna på lördagen och samlade in flera ton skräp.",
    "zh": "数百志愿者周六清理海滩，收集数吨垃圾。",
-   "end": 42.85
+   "end": 42.85,
+   "en": "Hundreds of volunteers gathered on Saturday to clean the beaches along the coast from plastic and trash. Together they collected several tons of waste in one day."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Volontärerna hittade flaskor, nät och däck, och särskilt nät hotar sälar och fåglar.",
    "zh": "发现瓶子、渔网和轮胎，渔网尤其威胁海豹和鸟。",
-   "end": 88.93
+   "end": 88.93,
+   "en": "Among the finds were bottles, fishing nets, old tires and small pieces of plastic that threaten animal life in the sea. Nets in particular can seriously injure seals and birds."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Skolklasser deltog och lärde sig att plast bryts ner långsamt i naturen.",
    "zh": "学校班级参加并学到塑料在自然中分解很慢。",
-   "end": 133.48
+   "end": 133.48,
+   "en": "School classes participated in the cleanup and at the same time learned how plastic breaks down very slowly in nature. The teachers linked the day to teaching about the environment and sustainability."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex menar att städning är tillfällig och att engångsplast måste minska kraftigt.",
    "zh": "Alex 认为清理只是临时办法，一次性塑料须大减。",
-   "end": 177.25
+   "end": 177.25,
+   "en": "Organizer Alex emphasizes that cleaning is only a temporary solution to a bigger problem. The production and use of single-use plastics must be greatly reduced."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Kommunen och lokala företag stödde städningen med containrar, lunch, handskar och transporter.",
    "zh": "市镇和本地企业提供集装箱、午餐、手套和运输。",
-   "end": 223.62
+   "end": 223.62,
+   "en": "The municipality set up containers and invited the participants to lunch as a thank you for the effort. Local companies sponsored gloves, bags and transport of the waste."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "En fiskare får allt oftare plast i näten, vilket skadar inkomsten och ekosystemet.",
    "zh": "一位渔民网中塑料越来越多，损害收入和生态。",
-   "end": 267.56
+   "end": 267.56,
+   "en": "A fisherman told us that he increasingly catches plastic instead of fish in his nets. It negatively affects both his income and the ocean's ecosystem."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Forskare analyserar skräpets ursprung, och resultaten kan påverka framtida förpackningsregler i samhället.",
    "zh": "研究者分析垃圾来源，结果可能影响包装法规。",
-   "end": 313.88
+   "end": 313.88,
+   "en": "Scientists must analyze the trash to find out where it comes from and which products dominate. The results may influence future regulations on packaging."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Deltagarna kände gemenskap och hopp och många familjer vill återvända nästa år.",
    "zh": "参与者感到团结和希望，许多家庭明年再来。",
-   "end": 357.17
+   "end": 357.17,
+   "en": "Many participants said the day brought community and hope despite the grim findings on the beach. Several families promised to return again next year."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Besökare uppmanas att ta med skräpet hem och sortera det för havets skull.",
    "zh": "呼吁访客带走垃圾并分类，保护海洋。",
-   "end": 397.24
+   "end": 397.24,
+   "en": "At the same time, visitors are encouraged to take their rubbish home and sort it properly. Small habits of many people make a big difference to the ocean."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Nästa städning i höst omfattar även hamnen och klipporna längs hela kusten.",
    "zh": "秋季下次清理包括港口和岩石，赶在冬天前。",
-   "end": 440.22
+   "end": 440.22,
+   "en": "The next cleaning is planned for the autumn, and then the harbor and the rocks must also be thoroughly cleaned. The goal is for the entire coast to be clean before winter."
   }
  ]
 }

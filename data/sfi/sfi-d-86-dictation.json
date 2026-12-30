@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":12.33,"end":17.99,"orig_text":"Tåget till Göteborg avgår klockan sju och fyrtiotvå från spår fem.","answer_text":"Tåget till Göteborg avgår klockan sju och fyrtiotvå från spår fem.","zh":"去哥德堡的火车7点42分从5号站台出发。","speaker":"prompt","direction":"sv->sv"},{"start":19.49,"answer_start":32.51,"end":38.22,"orig_text":"Mötet har flyttats från tisdag klockan tio till torsdag klockan halv elva.","answer_text":"Mötet har flyttats från tisdag klockan tio till torsdag klockan halv elva.","zh":"会议从周二10点改到周四10点半。","speaker":"prompt","direction":"sv->sv"},{"start":39.72,"answer_start":53.09,"end":58.87,"orig_text":"Vi samlas utanför entrén vid Storgatan tjugofyra klockan kvart i nio.","answer_text":"Vi samlas utanför entrén vid Storgatan tjugofyra klockan kvart i nio.","zh":"我们8点45在Storgatan 24号入口外集合。","speaker":"prompt","direction":"sv->sv"},{"start":60.37,"answer_start":72.29,"end":77.79,"orig_text":"Kursen börjar den tredje september och slutar den artonde december.","answer_text":"Kursen börjar den tredje september och slutar den artonde december.","zh":"课程9月3日开始，12月18日结束。","speaker":"prompt","direction":"sv->sv"},{"start":79.29,"answer_start":91.27,"end":96.5,"orig_text":"Bussen mot centrum går var femtonde minut från hållplats B.","answer_text":"Bussen mot centrum går var femtonde minut från hållplats B.","zh":"开往市中心的公交每15分钟从B站台出发。","speaker":"prompt","direction":"sv->sv"},{"start":98.0,"answer_start":111.83,"end":117.97,"orig_text":"Läkarbesöket är på vårdcentralen, våning två, rum nummer tolv.","answer_text":"Läkarbesöket är på vårdcentralen, våning två, rum nummer tolv.","zh":"看病在社区诊所二楼12号房间。","speaker":"prompt","direction":"sv->sv"},{"start":119.47,"answer_start":130.13,"end":134.81,"orig_text":"Provet tar nittio minuter och börjar prick klockan nio.","answer_text":"Provet tar nittio minuter och börjar prick klockan nio.","zh":"考试90分钟，9点整开始。","speaker":"prompt","direction":"sv->sv"},{"start":136.31,"answer_start":147.83,"end":152.87,"orig_text":"Affären på hörnet har öppet till klockan tjugotvå på vardagar.","answer_text":"Affären på hörnet har öppet till klockan tjugotvå på vardagar.","zh":"街角商店工作日营业到22点。","speaker":"prompt","direction":"sv->sv"},{"start":154.37,"answer_start":166.64,"end":171.68,"orig_text":"Det är ungefär tre och en halv kilometer till stationen härifrån.","answer_text":"Det är ungefär tre och en halv kilometer till stationen härifrån.","zh":"从这里到车站大约3.5公里。","speaker":"prompt","direction":"sv->sv"},{"start":173.18,"answer_start":186.26,"end":192.02,"orig_text":"Föräldramötet hålls i aulan på skolan på onsdag kväll klockan arton.","answer_text":"Föräldramötet hålls i aulan på skolan på onsdag kväll klockan arton.","zh":"家长会周三晚上18点在学校礼堂举行。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-86-dictation",
+ "episode": 86,
+ "mode": "dictation",
+ "title_zh": "考试听写：数字、时间与地点·行程通知",
+ "title_sv": "Höra: tider och platser",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-86-dictation.mp3",
+ "duration": 193.98,
+ "turns": [
+  {
+   "prompt_sv": "Tåget till Göteborg avgår klockan sju och fyrtiotvå från spår fem.",
+   "model_sv": "Tåget till Göteborg avgår klockan sju och fyrtiotvå från spår fem.",
+   "zh": "去哥德堡的火车7点42分从5号站台出发。",
+   "en": "The train to Gothenburg leaves at seven forty-two from track five."
+  },
+  {
+   "prompt_sv": "Mötet har flyttats från tisdag klockan tio till torsdag klockan halv elva.",
+   "model_sv": "Mötet har flyttats från tisdag klockan tio till torsdag klockan halv elva.",
+   "zh": "会议从周二10点改到周四10点半。",
+   "en": "The meeting has been moved from Tuesday at ten to Thursday at half past eleven."
+  },
+  {
+   "prompt_sv": "Vi samlas utanför entrén vid Storgatan tjugofyra klockan kvart i nio.",
+   "model_sv": "Vi samlas utanför entrén vid Storgatan tjugofyra klockan kvart i nio.",
+   "zh": "我们8点45在Storgatan 24号入口外集合。",
+   "en": "We gather outside the entrance at Storgatan at twenty-four at a quarter to nine."
+  },
+  {
+   "prompt_sv": "Kursen börjar den tredje september och slutar den artonde december.",
+   "model_sv": "Kursen börjar den tredje september och slutar den artonde december.",
+   "zh": "课程9月3日开始，12月18日结束。",
+   "en": "The course starts on the third of September and ends on the eighteenth of December."
+  },
+  {
+   "prompt_sv": "Bussen mot centrum går var femtonde minut från hållplats B.",
+   "model_sv": "Bussen mot centrum går var femtonde minut från hållplats B.",
+   "zh": "开往市中心的公交每15分钟从B站台出发。",
+   "en": "The bus to the center leaves every fifteen minutes from stop B."
+  },
+  {
+   "prompt_sv": "Läkarbesöket är på vårdcentralen, våning två, rum nummer tolv.",
+   "model_sv": "Läkarbesöket är på vårdcentralen, våning två, rum nummer tolv.",
+   "zh": "看病在社区诊所二楼12号房间。",
+   "en": "The doctor's visit is at the health centre, floor two, room number twelve."
+  },
+  {
+   "prompt_sv": "Provet tar nittio minuter och börjar prick klockan nio.",
+   "model_sv": "Provet tar nittio minuter och börjar prick klockan nio.",
+   "zh": "考试90分钟，9点整开始。",
+   "en": "The exam takes ninety minutes and starts sharp at nine o'clock."
+  },
+  {
+   "prompt_sv": "Affären på hörnet har öppet till klockan tjugotvå på vardagar.",
+   "model_sv": "Affären på hörnet har öppet till klockan tjugotvå på vardagar.",
+   "zh": "街角商店工作日营业到22点。",
+   "en": "The shop on the corner is open until midnight on weekdays."
+  },
+  {
+   "prompt_sv": "Det är ungefär tre och en halv kilometer till stationen härifrån.",
+   "model_sv": "Det är ungefär tre och en halv kilometer till stationen härifrån.",
+   "zh": "从这里到车站大约3.5公里。",
+   "en": "It is about three and a half kilometers to the station from here."
+  },
+  {
+   "prompt_sv": "Föräldramötet hålls i aulan på skolan på onsdag kväll klockan arton.",
+   "model_sv": "Föräldramötet hålls i aulan på skolan på onsdag kväll klockan arton.",
+   "zh": "家长会周三晚上18点在学校礼堂举行。",
+   "en": "The parents' meeting is held in the auditorium at the school on Wednesday evening at eight o'clock."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Tåget till Göteborg avgår klockan sju och fyrtiotvå från spår fem.",
+   "answer_start": 12.33,
+   "answer_lang": "sv",
+   "answer_text": "Tåget till Göteborg avgår klockan sju och fyrtiotvå från spår fem.",
+   "zh": "去哥德堡的火车7点42分从5号站台出发。",
+   "end": 17.99,
+   "en": "The train to Gothenburg leaves at seven forty-two from track five."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.49,
+   "orig_lang": "sv",
+   "orig_text": "Mötet har flyttats från tisdag klockan tio till torsdag klockan halv elva.",
+   "answer_start": 32.51,
+   "answer_lang": "sv",
+   "answer_text": "Mötet har flyttats från tisdag klockan tio till torsdag klockan halv elva.",
+   "zh": "会议从周二10点改到周四10点半。",
+   "end": 38.22,
+   "en": "The meeting has been moved from Tuesday at ten to Thursday at half past eleven."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.72,
+   "orig_lang": "sv",
+   "orig_text": "Vi samlas utanför entrén vid Storgatan tjugofyra klockan kvart i nio.",
+   "answer_start": 53.09,
+   "answer_lang": "sv",
+   "answer_text": "Vi samlas utanför entrén vid Storgatan tjugofyra klockan kvart i nio.",
+   "zh": "我们8点45在Storgatan 24号入口外集合。",
+   "end": 58.87,
+   "en": "We gather outside the entrance at Storgatan at twenty-four at a quarter to nine."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.37,
+   "orig_lang": "sv",
+   "orig_text": "Kursen börjar den tredje september och slutar den artonde december.",
+   "answer_start": 72.29,
+   "answer_lang": "sv",
+   "answer_text": "Kursen börjar den tredje september och slutar den artonde december.",
+   "zh": "课程9月3日开始，12月18日结束。",
+   "end": 77.79,
+   "en": "The course starts on the third of September and ends on the eighteenth of December."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.29,
+   "orig_lang": "sv",
+   "orig_text": "Bussen mot centrum går var femtonde minut från hållplats B.",
+   "answer_start": 91.27,
+   "answer_lang": "sv",
+   "answer_text": "Bussen mot centrum går var femtonde minut från hållplats B.",
+   "zh": "开往市中心的公交每15分钟从B站台出发。",
+   "end": 96.5,
+   "en": "The bus to the center leaves every fifteen minutes from stop B."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.0,
+   "orig_lang": "sv",
+   "orig_text": "Läkarbesöket är på vårdcentralen, våning två, rum nummer tolv.",
+   "answer_start": 111.83,
+   "answer_lang": "sv",
+   "answer_text": "Läkarbesöket är på vårdcentralen, våning två, rum nummer tolv.",
+   "zh": "看病在社区诊所二楼12号房间。",
+   "end": 117.97,
+   "en": "The doctor's visit is at the health centre, floor two, room number twelve."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.47,
+   "orig_lang": "sv",
+   "orig_text": "Provet tar nittio minuter och börjar prick klockan nio.",
+   "answer_start": 130.13,
+   "answer_lang": "sv",
+   "answer_text": "Provet tar nittio minuter och börjar prick klockan nio.",
+   "zh": "考试90分钟，9点整开始。",
+   "end": 134.81,
+   "en": "The exam takes ninety minutes and starts sharp at nine o'clock."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.31,
+   "orig_lang": "sv",
+   "orig_text": "Affären på hörnet har öppet till klockan tjugotvå på vardagar.",
+   "answer_start": 147.83,
+   "answer_lang": "sv",
+   "answer_text": "Affären på hörnet har öppet till klockan tjugotvå på vardagar.",
+   "zh": "街角商店工作日营业到22点。",
+   "end": 152.87,
+   "en": "The shop on the corner is open until midnight on weekdays."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 154.37,
+   "orig_lang": "sv",
+   "orig_text": "Det är ungefär tre och en halv kilometer till stationen härifrån.",
+   "answer_start": 166.64,
+   "answer_lang": "sv",
+   "answer_text": "Det är ungefär tre och en halv kilometer till stationen härifrån.",
+   "zh": "从这里到车站大约3.5公里。",
+   "end": 171.68,
+   "en": "It is about three and a half kilometers to the station from here."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 173.18,
+   "orig_lang": "sv",
+   "orig_text": "Föräldramötet hålls i aulan på skolan på onsdag kväll klockan arton.",
+   "answer_start": 186.26,
+   "answer_lang": "sv",
+   "answer_text": "Föräldramötet hålls i aulan på skolan på onsdag kväll klockan arton.",
+   "zh": "家长会周三晚上18点在学校礼堂举行。",
+   "end": 192.02,
+   "en": "The parents' meeting is held in the auditorium at the school on Wednesday evening at eight o'clock."
+  }
+ ]
+}

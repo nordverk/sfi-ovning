@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":7.51,"end":11.21,"orig_text":"Ursäkta, kan du hjälpa mig en stund?","answer_text":"Ursäkta, kan du hjälpa mig en stund?","zh":"请问，能帮我一下吗？","speaker":"prompt","direction":"sv->sv"},{"start":12.71,"answer_start":20.62,"end":24.51,"orig_text":"Tack så mycket för hjälpen, det var snällt av dig.","answer_text":"Tack så mycket för hjälpen, det var snällt av dig.","zh":"非常感谢帮忙，你真好。","speaker":"prompt","direction":"sv->sv"},{"start":26.01,"answer_start":33.62,"end":37.22,"orig_text":"Varsågod, sitt här så hämtar jag kaffe.","answer_text":"Varsågod, sitt här så hämtar jag kaffe.","zh":"请坐这里，我去拿咖啡。","speaker":"prompt","direction":"sv->sv"},{"start":38.72,"answer_start":47.49,"end":51.74,"orig_text":"Förlåt att jag stör, men jag har en kort fråga.","answer_text":"Förlåt att jag stör, men jag har en kort fråga.","zh":"抱歉打扰，我有个简短问题。","speaker":"prompt","direction":"sv->sv"},{"start":53.24,"answer_start":64.38,"end":69.95,"orig_text":"Det var trevligt att träffas. Vi hörs snart igen.","answer_text":"Det var trevligt att träffas. Vi hörs snart igen.","zh":"很高兴见面，很快再联系。","speaker":"prompt","direction":"sv->sv"},{"start":71.45,"answer_start":83.59,"end":89.4,"orig_text":"Grattis på födelsedagen! Jag hoppas du får en fin dag.","answer_text":"Grattis på födelsedagen! Jag hoppas du får en fin dag.","zh":"生日快乐！祝你度过美好一天。","speaker":"prompt","direction":"sv->sv"},{"start":90.9,"answer_start":100.07,"end":104.75,"orig_text":"Lycka till med provet i morgon, du klarar det säkert.","answer_text":"Lycka till med provet i morgon, du klarar det säkert.","zh":"祝明天考试顺利，你肯定能行。","speaker":"prompt","direction":"sv->sv"},{"start":106.25,"answer_start":113.61,"end":117.29,"orig_text":"Krya på dig och vila ordentligt hemma.","answer_text":"Krya på dig och vila ordentligt hemma.","zh":"祝早日康复，在家好好休息。","speaker":"prompt","direction":"sv->sv"},{"start":118.79,"answer_start":126.95,"end":130.89,"orig_text":"Ha en trevlig helg och hälsa familjen från mig.","answer_text":"Ha en trevlig helg och hälsa familjen från mig.","zh":"周末愉快，代我向家人问好。","speaker":"prompt","direction":"sv->sv"},{"start":132.39,"answer_start":140.15,"end":143.87,"orig_text":"Ingen orsak, det var så lite så.","answer_text":"Ingen orsak, det var så lite så.","zh":"不客气，小事一桩。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-79-shadowing",
+ "episode": 79,
+ "mode": "shadowing",
+ "title_zh": "跟读：日常礼貌用语",
+ "title_sv": "Artiga fraser i vardagen",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-79-shadowing.mp3",
+ "duration": 145.83,
+ "turns": [
+  {
+   "prompt_sv": "Ursäkta, kan du hjälpa mig en stund?",
+   "model_sv": "Ursäkta, kan du hjälpa mig en stund?",
+   "zh": "请问，能帮我一下吗？",
+   "en": "Excuse me, can you help me for a moment?"
+  },
+  {
+   "prompt_sv": "Tack så mycket för hjälpen, det var snällt av dig.",
+   "model_sv": "Tack så mycket för hjälpen, det var snällt av dig.",
+   "zh": "非常感谢帮忙，你真好。",
+   "en": "Thank you so much for your help, that was kind of you."
+  },
+  {
+   "prompt_sv": "Varsågod, sitt här så hämtar jag kaffe.",
+   "model_sv": "Varsågod, sitt här så hämtar jag kaffe.",
+   "zh": "请坐这里，我去拿咖啡。",
+   "en": "Go ahead, sit here and I'll get coffee."
+  },
+  {
+   "prompt_sv": "Förlåt att jag stör, men jag har en kort fråga.",
+   "model_sv": "Förlåt att jag stör, men jag har en kort fråga.",
+   "zh": "抱歉打扰，我有个简短问题。",
+   "en": "Sorry to bother you, but I have a quick question."
+  },
+  {
+   "prompt_sv": "Det var trevligt att träffas. Vi hörs snart igen.",
+   "model_sv": "Det var trevligt att träffas. Vi hörs snart igen.",
+   "zh": "很高兴见面，很快再联系。",
+   "en": "It was nice to meet. See you again soon."
+  },
+  {
+   "prompt_sv": "Grattis på födelsedagen! Jag hoppas du får en fin dag.",
+   "model_sv": "Grattis på födelsedagen! Jag hoppas du får en fin dag.",
+   "zh": "生日快乐！祝你度过美好一天。",
+   "en": "Happy birthday! I hope you have a nice day."
+  },
+  {
+   "prompt_sv": "Lycka till med provet i morgon, du klarar det säkert.",
+   "model_sv": "Lycka till med provet i morgon, du klarar det säkert.",
+   "zh": "祝明天考试顺利，你肯定能行。",
+   "en": "Good luck with the exam tomorrow, you'll pass it for sure."
+  },
+  {
+   "prompt_sv": "Krya på dig och vila ordentligt hemma.",
+   "model_sv": "Krya på dig och vila ordentligt hemma.",
+   "zh": "祝早日康复，在家好好休息。",
+   "en": "Take care and rest properly at home."
+  },
+  {
+   "prompt_sv": "Ha en trevlig helg och hälsa familjen från mig.",
+   "model_sv": "Ha en trevlig helg och hälsa familjen från mig.",
+   "zh": "周末愉快，代我向家人问好。",
+   "en": "Have a nice weekend and say hello to the family from me."
+  },
+  {
+   "prompt_sv": "Ingen orsak, det var så lite så.",
+   "model_sv": "Ingen orsak, det var så lite så.",
+   "zh": "不客气，小事一桩。",
+   "en": "No reason, it was so little."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, kan du hjälpa mig en stund?",
+   "answer_start": 7.51,
+   "answer_lang": "sv",
+   "answer_text": "Ursäkta, kan du hjälpa mig en stund?",
+   "zh": "请问，能帮我一下吗？",
+   "end": 11.21,
+   "en": "Excuse me, can you help me for a moment?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.71,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket för hjälpen, det var snällt av dig.",
+   "answer_start": 20.62,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket för hjälpen, det var snällt av dig.",
+   "zh": "非常感谢帮忙，你真好。",
+   "end": 24.51,
+   "en": "Thank you so much for your help, that was kind of you."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.01,
+   "orig_lang": "sv",
+   "orig_text": "Varsågod, sitt här så hämtar jag kaffe.",
+   "answer_start": 33.62,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod, sitt här så hämtar jag kaffe.",
+   "zh": "请坐这里，我去拿咖啡。",
+   "end": 37.22,
+   "en": "Go ahead, sit here and I'll get coffee."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.72,
+   "orig_lang": "sv",
+   "orig_text": "Förlåt att jag stör, men jag har en kort fråga.",
+   "answer_start": 47.49,
+   "answer_lang": "sv",
+   "answer_text": "Förlåt att jag stör, men jag har en kort fråga.",
+   "zh": "抱歉打扰，我有个简短问题。",
+   "end": 51.74,
+   "en": "Sorry to bother you, but I have a quick question."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.24,
+   "orig_lang": "sv",
+   "orig_text": "Det var trevligt att träffas. Vi hörs snart igen.",
+   "answer_start": 64.38,
+   "answer_lang": "sv",
+   "answer_text": "Det var trevligt att träffas. Vi hörs snart igen.",
+   "zh": "很高兴见面，很快再联系。",
+   "end": 69.95,
+   "en": "It was nice to meet. See you again soon."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 71.45,
+   "orig_lang": "sv",
+   "orig_text": "Grattis på födelsedagen! Jag hoppas du får en fin dag.",
+   "answer_start": 83.59,
+   "answer_lang": "sv",
+   "answer_text": "Grattis på födelsedagen! Jag hoppas du får en fin dag.",
+   "zh": "生日快乐！祝你度过美好一天。",
+   "end": 89.4,
+   "en": "Happy birthday! I hope you have a nice day."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.9,
+   "orig_lang": "sv",
+   "orig_text": "Lycka till med provet i morgon, du klarar det säkert.",
+   "answer_start": 100.07,
+   "answer_lang": "sv",
+   "answer_text": "Lycka till med provet i morgon, du klarar det säkert.",
+   "zh": "祝明天考试顺利，你肯定能行。",
+   "end": 104.75,
+   "en": "Good luck with the exam tomorrow, you'll pass it for sure."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.25,
+   "orig_lang": "sv",
+   "orig_text": "Krya på dig och vila ordentligt hemma.",
+   "answer_start": 113.61,
+   "answer_lang": "sv",
+   "answer_text": "Krya på dig och vila ordentligt hemma.",
+   "zh": "祝早日康复，在家好好休息。",
+   "end": 117.29,
+   "en": "Take care and rest properly at home."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 118.79,
+   "orig_lang": "sv",
+   "orig_text": "Ha en trevlig helg och hälsa familjen från mig.",
+   "answer_start": 126.95,
+   "answer_lang": "sv",
+   "answer_text": "Ha en trevlig helg och hälsa familjen från mig.",
+   "zh": "周末愉快，代我向家人问好。",
+   "end": 130.89,
+   "en": "Have a nice weekend and say hello to the family from me."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.39,
+   "orig_lang": "sv",
+   "orig_text": "Ingen orsak, det var så lite så.",
+   "answer_start": 140.15,
+   "answer_lang": "sv",
+   "answer_text": "Ingen orsak, det var så lite så.",
+   "zh": "不客气，小事一桩。",
+   "end": 143.87,
+   "en": "No reason, it was so little."
+  }
+ ]
+}

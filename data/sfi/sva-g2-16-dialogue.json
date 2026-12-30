@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för kvinnor i ledande positioner, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
    "model_sv": "Däremot bör vi inte låta rädsla styra debatten om kvinnor i ledande positioner, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
-   "zh": "问：如何看待女性领导的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待女性领导的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "How can school and working life prepare people for women in leadership positions, so that more people feel involved instead of worried about the future? — However, we should not let fear rule the debate about women in leadership positions, because fear often leads to simple answers to difficult social issues."
   },
   {
    "prompt_sv": "Är det rättvist att alla betalar lika mycket för män i vårdyrken, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
    "model_sv": "Därför föreslår jag att vi börjar med små försök kring män i vårdyrken, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
-   "zh": "问：男性护理职业如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：男性护理职业如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "Is it fair that everyone pays the same for men in the health care professions, or should costs be distributed according to income, need and actual use? — Therefore, I suggest that we start with small trials around men in the healthcare professions, compare the results openly, and then decide on major changes together."
   },
   {
    "prompt_sv": "Vilken roll spelar medierna för bilden av lönegap mellan könen, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
    "model_sv": "Å andra sidan har individen ett eget ansvar för lönegap mellan könen, men samhället måste göra det lätt att välja rätt i vardagen.",
-   "zh": "问：性别工资差是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：性别工资差是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "What role does the media play in the image of the gender pay gap, and how can we as readers vet claims before sharing them? — On the other hand, the individual has their own responsibility for the gender pay gap, but society must make it easy to make the right choice in everyday life."
   },
   {
    "prompt_sv": "Om föräldraledighet och karriär blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
    "model_sv": "Dessutom kan föräldraledighet och karriär stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
-   "zh": "问：育儿假与职业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：育儿假与职业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "If parental leave and careers become more important in the future, what skills and qualities will people need to develop in the next ten years? — In addition, parental leave and career can strengthen the community if people meet across borders and learn to understand each other's experiences, needs and dreams in life."
   },
   {
    "prompt_sv": "Hur kan vi diskutera representation i medier med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
    "model_sv": "Trots att alla inte kan få exakt vad de önskar kring representation i medier, kan processen ändå upplevas som rättvis om den är öppen.",
-   "zh": "问：媒体代表关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：媒体代表关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "How can we discuss representation in the media with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — Although not everyone can get exactly what they want in terms of representation in the media, the process can still be perceived as fair if it is open."
   },
   {
    "prompt_sv": "Vad är det starkaste argumentet för idrott och jämställdhet, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
    "model_sv": "Till exempel kan tydlig information om idrott och jämställdhet minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
-   "zh": "问：如何改善体育平等而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善体育平等而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "What is the strongest argument for sports and equality, what is the strongest argument against, and which weighs the most for you personally? — For example, clear information about sports and gender equality can reduce anxiety and misunderstandings, especially when people are allowed to ask questions and influence decisions in time."
   },
   {
    "prompt_sv": "På vilket sätt hänger våld mot kvinnor ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
    "model_sv": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att våld mot kvinnor ska utvecklas på ett hållbart och mänskligt sätt framöver.",
-   "zh": "问：研究对针对女性暴力有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对针对女性暴力有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "In what way is violence against women connected to democracy and trust, and why can small decisions have big consequences for society? — In summary, it takes both political courage and everyday commitment for violence against women to develop in a sustainable and humane way going forward."
   },
   {
    "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller utbildning för flickor globalt och andra viktiga behov?",
    "model_sv": "Eftersom resurserna är begränsade måste vi prioritera utbildning för flickor globalt där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
-   "zh": "问：全球女孩教育如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：全球女孩教育如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "How should municipalities prioritize when money and personnel are not enough for everything, especially when it comes to education for girls globally and other important needs? — Because resources are limited, we must prioritize education for girls globally where the needs are greatest, but no group must be completely forgotten in the planning."
   },
   {
    "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå könsroller i reklam bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
    "model_sv": "Jag tycker att könsroller i reklam ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
-   "zh": "问：若你决定广告性别角色会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定广告性别角色会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "What experiences from other countries can help us understand gender roles in advertising better, and what needs to be adapted to Swedish conditions and traditions? — I think that gender roles in advertising should be judged by results, not by nice words, therefore follow-up is needed that all citizens can read and understand."
   },
   {
    "prompt_sv": "Är rättvisa i domstolar mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
    "model_sv": "Däremot är det farligt att tro att en enda lösning passar för rättvisa i domstolar överallt, eftersom platser och människor skiljer sig mycket åt.",
-   "zh": "问：为何法院公正引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何法院公正引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "Is justice in courts mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — However, it is dangerous to think that a single solution fits justice in courts everywhere, because places and people differ greatly."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Däremot bör vi inte låta rädsla styra debatten om kvinnor i ledande positioner, eftersom rädsla ofta leder till enkla svar på svåra samhällsfrågor.",
    "zh": "问：如何看待女性领导的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 36.23
+   "end": 36.23,
+   "en": "How can school and working life prepare people for women in leadership positions, so that more people feel involved instead of worried about the future? — However, we should not let fear rule the debate about women in leadership positions, because fear often leads to simple answers to difficult social issues."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför föreslår jag att vi börjar med små försök kring män i vårdyrken, jämför resultaten öppet och sedan beslutar om större förändringar tillsammans.",
    "zh": "问：男性护理职业如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 72.33
+   "end": 72.33,
+   "en": "Is it fair that everyone pays the same for men in the health care professions, or should costs be distributed according to income, need and actual use? — Therefore, I suggest that we start with small trials around men in the healthcare professions, compare the results openly, and then decide on major changes together."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan har individen ett eget ansvar för lönegap mellan könen, men samhället måste göra det lätt att välja rätt i vardagen.",
    "zh": "问：性别工资差是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 106.25
+   "end": 106.25,
+   "en": "What role does the media play in the image of the gender pay gap, and how can we as readers vet claims before sharing them? — On the other hand, the individual has their own responsibility for the gender pay gap, but society must make it easy to make the right choice in everyday life."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom kan föräldraledighet och karriär stärka gemenskapen om människor möts över gränser och lär sig förstå varandras erfarenheter, behov och drömmar i livet.",
    "zh": "问：育儿假与职业的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 147.12
+   "end": 147.12,
+   "en": "If parental leave and careers become more important in the future, what skills and qualities will people need to develop in the next ten years? — In addition, parental leave and career can strengthen the community if people meet across borders and learn to understand each other's experiences, needs and dreams in life."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att alla inte kan få exakt vad de önskar kring representation i medier, kan processen ändå upplevas som rättvis om den är öppen.",
    "zh": "问：媒体代表关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 181.96
+   "end": 181.96,
+   "en": "How can we discuss representation in the media with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — Although not everyone can get exactly what they want in terms of representation in the media, the process can still be perceived as fair if it is open."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan tydlig information om idrott och jämställdhet minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
    "zh": "问：如何改善体育平等而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 218.97
+   "end": 218.97,
+   "en": "What is the strongest argument for sports and equality, what is the strongest argument against, and which weighs the most for you personally? — For example, clear information about sports and gender equality can reduce anxiety and misunderstandings, especially when people are allowed to ask questions and influence decisions in time."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att våld mot kvinnor ska utvecklas på ett hållbart och mänskligt sätt framöver.",
    "zh": "问：研究对针对女性暴力有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 253.48
+   "end": 253.48,
+   "en": "In what way is violence against women connected to democracy and trust, and why can small decisions have big consequences for society? — In summary, it takes both political courage and everyday commitment for violence against women to develop in a sustainable and humane way going forward."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom resurserna är begränsade måste vi prioritera utbildning för flickor globalt där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
    "zh": "问：全球女孩教育如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 291.06
+   "end": 291.06,
+   "en": "How should municipalities prioritize when money and personnel are not enough for everything, especially when it comes to education for girls globally and other important needs? — Because resources are limited, we must prioritize education for girls globally where the needs are greatest, but no group must be completely forgotten in the planning."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att könsroller i reklam ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
    "zh": "问：若你决定广告性别角色会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 328.37
+   "end": 328.37,
+   "en": "What experiences from other countries can help us understand gender roles in advertising better, and what needs to be adapted to Swedish conditions and traditions? — I think that gender roles in advertising should be judged by results, not by nice words, therefore follow-up is needed that all citizens can read and understand."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Däremot är det farligt att tro att en enda lösning passar för rättvisa i domstolar överallt, eftersom platser och människor skiljer sig mycket åt.",
    "zh": "问：为何法院公正引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 366.24
+   "end": 366.24,
+   "en": "Is justice in courts mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — However, it is dangerous to think that a single solution fits justice in courts everywhere, because places and people differ greatly."
   }
  ]
 }

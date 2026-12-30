@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.68,"end":13.83,"orig_text":"Ge aldrig din BankID-kod till någon annan.","answer_text":"Ge aldrig din BankID-kod till någon annan.","zh":"绝不要把 BankID 密码给任何人。","speaker":"prompt","direction":"sv->sv"},{"start":15.33,"answer_start":24.26,"end":28.27,"orig_text":"Banken ringer aldrig och ber om din kod.","answer_text":"Banken ringer aldrig och ber om din kod.","zh":"银行绝不会打电话索要密码。","speaker":"prompt","direction":"sv->sv"},{"start":29.77,"answer_start":38.87,"end":42.95,"orig_text":"Ring 112 om det är fara för liv.","answer_text":"Ring 112 om det är fara för liv.","zh":"危及生命打112。","speaker":"prompt","direction":"sv->sv"},{"start":44.45,"answer_start":55.05,"end":59.75,"orig_text":"Ring 1177 om du behöver råd om vård.","answer_text":"Ring 1177 om du behöver råd om vård.","zh":"需要医疗建议打1177。","speaker":"prompt","direction":"sv->sv"},{"start":61.25,"answer_start":69.6,"end":73.23,"orig_text":"Spärra kortet direkt om du tappar det.","answer_text":"Spärra kortet direkt om du tappar det.","zh":"卡丢了马上冻结。","speaker":"prompt","direction":"sv->sv"},{"start":74.73,"answer_start":84.06,"end":88.16,"orig_text":"Klicka inte på länkar i okända sms.","answer_text":"Klicka inte på länkar i okända sms.","zh":"不要点陌生短信链接。","speaker":"prompt","direction":"sv->sv"},{"start":89.66,"answer_start":99.63,"end":104.12,"orig_text":"Mitt nya lösenord har tolv tecken och siffror.","answer_text":"Mitt nya lösenord har tolv tecken och siffror.","zh":"我的新密码有十二个字符和数字。","speaker":"prompt","direction":"sv->sv"},{"start":105.62,"answer_start":115.58,"end":119.86,"orig_text":"Mötet med banken är på fredag klockan fjorton.","answer_text":"Mötet med banken är på fredag klockan fjorton.","zh":"与银行的会面是周五14点。","speaker":"prompt","direction":"sv->sv"},{"start":121.36,"answer_start":131.09,"end":135.41,"orig_text":"Kontrollera alltid avsändaren innan du svarar.","answer_text":"Kontrollera alltid avsändaren innan du svarar.","zh":"回复前总是检查发件人。","speaker":"prompt","direction":"sv->sv"},{"start":136.91,"answer_start":147.63,"end":152.35,"orig_text":"Polisanmälan kan göras på nätet eller via telefon.","answer_text":"Polisanmälan kan göras på nätet eller via telefon.","zh":"报警可网上或电话进行。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-71-dictation",
+ "episode": 71,
+ "mode": "dictation",
+ "title_zh": "听写：安全、号码与重要提醒",
+ "title_sv": "Säkerhet och viktiga nummer",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-71-dictation.mp3",
+ "duration": 154.32,
+ "turns": [
+  {
+   "prompt_sv": "Ge aldrig din BankID-kod till någon annan.",
+   "model_sv": "Ge aldrig din BankID-kod till någon annan.",
+   "zh": "绝不要把 BankID 密码给任何人。",
+   "en": "Never give your BankID code to anyone else."
+  },
+  {
+   "prompt_sv": "Banken ringer aldrig och ber om din kod.",
+   "model_sv": "Banken ringer aldrig och ber om din kod.",
+   "zh": "银行绝不会打电话索要密码。",
+   "en": "The bank never calls and asks for your code."
+  },
+  {
+   "prompt_sv": "Ring 112 om det är fara för liv.",
+   "model_sv": "Ring 112 om det är fara för liv.",
+   "zh": "危及生命打112。",
+   "en": "Call 112 if life is in danger."
+  },
+  {
+   "prompt_sv": "Ring 1177 om du behöver råd om vård.",
+   "model_sv": "Ring 1177 om du behöver råd om vård.",
+   "zh": "需要医疗建议打1177。",
+   "en": "Call 1177 if you need advice on care."
+  },
+  {
+   "prompt_sv": "Spärra kortet direkt om du tappar det.",
+   "model_sv": "Spärra kortet direkt om du tappar det.",
+   "zh": "卡丢了马上冻结。",
+   "en": "Block the card immediately if you lose it."
+  },
+  {
+   "prompt_sv": "Klicka inte på länkar i okända sms.",
+   "model_sv": "Klicka inte på länkar i okända sms.",
+   "zh": "不要点陌生短信链接。",
+   "en": "Do not click on links in unknown text messages."
+  },
+  {
+   "prompt_sv": "Mitt nya lösenord har tolv tecken och siffror.",
+   "model_sv": "Mitt nya lösenord har tolv tecken och siffror.",
+   "zh": "我的新密码有十二个字符和数字。",
+   "en": "My new password has twelve characters and numbers."
+  },
+  {
+   "prompt_sv": "Mötet med banken är på fredag klockan fjorton.",
+   "model_sv": "Mötet med banken är på fredag klockan fjorton.",
+   "zh": "与银行的会面是周五14点。",
+   "en": "The meeting with the bank is on Friday at four o'clock."
+  },
+  {
+   "prompt_sv": "Kontrollera alltid avsändaren innan du svarar.",
+   "model_sv": "Kontrollera alltid avsändaren innan du svarar.",
+   "zh": "回复前总是检查发件人。",
+   "en": "Always check the sender before replying."
+  },
+  {
+   "prompt_sv": "Polisanmälan kan göras på nätet eller via telefon.",
+   "model_sv": "Polisanmälan kan göras på nätet eller via telefon.",
+   "zh": "报警可网上或电话进行。",
+   "en": "The police report can be made online or by phone."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ge aldrig din BankID-kod till någon annan.",
+   "answer_start": 9.68,
+   "answer_lang": "sv",
+   "answer_text": "Ge aldrig din BankID-kod till någon annan.",
+   "zh": "绝不要把 BankID 密码给任何人。",
+   "end": 13.83,
+   "en": "Never give your BankID code to anyone else."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.33,
+   "orig_lang": "sv",
+   "orig_text": "Banken ringer aldrig och ber om din kod.",
+   "answer_start": 24.26,
+   "answer_lang": "sv",
+   "answer_text": "Banken ringer aldrig och ber om din kod.",
+   "zh": "银行绝不会打电话索要密码。",
+   "end": 28.27,
+   "en": "The bank never calls and asks for your code."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.77,
+   "orig_lang": "sv",
+   "orig_text": "Ring 112 om det är fara för liv.",
+   "answer_start": 38.87,
+   "answer_lang": "sv",
+   "answer_text": "Ring 112 om det är fara för liv.",
+   "zh": "危及生命打112。",
+   "end": 42.95,
+   "en": "Call 112 if life is in danger."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.45,
+   "orig_lang": "sv",
+   "orig_text": "Ring 1177 om du behöver råd om vård.",
+   "answer_start": 55.05,
+   "answer_lang": "sv",
+   "answer_text": "Ring 1177 om du behöver råd om vård.",
+   "zh": "需要医疗建议打1177。",
+   "end": 59.75,
+   "en": "Call 1177 if you need advice on care."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.25,
+   "orig_lang": "sv",
+   "orig_text": "Spärra kortet direkt om du tappar det.",
+   "answer_start": 69.6,
+   "answer_lang": "sv",
+   "answer_text": "Spärra kortet direkt om du tappar det.",
+   "zh": "卡丢了马上冻结。",
+   "end": 73.23,
+   "en": "Block the card immediately if you lose it."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.73,
+   "orig_lang": "sv",
+   "orig_text": "Klicka inte på länkar i okända sms.",
+   "answer_start": 84.06,
+   "answer_lang": "sv",
+   "answer_text": "Klicka inte på länkar i okända sms.",
+   "zh": "不要点陌生短信链接。",
+   "end": 88.16,
+   "en": "Do not click on links in unknown text messages."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.66,
+   "orig_lang": "sv",
+   "orig_text": "Mitt nya lösenord har tolv tecken och siffror.",
+   "answer_start": 99.63,
+   "answer_lang": "sv",
+   "answer_text": "Mitt nya lösenord har tolv tecken och siffror.",
+   "zh": "我的新密码有十二个字符和数字。",
+   "end": 104.12,
+   "en": "My new password has twelve characters and numbers."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 105.62,
+   "orig_lang": "sv",
+   "orig_text": "Mötet med banken är på fredag klockan fjorton.",
+   "answer_start": 115.58,
+   "answer_lang": "sv",
+   "answer_text": "Mötet med banken är på fredag klockan fjorton.",
+   "zh": "与银行的会面是周五14点。",
+   "end": 119.86,
+   "en": "The meeting with the bank is on Friday at four o'clock."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 121.36,
+   "orig_lang": "sv",
+   "orig_text": "Kontrollera alltid avsändaren innan du svarar.",
+   "answer_start": 131.09,
+   "answer_lang": "sv",
+   "answer_text": "Kontrollera alltid avsändaren innan du svarar.",
+   "zh": "回复前总是检查发件人。",
+   "end": 135.41,
+   "en": "Always check the sender before replying."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.91,
+   "orig_lang": "sv",
+   "orig_text": "Polisanmälan kan göras på nätet eller via telefon.",
+   "answer_start": 147.63,
+   "answer_lang": "sv",
+   "answer_text": "Polisanmälan kan göras på nätet eller via telefon.",
+   "zh": "报警可网上或电话进行。",
+   "end": 152.35,
+   "en": "The police report can be made online or by phone."
+  }
+ ]
+}

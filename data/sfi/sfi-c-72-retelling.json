@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Sara tycker om att träna. Hon springer i parken på måndagar.",
    "model_sv": "Sara springer i parken på måndagar.",
-   "zh": "Sara喜欢锻炼，周一在公园跑步。"
+   "zh": "Sara喜欢锻炼，周一在公园跑步。",
+   "en": "Sara likes to exercise. She runs in the park on Mondays."
   },
   {
    "prompt_sv": "På tisdagar simmar hon i simhallen efter skolan.",
    "model_sv": "På tisdagar simmar hon efter skolan.",
-   "zh": "周二她放学后在游泳馆游泳。"
+   "zh": "周二她放学后在游泳馆游泳。",
+   "en": "On Tuesdays, she swims in the swimming pool after school."
   },
   {
    "prompt_sv": "På onsdagar läser hon en svensk bok från biblioteket.",
    "model_sv": "På onsdagar läser hon en svensk bok.",
-   "zh": "周三她读一本图书馆的瑞典语书。"
+   "zh": "周三她读一本图书馆的瑞典语书。",
+   "en": "On Wednesdays, she reads a Swedish book from the library."
   },
   {
    "prompt_sv": "På torsdagar går hon på gym med sin vän Anna.",
    "model_sv": "På torsdagar går hon på gym med Anna.",
-   "zh": "周四她和朋友Anna去健身房。"
+   "zh": "周四她和朋友Anna去健身房。",
+   "en": "On Thursdays, she goes to the gym with her friend Anna."
   },
   {
    "prompt_sv": "På fredagar lagar hon god mat hemma och lyssnar på musik.",
    "model_sv": "På fredagar lagar hon mat och lyssnar på musik.",
-   "zh": "周五她在家做好吃的，听音乐。"
+   "zh": "周五她在家做好吃的，听音乐。",
+   "en": "On Fridays, she cooks good food at home and listens to music."
   },
   {
    "prompt_sv": "På lördagar cyklar hon till sjön med sin familj.",
    "model_sv": "På lördagar cyklar hon till sjön med familjen.",
-   "zh": "周六她和家人骑车去湖边。"
+   "zh": "周六她和家人骑车去湖边。",
+   "en": "On Saturdays, she cycles to the lake with her family."
   },
   {
    "prompt_sv": "På söndagar spelar hon fotboll eller promenerar i skogen.",
    "model_sv": "På söndagar spelar hon fotboll eller promenerar.",
-   "zh": "周日她踢足球或在森林散步。"
+   "zh": "周日她踢足球或在森林散步。",
+   "en": "On Sundays she plays football or walks in the forest."
   },
   {
    "prompt_sv": "Sara sparar pengar varje månad. Hon vill köpa en ny cykel.",
    "model_sv": "Hon sparar pengar till en ny cykel.",
-   "zh": "Sara每月存钱，想买新自行车。"
+   "zh": "Sara每月存钱，想买新自行车。",
+   "en": "Sara saves money every month. She wants to buy a new bicycle."
   },
   {
    "prompt_sv": "Cykeln kostar två tusen kronor. Den är inte billig.",
    "model_sv": "Cykeln kostar två tusen kronor.",
-   "zh": "自行车2000克朗，不便宜。"
+   "zh": "自行车2000克朗，不便宜。",
+   "en": "The bike costs two thousand kroner. It is not cheap."
   },
   {
    "prompt_sv": "Sara är glad. Hon har roliga intressen och mår bra.",
    "model_sv": "Sara är glad och mår bra.",
-   "zh": "Sara很开心，有有趣的爱好，身体也好。"
+   "zh": "Sara很开心，有有趣的爱好，身体也好。",
+   "en": "Sara is happy. She has fun interests and is doing well."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara springer i parken på måndagar.",
    "zh": "Sara喜欢锻炼，周一在公园跑步。",
-   "end": 23.93
+   "end": 23.93,
+   "en": "Sara likes to exercise. She runs in the park on Mondays."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "På tisdagar simmar hon efter skolan.",
    "zh": "周二她放学后在游泳馆游泳。",
-   "end": 43.37
+   "end": 43.37,
+   "en": "On Tuesdays, she swims in the swimming pool after school."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "På onsdagar läser hon en svensk bok.",
    "zh": "周三她读一本图书馆的瑞典语书。",
-   "end": 64.57
+   "end": 64.57,
+   "en": "On Wednesdays, she reads a Swedish book from the library."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "På torsdagar går hon på gym med Anna.",
    "zh": "周四她和朋友Anna去健身房。",
-   "end": 81.92
+   "end": 81.92,
+   "en": "On Thursdays, she goes to the gym with her friend Anna."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "På fredagar lagar hon mat och lyssnar på musik.",
    "zh": "周五她在家做好吃的，听音乐。",
-   "end": 103.77
+   "end": 103.77,
+   "en": "On Fridays, she cooks good food at home and listens to music."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "På lördagar cyklar hon till sjön med familjen.",
    "zh": "周六她和家人骑车去湖边。",
-   "end": 122.15
+   "end": 122.15,
+   "en": "On Saturdays, she cycles to the lake with her family."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "På söndagar spelar hon fotboll eller promenerar.",
    "zh": "周日她踢足球或在森林散步。",
-   "end": 143.9
+   "end": 143.9,
+   "en": "On Sundays she plays football or walks in the forest."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon sparar pengar till en ny cykel.",
    "zh": "Sara每月存钱，想买新自行车。",
-   "end": 169.32
+   "end": 169.32,
+   "en": "Sara saves money every month. She wants to buy a new bicycle."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Cykeln kostar två tusen kronor.",
    "zh": "自行车2000克朗，不便宜。",
-   "end": 194.49
+   "end": 194.49,
+   "en": "The bike costs two thousand kroner. It is not cheap."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara är glad och mår bra.",
    "zh": "Sara很开心，有有趣的爱好，身体也好。",
-   "end": 217.63
+   "end": 217.63,
+   "en": "Sara is happy. She has fun interests and is doing well."
   }
  ]
 }

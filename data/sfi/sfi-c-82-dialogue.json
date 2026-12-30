@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.09,"end":15.3,"orig_text":"Ska man ha mobilen i klassrummet?","answer_text":"Jag tycker inte det. Mobilen stör när läraren pratar.","zh":"课堂应带手机吗？—我觉得不应，老师讲话时会干扰。","speaker":"prompt","direction":"sv->sv"},{"start":16.8,"answer_start":25.76,"end":31.4,"orig_text":"Vad tycker du om att cykla till jobbet?","answer_text":"Jag tycker att det är bra. Det är billigt och bra för hälsan.","zh":"骑车上班怎么样？—我觉得好，便宜健康。","speaker":"prompt","direction":"sv->sv"},{"start":32.9,"answer_start":41.79,"end":47.65,"orig_text":"Är det viktigt att äta grönsaker?","answer_text":"Ja, jag tycker det. Grönsaker är bra för kroppen.","zh":"吃蔬菜重要吗？—重要，对身体好。","speaker":"prompt","direction":"sv->sv"},{"start":49.15,"answer_start":57.72,"end":61.85,"orig_text":"Ska man köpa begagnade kläder?","answer_text":"Jag tycker att det är bra för miljön och plånboken.","zh":"应买二手衣服吗？—对环境和钱包都好。","speaker":"prompt","direction":"sv->sv"},{"start":63.35,"answer_start":71.85,"end":76.65,"orig_text":"Vad tycker du om sociala medier?","answer_text":"Jag tycker att de är roliga, men man ska inte använda dem för mycket.","zh":"你怎么看社交媒体？—有趣，但不要用太多。","speaker":"prompt","direction":"sv->sv"},{"start":78.15,"answer_start":86.46,"end":92.87,"orig_text":"Är promenader bra träning?","answer_text":"Ja, jag tycker det. En promenad varje dag är bra för hälsan.","zh":"散步是好锻炼吗？—是，每天散步有益健康。","speaker":"prompt","direction":"sv->sv"},{"start":94.37,"answer_start":102.68,"end":108.63,"orig_text":"Ska staden ha fler bussar?","answer_text":"Ja, jag tycker det. Då behöver färre människor köra bil.","zh":"城市应有更多公交吗？—应该，这样少开车。","speaker":"prompt","direction":"sv->sv"},{"start":110.13,"answer_start":118.5,"end":123.3,"orig_text":"Tycker du om att handla på nätet?","answer_text":"Jag tycker att det är bekvämt, men jag vill se varan först ibland.","zh":"你喜欢网购吗？—方便，但有时想先看实物。","speaker":"prompt","direction":"sv->sv"},{"start":124.8,"answer_start":133.24,"end":139.34,"orig_text":"Är det bra att sova åtta timmar?","answer_text":"Ja, jag tycker det. Man mår bättre och orkar mer på dagen.","zh":"睡8小时好吗？—好，感觉更好白天有精力。","speaker":"prompt","direction":"sv->sv"},{"start":140.84,"answer_start":148.63,"end":153.74,"orig_text":"Ska man äta mindre kött?","answer_text":"Jag tycker att man kan äta kött ibland, men mer grönsaker är bra.","zh":"应少吃肉吗？—可以偶尔吃，多吃蔬菜好。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-82-dialogue",
+ "episode": 82,
+ "mode": "dialogue",
+ "title_zh": "观点：我 tycker·手机、健康与 miljö",
+ "title_sv": "Jag tycker: mobil, hälsa och miljö",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-82-dialogue.mp3",
+ "duration": 155.71,
+ "turns": [
+  {
+   "prompt_sv": "Ska man ha mobilen i klassrummet?",
+   "model_sv": "Jag tycker inte det. Mobilen stör när läraren pratar.",
+   "zh": "课堂应带手机吗？—我觉得不应，老师讲话时会干扰。",
+   "en": "Should you have a cell phone in the classroom? — I don't think so. The mobile phone interferes when the teacher is talking."
+  },
+  {
+   "prompt_sv": "Vad tycker du om att cykla till jobbet?",
+   "model_sv": "Jag tycker att det är bra. Det är billigt och bra för hälsan.",
+   "zh": "骑车上班怎么样？—我觉得好，便宜健康。",
+   "en": "What do you think about cycling to work? — I think it's good. It is cheap and good for health."
+  },
+  {
+   "prompt_sv": "Är det viktigt att äta grönsaker?",
+   "model_sv": "Ja, jag tycker det. Grönsaker är bra för kroppen.",
+   "zh": "吃蔬菜重要吗？—重要，对身体好。",
+   "en": "Is it important to eat vegetables? — Yes, I think so. Vegetables are good for the body."
+  },
+  {
+   "prompt_sv": "Ska man köpa begagnade kläder?",
+   "model_sv": "Jag tycker att det är bra för miljön och plånboken.",
+   "zh": "应买二手衣服吗？—对环境和钱包都好。",
+   "en": "Should you buy used clothes? — I think it's good for the environment and the wallet."
+  },
+  {
+   "prompt_sv": "Vad tycker du om sociala medier?",
+   "model_sv": "Jag tycker att de är roliga, men man ska inte använda dem för mycket.",
+   "zh": "你怎么看社交媒体？—有趣，但不要用太多。",
+   "en": "What do you think about social media? — I think they're fun, but you shouldn't overuse them."
+  },
+  {
+   "prompt_sv": "Är promenader bra träning?",
+   "model_sv": "Ja, jag tycker det. En promenad varje dag är bra för hälsan.",
+   "zh": "散步是好锻炼吗？—是，每天散步有益健康。",
+   "en": "Is walking good exercise? — Yes, I think so. A walk every day is good for health."
+  },
+  {
+   "prompt_sv": "Ska staden ha fler bussar?",
+   "model_sv": "Ja, jag tycker det. Då behöver färre människor köra bil.",
+   "zh": "城市应有更多公交吗？—应该，这样少开车。",
+   "en": "Should the city have more buses? — Yes, I think so. Then fewer people need to drive."
+  },
+  {
+   "prompt_sv": "Tycker du om att handla på nätet?",
+   "model_sv": "Jag tycker att det är bekvämt, men jag vill se varan först ibland.",
+   "zh": "你喜欢网购吗？—方便，但有时想先看实物。",
+   "en": "Do you enjoy shopping online? — I find it convenient, but I want to see the item first sometimes."
+  },
+  {
+   "prompt_sv": "Är det bra att sova åtta timmar?",
+   "model_sv": "Ja, jag tycker det. Man mår bättre och orkar mer på dagen.",
+   "zh": "睡8小时好吗？—好，感觉更好白天有精力。",
+   "en": "Is it good to sleep eight hours? — Yes, I think so. You feel better and have more energy during the day."
+  },
+  {
+   "prompt_sv": "Ska man äta mindre kött?",
+   "model_sv": "Jag tycker att man kan äta kött ibland, men mer grönsaker är bra.",
+   "zh": "应少吃肉吗？—可以偶尔吃，多吃蔬菜好。",
+   "en": "Should you eat less meat? — I think you can eat meat sometimes, but more vegetables are good."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ska man ha mobilen i klassrummet?",
+   "answer_start": 9.09,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker inte det. Mobilen stör när läraren pratar.",
+   "zh": "课堂应带手机吗？—我觉得不应，老师讲话时会干扰。",
+   "end": 15.3,
+   "en": "Should you have a cell phone in the classroom? — I don't think so. The mobile phone interferes when the teacher is talking."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.8,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om att cykla till jobbet?",
+   "answer_start": 25.76,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är bra. Det är billigt och bra för hälsan.",
+   "zh": "骑车上班怎么样？—我觉得好，便宜健康。",
+   "end": 31.4,
+   "en": "What do you think about cycling to work? — I think it's good. It is cheap and good for health."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 32.9,
+   "orig_lang": "sv",
+   "orig_text": "Är det viktigt att äta grönsaker?",
+   "answer_start": 41.79,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker det. Grönsaker är bra för kroppen.",
+   "zh": "吃蔬菜重要吗？—重要，对身体好。",
+   "end": 47.65,
+   "en": "Is it important to eat vegetables? — Yes, I think so. Vegetables are good for the body."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.15,
+   "orig_lang": "sv",
+   "orig_text": "Ska man köpa begagnade kläder?",
+   "answer_start": 57.72,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är bra för miljön och plånboken.",
+   "zh": "应买二手衣服吗？—对环境和钱包都好。",
+   "end": 61.85,
+   "en": "Should you buy used clothes? — I think it's good for the environment and the wallet."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.35,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om sociala medier?",
+   "answer_start": 71.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att de är roliga, men man ska inte använda dem för mycket.",
+   "zh": "你怎么看社交媒体？—有趣，但不要用太多。",
+   "end": 76.65,
+   "en": "What do you think about social media? — I think they're fun, but you shouldn't overuse them."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 78.15,
+   "orig_lang": "sv",
+   "orig_text": "Är promenader bra träning?",
+   "answer_start": 86.46,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker det. En promenad varje dag är bra för hälsan.",
+   "zh": "散步是好锻炼吗？—是，每天散步有益健康。",
+   "end": 92.87,
+   "en": "Is walking good exercise? — Yes, I think so. A walk every day is good for health."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 94.37,
+   "orig_lang": "sv",
+   "orig_text": "Ska staden ha fler bussar?",
+   "answer_start": 102.68,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker det. Då behöver färre människor köra bil.",
+   "zh": "城市应有更多公交吗？—应该，这样少开车。",
+   "end": 108.63,
+   "en": "Should the city have more buses? — Yes, I think so. Then fewer people need to drive."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.13,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du om att handla på nätet?",
+   "answer_start": 118.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är bekvämt, men jag vill se varan först ibland.",
+   "zh": "你喜欢网购吗？—方便，但有时想先看实物。",
+   "end": 123.3,
+   "en": "Do you enjoy shopping online? — I find it convenient, but I want to see the item first sometimes."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 124.8,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att sova åtta timmar?",
+   "answer_start": 133.24,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker det. Man mår bättre och orkar mer på dagen.",
+   "zh": "睡8小时好吗？—好，感觉更好白天有精力。",
+   "end": 139.34,
+   "en": "Is it good to sleep eight hours? — Yes, I think so. You feel better and have more energy during the day."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.84,
+   "orig_lang": "sv",
+   "orig_text": "Ska man äta mindre kött?",
+   "answer_start": 148.63,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att man kan äta kött ibland, men mer grönsaker är bra.",
+   "zh": "应少吃肉吗？—可以偶尔吃，多吃蔬菜好。",
+   "end": 153.74,
+   "en": "Should you eat less meat? — I think you can eat meat sometimes, but more vegetables are good."
+  }
+ ]
+}

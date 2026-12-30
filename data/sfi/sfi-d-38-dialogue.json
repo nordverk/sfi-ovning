@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":13.3,"end":18.39,"orig_text":"Hej, jag ska hämta ut medicin som läkaren har skrivit ut.","answer_text":"Hej! Kan jag få se din legitimation, tack?","zh":"你好，我来取医生开的药。—你好！请出示身份证件。","speaker":"prompt","direction":"sv->sv"},{"start":19.89,"answer_start":32.73,"end":37.65,"orig_text":"Varsågod. Hur ska jag ta medicinen?","answer_text":"Ta en tablett på morgonen och en på kvällen, i sju dagar.","zh":"给你。药怎么吃？—早晚各一片，吃七天。","speaker":"prompt","direction":"sv->sv"},{"start":39.15,"answer_start":47.92,"end":52.36,"orig_text":"Ska jag ta den tillsammans med mat?","answer_text":"Ja, det är bäst att ta den efter frukost och middag.","zh":"要随餐吃吗？—是的，最好早餐和晚餐后吃。","speaker":"prompt","direction":"sv->sv"},{"start":53.86,"answer_start":64.24,"end":69.14,"orig_text":"Vad händer om jag glömmer en tablett en dag?","answer_text":"Ta den när du kommer ihåg, men ta aldrig dubbel dos.","zh":"如果某天忘吃怎么办？—想起来就吃，但绝不要吃双倍剂量。","speaker":"prompt","direction":"sv->sv"},{"start":70.64,"answer_start":80.63,"end":85.84,"orig_text":"Kan medicinen göra mig trött eller yr?","answer_text":"Vissa blir lite trötta i början, så var försiktig när du kör bil.","zh":"这药会让我困或头晕吗？—有些人初期会累，开车要小心。","speaker":"prompt","direction":"sv->sv"},{"start":87.34,"answer_start":98.3,"end":105.43,"orig_text":"Jag behöver också något mot hosta till min dotter.","answer_text":"Hur gammal är hon? Den här hostmedicinen passar barn över sex år.","zh":"我还要给女儿买止咳药。—她几岁？这种适合六岁以上儿童。","speaker":"prompt","direction":"sv->sv"},{"start":106.93,"answer_start":122.43,"end":127.59,"orig_text":"Hon är åtta år. Finns det något billigare alternativ?","answer_text":"Ja, det finns ett annat märke med samma innehåll som kostar mindre.","zh":"她八岁。有便宜些的选择吗？—有，成分相同的另一品牌更便宜。","speaker":"prompt","direction":"sv->sv"},{"start":129.09,"answer_start":145.96,"end":151.33,"orig_text":"Då tar jag den billigare. Går medicinen på högkostnadsskyddet?","answer_text":"Ja, en del av kostnaden räknas in i högkostnadsskyddet.","zh":"那要便宜的。这药算在费用上限保护里吗？—是的，部分费用计入。","speaker":"prompt","direction":"sv->sv"},{"start":152.83,"answer_start":164.32,"end":169.84,"orig_text":"Hur länge gäller receptet om jag behöver mer senare?","answer_text":"Receptet gäller i ett år, och du har två uttag kvar.","zh":"以后还需要的话处方有效多久？—有效一年，你还能取两次。","speaker":"prompt","direction":"sv->sv"},{"start":171.34,"answer_start":184.18,"end":190.59,"orig_text":"Tack så mycket! Då betalar jag med kort.","answer_text":"Varsågod, och krya på dig! Spara kvittot om du behöver det.","zh":"非常感谢！我刷卡。—不客气，祝康复！小票请保存。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-38-dialogue",
+ "episode": 38,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在药房取药",
+ "title_sv": "På apoteket",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-38-dialogue.mp3",
+ "duration": 192.56,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag ska hämta ut medicin som läkaren har skrivit ut.",
+   "model_sv": "Hej! Kan jag få se din legitimation, tack?",
+   "zh": "你好，我来取医生开的药。—你好！请出示身份证件。",
+   "en": "Hi, I'm going to pick up medicine that the doctor has prescribed. — Hello! Can I see your ID, please?"
+  },
+  {
+   "prompt_sv": "Varsågod. Hur ska jag ta medicinen?",
+   "model_sv": "Ta en tablett på morgonen och en på kvällen, i sju dagar.",
+   "zh": "给你。药怎么吃？—早晚各一片，吃七天。",
+   "en": "Go ahead. How should I take the medicine? — Take one tablet in the morning and one in the evening, for seven days."
+  },
+  {
+   "prompt_sv": "Ska jag ta den tillsammans med mat?",
+   "model_sv": "Ja, det är bäst att ta den efter frukost och middag.",
+   "zh": "要随餐吃吗？—是的，最好早餐和晚餐后吃。",
+   "en": "Should I take it with food? — Yes, it is best to take it after breakfast and dinner."
+  },
+  {
+   "prompt_sv": "Vad händer om jag glömmer en tablett en dag?",
+   "model_sv": "Ta den när du kommer ihåg, men ta aldrig dubbel dos.",
+   "zh": "如果某天忘吃怎么办？—想起来就吃，但绝不要吃双倍剂量。",
+   "en": "What happens if I forget a tablet one day? — Take it when you remember, but never take a double dose."
+  },
+  {
+   "prompt_sv": "Kan medicinen göra mig trött eller yr?",
+   "model_sv": "Vissa blir lite trötta i början, så var försiktig när du kör bil.",
+   "zh": "这药会让我困或头晕吗？—有些人初期会累，开车要小心。",
+   "en": "Can the medicine make me tired or dizzy? — Some people get a little tired at first, so be careful when driving."
+  },
+  {
+   "prompt_sv": "Jag behöver också något mot hosta till min dotter.",
+   "model_sv": "Hur gammal är hon? Den här hostmedicinen passar barn över sex år.",
+   "zh": "我还要给女儿买止咳药。—她几岁？这种适合六岁以上儿童。",
+   "en": "I also need something for my daughter's cough. — How old is she? This cough medicine is suitable for children over six years of age."
+  },
+  {
+   "prompt_sv": "Hon är åtta år. Finns det något billigare alternativ?",
+   "model_sv": "Ja, det finns ett annat märke med samma innehåll som kostar mindre.",
+   "zh": "她八岁。有便宜些的选择吗？—有，成分相同的另一品牌更便宜。",
+   "en": "She is eight years old. Is there a cheaper alternative? — Yes, there is another brand with the same content that costs less."
+  },
+  {
+   "prompt_sv": "Då tar jag den billigare. Går medicinen på högkostnadsskyddet?",
+   "model_sv": "Ja, en del av kostnaden räknas in i högkostnadsskyddet.",
+   "zh": "那要便宜的。这药算在费用上限保护里吗？—是的，部分费用计入。",
+   "en": "Then I'll take it cheaper. Does the medicine go on the high-cost cover? — Yes, part of the cost is included in the high cost protection."
+  },
+  {
+   "prompt_sv": "Hur länge gäller receptet om jag behöver mer senare?",
+   "model_sv": "Receptet gäller i ett år, och du har två uttag kvar.",
+   "zh": "以后还需要的话处方有效多久？—有效一年，你还能取两次。",
+   "en": "How long is the prescription valid if I need more later? — The prescription is valid for one year, and you have two withdrawals left."
+  },
+  {
+   "prompt_sv": "Tack så mycket! Då betalar jag med kort.",
+   "model_sv": "Varsågod, och krya på dig! Spara kvittot om du behöver det.",
+   "zh": "非常感谢！我刷卡。—不客气，祝康复！小票请保存。",
+   "en": "Thank you very much! Then I pay by card. — Go ahead and get busy! Save the receipt if you need it."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag ska hämta ut medicin som läkaren har skrivit ut.",
+   "answer_start": 13.3,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Kan jag få se din legitimation, tack?",
+   "zh": "你好，我来取医生开的药。—你好！请出示身份证件。",
+   "end": 18.39,
+   "en": "Hi, I'm going to pick up medicine that the doctor has prescribed. — Hello! Can I see your ID, please?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.89,
+   "orig_lang": "sv",
+   "orig_text": "Varsågod. Hur ska jag ta medicinen?",
+   "answer_start": 32.73,
+   "answer_lang": "sv",
+   "answer_text": "Ta en tablett på morgonen och en på kvällen, i sju dagar.",
+   "zh": "给你。药怎么吃？—早晚各一片，吃七天。",
+   "end": 37.65,
+   "en": "Go ahead. How should I take the medicine? — Take one tablet in the morning and one in the evening, for seven days."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.15,
+   "orig_lang": "sv",
+   "orig_text": "Ska jag ta den tillsammans med mat?",
+   "answer_start": 47.92,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är bäst att ta den efter frukost och middag.",
+   "zh": "要随餐吃吗？—是的，最好早餐和晚餐后吃。",
+   "end": 52.36,
+   "en": "Should I take it with food? — Yes, it is best to take it after breakfast and dinner."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.86,
+   "orig_lang": "sv",
+   "orig_text": "Vad händer om jag glömmer en tablett en dag?",
+   "answer_start": 64.24,
+   "answer_lang": "sv",
+   "answer_text": "Ta den när du kommer ihåg, men ta aldrig dubbel dos.",
+   "zh": "如果某天忘吃怎么办？—想起来就吃，但绝不要吃双倍剂量。",
+   "end": 69.14,
+   "en": "What happens if I forget a tablet one day? — Take it when you remember, but never take a double dose."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.64,
+   "orig_lang": "sv",
+   "orig_text": "Kan medicinen göra mig trött eller yr?",
+   "answer_start": 80.63,
+   "answer_lang": "sv",
+   "answer_text": "Vissa blir lite trötta i början, så var försiktig när du kör bil.",
+   "zh": "这药会让我困或头晕吗？—有些人初期会累，开车要小心。",
+   "end": 85.84,
+   "en": "Can the medicine make me tired or dizzy? — Some people get a little tired at first, so be careful when driving."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.34,
+   "orig_lang": "sv",
+   "orig_text": "Jag behöver också något mot hosta till min dotter.",
+   "answer_start": 98.3,
+   "answer_lang": "sv",
+   "answer_text": "Hur gammal är hon? Den här hostmedicinen passar barn över sex år.",
+   "zh": "我还要给女儿买止咳药。—她几岁？这种适合六岁以上儿童。",
+   "end": 105.43,
+   "en": "I also need something for my daughter's cough. — How old is she? This cough medicine is suitable for children over six years of age."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.93,
+   "orig_lang": "sv",
+   "orig_text": "Hon är åtta år. Finns det något billigare alternativ?",
+   "answer_start": 122.43,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det finns ett annat märke med samma innehåll som kostar mindre.",
+   "zh": "她八岁。有便宜些的选择吗？—有，成分相同的另一品牌更便宜。",
+   "end": 127.59,
+   "en": "She is eight years old. Is there a cheaper alternative? — Yes, there is another brand with the same content that costs less."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 129.09,
+   "orig_lang": "sv",
+   "orig_text": "Då tar jag den billigare. Går medicinen på högkostnadsskyddet?",
+   "answer_start": 145.96,
+   "answer_lang": "sv",
+   "answer_text": "Ja, en del av kostnaden räknas in i högkostnadsskyddet.",
+   "zh": "那要便宜的。这药算在费用上限保护里吗？—是的，部分费用计入。",
+   "end": 151.33,
+   "en": "Then I'll take it cheaper. Does the medicine go on the high-cost cover? — Yes, part of the cost is included in the high cost protection."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 152.83,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge gäller receptet om jag behöver mer senare?",
+   "answer_start": 164.32,
+   "answer_lang": "sv",
+   "answer_text": "Receptet gäller i ett år, och du har två uttag kvar.",
+   "zh": "以后还需要的话处方有效多久？—有效一年，你还能取两次。",
+   "end": 169.84,
+   "en": "How long is the prescription valid if I need more later? — The prescription is valid for one year, and you have two withdrawals left."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 171.34,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket! Då betalar jag med kort.",
+   "answer_start": 184.18,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod, och krya på dig! Spara kvittot om du behöver det.",
+   "zh": "非常感谢！我刷卡。—不客气，祝康复！小票请保存。",
+   "end": 190.59,
+   "en": "Thank you very much! Then I pay by card. — Go ahead and get busy! Save the receipt if you need it."
+  }
+ ]
+}

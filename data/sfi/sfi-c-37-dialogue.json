@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej, vad kan jag hjälpa dig med i dag?",
    "model_sv": "Hej. Jag har hostat i en vecka.",
-   "zh": "你好，今天我能帮你什么？—你好。我咳嗽一周了。"
+   "zh": "你好，今天我能帮你什么？—你好。我咳嗽一周了。",
+   "en": "Hi, what can I help you with today? — Hello. I have had a cough for a week."
   },
   {
    "prompt_sv": "Har du feber?",
    "model_sv": "Ja, i går hade jag trettioåtta grader.",
-   "zh": "你发烧吗？—是的，昨天38度。"
+   "zh": "你发烧吗？—是的，昨天38度。",
+   "en": "Do you have a fever? — Yes, yesterday I had thirty-eight degrees."
   },
   {
    "prompt_sv": "Har du ont någonstans?",
    "model_sv": "Jag har ont i halsen och i bröstet när jag hostar.",
-   "zh": "你哪里疼？—咳嗽时喉咙和胸口疼。"
+   "zh": "你哪里疼？—咳嗽时喉咙和胸口疼。",
+   "en": "Do you have pain anywhere? — My throat and chest hurt when I cough."
   },
   {
    "prompt_sv": "Tar du någon medicin nu?",
    "model_sv": "Nej, bara tabletter mot feber ibland.",
-   "zh": "你现在吃药吗？—不，只是偶尔吃退烧片。"
+   "zh": "你现在吃药吗？—不，只是偶尔吃退烧片。",
+   "en": "Are you taking any medication now? — No, just tablets for fever sometimes."
   },
   {
    "prompt_sv": "Är du allergisk mot någon medicin?",
    "model_sv": "Nej, det tror jag inte.",
-   "zh": "你对药物过敏吗？—不，我觉得没有。"
+   "zh": "你对药物过敏吗？—不，我觉得没有。",
+   "en": "Are you allergic to any medication? — No, I don't think so."
   },
   {
    "prompt_sv": "Jag ska lyssna på dina lungor. Andas djupt.",
    "model_sv": "Okej. Är det farligt?",
-   "zh": "我听听你的肺。深呼吸。—好。危险吗？"
+   "zh": "我听听你的肺。深呼吸。—好。危险吗？",
+   "en": "I will listen to your lungs. Breathe deeply. — Okay. Is it dangerous?"
   },
   {
    "prompt_sv": "Nej, det är en vanlig förkylning. Du ska vila hemma.",
    "model_sv": "Ska jag ta antibiotika?",
-   "zh": "不，是普通感冒。你要在家休息。—要吃抗生素吗？"
+   "zh": "不，是普通感冒。你要在家休息。—要吃抗生素吗？",
+   "en": "No, it's a common cold. You should rest at home. — Should I take antibiotics?"
   },
   {
    "prompt_sv": "Nej, antibiotika hjälper inte mot förkylning.",
    "model_sv": "Förstår. När kan jag gå till jobbet igen?",
-   "zh": "不，抗生素对感冒没用。—明白。我什么时候能回去上班？"
+   "zh": "不，抗生素对感冒没用。—明白。我什么时候能回去上班？",
+   "en": "No, antibiotics do not help with colds. — Understood. When can I go back to work?"
   },
   {
    "prompt_sv": "Vila tre dagar. Ring igen om febern blir högre.",
    "model_sv": "Tack, doktor. Jag vilar hemma.",
-   "zh": "休息三天。发烧更高再打电话。—谢谢医生。我在家休息。"
+   "zh": "休息三天。发烧更高再打电话。—谢谢医生。我在家休息。",
+   "en": "Rest three days. Call again if the fever gets higher. — Thank you, doctor. I rest at home."
   },
   {
    "prompt_sv": "Här är ett recept på hostmedicin. Hämta den på apoteket.",
    "model_sv": "Tack så mycket. Hej då!",
-   "zh": "这是止咳药处方，去药房取。—非常感谢。再见！"
+   "zh": "这是止咳药处方，去药房取。—非常感谢。再见！",
+   "en": "Here is a recipe for cough medicine. Pick it up at the pharmacy. — Thank you very much. Bye then!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej. Jag har hostat i en vecka.",
    "zh": "你好，今天我能帮你什么？—你好。我咳嗽一周了。",
-   "end": 13.62
+   "end": 13.62,
+   "en": "Hi, what can I help you with today? — Hello. I have had a cough for a week."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, i går hade jag trettioåtta grader.",
    "zh": "你发烧吗？—是的，昨天38度。",
-   "end": 25.35
+   "end": 25.35,
+   "en": "Do you have a fever? — Yes, yesterday I had thirty-eight degrees."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har ont i halsen och i bröstet när jag hostar.",
    "zh": "你哪里疼？—咳嗽时喉咙和胸口疼。",
-   "end": 38.7
+   "end": 38.7,
+   "en": "Do you have pain anywhere? — My throat and chest hurt when I cough."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej, bara tabletter mot feber ibland.",
    "zh": "你现在吃药吗？—不，只是偶尔吃退烧片。",
-   "end": 52.35
+   "end": 52.35,
+   "en": "Are you taking any medication now? — No, just tablets for fever sometimes."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej, det tror jag inte.",
    "zh": "你对药物过敏吗？—不，我觉得没有。",
-   "end": 66.52
+   "end": 66.52,
+   "en": "Are you allergic to any medication? — No, I don't think so."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Okej. Är det farligt?",
    "zh": "我听听你的肺。深呼吸。—好。危险吗？",
-   "end": 85.77
+   "end": 85.77,
+   "en": "I will listen to your lungs. Breathe deeply. — Okay. Is it dangerous?"
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ska jag ta antibiotika?",
    "zh": "不，是普通感冒。你要在家休息。—要吃抗生素吗？",
-   "end": 105.13
+   "end": 105.13,
+   "en": "No, it's a common cold. You should rest at home. — Should I take antibiotics?"
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Förstår. När kan jag gå till jobbet igen?",
    "zh": "不，抗生素对感冒没用。—明白。我什么时候能回去上班？",
-   "end": 123.27
+   "end": 123.27,
+   "en": "No, antibiotics do not help with colds. — Understood. When can I go back to work?"
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack, doktor. Jag vilar hemma.",
    "zh": "休息三天。发烧更高再打电话。—谢谢医生。我在家休息。",
-   "end": 145.17
+   "end": 145.17,
+   "en": "Rest three days. Call again if the fever gets higher. — Thank you, doctor. I rest at home."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack så mycket. Hej då!",
    "zh": "这是止咳药处方，去药房取。—非常感谢。再见！",
-   "end": 167.54
+   "end": 167.54,
+   "en": "Here is a recipe for cough medicine. Pick it up at the pharmacy. — Thank you very much. Bye then!"
   }
  ]
 }

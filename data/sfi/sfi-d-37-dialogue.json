@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.83,"end":13.17,"orig_text":"Berätta, vad har du för besvär?","answer_text":"Jag har hostat i en vecka och känner mig trött hela tiden.","zh":"说说，你有什么不舒服？—我咳嗽一周了，一直很累。","speaker":"prompt","direction":"sv->sv"},{"start":14.67,"answer_start":25.25,"end":29.69,"orig_text":"Har du haft feber eller ont i halsen också?","answer_text":"Ja, jag hade trettioåtta graders feber i går kväll.","zh":"也发烧或喉咙痛吗？—是的，昨晚烧到38度。","speaker":"prompt","direction":"sv->sv"},{"start":31.19,"answer_start":41.57,"end":45.56,"orig_text":"Gör det ont när du andas eller när du hostar?","answer_text":"Det gör lite ont i bröstet när jag hostar mycket.","zh":"呼吸或咳嗽时疼吗？—咳嗽厉害时胸口有点疼。","speaker":"prompt","direction":"sv->sv"},{"start":47.06,"answer_start":55.82,"end":60.81,"orig_text":"Tar du någon medicin just nu?","answer_text":"Jag tar bara värktabletter ibland, men de hjälper inte så mycket.","zh":"你现在吃药吗？—偶尔吃止痛片，但帮助不大。","speaker":"prompt","direction":"sv->sv"},{"start":62.31,"answer_start":72.18,"end":76.52,"orig_text":"Är du allergisk mot någon medicin?","answer_text":"Nej, vad jag vet är jag inte allergisk mot något.","zh":"你对药物过敏吗？—据我所知不过敏。","speaker":"prompt","direction":"sv->sv"},{"start":78.02,"answer_start":93.39,"end":98.36,"orig_text":"Jag ska lyssna på dina lungor. Andas djupt, tack.","answer_text":"Okej. Är det något allvarligt, tror du?","zh":"我听听你的肺，请深呼吸。—好。你觉得严重吗？","speaker":"prompt","direction":"sv->sv"},{"start":99.86,"answer_start":115.17,"end":118.15,"orig_text":"Det låter som en vanlig förkylning, men vi tar ett blodprov för säkerhets skull.","answer_text":"När får jag svar på provet?","zh":"听起来是普通感冒，但为保险起见验个血。—结果什么时候出？","speaker":"prompt","direction":"sv->sv"},{"start":119.65,"answer_start":134.11,"end":137.88,"orig_text":"Du får svar inom två dagar via 1177 eller telefon.","answer_text":"Ska jag stanna hemma från jobbet under tiden?","zh":"两天内通过1177或电话通知。—这期间我要请假在家吗？","speaker":"prompt","direction":"sv->sv"},{"start":139.38,"answer_start":151.51,"end":156.43,"orig_text":"Ja, vila hemma i några dagar och drick mycket vatten.","answer_text":"Behöver jag antibiotika, eller går det över av sig själv?","zh":"是的，在家休息几天，多喝水。—需要抗生素吗，还是会自愈？","speaker":"prompt","direction":"sv->sv"},{"start":157.93,"answer_start":176.22,"end":181.67,"orig_text":"Antibiotika hjälper inte mot virus. Om febern stiger ska du ringa igen.","answer_text":"Förstår, tack. Jag ringer om jag blir sämre.","zh":"抗生素对病毒无效。如果发烧加重再打电话。—明白，谢谢。加重我会打电话。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-37-dialogue",
+ "episode": 37,
+ "mode": "dialogue",
+ "title_zh": "情景问答：向医生描述症状",
+ "title_sv": "Beskriva symtom hos läkaren",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-37-dialogue.mp3",
+ "duration": 183.63,
+ "turns": [
+  {
+   "prompt_sv": "Berätta, vad har du för besvär?",
+   "model_sv": "Jag har hostat i en vecka och känner mig trött hela tiden.",
+   "zh": "说说，你有什么不舒服？—我咳嗽一周了，一直很累。",
+   "en": "Tell me, what's bothering you? — I have had a cough for a week and feel tired all the time."
+  },
+  {
+   "prompt_sv": "Har du haft feber eller ont i halsen också?",
+   "model_sv": "Ja, jag hade trettioåtta graders feber i går kväll.",
+   "zh": "也发烧或喉咙痛吗？—是的，昨晚烧到38度。",
+   "en": "Have you had a fever or a sore throat too? — Yes, I had a fever of thirty-eight degrees last night."
+  },
+  {
+   "prompt_sv": "Gör det ont när du andas eller när du hostar?",
+   "model_sv": "Det gör lite ont i bröstet när jag hostar mycket.",
+   "zh": "呼吸或咳嗽时疼吗？—咳嗽厉害时胸口有点疼。",
+   "en": "Does it hurt when you breathe or when you cough? — It hurts my chest a bit when I cough a lot."
+  },
+  {
+   "prompt_sv": "Tar du någon medicin just nu?",
+   "model_sv": "Jag tar bara värktabletter ibland, men de hjälper inte så mycket.",
+   "zh": "你现在吃药吗？—偶尔吃止痛片，但帮助不大。",
+   "en": "Are you currently taking any medication? — I only take pain pills sometimes, but they don't help much."
+  },
+  {
+   "prompt_sv": "Är du allergisk mot någon medicin?",
+   "model_sv": "Nej, vad jag vet är jag inte allergisk mot något.",
+   "zh": "你对药物过敏吗？—据我所知不过敏。",
+   "en": "Are you allergic to any medication? — No, as far as I know, I'm not allergic to anything."
+  },
+  {
+   "prompt_sv": "Jag ska lyssna på dina lungor. Andas djupt, tack.",
+   "model_sv": "Okej. Är det något allvarligt, tror du?",
+   "zh": "我听听你的肺，请深呼吸。—好。你觉得严重吗？",
+   "en": "I will listen to your lungs. Take a deep breath, please. — Okay. Is it something serious, do you think?"
+  },
+  {
+   "prompt_sv": "Det låter som en vanlig förkylning, men vi tar ett blodprov för säkerhets skull.",
+   "model_sv": "När får jag svar på provet?",
+   "zh": "听起来是普通感冒，但为保险起见验个血。—结果什么时候出？",
+   "en": "It sounds like a common cold, but we'll take a blood test just in case. — When will I receive an answer to the test?"
+  },
+  {
+   "prompt_sv": "Du får svar inom två dagar via 1177 eller telefon.",
+   "model_sv": "Ska jag stanna hemma från jobbet under tiden?",
+   "zh": "两天内通过1177或电话通知。—这期间我要请假在家吗？",
+   "en": "You will receive an answer within two days via 1177 or telephone. — Should I stay home from work in the meantime?"
+  },
+  {
+   "prompt_sv": "Ja, vila hemma i några dagar och drick mycket vatten.",
+   "model_sv": "Behöver jag antibiotika, eller går det över av sig själv?",
+   "zh": "是的，在家休息几天，多喝水。—需要抗生素吗，还是会自愈？",
+   "en": "Yes, rest at home for a few days and drink plenty of water. — Do I need antibiotics, or will it go away on its own?"
+  },
+  {
+   "prompt_sv": "Antibiotika hjälper inte mot virus. Om febern stiger ska du ringa igen.",
+   "model_sv": "Förstår, tack. Jag ringer om jag blir sämre.",
+   "zh": "抗生素对病毒无效。如果发烧加重再打电话。—明白，谢谢。加重我会打电话。",
+   "en": "Antibiotics do not help against viruses. If the fever rises, call again. — Understood, thanks. I'll call if I get worse."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Berätta, vad har du för besvär?",
+   "answer_start": 8.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag har hostat i en vecka och känner mig trött hela tiden.",
+   "zh": "说说，你有什么不舒服？—我咳嗽一周了，一直很累。",
+   "end": 13.17,
+   "en": "Tell me, what's bothering you? — I have had a cough for a week and feel tired all the time."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.67,
+   "orig_lang": "sv",
+   "orig_text": "Har du haft feber eller ont i halsen också?",
+   "answer_start": 25.25,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag hade trettioåtta graders feber i går kväll.",
+   "zh": "也发烧或喉咙痛吗？—是的，昨晚烧到38度。",
+   "end": 29.69,
+   "en": "Have you had a fever or a sore throat too? — Yes, I had a fever of thirty-eight degrees last night."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.19,
+   "orig_lang": "sv",
+   "orig_text": "Gör det ont när du andas eller när du hostar?",
+   "answer_start": 41.57,
+   "answer_lang": "sv",
+   "answer_text": "Det gör lite ont i bröstet när jag hostar mycket.",
+   "zh": "呼吸或咳嗽时疼吗？—咳嗽厉害时胸口有点疼。",
+   "end": 45.56,
+   "en": "Does it hurt when you breathe or when you cough? — It hurts my chest a bit when I cough a lot."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 47.06,
+   "orig_lang": "sv",
+   "orig_text": "Tar du någon medicin just nu?",
+   "answer_start": 55.82,
+   "answer_lang": "sv",
+   "answer_text": "Jag tar bara värktabletter ibland, men de hjälper inte så mycket.",
+   "zh": "你现在吃药吗？—偶尔吃止痛片，但帮助不大。",
+   "end": 60.81,
+   "en": "Are you currently taking any medication? — I only take pain pills sometimes, but they don't help much."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.31,
+   "orig_lang": "sv",
+   "orig_text": "Är du allergisk mot någon medicin?",
+   "answer_start": 72.18,
+   "answer_lang": "sv",
+   "answer_text": "Nej, vad jag vet är jag inte allergisk mot något.",
+   "zh": "你对药物过敏吗？—据我所知不过敏。",
+   "end": 76.52,
+   "en": "Are you allergic to any medication? — No, as far as I know, I'm not allergic to anything."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 78.02,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska lyssna på dina lungor. Andas djupt, tack.",
+   "answer_start": 93.39,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Är det något allvarligt, tror du?",
+   "zh": "我听听你的肺，请深呼吸。—好。你觉得严重吗？",
+   "end": 98.36,
+   "en": "I will listen to your lungs. Take a deep breath, please. — Okay. Is it something serious, do you think?"
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.86,
+   "orig_lang": "sv",
+   "orig_text": "Det låter som en vanlig förkylning, men vi tar ett blodprov för säkerhets skull.",
+   "answer_start": 115.17,
+   "answer_lang": "sv",
+   "answer_text": "När får jag svar på provet?",
+   "zh": "听起来是普通感冒，但为保险起见验个血。—结果什么时候出？",
+   "end": 118.15,
+   "en": "It sounds like a common cold, but we'll take a blood test just in case. — When will I receive an answer to the test?"
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.65,
+   "orig_lang": "sv",
+   "orig_text": "Du får svar inom två dagar via 1177 eller telefon.",
+   "answer_start": 134.11,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag stanna hemma från jobbet under tiden?",
+   "zh": "两天内通过1177或电话通知。—这期间我要请假在家吗？",
+   "end": 137.88,
+   "en": "You will receive an answer within two days via 1177 or telephone. — Should I stay home from work in the meantime?"
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 139.38,
+   "orig_lang": "sv",
+   "orig_text": "Ja, vila hemma i några dagar och drick mycket vatten.",
+   "answer_start": 151.51,
+   "answer_lang": "sv",
+   "answer_text": "Behöver jag antibiotika, eller går det över av sig själv?",
+   "zh": "是的，在家休息几天，多喝水。—需要抗生素吗，还是会自愈？",
+   "end": 156.43,
+   "en": "Yes, rest at home for a few days and drink plenty of water. — Do I need antibiotics, or will it go away on its own?"
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 157.93,
+   "orig_lang": "sv",
+   "orig_text": "Antibiotika hjälper inte mot virus. Om febern stiger ska du ringa igen.",
+   "answer_start": 176.22,
+   "answer_lang": "sv",
+   "answer_text": "Förstår, tack. Jag ringer om jag blir sämre.",
+   "zh": "抗生素对病毒无效。如果发烧加重再打电话。—明白，谢谢。加重我会打电话。",
+   "end": 181.67,
+   "en": "Antibiotics do not help against viruses. If the fever rises, call again. — Understood, thanks. I'll call if I get worse."
+  }
+ ]
+}

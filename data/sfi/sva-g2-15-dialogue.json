@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Om du fick bestämma om tåg i stället för flyg under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
    "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar tåg i stället för flyg, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
-   "zh": "问：如何看待以火车代飞机的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待以火车代飞机的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "If you had to decide on trains instead of flights for a year, which change would you prioritize first and how would you justify it? — In conclusion, we need to balance freedom and responsibility when we discuss trains instead of flights, because all people have different needs, resources and conditions in life."
   },
   {
    "prompt_sv": "Varför väcker cyklar i staden så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
    "model_sv": "Å andra sidan kan cyklar i staden leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
-   "zh": "问：城市自行车如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：城市自行车如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "Why do bicycles in the city arouse such strong feelings in many people, and how can the debate be made more objective and respectful for everyone? — On the other hand, bicycles in the city can lead to injustice if some groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "prompt_sv": "Alex hävdar att bilpooler i bostadsområden kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
    "model_sv": "Dessutom är det viktigt att fråga dem som berörs av bilpooler i bostadsområden, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
-   "zh": "问：社区共享汽车是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：社区共享汽车是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "Alex argues that car pools in residential areas require quick decisions, while Sara wants to wait for more knowledge. Who do you think has the strongest argument? — In addition, it is important to ask those affected by car pools in residential areas, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "prompt_sv": "Hur skiljer sig synen på turism och lokalsamhället mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
    "model_sv": "Om vi förändrar turism och lokalsamhället för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
-   "zh": "问：旅游与地方社会的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：旅游与地方社会的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "How do views of tourism and the local community differ between urban and rural areas, and why is it important to understand both perspectives properly? — If we change tourism and the local community too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "prompt_sv": "Vilka grupper vinner på avgifter för trängsel i städer i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
    "model_sv": "Vissa menar att avgifter för trängsel i städer främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
-   "zh": "问：城市拥堵费关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：城市拥堵费关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "Which groups gain from congestion charges in cities today, which lose, and how can policy reduce disparities without creating new problems? — Some believe that charges for congestion in cities are primarily the responsibility of the individual, however I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "prompt_sv": "Sam frågar om resor för att lära känna kulturer verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
    "model_sv": "Slutligen bör vi komma ihåg att resor för att lära känna kulturer handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
-   "zh": "问：如何改善旅行了解文化而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善旅行了解文化而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "Sam asks if travel to get to know cultures can really be solved with technology, or if it is mainly about habits, values and shared responsibility. — Finally, we should remember that traveling to get to know cultures is about people's everyday life, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "prompt_sv": "Vad skulle hända om säkerhet i trafiken helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
    "model_sv": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för säkerhet i trafiken och överskattar hur snabbt människor kan ändra sina vanor.",
-   "zh": "问：研究对交通安全有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对交通安全有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "What would happen if traffic safety were completely left to the market, and what risks or opportunities would it pose to ordinary people? — I partially agree, but on the other hand, the costs of road safety are often underestimated and overestimated how quickly people can change their habits."
   },
   {
    "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för nattåg genom Europa, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
    "model_sv": "Eftersom nattåg genom Europa berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
-   "zh": "问：欧洲夜火车如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：欧洲夜火车如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "How can schools and working life prepare people for night trains across Europe, so that more people feel involved instead of worried about the future? — As night trains across Europe affect so many different groups, the solution must be flexible and at the same time clear enough to create trust among citizens."
   },
   {
    "prompt_sv": "Är det rättvist att alla betalar lika mycket för elbussar i kollektivtrafiken, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
    "model_sv": "Till exempel visar erfarenheter från mindre orter att elbussar i kollektivtrafiken fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
-   "zh": "问：若你决定电动公交会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定电动公交会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "Is it fair that everyone pays the same amount for electric buses in public transport, or should the costs be distributed according to income, need and actual use? — For example, experience from smaller towns shows that electric buses in public transport work best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "prompt_sv": "Vilken roll spelar medierna för bilden av semester hemma i Sverige, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
    "model_sv": "Trots att tekniken kan hjälpa till med semester hemma i Sverige, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
-   "zh": "问：为何瑞典国内度假引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何瑞典国内度假引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "What role does the media play in the image of holidays at home in Sweden, and how can we as readers review claims before we share them further? — Although technology can help with holidays at home in Sweden, it never replaces conversation, care and responsibility between people in a democratic society."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar tåg i stället för flyg, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
    "zh": "问：如何看待以火车代飞机的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 34.87
+   "end": 34.87,
+   "en": "If you had to decide on trains instead of flights for a year, which change would you prioritize first and how would you justify it? — In conclusion, we need to balance freedom and responsibility when we discuss trains instead of flights, because all people have different needs, resources and conditions in life."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan kan cyklar i staden leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
    "zh": "问：城市自行车如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 68.55
+   "end": 68.55,
+   "en": "Why do bicycles in the city arouse such strong feelings in many people, and how can the debate be made more objective and respectful for everyone? — On the other hand, bicycles in the city can lead to injustice if some groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom är det viktigt att fråga dem som berörs av bilpooler i bostadsområden, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
    "zh": "问：社区共享汽车是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 109.66
+   "end": 109.66,
+   "en": "Alex argues that car pools in residential areas require quick decisions, while Sara wants to wait for more knowledge. Who do you think has the strongest argument? — In addition, it is important to ask those affected by car pools in residential areas, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi förändrar turism och lokalsamhället för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
    "zh": "问：旅游与地方社会的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 146.43
+   "end": 146.43,
+   "en": "How do views of tourism and the local community differ between urban and rural areas, and why is it important to understand both perspectives properly? — If we change tourism and the local community too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Vissa menar att avgifter för trängsel i städer främst är individens ansvar, däremot tycker jag att samhället också måste skapa rättvisa och hållbara villkor för alla.",
    "zh": "问：城市拥堵费关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 183.8
+   "end": 183.8,
+   "en": "Which groups gain from congestion charges in cities today, which lose, and how can policy reduce disparities without creating new problems? — Some believe that charges for congestion in cities are primarily the responsibility of the individual, however I think that society must also create fair and sustainable conditions for everyone."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen bör vi komma ihåg att resor för att lära känna kulturer handlar om människors vardag, därför behövs både kunskap, respekt och mod att fatta genomtänkta beslut.",
    "zh": "问：如何改善旅行了解文化而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 222.07
+   "end": 222.07,
+   "en": "Sam asks if travel to get to know cultures can really be solved with technology, or if it is mainly about habits, values and shared responsibility. — Finally, we should remember that traveling to get to know cultures is about people's everyday life, therefore both knowledge, respect and courage are needed to make well-thought-out decisions."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag håller delvis med, men däremot underskattar man ofta kostnaderna för säkerhet i trafiken och överskattar hur snabbt människor kan ändra sina vanor.",
    "zh": "问：研究对交通安全有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 257.1
+   "end": 257.1,
+   "en": "What would happen if traffic safety were completely left to the market, and what risks or opportunities would it pose to ordinary people? — I partially agree, but on the other hand, the costs of road safety are often underestimated and overestimated how quickly people can change their habits."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom nattåg genom Europa berör så många olika grupper, måste lösningen vara flexibel och samtidigt tydlig nog för att skapa förtroende hos medborgarna.",
    "zh": "问：欧洲夜火车如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 293.83
+   "end": 293.83,
+   "en": "How can schools and working life prepare people for night trains across Europe, so that more people feel involved instead of worried about the future? — As night trains across Europe affect so many different groups, the solution must be flexible and at the same time clear enough to create trust among citizens."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel visar erfarenheter från mindre orter att elbussar i kollektivtrafiken fungerar bäst när lokala människor får vara med och utforma insatserna från början.",
    "zh": "问：若你决定电动公交会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 332.76
+   "end": 332.76,
+   "en": "Is it fair that everyone pays the same amount for electric buses in public transport, or should the costs be distributed according to income, need and actual use? — For example, experience from smaller towns shows that electric buses in public transport work best when local people are allowed to participate and design the efforts from the beginning."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att tekniken kan hjälpa till med semester hemma i Sverige, ersätter den aldrig samtal, omtanke och ansvar mellan människor i ett demokratiskt samhälle.",
    "zh": "问：为何瑞典国内度假引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 367.77
+   "end": 367.77,
+   "en": "What role does the media play in the image of holidays at home in Sweden, and how can we as readers review claims before we share them further? — Although technology can help with holidays at home in Sweden, it never replaces conversation, care and responsibility between people in a democratic society."
   }
  ]
 }

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "I min presentation ska jag prata om min mormor, eftersom hon är en av de starkaste människor jag känner.",
    "model_sv": "I min presentation ska jag prata om min mormor, eftersom hon är en av de starkaste människor jag känner.",
-   "zh": "我的演讲讲外婆，因为她是我认识的最坚强的人之一。"
+   "zh": "我的演讲讲外婆，因为她是我认识的最坚强的人之一。",
+   "en": "In my presentation I will talk about my grandmother, because she is one of the strongest people I know."
   },
   {
    "prompt_sv": "Hon växte upp i en liten by där familjen hade ont om pengar, men hon slutade aldrig att drömma stort.",
    "model_sv": "Hon växte upp i en liten by där familjen hade ont om pengar, men hon slutade aldrig att drömma stort.",
-   "zh": "她在小村长大，家里缺钱，但她从未放弃梦想。"
+   "zh": "她在小村长大，家里缺钱，但她从未放弃梦想。",
+   "en": "She grew up in a small village where the family was short on money, but she never stopped dreaming big."
   },
   {
    "prompt_sv": "Som ung arbetade hon på dagen och läste böcker på kvällen, trots att hon ofta var mycket trött.",
    "model_sv": "Som ung arbetade hon på dagen och läste böcker på kvällen, trots att hon ofta var mycket trött.",
-   "zh": "年轻时她白天工作、晚上读书，尽管常常很累。"
+   "zh": "年轻时她白天工作、晚上读书，尽管常常很累。",
+   "en": "As a young woman, she worked during the day and read books in the evening, even though she was often very tired."
   },
   {
    "prompt_sv": "Senare blev hon lärare och hjälpte många barn att tro på sig själva och våga fortsätta i skolan.",
    "model_sv": "Senare blev hon lärare och hjälpte många barn att tro på sig själva och våga fortsätta i skolan.",
-   "zh": "后来她成了老师，帮助许多孩子相信自己、继续上学。"
+   "zh": "后来她成了老师，帮助许多孩子相信自己、继续上学。",
+   "en": "Later she became a teacher and helped many children to believe in themselves and dare to continue in school."
   },
   {
    "prompt_sv": "Det jag beundrar mest är hennes tålamod, för hon lyssnar alltid noga innan hon ger ett råd till någon.",
    "model_sv": "Det jag beundrar mest är hennes tålamod, för hon lyssnar alltid noga innan hon ger ett råd till någon.",
-   "zh": "我最敬佩她的耐心，她给建议前总是认真倾听。"
+   "zh": "我最敬佩她的耐心，她给建议前总是认真倾听。",
+   "en": "What I admire most is her patience, because she always listens carefully before giving advice to someone."
   },
   {
    "prompt_sv": "När något går fel för mig brukar hon säga att misstag visar vägen, om man bara lär sig av dem.",
    "model_sv": "När något går fel för mig brukar hon säga att misstag visar vägen, om man bara lär sig av dem.",
-   "zh": "我出错时她常说，只要吸取教训，错误能指路。"
+   "zh": "我出错时她常说，只要吸取教训，错误能指路。",
+   "en": "When something goes wrong for me, she usually says that mistakes show the way, if you just learn from them."
   },
   {
    "prompt_sv": "Hon lagar också fantastisk mat och samlar hela familjen runt bordet varje gång vi firar något tillsammans hemma.",
    "model_sv": "Hon lagar också fantastisk mat och samlar hela familjen runt bordet varje gång vi firar något tillsammans hemma.",
-   "zh": "她做饭也很好，每次庆祝都把全家聚到桌边。"
+   "zh": "她做饭也很好，每次庆祝都把全家聚到桌边。",
+   "en": "She also cooks fantastic food and gathers the whole family around the table every time we celebrate something together at home."
   },
   {
    "prompt_sv": "Även nu, när hon är gammal, promenerar hon varje morgon och läser tidningen för att följa vad som händer.",
    "model_sv": "Även nu, när hon är gammal, promenerar hon varje morgon och läser tidningen för att följa vad som händer.",
-   "zh": "如今她年纪大了，仍每天晨走、读报了解时事。"
+   "zh": "如今她年纪大了，仍每天晨走、读报了解时事。",
+   "en": "Even now, when she is old, she walks every morning and reads the newspaper to follow what is happening."
   },
   {
    "prompt_sv": "Genom henne har jag lärt mig att utbildning, vänlighet och envishet kan förändra både ett liv och ett samhälle.",
    "model_sv": "Genom henne har jag lärt mig att utbildning, vänlighet och envishet kan förändra både ett liv och ett samhälle.",
-   "zh": "从她身上我学到教育、善良和坚持能改变人生与社会。"
+   "zh": "从她身上我学到教育、善良和坚持能改变人生与社会。",
+   "en": "Through her I have learned that education, kindness and persistence can change both a life and a society."
   },
   {
    "prompt_sv": "Därför är min mormor min förebild, och jag hoppas att jag en dag blir lika klok och generös som hon.",
    "model_sv": "Därför är min mormor min förebild, och jag hoppas att jag en dag blir lika klok och generös som hon.",
-   "zh": "所以外婆是我的榜样，我希望将来像她一样智慧慷慨。"
+   "zh": "所以外婆是我的榜样，我希望将来像她一样智慧慷慨。",
+   "en": "Therefore, my grandmother is my role model, and I hope that one day I will be as wise and generous as her."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "I min presentation ska jag prata om min mormor, eftersom hon är en av de starkaste människor jag känner.",
    "zh": "我的演讲讲外婆，因为她是我认识的最坚强的人之一。",
-   "end": 20.78
+   "end": 20.78,
+   "en": "In my presentation I will talk about my grandmother, because she is one of the strongest people I know."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon växte upp i en liten by där familjen hade ont om pengar, men hon slutade aldrig att drömma stort.",
    "zh": "她在小村长大，家里缺钱，但她从未放弃梦想。",
-   "end": 43.88
+   "end": 43.88,
+   "en": "She grew up in a small village where the family was short on money, but she never stopped dreaming big."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Som ung arbetade hon på dagen och läste böcker på kvällen, trots att hon ofta var mycket trött.",
    "zh": "年轻时她白天工作、晚上读书，尽管常常很累。",
-   "end": 64.93
+   "end": 64.93,
+   "en": "As a young woman, she worked during the day and read books in the evening, even though she was often very tired."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Senare blev hon lärare och hjälpte många barn att tro på sig själva och våga fortsätta i skolan.",
    "zh": "后来她成了老师，帮助许多孩子相信自己、继续上学。",
-   "end": 86.73
+   "end": 86.73,
+   "en": "Later she became a teacher and helped many children to believe in themselves and dare to continue in school."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Det jag beundrar mest är hennes tålamod, för hon lyssnar alltid noga innan hon ger ett råd till någon.",
    "zh": "我最敬佩她的耐心，她给建议前总是认真倾听。",
-   "end": 109.2
+   "end": 109.2,
+   "en": "What I admire most is her patience, because she always listens carefully before giving advice to someone."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "När något går fel för mig brukar hon säga att misstag visar vägen, om man bara lär sig av dem.",
    "zh": "我出错时她常说，只要吸取教训，错误能指路。",
-   "end": 130.71
+   "end": 130.71,
+   "en": "When something goes wrong for me, she usually says that mistakes show the way, if you just learn from them."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon lagar också fantastisk mat och samlar hela familjen runt bordet varje gång vi firar något tillsammans hemma.",
    "zh": "她做饭也很好，每次庆祝都把全家聚到桌边。",
-   "end": 154.98
+   "end": 154.98,
+   "en": "She also cooks fantastic food and gathers the whole family around the table every time we celebrate something together at home."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Även nu, när hon är gammal, promenerar hon varje morgon och läser tidningen för att följa vad som händer.",
    "zh": "如今她年纪大了，仍每天晨走、读报了解时事。",
-   "end": 178.87
+   "end": 178.87,
+   "en": "Even now, when she is old, she walks every morning and reads the newspaper to follow what is happening."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Genom henne har jag lärt mig att utbildning, vänlighet och envishet kan förändra både ett liv och ett samhälle.",
    "zh": "从她身上我学到教育、善良和坚持能改变人生与社会。",
-   "end": 204.09
+   "end": 204.09,
+   "en": "Through her I have learned that education, kindness and persistence can change both a life and a society."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför är min mormor min förebild, och jag hoppas att jag en dag blir lika klok och generös som hon.",
    "zh": "所以外婆是我的榜样，我希望将来像她一样智慧慷慨。",
-   "end": 226.32
+   "end": 226.32,
+   "en": "Therefore, my grandmother is my role model, and I hope that one day I will be as wise and generous as her."
   }
  ]
 }

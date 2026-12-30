@@ -11,52 +11,62 @@
   {
    "prompt_sv": "På torget öppnade en marknad där lokala bönder säljer grönsaker, ägg, honung och bröd. Arrangörerna vill göra det lättare för invånarna att köpa mat som producerats nära hemmet.",
    "model_sv": "En ny marknad på torget säljer lokal mat för att invånarna lättare ska köpa närproducerat.",
-   "zh": "广场新市场卖本地食品，让居民更容易买近产食物。"
+   "zh": "广场新市场卖本地食品，让居民更容易买近产食物。",
+   "en": "In the square, a market opened where local farmers sell vegetables, eggs, honey and bread. The organizers want to make it easier for residents to buy food produced close to home."
   },
   {
    "prompt_sv": "Många besökare uppskattade att de kunde fråga producenterna hur maten odlas och vilka metoder som används. Den personliga kontakten skapade förtroende som vanliga butiker sällan kan erbjuda sina kunder.",
    "model_sv": "Besökarna gillade att kunna fråga bönderna direkt, vilket skapade förtroende för maten.",
-   "zh": "访客喜欢直接问农民，这建立了对食物的信任。"
+   "zh": "访客喜欢直接问农民，这建立了对食物的信任。",
+   "en": "Many visitors appreciated being able to ask the producers how the food is grown and what methods are used. The personal contact created trust that regular stores can rarely offer their customers."
   },
   {
    "prompt_sv": "Priserna var ibland högre än i stormarknaden, särskilt för kött och vissa ekologiska grönsaker. Ändå menade flera kunder att kvaliteten och smaken motiverade kostnaden vid inköpen.",
    "model_sv": "Priserna var ibland högre, men många kunder tyckte att kvaliteten motiverade kostnaden.",
-   "zh": "价格有时更高，但许多顾客认为质量值得。"
+   "zh": "价格有时更高，但许多顾客认为质量值得。",
+   "en": "Prices were sometimes higher than in the supermarket, especially for meat and some organic vegetables. Nevertheless, several customers felt that the quality and taste justified the cost of the purchases."
   },
   {
    "prompt_sv": "En bonde berättade att marknaden ger honom en stabil inkomst utan mellanhänder som tar vinsten. Han kan också planera odlingen bättre när han känner kundernas önskemål.",
    "model_sv": "En bonde får stabilare inkomst utan mellanhänder och kan planera odlingen efter kundernas önskemål.",
-   "zh": "一位农民无中间商收入更稳，也能按需求计划种植。"
+   "zh": "一位农民无中间商收入更稳，也能按需求计划种植。",
+   "en": "A farmer told me that the market gives him a stable income without middlemen taking the profit. He can also plan the cultivation better when he knows the customers' wishes."
   },
   {
    "prompt_sv": "Kommunen stöder marknaden genom att låna ut torget gratis under det första året. Politikerna hoppas att verksamheten ska stärka landsbygden och minska långa transporter av livsmedel.",
    "model_sv": "Kommunen lånar ut torget gratis första året för att stärka landsbygden och minska transporter.",
-   "zh": "市镇第一年免费提供广场，以支持乡村、减少运输。"
+   "zh": "市镇第一年免费提供广场，以支持乡村、减少运输。",
+   "en": "The municipality supports the market by lending the square free of charge during the first year. The politicians hope that the operation will strengthen the countryside and reduce long transports of food."
   },
   {
    "prompt_sv": "Vissa butiksägare i centrum oroar sig för att marknaden ska ta deras kunder på lördagarna. Arrangörerna svarar att fler besökare i centrum gynnar caféer och affärer runt torget.",
    "model_sv": "Butiksägare oroar sig för konkurrens, men arrangörerna tror att fler besökare gynnar hela centrum.",
-   "zh": "店主担心竞争，主办方认为更多访客惠及整个中心。"
+   "zh": "店主担心竞争，主办方认为更多访客惠及整个中心。",
+   "en": "Some downtown shop owners worry that the market will take away their customers on Saturdays. The organizers reply that more visitors in the center favor the cafes and shops around the square."
   },
   {
    "prompt_sv": "Under dagen ordnades matlagning för barn där de fick smaka nya grönsaker och lära sig enkla recept. Föräldrarna fick samtidigt tips om hur man minskar matsvinnet hemma i köket.",
    "model_sv": "Barn fick laga mat och smaka grönsaker, medan föräldrar fick tips mot matsvinn.",
-   "zh": "孩子学做菜尝蔬菜，家长学减少食物浪费。"
+   "zh": "孩子学做菜尝蔬菜，家长学减少食物浪费。",
+   "en": "During the day, cooking was arranged for children where they got to taste new vegetables and learn simple recipes. At the same time, the parents received tips on how to reduce food waste at home in the kitchen."
   },
   {
    "prompt_sv": "Marknaden ska hållas varje lördag fram till hösten, om vädret och försäljningen fortsätter att vara bra. Vid regn flyttar stånden in i den gamla saluhallen bredvid torget.",
    "model_sv": "Marknaden hålls varje lördag till hösten och flyttar inomhus till saluhallen vid regn.",
-   "zh": "市场每周六办到秋天，下雨移入室内。"
+   "zh": "市场每周六办到秋天，下雨移入室内。",
+   "en": "The market will be held every Saturday until autumn, if the weather and sales continue to be good. In case of rain, the stalls move into the old market hall next to the square."
   },
   {
    "prompt_sv": "En undersökning bland besökarna visade att de flesta ville se fler vegetariska alternativ och billigare basvaror. Arrangörerna lovar att bjuda in fler producenter från närliggande byar under sommaren.",
    "model_sv": "Besökarna önskar fler vegetariska alternativ och billigare basvaror, och fler producenter ska bjudas in.",
-   "zh": "访客希望更多素食和便宜主食，将邀请更多生产者。"
+   "zh": "访客希望更多素食和便宜主食，将邀请更多生产者。",
+   "en": "A survey of visitors showed that most wanted to see more vegetarian options and cheaper staples. The organizers promise to invite more producers from nearby villages during the summer."
   },
   {
    "prompt_sv": "Om marknaden lyckas kan den bli ett föredöme för andra kommuner som vill stödja lokal produktion. Avgörande blir om invånarna fortsätter att handla där när nyhetens behag har försvunnit.",
    "model_sv": "Lyckas marknaden kan den bli föredöme för andra kommuner som vill stödja lokal produktion.",
-   "zh": "若成功，市场可成为其他市镇支持本地生产的榜样。"
+   "zh": "若成功，市场可成为其他市镇支持本地生产的榜样。",
+   "en": "If the market is successful, it could become an example for other municipalities that want to support local production. The decisive factor will be whether the residents continue to shop there when the pleasure of the novelty has worn off."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "En ny marknad på torget säljer lokal mat för att invånarna lättare ska köpa närproducerat.",
    "zh": "广场新市场卖本地食品，让居民更容易买近产食物。",
-   "end": 44.65
+   "end": 44.65,
+   "en": "In the square, a market opened where local farmers sell vegetables, eggs, honey and bread. The organizers want to make it easier for residents to buy food produced close to home."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Besökarna gillade att kunna fråga bönderna direkt, vilket skapade förtroende för maten.",
    "zh": "访客喜欢直接问农民，这建立了对食物的信任。",
-   "end": 91.4
+   "end": 91.4,
+   "en": "Many visitors appreciated being able to ask the producers how the food is grown and what methods are used. The personal contact created trust that regular stores can rarely offer their customers."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Priserna var ibland högre, men många kunder tyckte att kvaliteten motiverade kostnaden.",
    "zh": "价格有时更高，但许多顾客认为质量值得。",
-   "end": 137.53
+   "end": 137.53,
+   "en": "Prices were sometimes higher than in the supermarket, especially for meat and some organic vegetables. Nevertheless, several customers felt that the quality and taste justified the cost of the purchases."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "En bonde får stabilare inkomst utan mellanhänder och kan planera odlingen efter kundernas önskemål.",
    "zh": "一位农民无中间商收入更稳，也能按需求计划种植。",
-   "end": 183.11
+   "end": 183.11,
+   "en": "A farmer told me that the market gives him a stable income without middlemen taking the profit. He can also plan the cultivation better when he knows the customers' wishes."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Kommunen lånar ut torget gratis första året för att stärka landsbygden och minska transporter.",
    "zh": "市镇第一年免费提供广场，以支持乡村、减少运输。",
-   "end": 229.0
+   "end": 229.0,
+   "en": "The municipality supports the market by lending the square free of charge during the first year. The politicians hope that the operation will strengthen the countryside and reduce long transports of food."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Butiksägare oroar sig för konkurrens, men arrangörerna tror att fler besökare gynnar hela centrum.",
    "zh": "店主担心竞争，主办方认为更多访客惠及整个中心。",
-   "end": 275.75
+   "end": 275.75,
+   "en": "Some downtown shop owners worry that the market will take away their customers on Saturdays. The organizers reply that more visitors in the center favor the cafes and shops around the square."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Barn fick laga mat och smaka grönsaker, medan föräldrar fick tips mot matsvinn.",
    "zh": "孩子学做菜尝蔬菜，家长学减少食物浪费。",
-   "end": 321.52
+   "end": 321.52,
+   "en": "During the day, cooking was arranged for children where they got to taste new vegetables and learn simple recipes. At the same time, the parents received tips on how to reduce food waste at home in the kitchen."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Marknaden hålls varje lördag till hösten och flyttar inomhus till saluhallen vid regn.",
    "zh": "市场每周六办到秋天，下雨移入室内。",
-   "end": 366.16
+   "end": 366.16,
+   "en": "The market will be held every Saturday until autumn, if the weather and sales continue to be good. In case of rain, the stalls move into the old market hall next to the square."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Besökarna önskar fler vegetariska alternativ och billigare basvaror, och fler producenter ska bjudas in.",
    "zh": "访客希望更多素食和便宜主食，将邀请更多生产者。",
-   "end": 414.42
+   "end": 414.42,
+   "en": "A survey of visitors showed that most wanted to see more vegetarian options and cheaper staples. The organizers promise to invite more producers from nearby villages during the summer."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Lyckas marknaden kan den bli föredöme för andra kommuner som vill stödja lokal produktion.",
    "zh": "若成功，市场可成为其他市镇支持本地生产的榜样。",
-   "end": 459.95
+   "end": 459.95,
+   "en": "If the market is successful, it could become an example for other municipalities that want to support local production. The decisive factor will be whether the residents continue to shop there when the pleasure of the novelty has worn off."
   }
  ]
 }

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Sara arbetade extra på biblioteket och brukade stänga lokalerna sent på fredagskvällarna. När besökarna gått blev det tyst bland hyllorna.",
    "model_sv": "Sara stängde biblioteket sent på fredagar, och det blev tyst bland hyllorna efteråt.",
-   "zh": "Sara 周五晚关图书馆，书架间安静下来。"
+   "zh": "Sara 周五晚关图书馆，书架间安静下来。",
+   "en": "Sara worked extra at the library and used to close the premises late on Friday evenings. When the visitors left, there was silence among the shelves."
   },
   {
    "prompt_sv": "En kväll hörde hon ett svagt ljud från avdelningen för gamla böcker längst inne. Hon tog ficklampan och gick försiktigt mellan de höga hyllorna.",
    "model_sv": "En kväll hörde Sara ett ljud bland gamla böcker och gick dit med ficklampan.",
-   "zh": "一晚 Sara 听见旧书区有声音，拿手电走去。"
+   "zh": "一晚 Sara 听见旧书区有声音，拿手电走去。",
+   "en": "One evening she heard a faint noise from the old book section at the far end. She took the flashlight and walked carefully between the high shelves."
   },
   {
    "prompt_sv": "På golvet låg en öppen bok som hon var säker på att hon ställt tillbaka. Sidorna rörde sig långsamt, som om någon osynlig bläddrade.",
    "model_sv": "En öppen bok låg på golvet och sidorna rörde sig som om någon osynlig bläddrade.",
-   "zh": "地上有本打开的书，书页像被无形的手翻动。"
+   "zh": "地上有本打开的书，书页像被无形的手翻动。",
+   "en": "On the floor was an open book that she was sure she had put back. The pages moved slowly, as if someone invisible were turning the page."
   },
   {
    "prompt_sv": "Sara läste första raden och kände igen berättelsen från sin egen barndom. Det var sagan hennes farmor brukade läsa vid köksbordet.",
    "model_sv": "Sara kände igen sagan från barndomen, som farmodern brukade läsa vid köksbordet.",
-   "zh": "Sara 认出童年故事，祖母常在餐桌旁读。"
+   "zh": "Sara 认出童年故事，祖母常在餐桌旁读。",
+   "en": "Sara read the first line and recognized the story from her own childhood. It was the story her grandmother used to read at the kitchen table."
   },
   {
    "prompt_sv": "Hon satte sig på golvet och läste hela sagan högt för det tomma biblioteket. Rösten ekade mjukt mellan hyllorna i kvällsljuset.",
    "model_sv": "Sara satte sig på golvet och läste sagan högt för det tomma biblioteket.",
-   "zh": "Sara 坐在地上为空图书馆朗读故事。"
+   "zh": "Sara 坐在地上为空图书馆朗读故事。",
+   "en": "She sat down on the floor and read the whole story out loud to the empty library. The voice echoed softly between the shelves in the evening light."
   },
   {
    "prompt_sv": "När hon slutat kändes rummet varmare, trots att elementen var avstängda för natten. Kanske hade berättelserna bara väntat på att bli hörda igen.",
    "model_sv": "Rummet kändes varmare efteråt, som om berättelserna väntat på att bli hörda igen.",
-   "zh": "之后房间更温暖，仿佛故事在等被再次听见。"
+   "zh": "之后房间更温暖，仿佛故事在等被再次听见。",
+   "en": "When she finished, the room felt warmer, even though the elements were off for the night. Perhaps the stories were just waiting to be heard again."
   },
   {
    "prompt_sv": "Nästa fredag tog Sara med sig te och läste en ny saga efter stängning. Det blev hennes hemliga ritual under den långa vintern.",
    "model_sv": "Nästa fredag läste Sara en ny saga med te, och det blev hennes vinterritual.",
-   "zh": "下周五 Sara 喝茶读新故事，成了冬季仪式。"
+   "zh": "下周五 Sara 喝茶读新故事，成了冬季仪式。",
+   "en": "The next Friday, Sara brought tea and read a new fairy tale after closing time. It became her secret ritual during the long winter."
   },
   {
    "prompt_sv": "En kollega Alex upptäckte henne en kväll och bad att få lyssna en stund. Snart satt de två bland hyllorna varje fredag.",
    "model_sv": "Alex upptäckte Sara och började lyssna; snart satt de bland hyllorna varje fredag.",
-   "zh": "Alex 发现 Sara 并开始倾听，他们每周五坐在书架间。"
+   "zh": "Alex 发现 Sara 并开始倾听，他们每周五坐在书架间。",
+   "en": "A colleague Alex discovered her one evening and asked to listen for a while. Soon the two sat among the shelves every Friday."
   },
   {
    "prompt_sv": "De började bjuda in ensamma grannar till sagostund efter bibliotekets ordinarie stängningstid på fredagar. Gruppen växte långsamt under våren och sommaren.",
    "model_sv": "De bjöd in ensamma grannar till sagostund efter stängning, och gruppen växte långsamt.",
-   "zh": "他们邀孤单邻居闭馆后听故事，小组慢慢壮大。"
+   "zh": "他们邀孤单邻居闭馆后听故事，小组慢慢壮大。",
+   "en": "They started inviting lonely neighbors to story time after the library's regular closing time on Fridays. The group grew slowly during the spring and summer."
   },
   {
    "prompt_sv": "Sara förstod att böcker inte bara ska lånas, utan också delas mellan människor. Biblioteket på natten blev stadens varmaste rum.",
    "model_sv": "Sara förstod att böcker ska delas mellan människor; nattbiblioteket blev stadens varmaste rum.",
-   "zh": "Sara 明白书应分享，夜间图书馆成城里最温暖房间。"
+   "zh": "Sara 明白书应分享，夜间图书馆成城里最温暖房间。",
+   "en": "Sara understood that books should not only be borrowed, but also shared between people. The library at night became the city's warmest room."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara stängde biblioteket sent på fredagar, och det blev tyst bland hyllorna efteråt.",
    "zh": "Sara 周五晚关图书馆，书架间安静下来。",
-   "end": 40.45
+   "end": 40.45,
+   "en": "Sara worked extra at the library and used to close the premises late on Friday evenings. When the visitors left, there was silence among the shelves."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "En kväll hörde Sara ett ljud bland gamla böcker och gick dit med ficklampan.",
    "zh": "一晚 Sara 听见旧书区有声音，拿手电走去。",
-   "end": 80.12
+   "end": 80.12,
+   "en": "One evening she heard a faint noise from the old book section at the far end. She took the flashlight and walked carefully between the high shelves."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "En öppen bok låg på golvet och sidorna rörde sig som om någon osynlig bläddrade.",
    "zh": "地上有本打开的书，书页像被无形的手翻动。",
-   "end": 121.93
+   "end": 121.93,
+   "en": "On the floor was an open book that she was sure she had put back. The pages moved slowly, as if someone invisible were turning the page."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara kände igen sagan från barndomen, som farmodern brukade läsa vid köksbordet.",
    "zh": "Sara 认出童年故事，祖母常在餐桌旁读。",
-   "end": 163.0
+   "end": 163.0,
+   "en": "Sara read the first line and recognized the story from her own childhood. It was the story her grandmother used to read at the kitchen table."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara satte sig på golvet och läste sagan högt för det tomma biblioteket.",
    "zh": "Sara 坐在地上为空图书馆朗读故事。",
-   "end": 203.06
+   "end": 203.06,
+   "en": "She sat down on the floor and read the whole story out loud to the empty library. The voice echoed softly between the shelves in the evening light."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Rummet kändes varmare efteråt, som om berättelserna väntat på att bli hörda igen.",
    "zh": "之后房间更温暖，仿佛故事在等被再次听见。",
-   "end": 245.51
+   "end": 245.51,
+   "en": "When she finished, the room felt warmer, even though the elements were off for the night. Perhaps the stories were just waiting to be heard again."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Nästa fredag läste Sara en ny saga med te, och det blev hennes vinterritual.",
    "zh": "下周五 Sara 喝茶读新故事，成了冬季仪式。",
-   "end": 283.09
+   "end": 283.09,
+   "en": "The next Friday, Sara brought tea and read a new fairy tale after closing time. It became her secret ritual during the long winter."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex upptäckte Sara och började lyssna; snart satt de bland hyllorna varje fredag.",
    "zh": "Alex 发现 Sara 并开始倾听，他们每周五坐在书架间。",
-   "end": 320.46
+   "end": 320.46,
+   "en": "A colleague Alex discovered her one evening and asked to listen for a while. Soon the two sat among the shelves every Friday."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "De bjöd in ensamma grannar till sagostund efter stängning, och gruppen växte långsamt.",
    "zh": "他们邀孤单邻居闭馆后听故事，小组慢慢壮大。",
-   "end": 365.37
+   "end": 365.37,
+   "en": "They started inviting lonely neighbors to story time after the library's regular closing time on Fridays. The group grew slowly during the spring and summer."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara förstod att böcker ska delas mellan människor; nattbiblioteket blev stadens varmaste rum.",
    "zh": "Sara 明白书应分享，夜间图书馆成城里最温暖房间。",
-   "end": 407.63
+   "end": 407.63,
+   "en": "Sara understood that books should not only be borrowed, but also shared between people. The library at night became the city's warmest room."
   }
  ]
 }

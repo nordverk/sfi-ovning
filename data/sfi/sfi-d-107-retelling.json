@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":32.62,"end":41.91,"orig_text":"Hassan började på SFI när han var fyrtiofem år. Han tyckte uttalet var svårast. Med hjälp av en språkkompis på biblioteket vågade han prata mer.","answer_text":"Hassan började SFI vid fyrtiofem och tyckte uttalet var svårast. En språkkompis hjälpte honom att våga prata.","zh":"哈桑45岁学SFI觉发音最难，语言伙伴助他敢说。","speaker":"prompt","direction":"sv->sv"},{"start":43.41,"answer_start":74.85,"end":82.58,"orig_text":"Olga hade en universitetsexamen från hemlandet men behövde lära sig svenska för att arbeta. Hon läste intensivt och klarade kurs D på ett år.","answer_text":"Olga hade universitetsexamen men behövde svenska för jobb och klarade kurs D på ett år.","zh":"奥尔加有大学学历需瑞典语工作，一年通过D级。","speaker":"prompt","direction":"sv->sv"},{"start":84.08,"answer_start":115.81,"end":122.03,"orig_text":"En grupp föräldrar träffas varje vecka för att öva svenska medan barnen leker. De turas om att ta med fika. Gruppen har blivit goda vänner.","answer_text":"Föräldrar övar svenska varje vecka medan barnen leker och har blivit goda vänner.","zh":"家长每周练瑞典语孩子玩耍，成好友。","speaker":"prompt","direction":"sv->sv"},{"start":123.53,"answer_start":154.97,"end":161.57,"orig_text":"Mikael misslyckades på provet första gången och blev besviken. Läraren hjälpte honom att göra en studieplan. Andra gången klarade han det.","answer_text":"Mikael misslyckades först men med lärarens studieplan klarade han provet andra gången.","zh":"米卡埃尔首考失败，老师助订计划，第二次通过。","speaker":"prompt","direction":"sv->sv"},{"start":163.07,"answer_start":196.05,"end":203.3,"orig_text":"Biblioteket erbjuder läxhjälp för vuxna två kvällar i veckan. Volontärer hjälper till med svenska och matematik. Många elever tycker att stödet är avgörande.","answer_text":"Biblioteket ger läxhjälp för vuxna två kvällar i veckan med volontärer i svenska och matematik.","zh":"图书馆每周两晚成人作业辅导，志愿者帮瑞典语数学。","speaker":"prompt","direction":"sv->sv"},{"start":204.8,"answer_start":236.68,"end":243.83,"orig_text":"Zainab drömmer om att studera till barnskötare. Först måste hon klara svenska på grundläggande nivå. Hon studerar varje morgon innan barnen vaknar.","answer_text":"Zainab vill bli barnskötare, måste först klara grundläggande svenska och studerar varje morgon.","zh":"扎伊娜布想当幼儿保育员，先过基础瑞典语，每天清晨学习。","speaker":"prompt","direction":"sv->sv"},{"start":245.33,"answer_start":277.52,"end":285.08,"orig_text":"Klassen gjorde ett projekt om svenska traditioner. Eleverna intervjuade grannar och presenterade resultatet. Alla lärde sig nya ord om högtider.","answer_text":"Klassen gjorde projekt om svenska traditioner, intervjuade grannar och lärde sig ord om högtider.","zh":"班级做瑞典传统项目采访邻居，学节日词汇。","speaker":"prompt","direction":"sv->sv"},{"start":286.58,"answer_start":318.48,"end":325.46,"orig_text":"Tomas lär sig svenska genom sitt arbete på en verkstad. Kollegorna rättar honom vänligt. Han märker att ordförrådet växer varje vecka.","answer_text":"Tomas lär sig svenska på verkstaden där kollegorna rättar vänligt och ordförrådet växer.","zh":"托马斯在车间学瑞典语，同事友善纠正，词汇每周增长。","speaker":"prompt","direction":"sv->sv"},{"start":326.96,"answer_start":359.46,"end":367.55,"orig_text":"Efter kurs D sökte Priya till en yrkesutbildning inom handel. Hon var nervös inför intervjun men förberedde sig noga. Hon blev antagen.","answer_text":"Priya sökte yrkesutbildning i handel efter kurs D, förberedde sig noga och blev antagen.","zh":"普里娅D级后申请商业职业培训，认真准备被录取。","speaker":"prompt","direction":"sv->sv"},{"start":369.05,"answer_start":399.53,"end":405.58,"orig_text":"Läraren påminner eleverna om att misstag är en naturlig del av lärandet. Den som vågar prata lär sig snabbare än den som är tyst av rädsla.","answer_text":"Läraren säger att misstag är naturliga och att den som vågar prata lär sig snabbare.","zh":"老师说犯错自然，敢说者学得快于怕错沉默者。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-107-retelling",
+ "episode": 107,
+ "mode": "retelling",
+ "title_zh": "综合复习·学校：成人学习故事",
+ "title_sv": "Skola: vuxna som studerar",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-107-retelling.mp3",
+ "duration": 407.54,
+ "turns": [
+  {
+   "prompt_sv": "Hassan började på SFI när han var fyrtiofem år. Han tyckte uttalet var svårast. Med hjälp av en språkkompis på biblioteket vågade han prata mer.",
+   "model_sv": "Hassan började SFI vid fyrtiofem och tyckte uttalet var svårast. En språkkompis hjälpte honom att våga prata.",
+   "zh": "哈桑45岁学SFI觉发音最难，语言伙伴助他敢说。",
+   "en": "Hassan started at SFI when he was forty-five years old. He thought the pronunciation was the most difficult. With the help of a language friend at the library, he dared to speak more."
+  },
+  {
+   "prompt_sv": "Olga hade en universitetsexamen från hemlandet men behövde lära sig svenska för att arbeta. Hon läste intensivt och klarade kurs D på ett år.",
+   "model_sv": "Olga hade universitetsexamen men behövde svenska för jobb och klarade kurs D på ett år.",
+   "zh": "奥尔加有大学学历需瑞典语工作，一年通过D级。",
+   "en": "Olga had a university degree from her home country but needed to learn Swedish to work. She studied intensively and passed course D in one year."
+  },
+  {
+   "prompt_sv": "En grupp föräldrar träffas varje vecka för att öva svenska medan barnen leker. De turas om att ta med fika. Gruppen har blivit goda vänner.",
+   "model_sv": "Föräldrar övar svenska varje vecka medan barnen leker och har blivit goda vänner.",
+   "zh": "家长每周练瑞典语孩子玩耍，成好友。",
+   "en": "A group of parents meet every week to practice Swedish while the children play. They take turns bringing coffee. The group have become good friends."
+  },
+  {
+   "prompt_sv": "Mikael misslyckades på provet första gången och blev besviken. Läraren hjälpte honom att göra en studieplan. Andra gången klarade han det.",
+   "model_sv": "Mikael misslyckades först men med lärarens studieplan klarade han provet andra gången.",
+   "zh": "米卡埃尔首考失败，老师助订计划，第二次通过。",
+   "en": "Mikael failed the test the first time and was disappointed. The teacher helped him make a study plan. The second time he made it."
+  },
+  {
+   "prompt_sv": "Biblioteket erbjuder läxhjälp för vuxna två kvällar i veckan. Volontärer hjälper till med svenska och matematik. Många elever tycker att stödet är avgörande.",
+   "model_sv": "Biblioteket ger läxhjälp för vuxna två kvällar i veckan med volontärer i svenska och matematik.",
+   "zh": "图书馆每周两晚成人作业辅导，志愿者帮瑞典语数学。",
+   "en": "The library offers homework help for adults two evenings a week. Volunteers help with Swedish and mathematics. Many students think that the support is crucial."
+  },
+  {
+   "prompt_sv": "Zainab drömmer om att studera till barnskötare. Först måste hon klara svenska på grundläggande nivå. Hon studerar varje morgon innan barnen vaknar.",
+   "model_sv": "Zainab vill bli barnskötare, måste först klara grundläggande svenska och studerar varje morgon.",
+   "zh": "扎伊娜布想当幼儿保育员，先过基础瑞典语，每天清晨学习。",
+   "en": "Zainab dreams of studying to become a nanny. First, she must pass Swedish at a basic level. She studies every morning before the children wake up."
+  },
+  {
+   "prompt_sv": "Klassen gjorde ett projekt om svenska traditioner. Eleverna intervjuade grannar och presenterade resultatet. Alla lärde sig nya ord om högtider.",
+   "model_sv": "Klassen gjorde projekt om svenska traditioner, intervjuade grannar och lärde sig ord om högtider.",
+   "zh": "班级做瑞典传统项目采访邻居，学节日词汇。",
+   "en": "The class did a project about Swedish traditions. The students interviewed neighbors and presented the results. Everyone learned new words about holidays."
+  },
+  {
+   "prompt_sv": "Tomas lär sig svenska genom sitt arbete på en verkstad. Kollegorna rättar honom vänligt. Han märker att ordförrådet växer varje vecka.",
+   "model_sv": "Tomas lär sig svenska på verkstaden där kollegorna rättar vänligt och ordförrådet växer.",
+   "zh": "托马斯在车间学瑞典语，同事友善纠正，词汇每周增长。",
+   "en": "Tomas learns Swedish through his work at a workshop. His colleagues kindly correct him. He notices that his vocabulary is growing every week."
+  },
+  {
+   "prompt_sv": "Efter kurs D sökte Priya till en yrkesutbildning inom handel. Hon var nervös inför intervjun men förberedde sig noga. Hon blev antagen.",
+   "model_sv": "Priya sökte yrkesutbildning i handel efter kurs D, förberedde sig noga och blev antagen.",
+   "zh": "普里娅D级后申请商业职业培训，认真准备被录取。",
+   "en": "After course D, Priya applied for a vocational training in commerce. She was nervous before the interview but prepared carefully. She was accepted."
+  },
+  {
+   "prompt_sv": "Läraren påminner eleverna om att misstag är en naturlig del av lärandet. Den som vågar prata lär sig snabbare än den som är tyst av rädsla.",
+   "model_sv": "Läraren säger att misstag är naturliga och att den som vågar prata lär sig snabbare.",
+   "zh": "老师说犯错自然，敢说者学得快于怕错沉默者。",
+   "en": "The teacher reminds the students that mistakes are a natural part of learning. The one who dares to speak learns faster than the one who is silent out of fear."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hassan började på SFI när han var fyrtiofem år. Han tyckte uttalet var svårast. Med hjälp av en språkkompis på biblioteket vågade han prata mer.",
+   "answer_start": 32.62,
+   "answer_lang": "sv",
+   "answer_text": "Hassan började SFI vid fyrtiofem och tyckte uttalet var svårast. En språkkompis hjälpte honom att våga prata.",
+   "zh": "哈桑45岁学SFI觉发音最难，语言伙伴助他敢说。",
+   "end": 41.91,
+   "en": "Hassan started at SFI when he was forty-five years old. He thought the pronunciation was the most difficult. With the help of a language friend at the library, he dared to speak more."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.41,
+   "orig_lang": "sv",
+   "orig_text": "Olga hade en universitetsexamen från hemlandet men behövde lära sig svenska för att arbeta. Hon läste intensivt och klarade kurs D på ett år.",
+   "answer_start": 74.85,
+   "answer_lang": "sv",
+   "answer_text": "Olga hade universitetsexamen men behövde svenska för jobb och klarade kurs D på ett år.",
+   "zh": "奥尔加有大学学历需瑞典语工作，一年通过D级。",
+   "end": 82.58,
+   "en": "Olga had a university degree from her home country but needed to learn Swedish to work. She studied intensively and passed course D in one year."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.08,
+   "orig_lang": "sv",
+   "orig_text": "En grupp föräldrar träffas varje vecka för att öva svenska medan barnen leker. De turas om att ta med fika. Gruppen har blivit goda vänner.",
+   "answer_start": 115.81,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrar övar svenska varje vecka medan barnen leker och har blivit goda vänner.",
+   "zh": "家长每周练瑞典语孩子玩耍，成好友。",
+   "end": 122.03,
+   "en": "A group of parents meet every week to practice Swedish while the children play. They take turns bringing coffee. The group have become good friends."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.53,
+   "orig_lang": "sv",
+   "orig_text": "Mikael misslyckades på provet första gången och blev besviken. Läraren hjälpte honom att göra en studieplan. Andra gången klarade han det.",
+   "answer_start": 154.97,
+   "answer_lang": "sv",
+   "answer_text": "Mikael misslyckades först men med lärarens studieplan klarade han provet andra gången.",
+   "zh": "米卡埃尔首考失败，老师助订计划，第二次通过。",
+   "end": 161.57,
+   "en": "Mikael failed the test the first time and was disappointed. The teacher helped him make a study plan. The second time he made it."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 163.07,
+   "orig_lang": "sv",
+   "orig_text": "Biblioteket erbjuder läxhjälp för vuxna två kvällar i veckan. Volontärer hjälper till med svenska och matematik. Många elever tycker att stödet är avgörande.",
+   "answer_start": 196.05,
+   "answer_lang": "sv",
+   "answer_text": "Biblioteket ger läxhjälp för vuxna två kvällar i veckan med volontärer i svenska och matematik.",
+   "zh": "图书馆每周两晚成人作业辅导，志愿者帮瑞典语数学。",
+   "end": 203.3,
+   "en": "The library offers homework help for adults two evenings a week. Volunteers help with Swedish and mathematics. Many students think that the support is crucial."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 204.8,
+   "orig_lang": "sv",
+   "orig_text": "Zainab drömmer om att studera till barnskötare. Först måste hon klara svenska på grundläggande nivå. Hon studerar varje morgon innan barnen vaknar.",
+   "answer_start": 236.68,
+   "answer_lang": "sv",
+   "answer_text": "Zainab vill bli barnskötare, måste först klara grundläggande svenska och studerar varje morgon.",
+   "zh": "扎伊娜布想当幼儿保育员，先过基础瑞典语，每天清晨学习。",
+   "end": 243.83,
+   "en": "Zainab dreams of studying to become a nanny. First, she must pass Swedish at a basic level. She studies every morning before the children wake up."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 245.33,
+   "orig_lang": "sv",
+   "orig_text": "Klassen gjorde ett projekt om svenska traditioner. Eleverna intervjuade grannar och presenterade resultatet. Alla lärde sig nya ord om högtider.",
+   "answer_start": 277.52,
+   "answer_lang": "sv",
+   "answer_text": "Klassen gjorde projekt om svenska traditioner, intervjuade grannar och lärde sig ord om högtider.",
+   "zh": "班级做瑞典传统项目采访邻居，学节日词汇。",
+   "end": 285.08,
+   "en": "The class did a project about Swedish traditions. The students interviewed neighbors and presented the results. Everyone learned new words about holidays."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 286.58,
+   "orig_lang": "sv",
+   "orig_text": "Tomas lär sig svenska genom sitt arbete på en verkstad. Kollegorna rättar honom vänligt. Han märker att ordförrådet växer varje vecka.",
+   "answer_start": 318.48,
+   "answer_lang": "sv",
+   "answer_text": "Tomas lär sig svenska på verkstaden där kollegorna rättar vänligt och ordförrådet växer.",
+   "zh": "托马斯在车间学瑞典语，同事友善纠正，词汇每周增长。",
+   "end": 325.46,
+   "en": "Tomas learns Swedish through his work at a workshop. His colleagues kindly correct him. He notices that his vocabulary is growing every week."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 326.96,
+   "orig_lang": "sv",
+   "orig_text": "Efter kurs D sökte Priya till en yrkesutbildning inom handel. Hon var nervös inför intervjun men förberedde sig noga. Hon blev antagen.",
+   "answer_start": 359.46,
+   "answer_lang": "sv",
+   "answer_text": "Priya sökte yrkesutbildning i handel efter kurs D, förberedde sig noga och blev antagen.",
+   "zh": "普里娅D级后申请商业职业培训，认真准备被录取。",
+   "end": 367.55,
+   "en": "After course D, Priya applied for a vocational training in commerce. She was nervous before the interview but prepared carefully. She was accepted."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 369.05,
+   "orig_lang": "sv",
+   "orig_text": "Läraren påminner eleverna om att misstag är en naturlig del av lärandet. Den som vågar prata lär sig snabbare än den som är tyst av rädsla.",
+   "answer_start": 399.53,
+   "answer_lang": "sv",
+   "answer_text": "Läraren säger att misstag är naturliga och att den som vågar prata lär sig snabbare.",
+   "zh": "老师说犯错自然，敢说者学得快于怕错沉默者。",
+   "end": 405.58,
+   "en": "The teacher reminds the students that mistakes are a natural part of learning. The one who dares to speak learns faster than the one who is silent out of fear."
+  }
+ ]
+}

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej, jag letar efter en jacka.",
    "model_sv": "Jackorna hänger där borta till höger.",
-   "zh": "你好，我在找一件外套。—外套挂在右边那边。"
+   "zh": "你好，我在找一件外套。—外套挂在右边那边。",
+   "en": "Hi, I'm looking for a jacket. — The jackets are hanging over there to the right."
   },
   {
    "prompt_sv": "Vilken storlek har du?",
    "model_sv": "Jag har storlek medium.",
-   "zh": "你穿什么尺码？—我穿中号。"
+   "zh": "你穿什么尺码？—我穿中号。",
+   "en": "What size do you have? — I have size medium."
   },
   {
    "prompt_sv": "Finns jackan i blått?",
    "model_sv": "Ja, den finns i blått och svart.",
-   "zh": "这外套有蓝色的吗？—有，有蓝色和黑色。"
+   "zh": "这外套有蓝色的吗？—有，有蓝色和黑色。",
+   "en": "Is the jacket available in blue? — Yes, it comes in blue and black."
   },
   {
    "prompt_sv": "Får jag prova den?",
    "model_sv": "Ja, provrummet är där borta.",
-   "zh": "我可以试穿吗？—可以，试衣间在那边。"
+   "zh": "我可以试穿吗？—可以，试衣间在那边。",
+   "en": "Can I try it? — Yes, the fitting room is over there."
   },
   {
    "prompt_sv": "Hur sitter jackan?",
    "model_sv": "Den är lite stor. Har du en mindre?",
-   "zh": "外套合身吗？—有点大，有小一点的吗？"
+   "zh": "外套合身吗？—有点大，有小一点的吗？",
+   "en": "How does the jacket fit? — It is a little big. Do you have a smaller one?"
   },
   {
    "prompt_sv": "Hur mycket kostar den?",
    "model_sv": "Den kostar fyrahundra kronor.",
-   "zh": "多少钱？—四百克朗。"
+   "zh": "多少钱？—四百克朗。",
+   "en": "How much does it cost? — It costs four hundred kroner."
   },
   {
    "prompt_sv": "Är den på rea?",
    "model_sv": "Ja, i dag är det halva priset.",
-   "zh": "它打折吗？—是的，今天半价。"
+   "zh": "它打折吗？—是的，今天半价。",
+   "en": "Is it on sale? — Yes, today it is half price."
   },
   {
    "prompt_sv": "Jag tar den blå jackan.",
    "model_sv": "Bra val! Vill du ha en påse?",
-   "zh": "我要这件蓝外套。—好选择！要袋子吗？"
+   "zh": "我要这件蓝外套。—好选择！要袋子吗？",
+   "en": "I'll take the blue jacket. — Good choice! Do you want a bag?"
   },
   {
    "prompt_sv": "Kan jag byta den om den inte passar?",
    "model_sv": "Ja, du kan byta inom trettio dagar med kvitto.",
-   "zh": "不合身可以换吗？—可以，三十天内凭小票换。"
+   "zh": "不合身可以换吗？—可以，三十天内凭小票换。",
+   "en": "Can I exchange it if it doesn't fit? — Yes, you can exchange within thirty days with receipt."
   },
   {
    "prompt_sv": "Tack så mycket!",
    "model_sv": "Tack själv, ha en bra dag!",
-   "zh": "非常感谢！—也谢谢你，祝愉快！"
+   "zh": "非常感谢！—也谢谢你，祝愉快！",
+   "en": "Thank you very much! — Thank you, have a nice day!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jackorna hänger där borta till höger.",
    "zh": "你好，我在找一件外套。—外套挂在右边那边。",
-   "end": 12.44
+   "end": 12.44,
+   "en": "Hi, I'm looking for a jacket. — The jackets are hanging over there to the right."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har storlek medium.",
    "zh": "你穿什么尺码？—我穿中号。",
-   "end": 24.65
+   "end": 24.65,
+   "en": "What size do you have? — I have size medium."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, den finns i blått och svart.",
    "zh": "这外套有蓝色的吗？—有，有蓝色和黑色。",
-   "end": 37.15
+   "end": 37.15,
+   "en": "Is the jacket available in blue? — Yes, it comes in blue and black."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, provrummet är där borta.",
    "zh": "我可以试穿吗？—可以，试衣间在那边。",
-   "end": 48.6
+   "end": 48.6,
+   "en": "Can I try it? — Yes, the fitting room is over there."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Den är lite stor. Har du en mindre?",
    "zh": "外套合身吗？—有点大，有小一点的吗？",
-   "end": 62.06
+   "end": 62.06,
+   "en": "How does the jacket fit? — It is a little big. Do you have a smaller one?"
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Den kostar fyrahundra kronor.",
    "zh": "多少钱？—四百克朗。",
-   "end": 74.29
+   "end": 74.29,
+   "en": "How much does it cost? — It costs four hundred kroner."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, i dag är det halva priset.",
    "zh": "它打折吗？—是的，今天半价。",
-   "end": 85.73
+   "end": 85.73,
+   "en": "Is it on sale? — Yes, today it is half price."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Bra val! Vill du ha en påse?",
    "zh": "我要这件蓝外套。—好选择！要袋子吗？",
-   "end": 99.44
+   "end": 99.44,
+   "en": "I'll take the blue jacket. — Good choice! Do you want a bag?"
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, du kan byta inom trettio dagar med kvitto.",
    "zh": "不合身可以换吗？—可以，三十天内凭小票换。",
-   "end": 114.33
+   "end": 114.33,
+   "en": "Can I exchange it if it doesn't fit? — Yes, you can exchange within thirty days with receipt."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack själv, ha en bra dag!",
    "zh": "非常感谢！—也谢谢你，祝愉快！",
-   "end": 125.03
+   "end": 125.03,
+   "en": "Thank you very much! — Thank you, have a nice day!"
   }
  ]
 }

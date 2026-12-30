@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":8.22,"end":12.08,"orig_text":"Jag vill ansöka om en plats på förskolan.","answer_text":"Jag vill ansöka om en plats på förskolan.","zh":"我想申请幼儿园名额。","speaker":"prompt","direction":"sv->sv"},{"start":13.58,"answer_start":20.08,"end":23.06,"orig_text":"Var ligger kommunhuset?","answer_text":"Var ligger kommunhuset?","zh":"市政厅在哪里？","speaker":"prompt","direction":"sv->sv"},{"start":24.56,"answer_start":31.77,"end":35.27,"orig_text":"Jag söker jobb och vill skriva in mig.","answer_text":"Jag söker jobb och vill skriva in mig.","zh":"我在找工作，想登记。","speaker":"prompt","direction":"sv->sv"},{"start":36.77,"answer_start":44.58,"end":48.35,"orig_text":"Min handläggare hjälper mig att söka jobb.","answer_text":"Min handläggare hjälper mig att söka jobb.","zh":"我的经办人帮我找工作。","speaker":"prompt","direction":"sv->sv"},{"start":49.85,"answer_start":58.17,"end":62.1,"orig_text":"Jag ansöker om barnbidrag på webbplatsen.","answer_text":"Jag ansöker om barnbidrag på webbplatsen.","zh":"我在网站上申请儿童津贴。","speaker":"prompt","direction":"sv->sv"},{"start":63.6,"answer_start":70.56,"end":74.02,"orig_text":"Kan du förklara brevet, tack?","answer_text":"Kan du förklara brevet, tack?","zh":"你能解释这封信吗，谢谢？","speaker":"prompt","direction":"sv->sv"},{"start":75.52,"answer_start":82.67,"end":86.11,"orig_text":"Jag behöver fylla i en blankett.","answer_text":"Jag behöver fylla i en blankett.","zh":"我需要填一张表。","speaker":"prompt","direction":"sv->sv"},{"start":87.61,"answer_start":94.92,"end":98.3,"orig_text":"Ta med legitimation till mötet.","answer_text":"Ta med legitimation till mötet.","zh":"开会时带上身份证件。","speaker":"prompt","direction":"sv->sv"},{"start":99.8,"answer_start":107.16,"end":110.76,"orig_text":"Skolan börjar klockan nio på måndag.","answer_text":"Skolan börjar klockan nio på måndag.","zh":"学校周一9点开始上课。","speaker":"prompt","direction":"sv->sv"},{"start":112.26,"answer_start":118.61,"end":121.59,"orig_text":"Ring oss om du har frågor.","answer_text":"Ring oss om du har frågor.","zh":"有问题打给我们。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-55-shadowing",
+ "episode": 55,
+ "mode": "shadowing",
+ "title_zh": "跟读：社会服务常用句",
+ "title_sv": "Meningar om samhällsservice",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-55-shadowing.mp3",
+ "duration": 123.55,
+ "turns": [
+  {
+   "prompt_sv": "Jag vill ansöka om en plats på förskolan.",
+   "model_sv": "Jag vill ansöka om en plats på förskolan.",
+   "zh": "我想申请幼儿园名额。",
+   "en": "I want to apply for a place at the preschool."
+  },
+  {
+   "prompt_sv": "Var ligger kommunhuset?",
+   "model_sv": "Var ligger kommunhuset?",
+   "zh": "市政厅在哪里？",
+   "en": "Where is the town hall?"
+  },
+  {
+   "prompt_sv": "Jag söker jobb och vill skriva in mig.",
+   "model_sv": "Jag söker jobb och vill skriva in mig.",
+   "zh": "我在找工作，想登记。",
+   "en": "I am looking for a job and want to enroll."
+  },
+  {
+   "prompt_sv": "Min handläggare hjälper mig att söka jobb.",
+   "model_sv": "Min handläggare hjälper mig att söka jobb.",
+   "zh": "我的经办人帮我找工作。",
+   "en": "My case manager helps me look for a job."
+  },
+  {
+   "prompt_sv": "Jag ansöker om barnbidrag på webbplatsen.",
+   "model_sv": "Jag ansöker om barnbidrag på webbplatsen.",
+   "zh": "我在网站上申请儿童津贴。",
+   "en": "I apply for child support on the website."
+  },
+  {
+   "prompt_sv": "Kan du förklara brevet, tack?",
+   "model_sv": "Kan du förklara brevet, tack?",
+   "zh": "你能解释这封信吗，谢谢？",
+   "en": "Can you explain the letter, please?"
+  },
+  {
+   "prompt_sv": "Jag behöver fylla i en blankett.",
+   "model_sv": "Jag behöver fylla i en blankett.",
+   "zh": "我需要填一张表。",
+   "en": "I need to fill out a form."
+  },
+  {
+   "prompt_sv": "Ta med legitimation till mötet.",
+   "model_sv": "Ta med legitimation till mötet.",
+   "zh": "开会时带上身份证件。",
+   "en": "Bring identification to the meeting."
+  },
+  {
+   "prompt_sv": "Skolan börjar klockan nio på måndag.",
+   "model_sv": "Skolan börjar klockan nio på måndag.",
+   "zh": "学校周一9点开始上课。",
+   "en": "School starts at nine o'clock on Monday."
+  },
+  {
+   "prompt_sv": "Ring oss om du har frågor.",
+   "model_sv": "Ring oss om du har frågor.",
+   "zh": "有问题打给我们。",
+   "en": "Call us if you have any questions."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill ansöka om en plats på förskolan.",
+   "answer_start": 8.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill ansöka om en plats på förskolan.",
+   "zh": "我想申请幼儿园名额。",
+   "end": 12.08,
+   "en": "I want to apply for a place at the preschool."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 13.58,
+   "orig_lang": "sv",
+   "orig_text": "Var ligger kommunhuset?",
+   "answer_start": 20.08,
+   "answer_lang": "sv",
+   "answer_text": "Var ligger kommunhuset?",
+   "zh": "市政厅在哪里？",
+   "end": 23.06,
+   "en": "Where is the town hall?"
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.56,
+   "orig_lang": "sv",
+   "orig_text": "Jag söker jobb och vill skriva in mig.",
+   "answer_start": 31.77,
+   "answer_lang": "sv",
+   "answer_text": "Jag söker jobb och vill skriva in mig.",
+   "zh": "我在找工作，想登记。",
+   "end": 35.27,
+   "en": "I am looking for a job and want to enroll."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.77,
+   "orig_lang": "sv",
+   "orig_text": "Min handläggare hjälper mig att söka jobb.",
+   "answer_start": 44.58,
+   "answer_lang": "sv",
+   "answer_text": "Min handläggare hjälper mig att söka jobb.",
+   "zh": "我的经办人帮我找工作。",
+   "end": 48.35,
+   "en": "My case manager helps me look for a job."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.85,
+   "orig_lang": "sv",
+   "orig_text": "Jag ansöker om barnbidrag på webbplatsen.",
+   "answer_start": 58.17,
+   "answer_lang": "sv",
+   "answer_text": "Jag ansöker om barnbidrag på webbplatsen.",
+   "zh": "我在网站上申请儿童津贴。",
+   "end": 62.1,
+   "en": "I apply for child support on the website."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.6,
+   "orig_lang": "sv",
+   "orig_text": "Kan du förklara brevet, tack?",
+   "answer_start": 70.56,
+   "answer_lang": "sv",
+   "answer_text": "Kan du förklara brevet, tack?",
+   "zh": "你能解释这封信吗，谢谢？",
+   "end": 74.02,
+   "en": "Can you explain the letter, please?"
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.52,
+   "orig_lang": "sv",
+   "orig_text": "Jag behöver fylla i en blankett.",
+   "answer_start": 82.67,
+   "answer_lang": "sv",
+   "answer_text": "Jag behöver fylla i en blankett.",
+   "zh": "我需要填一张表。",
+   "end": 86.11,
+   "en": "I need to fill out a form."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.61,
+   "orig_lang": "sv",
+   "orig_text": "Ta med legitimation till mötet.",
+   "answer_start": 94.92,
+   "answer_lang": "sv",
+   "answer_text": "Ta med legitimation till mötet.",
+   "zh": "开会时带上身份证件。",
+   "end": 98.3,
+   "en": "Bring identification to the meeting."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.8,
+   "orig_lang": "sv",
+   "orig_text": "Skolan börjar klockan nio på måndag.",
+   "answer_start": 107.16,
+   "answer_lang": "sv",
+   "answer_text": "Skolan börjar klockan nio på måndag.",
+   "zh": "学校周一9点开始上课。",
+   "end": 110.76,
+   "en": "School starts at nine o'clock on Monday."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.26,
+   "orig_lang": "sv",
+   "orig_text": "Ring oss om du har frågor.",
+   "answer_start": 118.61,
+   "answer_lang": "sv",
+   "answer_text": "Ring oss om du har frågor.",
+   "zh": "有问题打给我们。",
+   "end": 121.59,
+   "en": "Call us if you have any questions."
+  }
+ ]
+}

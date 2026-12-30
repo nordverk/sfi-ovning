@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":15.44,"end":20.96,"orig_text":"Förlåt att jag kommer för sent. Bussen var försenad.","answer_text":"Det är ingen fara. Bra att du ringde och berättade.","zh":"抱歉迟到，公交晚点了。—没关系，你打电话告知很好。","speaker":"prompt","direction":"sv->sv"},{"start":22.46,"answer_start":38.61,"end":45.02,"orig_text":"Ursäkta, jag förstod inte vad du sa. Kan du säga det igen?","answer_text":"Självklart. Jag sa att mötet börjar klockan nio i morgon.","zh":"抱歉，我没听懂，能再说一遍吗？—当然，我说明天九点开会。","speaker":"prompt","direction":"sv->sv"},{"start":46.52,"answer_start":57.03,"end":62.74,"orig_text":"Jag är ledsen att jag glömde ditt födelsedagskort.","answer_text":"Det gör inget. Det viktigaste är att vi träffas i dag.","zh":"很抱歉我忘了你的生日卡。—没事，重要的是今天见面。","speaker":"prompt","direction":"sv->sv"},{"start":64.24,"answer_start":79.55,"end":85.89,"orig_text":"Förlåt att det lät mycket i går. Vi hade gäster hemma.","answer_text":"Tack för att du säger det. Tänk gärna på att det ska vara tyst efter tio.","zh":"抱歉昨晚吵，我们有客人。—谢谢你说明，请注意十点后安静。","speaker":"prompt","direction":"sv->sv"},{"start":87.39,"answer_start":102.95,"end":108.47,"orig_text":"Jag gjorde ett misstag i rapporten. Jag ska rätta det direkt.","answer_text":"Tack för att du berättar. Alla gör misstag ibland.","zh":"我在报告里犯了错，马上改正。—谢谢告知，人人有时犯错。","speaker":"prompt","direction":"sv->sv"},{"start":109.97,"answer_start":121.26,"end":126.97,"orig_text":"Ursäkta att jag avbryter, men jag har en fråga.","answer_text":"Varsågod, fråga på. Det är bra att du frågar.","zh":"抱歉打断，我有个问题。—请问，你提问很好。","speaker":"prompt","direction":"sv->sv"},{"start":128.47,"answer_start":140.35,"end":145.87,"orig_text":"Jag kan tyvärr inte hjälpa dig i dag eftersom jag arbetar.","answer_text":"Det är okej, jag frågar någon annan. Tack ändå!","zh":"今天我帮不了你，因为上班。—没事，我问别人，还是谢谢！","speaker":"prompt","direction":"sv->sv"},{"start":147.37,"answer_start":163.71,"end":167.84,"orig_text":"Förlåt, jag tog fel jacka. Den här är din, tror jag.","answer_text":"Ingen fara, de ser nästan likadana ut.","zh":"抱歉，我拿错外套，这件是你的吧。—没关系，它们几乎一样。","speaker":"prompt","direction":"sv->sv"},{"start":169.34,"answer_start":179.53,"end":185.43,"orig_text":"Jag är ledsen om jag sårade dig med mina ord.","answer_text":"Tack för din ursäkt. Jag förstår att du inte menade illa.","zh":"如果我的话伤害了你，我很抱歉。—谢谢道歉，我理解你无恶意。","speaker":"prompt","direction":"sv->sv"},{"start":186.93,"answer_start":200.62,"end":206.26,"orig_text":"Tack för att du förstår. Det ska inte hända igen.","answer_text":"Det är lugnt. Vi går vidare och tänker inte mer på det.","zh":"谢谢理解，不会再发生。—没事，我们继续，不再想了。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-78-dialogue",
+ "episode": 78,
+ "mode": "dialogue",
+ "title_zh": "情景问答：道歉与解释",
+ "title_sv": "Be om ursäkt och förklara",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-78-dialogue.mp3",
+ "duration": 208.23,
+ "turns": [
+  {
+   "prompt_sv": "Förlåt att jag kommer för sent. Bussen var försenad.",
+   "model_sv": "Det är ingen fara. Bra att du ringde och berättade.",
+   "zh": "抱歉迟到，公交晚点了。—没关系，你打电话告知很好。",
+   "en": "Sorry I'm late. The bus was late. — There is no danger. Good thing you called and told me."
+  },
+  {
+   "prompt_sv": "Ursäkta, jag förstod inte vad du sa. Kan du säga det igen?",
+   "model_sv": "Självklart. Jag sa att mötet börjar klockan nio i morgon.",
+   "zh": "抱歉，我没听懂，能再说一遍吗？—当然，我说明天九点开会。",
+   "en": "Sorry, I didn't understand what you said. Can you say that again? — Of course. I said the meeting starts at nine o'clock tomorrow."
+  },
+  {
+   "prompt_sv": "Jag är ledsen att jag glömde ditt födelsedagskort.",
+   "model_sv": "Det gör inget. Det viktigaste är att vi träffas i dag.",
+   "zh": "很抱歉我忘了你的生日卡。—没事，重要的是今天见面。",
+   "en": "I'm sorry I forgot your birthday card. — It does nothing. The most important thing is that we meet today."
+  },
+  {
+   "prompt_sv": "Förlåt att det lät mycket i går. Vi hade gäster hemma.",
+   "model_sv": "Tack för att du säger det. Tänk gärna på att det ska vara tyst efter tio.",
+   "zh": "抱歉昨晚吵，我们有客人。—谢谢你说明，请注意十点后安静。",
+   "en": "Sorry it sounded like a lot yesterday. We had guests at home. — Thanks for saying that. Please remember that it should be quiet after ten."
+  },
+  {
+   "prompt_sv": "Jag gjorde ett misstag i rapporten. Jag ska rätta det direkt.",
+   "model_sv": "Tack för att du berättar. Alla gör misstag ibland.",
+   "zh": "我在报告里犯了错，马上改正。—谢谢告知，人人有时犯错。",
+   "en": "I made a mistake in the report. I'll fix it right away. — Thank you for telling. Everyone makes mistakes sometimes."
+  },
+  {
+   "prompt_sv": "Ursäkta att jag avbryter, men jag har en fråga.",
+   "model_sv": "Varsågod, fråga på. Det är bra att du frågar.",
+   "zh": "抱歉打断，我有个问题。—请问，你提问很好。",
+   "en": "Sorry to interrupt, but I have a question. — Go ahead, ask. It's good that you ask."
+  },
+  {
+   "prompt_sv": "Jag kan tyvärr inte hjälpa dig i dag eftersom jag arbetar.",
+   "model_sv": "Det är okej, jag frågar någon annan. Tack ändå!",
+   "zh": "今天我帮不了你，因为上班。—没事，我问别人，还是谢谢！",
+   "en": "Unfortunately I cannot help you today as I am working. — It's okay, I'll ask someone else. Thanks anyway!"
+  },
+  {
+   "prompt_sv": "Förlåt, jag tog fel jacka. Den här är din, tror jag.",
+   "model_sv": "Ingen fara, de ser nästan likadana ut.",
+   "zh": "抱歉，我拿错外套，这件是你的吧。—没关系，它们几乎一样。",
+   "en": "Sorry, I got the wrong jacket. This one is yours, I think. — No problem, they look almost the same."
+  },
+  {
+   "prompt_sv": "Jag är ledsen om jag sårade dig med mina ord.",
+   "model_sv": "Tack för din ursäkt. Jag förstår att du inte menade illa.",
+   "zh": "如果我的话伤害了你，我很抱歉。—谢谢道歉，我理解你无恶意。",
+   "en": "I'm sorry if I hurt you with my words. — Thank you for your apology. I understand you meant no harm."
+  },
+  {
+   "prompt_sv": "Tack för att du förstår. Det ska inte hända igen.",
+   "model_sv": "Det är lugnt. Vi går vidare och tänker inte mer på det.",
+   "zh": "谢谢理解，不会再发生。—没事，我们继续，不再想了。",
+   "en": "Thank you for understanding. It shall not happen again. — It's calm. We move on and think no more about it."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Förlåt att jag kommer för sent. Bussen var försenad.",
+   "answer_start": 15.44,
+   "answer_lang": "sv",
+   "answer_text": "Det är ingen fara. Bra att du ringde och berättade.",
+   "zh": "抱歉迟到，公交晚点了。—没关系，你打电话告知很好。",
+   "end": 20.96,
+   "en": "Sorry I'm late. The bus was late. — There is no danger. Good thing you called and told me."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 22.46,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, jag förstod inte vad du sa. Kan du säga det igen?",
+   "answer_start": 38.61,
+   "answer_lang": "sv",
+   "answer_text": "Självklart. Jag sa att mötet börjar klockan nio i morgon.",
+   "zh": "抱歉，我没听懂，能再说一遍吗？—当然，我说明天九点开会。",
+   "end": 45.02,
+   "en": "Sorry, I didn't understand what you said. Can you say that again? — Of course. I said the meeting starts at nine o'clock tomorrow."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.52,
+   "orig_lang": "sv",
+   "orig_text": "Jag är ledsen att jag glömde ditt födelsedagskort.",
+   "answer_start": 57.03,
+   "answer_lang": "sv",
+   "answer_text": "Det gör inget. Det viktigaste är att vi träffas i dag.",
+   "zh": "很抱歉我忘了你的生日卡。—没事，重要的是今天见面。",
+   "end": 62.74,
+   "en": "I'm sorry I forgot your birthday card. — It does nothing. The most important thing is that we meet today."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.24,
+   "orig_lang": "sv",
+   "orig_text": "Förlåt att det lät mycket i går. Vi hade gäster hemma.",
+   "answer_start": 79.55,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du säger det. Tänk gärna på att det ska vara tyst efter tio.",
+   "zh": "抱歉昨晚吵，我们有客人。—谢谢你说明，请注意十点后安静。",
+   "end": 85.89,
+   "en": "Sorry it sounded like a lot yesterday. We had guests at home. — Thanks for saying that. Please remember that it should be quiet after ten."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.39,
+   "orig_lang": "sv",
+   "orig_text": "Jag gjorde ett misstag i rapporten. Jag ska rätta det direkt.",
+   "answer_start": 102.95,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du berättar. Alla gör misstag ibland.",
+   "zh": "我在报告里犯了错，马上改正。—谢谢告知，人人有时犯错。",
+   "end": 108.47,
+   "en": "I made a mistake in the report. I'll fix it right away. — Thank you for telling. Everyone makes mistakes sometimes."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 109.97,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta att jag avbryter, men jag har en fråga.",
+   "answer_start": 121.26,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod, fråga på. Det är bra att du frågar.",
+   "zh": "抱歉打断，我有个问题。—请问，你提问很好。",
+   "end": 126.97,
+   "en": "Sorry to interrupt, but I have a question. — Go ahead, ask. It's good that you ask."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.47,
+   "orig_lang": "sv",
+   "orig_text": "Jag kan tyvärr inte hjälpa dig i dag eftersom jag arbetar.",
+   "answer_start": 140.35,
+   "answer_lang": "sv",
+   "answer_text": "Det är okej, jag frågar någon annan. Tack ändå!",
+   "zh": "今天我帮不了你，因为上班。—没事，我问别人，还是谢谢！",
+   "end": 145.87,
+   "en": "Unfortunately I cannot help you today as I am working. — It's okay, I'll ask someone else. Thanks anyway!"
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.37,
+   "orig_lang": "sv",
+   "orig_text": "Förlåt, jag tog fel jacka. Den här är din, tror jag.",
+   "answer_start": 163.71,
+   "answer_lang": "sv",
+   "answer_text": "Ingen fara, de ser nästan likadana ut.",
+   "zh": "抱歉，我拿错外套，这件是你的吧。—没关系，它们几乎一样。",
+   "end": 167.84,
+   "en": "Sorry, I got the wrong jacket. This one is yours, I think. — No problem, they look almost the same."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 169.34,
+   "orig_lang": "sv",
+   "orig_text": "Jag är ledsen om jag sårade dig med mina ord.",
+   "answer_start": 179.53,
+   "answer_lang": "sv",
+   "answer_text": "Tack för din ursäkt. Jag förstår att du inte menade illa.",
+   "zh": "如果我的话伤害了你，我很抱歉。—谢谢道歉，我理解你无恶意。",
+   "end": 185.43,
+   "en": "I'm sorry if I hurt you with my words. — Thank you for your apology. I understand you meant no harm."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 186.93,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du förstår. Det ska inte hända igen.",
+   "answer_start": 200.62,
+   "answer_lang": "sv",
+   "answer_text": "Det är lugnt. Vi går vidare och tänker inte mer på det.",
+   "zh": "谢谢理解，不会再发生。—没事，我们继续，不再想了。",
+   "end": 206.26,
+   "en": "Thank you for understanding. It shall not happen again. — It's calm. We move on and think no more about it."
+  }
+ ]
+}

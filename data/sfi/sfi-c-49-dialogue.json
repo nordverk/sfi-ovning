@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej Maria, kan jag prata med dig en stund?",
    "model_sv": "Ja, självklart. Vad gäller det?",
-   "zh": "你好玛丽亚，能和你聊一会儿吗？—当然。什么事？"
+   "zh": "你好玛丽亚，能和你聊一会儿吗？—当然。什么事？",
+   "en": "Hi Maria, can I talk to you for a moment? — Yes, of course. What is it about?"
   },
   {
    "prompt_sv": "Jag är sjuk i dag och kan inte jobba.",
    "model_sv": "Okej, stanna hemma och vila. Krya på dig!",
-   "zh": "我今天生病，不能上班。—好，在家休息。祝康复！"
+   "zh": "我今天生病，不能上班。—好，在家休息。祝康复！",
+   "en": "I'm sick today and can't work. — Okay, stay home and rest. Get well!"
   },
   {
    "prompt_sv": "Tack. Ska jag ringa igen i morgon?",
    "model_sv": "Ja, ring på morgonen om du fortfarande är sjuk.",
-   "zh": "谢谢。明天还要打电话吗？—要，如果还病着早上打。"
+   "zh": "谢谢。明天还要打电话吗？—要，如果还病着早上打。",
+   "en": "Thank you. Shall I call again tomorrow? — Yes, call in the morning if you are still sick."
   },
   {
    "prompt_sv": "Kan jag byta pass med Johan på fredag?",
    "model_sv": "Ja, om Johan säger ja går det bra.",
-   "zh": "周五我能和约翰换班吗？—可以，如果约翰同意就行。"
+   "zh": "周五我能和约翰换班吗？—可以，如果约翰同意就行。",
+   "en": "Can I exchange passports with Johan on Friday? — Yes, if Johan says yes, it's fine."
   },
   {
    "prompt_sv": "Jag behöver ledigt en dag nästa vecka.",
    "model_sv": "Vilken dag? Skriv det på listan så tittar jag.",
-   "zh": "下周我需要休假一天。—哪天？写在表上我看看。"
+   "zh": "下周我需要休假一天。—哪天？写在表上我看看。",
+   "en": "I need a day off next week. — What day? Put it on the list and I'll take a look."
   },
   {
    "prompt_sv": "På onsdag ska jag till vårdcentralen med mitt barn.",
    "model_sv": "Det förstår jag. Vi hittar en lösning.",
-   "zh": "周三我要带孩子去诊所。—我理解。我们想办法。"
+   "zh": "周三我要带孩子去诊所。—我理解。我们想办法。",
+   "en": "On Wednesday I am going to the health center with my child. — I understand that. We will find a solution."
   },
   {
    "prompt_sv": "Ursäkta, jag kommer sent i dag. Bussen var sen.",
    "model_sv": "Det är okej. Tack för att du ringde.",
-   "zh": "不好意思，我今天迟到。公交晚了。—没关系。谢谢你打电话。"
+   "zh": "不好意思，我今天迟到。公交晚了。—没关系。谢谢你打电话。",
+   "en": "Sorry, I'll be late today. The bus was late. — It's okay. Thank you for calling."
   },
   {
    "prompt_sv": "Kan du visa mig hur maskinen fungerar igen?",
    "model_sv": "Ja, kom här så visar jag dig långsamt.",
-   "zh": "能再给我演示机器怎么用吗？—好，过来我慢慢演示。"
+   "zh": "能再给我演示机器怎么用吗？—好，过来我慢慢演示。",
+   "en": "Can you show me how the machine works again? — Yes, come here and I'll show you slowly."
   },
   {
    "prompt_sv": "När får jag min lön?",
    "model_sv": "Lönen kommer den tjugofemte varje månad.",
-   "zh": "我什么时候发工资？—工资每月25号发。"
+   "zh": "我什么时候发工资？—工资每月25号发。",
+   "en": "When will I receive my salary? — The salary comes on the twenty-fifth of every month."
   },
   {
    "prompt_sv": "Tack för hjälpen, Maria!",
    "model_sv": "Varsågod. Du gör ett bra jobb.",
-   "zh": "谢谢帮忙，玛丽亚！—不客气。你工作做得好。"
+   "zh": "谢谢帮忙，玛丽亚！—不客气。你工作做得好。",
+   "en": "Thanks for the help, Maria! — Go ahead. You are doing a great job."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, självklart. Vad gäller det?",
    "zh": "你好玛丽亚，能和你聊一会儿吗？—当然。什么事？",
-   "end": 15.09
+   "end": 15.09,
+   "en": "Hi Maria, can I talk to you for a moment? — Yes, of course. What is it about?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Okej, stanna hemma och vila. Krya på dig!",
    "zh": "我今天生病，不能上班。—好，在家休息。祝康复！",
-   "end": 31.47
+   "end": 31.47,
+   "en": "I'm sick today and can't work. — Okay, stay home and rest. Get well!"
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, ring på morgonen om du fortfarande är sjuk.",
    "zh": "谢谢。明天还要打电话吗？—要，如果还病着早上打。",
-   "end": 49.48
+   "end": 49.48,
+   "en": "Thank you. Shall I call again tomorrow? — Yes, call in the morning if you are still sick."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, om Johan säger ja går det bra.",
    "zh": "周五我能和约翰换班吗？—可以，如果约翰同意就行。",
-   "end": 63.42
+   "end": 63.42,
+   "en": "Can I exchange passports with Johan on Friday? — Yes, if Johan says yes, it's fine."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Vilken dag? Skriv det på listan så tittar jag.",
    "zh": "下周我需要休假一天。—哪天？写在表上我看看。",
-   "end": 80.24
+   "end": 80.24,
+   "en": "I need a day off next week. — What day? Put it on the list and I'll take a look."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Det förstår jag. Vi hittar en lösning.",
    "zh": "周三我要带孩子去诊所。—我理解。我们想办法。",
-   "end": 97.26
+   "end": 97.26,
+   "en": "On Wednesday I am going to the health center with my child. — I understand that. We will find a solution."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är okej. Tack för att du ringde.",
    "zh": "不好意思，我今天迟到。公交晚了。—没关系。谢谢你打电话。",
-   "end": 117.82
+   "end": 117.82,
+   "en": "Sorry, I'll be late today. The bus was late. — It's okay. Thank you for calling."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, kom här så visar jag dig långsamt.",
    "zh": "能再给我演示机器怎么用吗？—好，过来我慢慢演示。",
-   "end": 133.28
+   "end": 133.28,
+   "en": "Can you show me how the machine works again? — Yes, come here and I'll show you slowly."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Lönen kommer den tjugofemte varje månad.",
    "zh": "我什么时候发工资？—工资每月25号发。",
-   "end": 145.73
+   "end": 145.73,
+   "en": "When will I receive my salary? — The salary comes on the twenty-fifth of every month."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Varsågod. Du gör ett bra jobb.",
    "zh": "谢谢帮忙，玛丽亚！—不客气。你工作做得好。",
-   "end": 160.13
+   "end": 160.13,
+   "en": "Thanks for the help, Maria! — Go ahead. You are doing a great job."
   }
  ]
 }

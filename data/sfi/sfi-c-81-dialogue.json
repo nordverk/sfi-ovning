@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.48,"end":16.68,"orig_text":"Vad tycker du om att arbeta hemifrån?","answer_text":"Jag tycker att det är bra ibland. Man sparar tid, men jag saknar mina kollegor.","zh":"你怎么看在家工作？—我觉得偶尔好，省时间，但想念同事。","speaker":"prompt","direction":"sv->sv"},{"start":18.18,"answer_start":28.36,"end":35.56,"orig_text":"Tycker du att det är viktigt att lära sig svenska?","answer_text":"Ja, jag tycker att det är mycket viktigt. Man behöver svenska på jobbet och i vardagen.","zh":"你觉得学瑞典语重要吗？—非常重要，工作生活都需要。","speaker":"prompt","direction":"sv->sv"},{"start":37.06,"answer_start":44.86,"end":51.29,"orig_text":"Är det bra att studera på kvällen?","answer_text":"Jag tycker att det är bra om man arbetar på dagen. Men man blir trött.","zh":"晚上学习好吗？—白天工作的话好，但会累。","speaker":"prompt","direction":"sv->sv"},{"start":52.79,"answer_start":60.45,"end":67.29,"orig_text":"Vad tycker du om praktik?","answer_text":"Jag tycker att praktik är bra. Man lär sig jobbet och träffar nya människor.","zh":"你怎么看实习？—我觉得好，能学工作认识人。","speaker":"prompt","direction":"sv->sv"},{"start":68.79,"answer_start":78.91,"end":85.35,"orig_text":"Ska man arbeta heltid eller deltid?","answer_text":"Jag tycker att det beror på familjen. Med små barn är deltid bra.","zh":"应全职还是兼职？—看家庭，有幼儿兼职好。","speaker":"prompt","direction":"sv->sv"},{"start":86.85,"answer_start":95.22,"end":100.91,"orig_text":"Tycker du att svenska är svårt?","answer_text":"Jag tycker att grammatiken är svår, men det blir lättare när man pratar varje dag.","zh":"你觉得瑞典语难吗？—语法难，但每天说会变容易。","speaker":"prompt","direction":"sv->sv"},{"start":102.41,"answer_start":110.59,"end":117.5,"orig_text":"Är det bra att byta jobb ibland?","answer_text":"Ja, jag tycker det. Man lär sig nya saker, men det kan vara stressigt.","zh":"偶尔换工作好吗？—好，学新东西，但可能有压力。","speaker":"prompt","direction":"sv->sv"},{"start":119.0,"answer_start":126.14,"end":130.73,"orig_text":"Vad tycker du om läxor?","answer_text":"Jag tycker att läxor är bra, men de ska inte vara för många.","zh":"你怎么看作业？—我觉得好，但不要太多。","speaker":"prompt","direction":"sv->sv"},{"start":132.23,"answer_start":141.44,"end":147.16,"orig_text":"Ska barn lära sig engelska tidigt?","answer_text":"Ja, jag tycker det är bra. Engelska är viktigt i världen.","zh":"孩子应早学英语吗？—应该，英语在世界重要。","speaker":"prompt","direction":"sv->sv"},{"start":148.66,"answer_start":157.23,"end":164.09,"orig_text":"Tycker du om att arbeta i team?","answer_text":"Ja, jag tycker om det. Vi hjälper varandra och arbetet blir roligare.","zh":"你喜欢团队工作吗？—喜欢，互相帮助工作更有趣。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-81-dialogue",
+ "episode": 81,
+ "mode": "dialogue",
+ "title_zh": "观点：我 tycker·工作与学习",
+ "title_sv": "Jag tycker: arbete och studier",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-81-dialogue.mp3",
+ "duration": 166.05,
+ "turns": [
+  {
+   "prompt_sv": "Vad tycker du om att arbeta hemifrån?",
+   "model_sv": "Jag tycker att det är bra ibland. Man sparar tid, men jag saknar mina kollegor.",
+   "zh": "你怎么看在家工作？—我觉得偶尔好，省时间，但想念同事。",
+   "en": "What do you think about working from home? — I think it's good sometimes. You save time, but I miss my colleagues."
+  },
+  {
+   "prompt_sv": "Tycker du att det är viktigt att lära sig svenska?",
+   "model_sv": "Ja, jag tycker att det är mycket viktigt. Man behöver svenska på jobbet och i vardagen.",
+   "zh": "你觉得学瑞典语重要吗？—非常重要，工作生活都需要。",
+   "en": "Do you think it is important to learn Swedish? — Yes, I think it is very important. You need Swedish at work and in everyday life."
+  },
+  {
+   "prompt_sv": "Är det bra att studera på kvällen?",
+   "model_sv": "Jag tycker att det är bra om man arbetar på dagen. Men man blir trött.",
+   "zh": "晚上学习好吗？—白天工作的话好，但会累。",
+   "en": "Is it good to study at night? — I think it's good if you work during the day. But you get tired."
+  },
+  {
+   "prompt_sv": "Vad tycker du om praktik?",
+   "model_sv": "Jag tycker att praktik är bra. Man lär sig jobbet och träffar nya människor.",
+   "zh": "你怎么看实习？—我觉得好，能学工作认识人。",
+   "en": "What do you think about internships? — I think practice is good. You learn the job and meet new people."
+  },
+  {
+   "prompt_sv": "Ska man arbeta heltid eller deltid?",
+   "model_sv": "Jag tycker att det beror på familjen. Med små barn är deltid bra.",
+   "zh": "应全职还是兼职？—看家庭，有幼儿兼职好。",
+   "en": "Should you work full-time or part-time? — I think it depends on the family. With small children, part-time is good."
+  },
+  {
+   "prompt_sv": "Tycker du att svenska är svårt?",
+   "model_sv": "Jag tycker att grammatiken är svår, men det blir lättare när man pratar varje dag.",
+   "zh": "你觉得瑞典语难吗？—语法难，但每天说会变容易。",
+   "en": "Do you think Swedish is difficult? — I think the grammar is hard, but it gets easier when you talk every day."
+  },
+  {
+   "prompt_sv": "Är det bra att byta jobb ibland?",
+   "model_sv": "Ja, jag tycker det. Man lär sig nya saker, men det kan vara stressigt.",
+   "zh": "偶尔换工作好吗？—好，学新东西，但可能有压力。",
+   "en": "Is it good to change jobs sometimes? — Yes, I think so. You learn new things, but it can be stressful."
+  },
+  {
+   "prompt_sv": "Vad tycker du om läxor?",
+   "model_sv": "Jag tycker att läxor är bra, men de ska inte vara för många.",
+   "zh": "你怎么看作业？—我觉得好，但不要太多。",
+   "en": "What do you think about homework? — I think homework is good, but it shouldn't be too many."
+  },
+  {
+   "prompt_sv": "Ska barn lära sig engelska tidigt?",
+   "model_sv": "Ja, jag tycker det är bra. Engelska är viktigt i världen.",
+   "zh": "孩子应早学英语吗？—应该，英语在世界重要。",
+   "en": "Should children learn English early? — Yes, I think it's good. English is important in the world."
+  },
+  {
+   "prompt_sv": "Tycker du om att arbeta i team?",
+   "model_sv": "Ja, jag tycker om det. Vi hjälper varandra och arbetet blir roligare.",
+   "zh": "你喜欢团队工作吗？—喜欢，互相帮助工作更有趣。",
+   "en": "Do you enjoy working in teams? — Yes, I like it. We help each other and work becomes more fun."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om att arbeta hemifrån?",
+   "answer_start": 9.48,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är bra ibland. Man sparar tid, men jag saknar mina kollegor.",
+   "zh": "你怎么看在家工作？—我觉得偶尔好，省时间，但想念同事。",
+   "end": 16.68,
+   "en": "What do you think about working from home? — I think it's good sometimes. You save time, but I miss my colleagues."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.18,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du att det är viktigt att lära sig svenska?",
+   "answer_start": 28.36,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker att det är mycket viktigt. Man behöver svenska på jobbet och i vardagen.",
+   "zh": "你觉得学瑞典语重要吗？—非常重要，工作生活都需要。",
+   "end": 35.56,
+   "en": "Do you think it is important to learn Swedish? — Yes, I think it is very important. You need Swedish at work and in everyday life."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.06,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att studera på kvällen?",
+   "answer_start": 44.86,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är bra om man arbetar på dagen. Men man blir trött.",
+   "zh": "晚上学习好吗？—白天工作的话好，但会累。",
+   "end": 51.29,
+   "en": "Is it good to study at night? — I think it's good if you work during the day. But you get tired."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.79,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om praktik?",
+   "answer_start": 60.45,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att praktik är bra. Man lär sig jobbet och träffar nya människor.",
+   "zh": "你怎么看实习？—我觉得好，能学工作认识人。",
+   "end": 67.29,
+   "en": "What do you think about internships? — I think practice is good. You learn the job and meet new people."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.79,
+   "orig_lang": "sv",
+   "orig_text": "Ska man arbeta heltid eller deltid?",
+   "answer_start": 78.91,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det beror på familjen. Med små barn är deltid bra.",
+   "zh": "应全职还是兼职？—看家庭，有幼儿兼职好。",
+   "end": 85.35,
+   "en": "Should you work full-time or part-time? — I think it depends on the family. With small children, part-time is good."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.85,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du att svenska är svårt?",
+   "answer_start": 95.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att grammatiken är svår, men det blir lättare när man pratar varje dag.",
+   "zh": "你觉得瑞典语难吗？—语法难，但每天说会变容易。",
+   "end": 100.91,
+   "en": "Do you think Swedish is difficult? — I think the grammar is hard, but it gets easier when you talk every day."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.41,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att byta jobb ibland?",
+   "answer_start": 110.59,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker det. Man lär sig nya saker, men det kan vara stressigt.",
+   "zh": "偶尔换工作好吗？—好，学新东西，但可能有压力。",
+   "end": 117.5,
+   "en": "Is it good to change jobs sometimes? — Yes, I think so. You learn new things, but it can be stressful."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om läxor?",
+   "answer_start": 126.14,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att läxor är bra, men de ska inte vara för många.",
+   "zh": "你怎么看作业？—我觉得好，但不要太多。",
+   "end": 130.73,
+   "en": "What do you think about homework? — I think homework is good, but it shouldn't be too many."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.23,
+   "orig_lang": "sv",
+   "orig_text": "Ska barn lära sig engelska tidigt?",
+   "answer_start": 141.44,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker det är bra. Engelska är viktigt i världen.",
+   "zh": "孩子应早学英语吗？—应该，英语在世界重要。",
+   "end": 147.16,
+   "en": "Should children learn English early? — Yes, I think it's good. English is important in the world."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.66,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du om att arbeta i team?",
+   "answer_start": 157.23,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker om det. Vi hjälper varandra och arbetet blir roligare.",
+   "zh": "你喜欢团队工作吗？—喜欢，互相帮助工作更有趣。",
+   "end": 164.09,
+   "en": "Do you enjoy working in teams? — Yes, I like it. We help each other and work becomes more fun."
+  }
+ ]
+}

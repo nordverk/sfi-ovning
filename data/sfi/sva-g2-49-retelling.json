@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Djurhemmet utanför staden är fullt av katter och hundar som väntar på nya hem. Personalen vädjar nu om fler adoptivfamiljer och volontärer.",
    "model_sv": "Djurhemmet är fullt av katter och hundar och vädjar om adoptivfamiljer och volontärer.",
-   "zh": "动物收容所满是猫狗，呼吁领养家庭和志愿者。"
+   "zh": "动物收容所满是猫狗，呼吁领养家庭和志愿者。",
+   "en": "The animal shelter outside the city is full of cats and dogs waiting for new homes. The staff are now appealing for more adoptive families and volunteers."
   },
   {
    "prompt_sv": "Under sommaren lämnas fler djur in, ofta när ägare reser bort eller flyttar. Personalen betonar att ett djur är ett långsiktigt ansvar.",
    "model_sv": "Fler djur lämnas in på sommaren, men personalen betonar att djur är långsiktigt ansvar.",
-   "zh": "夏天更多动物被送来，工作人员强调养宠是长期责任。"
+   "zh": "夏天更多动物被送来，工作人员强调养宠是长期责任。",
+   "en": "During the summer, more animals are turned in, often when owners go away or move. The staff emphasizes that an animal is a long-term responsibility."
   },
   {
    "prompt_sv": "Varje djur undersöks av veterinär, vaccineras och får tid att vänja sig vid människor. Först därefter matchas det med en lämplig familj.",
    "model_sv": "Djuren undersöks, vaccineras och vänjer sig vid människor innan de matchas med familjer.",
-   "zh": "动物经检查疫苗、适应人后才匹配家庭。"
+   "zh": "动物经检查疫苗、适应人后才匹配家庭。",
+   "en": "Each animal is examined by a veterinarian, vaccinated and given time to get used to people. Only then is it matched with a suitable family."
   },
   {
    "prompt_sv": "En familj som adopterade en äldre hund berättar att lugnet hemma har ökat markant. Hunden följer dem på promenader och sover nära soffan.",
    "model_sv": "En familj adopterade en äldre hund och upplever mer lugn hemma med promenader tillsammans.",
-   "zh": "一家人领养了老狗，家里更平静，一起散步。"
+   "zh": "一家人领养了老狗，家里更平静，一起散步。",
+   "en": "A family that adopted an older dog says that the peace at home has increased significantly. The dog follows them on walks and sleeps near the sofa."
   },
   {
    "prompt_sv": "Djurhemmet behöver donationer till foder, mediciner och reparationer av de slitna lokalerna. En insamling på nätet har redan nått hälften av målet.",
    "model_sv": "Donationer behövs till foder och mediciner, och nätinsamlingen har nått hälften av målet.",
-   "zh": "需要捐款买饲料药品，网络募捐已达一半。"
+   "zh": "需要捐款买饲料药品，网络募捐已达一半。",
+   "en": "The animal shelter needs donations for feed, medicines and repairs to the worn premises. An online fundraiser has already reached half of the goal."
   },
   {
    "prompt_sv": "Volontärer promenerar med hundarna, leker med katterna och hjälper till att städa burarna. Många är studenter som saknar egna djur hemma.",
    "model_sv": "Volontärer, ofta studenter, promenerar hundar, leker med katter och städar burar på djurhemmet.",
-   "zh": "志愿者多为学生，遛狗、陪猫、清理笼子。"
+   "zh": "志愿者多为学生，遛狗、陪猫、清理笼子。",
+   "en": "Volunteers walk the dogs, play with the cats and help clean the cages. Many are students who do not have their own animals at home."
   },
   {
    "prompt_sv": "Personalen varnar för att köpa djur via oseriösa annonser på internet utan kontroll. Sådana djur kan vara sjuka eller ha farit illa.",
    "model_sv": "Personalen varnar för oseriösa djurannonser på nätet, eftersom djuren kan vara sjuka.",
-   "zh": "工作人员警告网上不可靠的宠物广告，动物可能生病。"
+   "zh": "工作人员警告网上不可靠的宠物广告，动物可能生病。",
+   "en": "The staff warns against buying animals through unscrupulous advertisements on the Internet without control. Such animals may be sick or have been hurt."
   },
   {
    "prompt_sv": "Kommunen diskuterar att ge djurhemmet ett årligt bidrag för arbetet med övergivna djur. I dag finansieras verksamheten nästan helt av gåvor.",
    "model_sv": "Kommunen diskuterar årligt bidrag till djurhemmet, som i dag mest finansieras av gåvor.",
-   "zh": "市镇讨论年度补助，收容所目前主要靠捐赠。"
+   "zh": "市镇讨论年度补助，收容所目前主要靠捐赠。",
+   "en": "The municipality is discussing giving the animal shelter an annual grant for the work with abandoned animals. Today, the operation is financed almost entirely by donations."
   },
   {
    "prompt_sv": "Skolklasser besöker hemmet för att lära sig om djurens behov och respekt för levande varelser. Besöken brukar väcka många frågor hos barnen.",
    "model_sv": "Skolklasser lär sig om djurens behov och respekt vid besök på djurhemmet.",
-   "zh": "学校班级参观学习动物需求和尊重生命。"
+   "zh": "学校班级参观学习动物需求和尊重生命。",
+   "en": "School classes visit the home to learn about the needs of animals and respect for living things. The visits usually raise many questions from the children."
   },
   {
    "prompt_sv": "Trots det hårda arbetet säger personalen att varje lyckad adoption ger ny energi. Målet är att inget friskt djur ska behöva vänta länge.",
    "model_sv": "Varje lyckad adoption ger personalen energi, och målet är kort väntan för friska djur.",
-   "zh": "每次成功领养给工作人员力量，目标是健康动物不久等。"
+   "zh": "每次成功领养给工作人员力量，目标是健康动物不久等。",
+   "en": "Despite the hard work, the staff say that each successful adoption brings new energy. The goal is that no healthy animal should have to wait long."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Djurhemmet är fullt av katter och hundar och vädjar om adoptivfamiljer och volontärer.",
    "zh": "动物收容所满是猫狗，呼吁领养家庭和志愿者。",
-   "end": 42.85
+   "end": 42.85,
+   "en": "The animal shelter outside the city is full of cats and dogs waiting for new homes. The staff are now appealing for more adoptive families and volunteers."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Fler djur lämnas in på sommaren, men personalen betonar att djur är långsiktigt ansvar.",
    "zh": "夏天更多动物被送来，工作人员强调养宠是长期责任。",
-   "end": 86.19
+   "end": 86.19,
+   "en": "During the summer, more animals are turned in, often when owners go away or move. The staff emphasizes that an animal is a long-term responsibility."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Djuren undersöks, vaccineras och vänjer sig vid människor innan de matchas med familjer.",
    "zh": "动物经检查疫苗、适应人后才匹配家庭。",
-   "end": 129.51
+   "end": 129.51,
+   "en": "Each animal is examined by a veterinarian, vaccinated and given time to get used to people. Only then is it matched with a suitable family."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "En familj adopterade en äldre hund och upplever mer lugn hemma med promenader tillsammans.",
    "zh": "一家人领养了老狗，家里更平静，一起散步。",
-   "end": 173.45
+   "end": 173.45,
+   "en": "A family that adopted an older dog says that the peace at home has increased significantly. The dog follows them on walks and sleeps near the sofa."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Donationer behövs till foder och mediciner, och nätinsamlingen har nått hälften av målet.",
    "zh": "需要捐款买饲料药品，网络募捐已达一半。",
-   "end": 218.38
+   "end": 218.38,
+   "en": "The animal shelter needs donations for feed, medicines and repairs to the worn premises. An online fundraiser has already reached half of the goal."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Volontärer, ofta studenter, promenerar hundar, leker med katter och städar burar på djurhemmet.",
    "zh": "志愿者多为学生，遛狗、陪猫、清理笼子。",
-   "end": 261.84
+   "end": 261.84,
+   "en": "Volunteers walk the dogs, play with the cats and help clean the cages. Many are students who do not have their own animals at home."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Personalen varnar för oseriösa djurannonser på nätet, eftersom djuren kan vara sjuka.",
    "zh": "工作人员警告网上不可靠的宠物广告，动物可能生病。",
-   "end": 303.48
+   "end": 303.48,
+   "en": "The staff warns against buying animals through unscrupulous advertisements on the Internet without control. Such animals may be sick or have been hurt."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Kommunen diskuterar årligt bidrag till djurhemmet, som i dag mest finansieras av gåvor.",
    "zh": "市镇讨论年度补助，收容所目前主要靠捐赠。",
-   "end": 348.2
+   "end": 348.2,
+   "en": "The municipality is discussing giving the animal shelter an annual grant for the work with abandoned animals. Today, the operation is financed almost entirely by donations."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Skolklasser lär sig om djurens behov och respekt vid besök på djurhemmet.",
    "zh": "学校班级参观学习动物需求和尊重生命。",
-   "end": 390.29
+   "end": 390.29,
+   "en": "School classes visit the home to learn about the needs of animals and respect for living things. The visits usually raise many questions from the children."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Varje lyckad adoption ger personalen energi, och målet är kort väntan för friska djur.",
    "zh": "每次成功领养给工作人员力量，目标是健康动物不久等。",
-   "end": 433.09
+   "end": 433.09,
+   "en": "Despite the hard work, the staff say that each successful adoption brings new energy. The goal is that no healthy animal should have to wait long."
   }
  ]
 }

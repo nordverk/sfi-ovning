@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Alex hävdar att språkkrav för medborgarskap kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
    "model_sv": "Till exempel kan tydlig information om språkkrav för medborgarskap minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
-   "zh": "问：如何看待入籍语言要求的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待入籍语言要求的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "Alex argues that language requirements for citizenship require quick decisions, while Sara wants to wait for more knowledge. Who do you think has the strongest argument? — For example, clear information about language requirements for citizenship can reduce anxiety and misunderstandings, especially when people are allowed to ask questions and influence decisions in a timely manner."
   },
   {
    "prompt_sv": "Hur skiljer sig synen på modersmål i skolan mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
    "model_sv": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att modersmål i skolan ska utvecklas på ett hållbart och mänskligt sätt framöver.",
-   "zh": "问：学校母语如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：学校母语如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "How does the approach to mother tongue in schools differ between urban and rural areas, and why is it important to understand both perspectives properly? — In summary, it takes both political courage and everyday commitment for the mother tongue in schools to develop in a sustainable and humane way in the future."
   },
   {
    "prompt_sv": "Vilka grupper vinner på möten mellan kulturer i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
    "model_sv": "Eftersom resurserna är begränsade måste vi prioritera möten mellan kulturer där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
-   "zh": "问：文化相遇是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：文化相遇是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "Which groups win in encounters between cultures today, which lose, and how can politics reduce differences without creating new problems? — As resources are limited, we must prioritize meetings between cultures where the needs are greatest, but no group must be completely forgotten in the planning."
   },
   {
    "prompt_sv": "Sam frågar om diskriminering på arbetsmarknaden verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
    "model_sv": "Jag tycker att diskriminering på arbetsmarknaden ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
-   "zh": "问：就业歧视的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：就业歧视的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "Sam asks if discrimination in the labor market can really be solved with technology, or if it is mainly about habits, values and shared responsibility. — I think that discrimination in the labor market should be judged by results, not by nice words, therefore follow-up is needed that all citizens can read and understand."
   },
   {
    "prompt_sv": "Vad skulle hända om tolkning inom vården helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
    "model_sv": "Däremot är det farligt att tro att en enda lösning passar för tolkning inom vården överallt, eftersom platser och människor skiljer sig mycket åt.",
-   "zh": "问：医疗口译关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：医疗口译关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "What would happen if interpreting in health care were left entirely to the market, and what risks or opportunities would that pose to ordinary people? — However, it is dangerous to think that a single solution fits interpretation in healthcare everywhere, because places and people differ greatly."
   },
   {
    "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för föreningar för nyanlända, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
    "model_sv": "Därför är utbildning en viktig del av svaret på föreningar för nyanlända, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
-   "zh": "问：如何改善新移民社团而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善新移民社团而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "How can school and working life prepare people for associations for newcomers, so that more people feel involved instead of worried about the future? — Therefore, education is an important part of the response to associations for newcomers, because knowledge empowers people to participate, question and influence their future."
   },
   {
    "prompt_sv": "Är det rättvist att alla betalar lika mycket för svenska traditioner och högtider, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
    "model_sv": "Trots att förändringar kring svenska traditioner och högtider kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
-   "zh": "问：研究对瑞典传统节日有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对瑞典传统节日有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "Is it fair that everyone pays the same amount for Swedish traditions and holidays, or should the costs be distributed according to income, needs and actual use? — Although changes to Swedish traditions and holidays may feel uncomfortable, it is sometimes necessary to protect both people and the opportunities of future generations."
   },
   {
    "prompt_sv": "Vilken roll spelar medierna för bilden av bostadsområden med blandad befolkning, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
    "model_sv": "Till exempel kan samarbete mellan skolor, företag och föreningar göra bostadsområden med blandad befolkning till en gemensam styrka i stället för en källa till konflikt.",
-   "zh": "问：混合人口社区如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：混合人口社区如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "What role does the media play in the image of mixed-use neighborhoods, and how can we as readers vet claims before sharing them? — For example, cooperation between schools, businesses and associations can make residential areas with mixed populations a common strength instead of a source of conflict."
   },
   {
    "prompt_sv": "Om utbildning för nyanlända vuxna blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
    "model_sv": "Å andra sidan måste vi erkänna att utbildning för nyanlända vuxna kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
-   "zh": "问：若你决定新移民成人教育会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定新移民成人教育会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "If education for newly arrived adults becomes more important in the future, what skills and characteristics will people need to develop in the next ten years? — On the other hand, we need to recognize that education for newly arrived adults costs money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "prompt_sv": "Hur kan vi diskutera fördomar i vardagen med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
    "model_sv": "Slutligen visar diskussionen om fördomar i vardagen att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
-   "zh": "问：为何日常偏见引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何日常偏见引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "How can we discuss prejudices in everyday life with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — Finally, the discussion of prejudices in everyday life shows that democracy requires patience, because good decisions emerge when different voices are allowed to meet and be tested."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan tydlig information om språkkrav för medborgarskap minska oro och missförstånd, särskilt när människor får ställa frågor och påverka beslut i tid.",
    "zh": "问：如何看待入籍语言要求的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 40.24
+   "end": 40.24,
+   "en": "Alex argues that language requirements for citizenship require quick decisions, while Sara wants to wait for more knowledge. Who do you think has the strongest argument? — For example, clear information about language requirements for citizenship can reduce anxiety and misunderstandings, especially when people are allowed to ask questions and influence decisions in a timely manner."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis krävs det både politiskt mod och vardagligt engagemang för att modersmål i skolan ska utvecklas på ett hållbart och mänskligt sätt framöver.",
    "zh": "问：学校母语如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 75.53
+   "end": 75.53,
+   "en": "How does the approach to mother tongue in schools differ between urban and rural areas, and why is it important to understand both perspectives properly? — In summary, it takes both political courage and everyday commitment for the mother tongue in schools to develop in a sustainable and humane way in the future."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom resurserna är begränsade måste vi prioritera möten mellan kulturer där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
    "zh": "问：文化相遇是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 111.27
+   "end": 111.27,
+   "en": "Which groups win in encounters between cultures today, which lose, and how can politics reduce differences without creating new problems? — As resources are limited, we must prioritize meetings between cultures where the needs are greatest, but no group must be completely forgotten in the planning."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att diskriminering på arbetsmarknaden ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
    "zh": "问：就业歧视的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 150.6
+   "end": 150.6,
+   "en": "Sam asks if discrimination in the labor market can really be solved with technology, or if it is mainly about habits, values and shared responsibility. — I think that discrimination in the labor market should be judged by results, not by nice words, therefore follow-up is needed that all citizens can read and understand."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Däremot är det farligt att tro att en enda lösning passar för tolkning inom vården överallt, eftersom platser och människor skiljer sig mycket åt.",
    "zh": "问：医疗口译关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 185.17
+   "end": 185.17,
+   "en": "What would happen if interpreting in health care were left entirely to the market, and what risks or opportunities would that pose to ordinary people? — However, it is dangerous to think that a single solution fits interpretation in healthcare everywhere, because places and people differ greatly."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför är utbildning en viktig del av svaret på föreningar för nyanlända, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
    "zh": "问：如何改善新移民社团而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 223.59
+   "end": 223.59,
+   "en": "How can school and working life prepare people for associations for newcomers, so that more people feel involved instead of worried about the future? — Therefore, education is an important part of the response to associations for newcomers, because knowledge empowers people to participate, question and influence their future."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att förändringar kring svenska traditioner och högtider kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
    "zh": "问：研究对瑞典传统节日有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 262.92
+   "end": 262.92,
+   "en": "Is it fair that everyone pays the same amount for Swedish traditions and holidays, or should the costs be distributed according to income, needs and actual use? — Although changes to Swedish traditions and holidays may feel uncomfortable, it is sometimes necessary to protect both people and the opportunities of future generations."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan samarbete mellan skolor, företag och föreningar göra bostadsområden med blandad befolkning till en gemensam styrka i stället för en källa till konflikt.",
    "zh": "问：混合人口社区如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 301.08
+   "end": 301.08,
+   "en": "What role does the media play in the image of mixed-use neighborhoods, and how can we as readers vet claims before sharing them? — For example, cooperation between schools, businesses and associations can make residential areas with mixed populations a common strength instead of a source of conflict."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan måste vi erkänna att utbildning för nyanlända vuxna kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
    "zh": "问：若你决定新移民成人教育会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 340.04
+   "end": 340.04,
+   "en": "If education for newly arrived adults becomes more important in the future, what skills and characteristics will people need to develop in the next ten years? — On the other hand, we need to recognize that education for newly arrived adults costs money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen visar diskussionen om fördomar i vardagen att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
    "zh": "问：为何日常偏见引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 375.91
+   "end": 375.91,
+   "en": "How can we discuss prejudices in everyday life with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — Finally, the discussion of prejudices in everyday life shows that democracy requires patience, because good decisions emerge when different voices are allowed to meet and be tested."
   }
  ]
 }

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag vaknar tidigt och äter frukost hemma.",
    "model_sv": "Jag vaknar tidigt och äter frukost hemma.",
-   "zh": "我早起在家吃早餐。"
+   "zh": "我早起在家吃早餐。",
+   "en": "I wake up early and eat breakfast at home."
   },
   {
    "prompt_sv": "På morgonen tar jag bussen till skolan.",
    "model_sv": "På morgonen tar jag bussen till skolan.",
-   "zh": "早上我乘公交去学校。"
+   "zh": "早上我乘公交去学校。",
+   "en": "In the morning I take the bus to school."
   },
   {
    "prompt_sv": "Efter jobbet handlar jag mat i affären.",
    "model_sv": "Efter jobbet handlar jag mat i affären.",
-   "zh": "下班后我在商店买菜。"
+   "zh": "下班后我在商店买菜。",
+   "en": "After work I buy food in the store."
   },
   {
    "prompt_sv": "På kvällen lagar vi middag tillsammans.",
    "model_sv": "På kvällen lagar vi middag tillsammans.",
-   "zh": "晚上我们一起做晚餐。"
+   "zh": "晚上我们一起做晚餐。",
+   "en": "In the evening we cook dinner together."
   },
   {
    "prompt_sv": "Barnen gör läxor och leker ute.",
    "model_sv": "Barnen gör läxor och leker ute.",
-   "zh": "孩子做作业户外玩。"
+   "zh": "孩子做作业户外玩。",
+   "en": "The children do homework and play outside."
   },
   {
    "prompt_sv": "Jag städar och tvättar på lördagar.",
    "model_sv": "Jag städar och tvättar på lördagar.",
-   "zh": "我周六打扫洗衣服。"
+   "zh": "我周六打扫洗衣服。",
+   "en": "I clean and wash on Saturdays."
   },
   {
    "prompt_sv": "På söndagen vilar vi och träffar vänner.",
    "model_sv": "På söndagen vilar vi och träffar vänner.",
-   "zh": "周日我们休息见朋友。"
+   "zh": "周日我们休息见朋友。",
+   "en": "On Sunday we rest and meet friends."
   },
   {
    "prompt_sv": "Jag läser svenska lite varje dag.",
    "model_sv": "Jag läser svenska lite varje dag.",
-   "zh": "我每天读一点瑞典语。"
+   "zh": "我每天读一点瑞典语。",
+   "en": "I read a little Swedish every day."
   },
   {
    "prompt_sv": "I dag är det soligt och varmt ute.",
    "model_sv": "I dag är det soligt och varmt ute.",
-   "zh": "今天外面晴朗温暖。"
+   "zh": "今天外面晴朗温暖。",
+   "en": "Today it is sunny and warm outside."
   },
   {
    "prompt_sv": "Jag går och lägger mig klockan tio.",
    "model_sv": "Jag går och lägger mig klockan tio.",
-   "zh": "我10点睡觉。"
+   "zh": "我10点睡觉。",
+   "en": "I go to bed at ten o'clock."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vaknar tidigt och äter frukost hemma.",
    "zh": "我早起在家吃早餐。",
-   "end": 12.27
+   "end": 12.27,
+   "en": "I wake up early and eat breakfast at home."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "På morgonen tar jag bussen till skolan.",
    "zh": "早上我乘公交去学校。",
-   "end": 24.37
+   "end": 24.37,
+   "en": "In the morning I take the bus to school."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Efter jobbet handlar jag mat i affären.",
    "zh": "下班后我在商店买菜。",
-   "end": 37.08
+   "end": 37.08,
+   "en": "After work I buy food in the store."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "På kvällen lagar vi middag tillsammans.",
    "zh": "晚上我们一起做晚餐。",
-   "end": 49.53
+   "end": 49.53,
+   "en": "In the evening we cook dinner together."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen gör läxor och leker ute.",
    "zh": "孩子做作业户外玩。",
-   "end": 62.01
+   "end": 62.01,
+   "en": "The children do homework and play outside."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag städar och tvättar på lördagar.",
    "zh": "我周六打扫洗衣服。",
-   "end": 74.2
+   "end": 74.2,
+   "en": "I clean and wash on Saturdays."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "På söndagen vilar vi och träffar vänner.",
    "zh": "周日我们休息见朋友。",
-   "end": 87.57
+   "end": 87.57,
+   "en": "On Sunday we rest and meet friends."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag läser svenska lite varje dag.",
    "zh": "我每天读一点瑞典语。",
-   "end": 99.51
+   "end": 99.51,
+   "en": "I read a little Swedish every day."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "I dag är det soligt och varmt ute.",
    "zh": "今天外面晴朗温暖。",
-   "end": 112.11
+   "end": 112.11,
+   "en": "Today it is sunny and warm outside."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag går och lägger mig klockan tio.",
    "zh": "我10点睡觉。",
-   "end": 124.0
+   "end": 124.0,
+   "en": "I go to bed at ten o'clock."
   }
  ]
 }

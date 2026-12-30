@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag bor i en liten stad i Sverige.",
    "model_sv": "Jag bor i en liten stad i Sverige.",
-   "zh": "我住在瑞典一座小城市。"
+   "zh": "我住在瑞典一座小城市。",
+   "en": "I live in a small town in Sweden."
   },
   {
    "prompt_sv": "Staden har en station och ett torg.",
    "model_sv": "Staden har en station och ett torg.",
-   "zh": "这座城市有车站和广场。"
+   "zh": "这座城市有车站和广场。",
+   "en": "The town has a station and a square."
   },
   {
    "prompt_sv": "Det finns affärer och ett bibliotek i centrum.",
    "model_sv": "Det finns affärer och ett bibliotek i centrum.",
-   "zh": "市中心有商店和图书馆。"
+   "zh": "市中心有商店和图书馆。",
+   "en": "There are shops and a library in the centre."
   },
   {
    "prompt_sv": "Jag åker buss till skolan varje dag.",
    "model_sv": "Jag åker buss till skolan varje dag.",
-   "zh": "我每天坐公交去学校。"
+   "zh": "我每天坐公交去学校。",
+   "en": "I take the bus to school every day."
   },
   {
    "prompt_sv": "Bussen går var tjugonde minut.",
    "model_sv": "Bussen går var tjugonde minut.",
-   "zh": "公交每二十分钟一班。"
+   "zh": "公交每二十分钟一班。",
+   "en": "The bus runs every twenty minutes."
   },
   {
    "prompt_sv": "Nära mitt hem finns en park.",
    "model_sv": "Nära mitt hem finns en park.",
-   "zh": "我家附近有公园。"
+   "zh": "我家附近有公园。",
+   "en": "There is a park near my home."
   },
   {
    "prompt_sv": "Barnen leker i parken på helgen.",
    "model_sv": "Barnen leker i parken på helgen.",
-   "zh": "孩子周末在公园玩。"
+   "zh": "孩子周末在公园玩。",
+   "en": "The children play in the park on the weekend."
   },
   {
    "prompt_sv": "I går promenerade jag runt sjön.",
    "model_sv": "I går promenerade jag runt sjön.",
-   "zh": "昨天我绕湖散步。"
+   "zh": "昨天我绕湖散步。",
+   "en": "Yesterday I walked around the lake."
   },
   {
    "prompt_sv": "Det var lugnt och vackert där.",
    "model_sv": "Det var lugnt och vackert där.",
-   "zh": "那里安静美丽。"
+   "zh": "那里安静美丽。",
+   "en": "It was peaceful and beautiful there."
   },
   {
    "prompt_sv": "Jag tycker om min stad.",
    "model_sv": "Jag tycker om min stad.",
-   "zh": "我喜欢我的城市。"
+   "zh": "我喜欢我的城市。",
+   "en": "I like my city."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag bor i en liten stad i Sverige.",
    "zh": "我住在瑞典一座小城市。",
-   "end": 11.01
+   "end": 11.01,
+   "en": "I live in a small town in Sweden."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Staden har en station och ett torg.",
    "zh": "这座城市有车站和广场。",
-   "end": 23.51
+   "end": 23.51,
+   "en": "The town has a station and a square."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Det finns affärer och ett bibliotek i centrum.",
    "zh": "市中心有商店和图书馆。",
-   "end": 37.68
+   "end": 37.68,
+   "en": "There are shops and a library in the centre."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag åker buss till skolan varje dag.",
    "zh": "我每天坐公交去学校。",
-   "end": 49.92
+   "end": 49.92,
+   "en": "I take the bus to school every day."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Bussen går var tjugonde minut.",
    "zh": "公交每二十分钟一班。",
-   "end": 61.96
+   "end": 61.96,
+   "en": "The bus runs every twenty minutes."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Nära mitt hem finns en park.",
    "zh": "我家附近有公园。",
-   "end": 73.33
+   "end": 73.33,
+   "en": "There is a park near my home."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen leker i parken på helgen.",
    "zh": "孩子周末在公园玩。",
-   "end": 85.41
+   "end": 85.41,
+   "en": "The children play in the park on the weekend."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "I går promenerade jag runt sjön.",
    "zh": "昨天我绕湖散步。",
-   "end": 97.47
+   "end": 97.47,
+   "en": "Yesterday I walked around the lake."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Det var lugnt och vackert där.",
    "zh": "那里安静美丽。",
-   "end": 107.9
+   "end": 107.9,
+   "en": "It was peaceful and beautiful there."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker om min stad.",
    "zh": "我喜欢我的城市。",
-   "end": 118.03
+   "end": 118.03,
+   "en": "I like my city."
   }
  ]
 }

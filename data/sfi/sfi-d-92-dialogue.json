@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":18.22,"end":26.94,"orig_text":"God morgon, jag skulle vilja boka ett möte med handläggaren. När passar det?","answer_text":"God morgon. Handläggaren har tid på torsdag klockan tretton. Passar det er?","zh":"早上好，我想预约经办人，何时方便？—周四13点有空，方便吗？","speaker":"prompt","direction":"sv->sv"},{"start":28.44,"answer_start":46.92,"end":54.67,"orig_text":"Jag skriver angående min ansökan som jag skickade förra månaden. Har ni fått den?","answer_text":"Ja, ansökan har kommit in och är under handläggning. Ni får svar inom fyra veckor.","zh":"我询问上月提交的申请，收到了吗？—已收到处理中，四周内答复。","speaker":"prompt","direction":"sv->sv"},{"start":56.17,"answer_start":69.15,"end":73.78,"orig_text":"Skulle det vara möjligt att få informationen skriftligt, tack?","answer_text":"Självklart, jag skickar ett brev till er adress i dag.","zh":"能把信息书面发我吗？—当然，今天寄信到您地址。","speaker":"prompt","direction":"sv->sv"},{"start":75.28,"answer_start":88.51,"end":94.92,"orig_text":"Jag undrar om jag kan få ledigt den femtonde maj av familjeskäl.","answer_text":"Lämna in en ledighetsansökan så återkommer jag efter att ha kontrollerat schemat.","zh":"我想5月15日因家庭原因请假。—提交申请，我查排班后回复。","speaker":"prompt","direction":"sv->sv"},{"start":96.42,"answer_start":110.56,"end":115.58,"orig_text":"Ursäkta att jag stör, men jag har en fråga om min lönespecifikation.","answer_text":"Det är ingen fara. Vad är det som är oklart?","zh":"打扰了，我对工资单有疑问。—没关系，哪里不清楚？","speaker":"prompt","direction":"sv->sv"},{"start":117.08,"answer_start":135.89,"end":142.34,"orig_text":"Tyvärr kan jag inte delta i mötet i morgon på grund av sjukdom. Kan vi flytta det?","answer_text":"Det går bra. Vi bokar om till nästa vecka och jag skickar en ny kallelse.","zh":"抱歉我因病不能参加明天会议，能改期吗？—可以，改下周并发新通知。","speaker":"prompt","direction":"sv->sv"},{"start":143.84,"answer_start":156.75,"end":164.22,"orig_text":"Jag skulle uppskatta om ni kunde förklara beslutet lite närmare.","answer_text":"Naturligtvis. Beslutet grundar sig på de uppgifter ni lämnade i ansökan.","zh":"希望您能详细解释决定。—当然，决定基于您申请中的信息。","speaker":"prompt","direction":"sv->sv"},{"start":165.72,"answer_start":178.89,"end":186.37,"orig_text":"Finns det möjlighet att överklaga beslutet, och i så fall hur?","answer_text":"Ja, ni kan överklaga inom tre veckor. Instruktioner finns i brevet.","zh":"能申诉决定吗，如何申诉？—三周内可申诉，说明在信中。","speaker":"prompt","direction":"sv->sv"},{"start":187.87,"answer_start":204.02,"end":209.54,"orig_text":"Jag vill gärna anmäla att jag har bytt adress. Vad behöver jag göra?","answer_text":"Ni anmäler flytten hos Skatteverket och meddelar oss den nya adressen.","zh":"我想报告已搬家，需做什么？—向税务局报迁并通知我们新地址。","speaker":"prompt","direction":"sv->sv"},{"start":211.04,"answer_start":225.51,"end":233.02,"orig_text":"Tack för er hjälp. När kan jag förvänta mig ett svar?","answer_text":"Ni bör få svar senast i slutet av nästa vecka. Hör av er om ni inte hört något.","zh":"谢谢帮助，何时能收到答复？—最迟下周末，没消息请联系。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-92-dialogue",
+ "episode": 92,
+ "mode": "dialogue",
+ "title_zh": "正式场景：向 myndighet 与 chef 请求",
+ "title_sv": "Formellt: myndighet och chef",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-92-dialogue.mp3",
+ "duration": 234.99,
+ "turns": [
+  {
+   "prompt_sv": "God morgon, jag skulle vilja boka ett möte med handläggaren. När passar det?",
+   "model_sv": "God morgon. Handläggaren har tid på torsdag klockan tretton. Passar det er?",
+   "zh": "早上好，我想预约经办人，何时方便？—周四13点有空，方便吗？",
+   "en": "Good morning, I would like to make an appointment with the manager. When is it appropriate? — Good morning. The case manager has an appointment on Thursday at 1:00 p.m. Does it suit you?"
+  },
+  {
+   "prompt_sv": "Jag skriver angående min ansökan som jag skickade förra månaden. Har ni fått den?",
+   "model_sv": "Ja, ansökan har kommit in och är under handläggning. Ni får svar inom fyra veckor.",
+   "zh": "我询问上月提交的申请，收到了吗？—已收到处理中，四周内答复。",
+   "en": "I am writing regarding my application that I sent last month. Have you received it? — Yes, the application has been received and is being processed. You will receive an answer within four weeks."
+  },
+  {
+   "prompt_sv": "Skulle det vara möjligt att få informationen skriftligt, tack?",
+   "model_sv": "Självklart, jag skickar ett brev till er adress i dag.",
+   "zh": "能把信息书面发我吗？—当然，今天寄信到您地址。",
+   "en": "Would it be possible to get the information in writing please? — Of course, I will send a letter to your address today."
+  },
+  {
+   "prompt_sv": "Jag undrar om jag kan få ledigt den femtonde maj av familjeskäl.",
+   "model_sv": "Lämna in en ledighetsansökan så återkommer jag efter att ha kontrollerat schemat.",
+   "zh": "我想5月15日因家庭原因请假。—提交申请，我查排班后回复。",
+   "en": "I wonder if I can get the fifteenth of May off for family reasons. — Submit a leave request and I'll get back to you after checking the schedule."
+  },
+  {
+   "prompt_sv": "Ursäkta att jag stör, men jag har en fråga om min lönespecifikation.",
+   "model_sv": "Det är ingen fara. Vad är det som är oklart?",
+   "zh": "打扰了，我对工资单有疑问。—没关系，哪里不清楚？",
+   "en": "Sorry to bother you, but I have a question about my payslip. — There is no danger. What is unclear?"
+  },
+  {
+   "prompt_sv": "Tyvärr kan jag inte delta i mötet i morgon på grund av sjukdom. Kan vi flytta det?",
+   "model_sv": "Det går bra. Vi bokar om till nästa vecka och jag skickar en ny kallelse.",
+   "zh": "抱歉我因病不能参加明天会议，能改期吗？—可以，改下周并发新通知。",
+   "en": "Unfortunately, I cannot attend the meeting tomorrow due to illness. Can we move it? — It's going well. We reschedule for next week and I will send a new invitation."
+  },
+  {
+   "prompt_sv": "Jag skulle uppskatta om ni kunde förklara beslutet lite närmare.",
+   "model_sv": "Naturligtvis. Beslutet grundar sig på de uppgifter ni lämnade i ansökan.",
+   "zh": "希望您能详细解释决定。—当然，决定基于您申请中的信息。",
+   "en": "I would appreciate it if you could explain the decision a little more. — Of course. The decision is based on the information you provided in the application."
+  },
+  {
+   "prompt_sv": "Finns det möjlighet att överklaga beslutet, och i så fall hur?",
+   "model_sv": "Ja, ni kan överklaga inom tre veckor. Instruktioner finns i brevet.",
+   "zh": "能申诉决定吗，如何申诉？—三周内可申诉，说明在信中。",
+   "en": "Is it possible to appeal the decision, and if so how? — Yes, you can appeal within three weeks. Instructions are in the letter."
+  },
+  {
+   "prompt_sv": "Jag vill gärna anmäla att jag har bytt adress. Vad behöver jag göra?",
+   "model_sv": "Ni anmäler flytten hos Skatteverket och meddelar oss den nya adressen.",
+   "zh": "我想报告已搬家，需做什么？—向税务局报迁并通知我们新地址。",
+   "en": "I would like to report that I have changed my address. What do I need to do? — You report the move to the Tax Agency and notify us of the new address."
+  },
+  {
+   "prompt_sv": "Tack för er hjälp. När kan jag förvänta mig ett svar?",
+   "model_sv": "Ni bör få svar senast i slutet av nästa vecka. Hör av er om ni inte hört något.",
+   "zh": "谢谢帮助，何时能收到答复？—最迟下周末，没消息请联系。",
+   "en": "Thank you for your help. When can I expect a response? — You should receive an answer by the end of next week at the latest. Get in touch if you haven't heard anything."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "God morgon, jag skulle vilja boka ett möte med handläggaren. När passar det?",
+   "answer_start": 18.22,
+   "answer_lang": "sv",
+   "answer_text": "God morgon. Handläggaren har tid på torsdag klockan tretton. Passar det er?",
+   "zh": "早上好，我想预约经办人，何时方便？—周四13点有空，方便吗？",
+   "end": 26.94,
+   "en": "Good morning, I would like to make an appointment with the manager. When is it appropriate? — Good morning. The case manager has an appointment on Thursday at 1:00 p.m. Does it suit you?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 28.44,
+   "orig_lang": "sv",
+   "orig_text": "Jag skriver angående min ansökan som jag skickade förra månaden. Har ni fått den?",
+   "answer_start": 46.92,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ansökan har kommit in och är under handläggning. Ni får svar inom fyra veckor.",
+   "zh": "我询问上月提交的申请，收到了吗？—已收到处理中，四周内答复。",
+   "end": 54.67,
+   "en": "I am writing regarding my application that I sent last month. Have you received it? — Yes, the application has been received and is being processed. You will receive an answer within four weeks."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 56.17,
+   "orig_lang": "sv",
+   "orig_text": "Skulle det vara möjligt att få informationen skriftligt, tack?",
+   "answer_start": 69.15,
+   "answer_lang": "sv",
+   "answer_text": "Självklart, jag skickar ett brev till er adress i dag.",
+   "zh": "能把信息书面发我吗？—当然，今天寄信到您地址。",
+   "end": 73.78,
+   "en": "Would it be possible to get the information in writing please? — Of course, I will send a letter to your address today."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.28,
+   "orig_lang": "sv",
+   "orig_text": "Jag undrar om jag kan få ledigt den femtonde maj av familjeskäl.",
+   "answer_start": 88.51,
+   "answer_lang": "sv",
+   "answer_text": "Lämna in en ledighetsansökan så återkommer jag efter att ha kontrollerat schemat.",
+   "zh": "我想5月15日因家庭原因请假。—提交申请，我查排班后回复。",
+   "end": 94.92,
+   "en": "I wonder if I can get the fifteenth of May off for family reasons. — Submit a leave request and I'll get back to you after checking the schedule."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 96.42,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta att jag stör, men jag har en fråga om min lönespecifikation.",
+   "answer_start": 110.56,
+   "answer_lang": "sv",
+   "answer_text": "Det är ingen fara. Vad är det som är oklart?",
+   "zh": "打扰了，我对工资单有疑问。—没关系，哪里不清楚？",
+   "end": 115.58,
+   "en": "Sorry to bother you, but I have a question about my payslip. — There is no danger. What is unclear?"
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.08,
+   "orig_lang": "sv",
+   "orig_text": "Tyvärr kan jag inte delta i mötet i morgon på grund av sjukdom. Kan vi flytta det?",
+   "answer_start": 135.89,
+   "answer_lang": "sv",
+   "answer_text": "Det går bra. Vi bokar om till nästa vecka och jag skickar en ny kallelse.",
+   "zh": "抱歉我因病不能参加明天会议，能改期吗？—可以，改下周并发新通知。",
+   "end": 142.34,
+   "en": "Unfortunately, I cannot attend the meeting tomorrow due to illness. Can we move it? — It's going well. We reschedule for next week and I will send a new invitation."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 143.84,
+   "orig_lang": "sv",
+   "orig_text": "Jag skulle uppskatta om ni kunde förklara beslutet lite närmare.",
+   "answer_start": 156.75,
+   "answer_lang": "sv",
+   "answer_text": "Naturligtvis. Beslutet grundar sig på de uppgifter ni lämnade i ansökan.",
+   "zh": "希望您能详细解释决定。—当然，决定基于您申请中的信息。",
+   "end": 164.22,
+   "en": "I would appreciate it if you could explain the decision a little more. — Of course. The decision is based on the information you provided in the application."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 165.72,
+   "orig_lang": "sv",
+   "orig_text": "Finns det möjlighet att överklaga beslutet, och i så fall hur?",
+   "answer_start": 178.89,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ni kan överklaga inom tre veckor. Instruktioner finns i brevet.",
+   "zh": "能申诉决定吗，如何申诉？—三周内可申诉，说明在信中。",
+   "end": 186.37,
+   "en": "Is it possible to appeal the decision, and if so how? — Yes, you can appeal within three weeks. Instructions are in the letter."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 187.87,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill gärna anmäla att jag har bytt adress. Vad behöver jag göra?",
+   "answer_start": 204.02,
+   "answer_lang": "sv",
+   "answer_text": "Ni anmäler flytten hos Skatteverket och meddelar oss den nya adressen.",
+   "zh": "我想报告已搬家，需做什么？—向税务局报迁并通知我们新地址。",
+   "end": 209.54,
+   "en": "I would like to report that I have changed my address. What do I need to do? — You report the move to the Tax Agency and notify us of the new address."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 211.04,
+   "orig_lang": "sv",
+   "orig_text": "Tack för er hjälp. När kan jag förvänta mig ett svar?",
+   "answer_start": 225.51,
+   "answer_lang": "sv",
+   "answer_text": "Ni bör få svar senast i slutet av nästa vecka. Hör av er om ni inte hört något.",
+   "zh": "谢谢帮助，何时能收到答复？—最迟下周末，没消息请联系。",
+   "end": 233.02,
+   "en": "Thank you for your help. When can I expect a response? — You should receive an answer by the end of next week at the latest. Get in touch if you haven't heard anything."
+  }
+ ]
+}

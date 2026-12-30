@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Sam hade sparat i två år för att köpa den gamla träbåten som låg vid bryggan. Färgen var sliten, men skrovet var starkt och vackert.",
    "model_sv": "Sam sparade i två år och köpte den gamla träbåten med sliten färg men starkt skrov.",
-   "zh": "Sam 存钱两年买下旧木船，漆旧但船体坚固美丽。"
+   "zh": "Sam 存钱两年买下旧木船，漆旧但船体坚固美丽。",
+   "en": "Sam had been saving for two years to buy the old wooden boat that was at the dock. The paint was worn, but the hull was strong and beautiful."
   },
   {
    "prompt_sv": "Varje helg slipade och målade han båten medan måsarna skrek över hamnen. Grannarna skämtade om att han älskade båten mer än människor.",
    "model_sv": "Sam målade båten varje helg, och grannarna skämtade att han älskade den mest.",
-   "zh": "Sam 每周末刷船，邻居笑他最爱船。"
+   "zh": "Sam 每周末刷船，邻居笑他最爱船。",
+   "en": "Every weekend he sanded and painted the boat while the seagulls screamed across the harbor. The neighbors joked that he loved the boat more than people."
   },
   {
    "prompt_sv": "En morgon i juli seglade han äntligen ut mot ön där han tillbringat barndomens somrar. Vinden var svag och havet låg nästan spegelblankt.",
    "model_sv": "En julimorgon seglade Sam mot barndomens ö över ett nästan spegelblankt hav.",
-   "zh": "七月清晨 Sam 航向童年岛屿，海面如镜。"
+   "zh": "七月清晨 Sam 航向童年岛屿，海面如镜。",
+   "en": "One morning in July, he finally sailed out towards the island where he spent his childhood summers. The wind was weak and the sea was almost mirror-like."
   },
   {
    "prompt_sv": "På ön stod sommarstugan kvar, men trädgården hade vuxit igen under åren av frånvaro. Sam öppnade dörren och möttes av doften av trä och minnen.",
    "model_sv": "Sommarstugan stod kvar med igenvuxen trädgård, och doften av trä väckte Sams minnen.",
-   "zh": "夏屋还在花园荒芜，木香唤起 Sam 的回忆。"
+   "zh": "夏屋还在花园荒芜，木香唤起 Sam 的回忆。",
+   "en": "The summer cottage remained on the island, but the garden had grown again during the years of absence. Sam opened the door and was greeted by the smell of wood and memories."
   },
   {
    "prompt_sv": "Han hittade sin gamla fiskespö i boden och en anteckningsbok med barndomens teckningar. På sista sidan hade han skrivit: jag kommer tillbaka.",
    "model_sv": "Sam hittade sitt gamla fiskespö och en bok där han skrivit att han skulle återvända.",
-   "zh": "Sam 找到旧钓竿和本子，写着他会回来。"
+   "zh": "Sam 找到旧钓竿和本子，写着他会回来。",
+   "en": "He found his old fishing rod in the shed and a notebook with childhood drawings. On the last page he had written: I will be back."
   },
   {
    "prompt_sv": "Under veckan lagade han taket, rensade stigen och badade varje morgon från klipporna. Ensamheten kändes inte tom, utan lugn och nödvändig.",
    "model_sv": "Sam lagade taket och badade varje morgon; ensamheten kändes lugn och nödvändig.",
-   "zh": "Sam 修屋顶每天晨泳，孤独平静而必要。"
+   "zh": "Sam 修屋顶每天晨泳，孤独平静而必要。",
+   "en": "During the week he repaired the roof, cleared the path and bathed every morning from the rocks. The solitude did not feel empty, but calm and necessary."
   },
   {
    "prompt_sv": "En kväll kom grannen Sara roende med nybakat bröd och stannade för att prata vid elden. De mindes somrarna när de var barn tillsammans.",
    "model_sv": "Sara kom roende med bröd, och de mindes barndomens somrar vid elden tillsammans.",
-   "zh": "Sara 划船带面包来，他们在火边回忆童年夏天。"
+   "zh": "Sara 划船带面包来，他们在火边回忆童年夏天。",
+   "en": "One evening the neighbor Sara came smiling with freshly baked bread and stopped to talk by the fire. They remembered the summers when they were children together."
   },
   {
    "prompt_sv": "Sara berättade att ön förändrats, med nya hus och färre fiskare än förr. Ändå kände Sam att platsen fortfarande bar hans historia.",
    "model_sv": "Ön hade förändrats med nya hus, men Sam kände att den fortfarande bar hans historia.",
-   "zh": "岛变了有新房，Sam 仍感到它承载他的历史。"
+   "zh": "岛变了有新房，Sam 仍感到它承载他的历史。",
+   "en": "Sara told me that the island has changed, with new houses and fewer fishermen than before. Yet Sam felt that the place still carried his history."
   },
   {
    "prompt_sv": "När han seglade hem i augusti visste han att han skulle återvända varje sommar. Båten bar honom tryggt över vattnet i kvällsljuset.",
    "model_sv": "Sam seglade hem i augusti och visste att han skulle återvända varje sommar med båten.",
-   "zh": "Sam 八月航行回家，知道每年夏天都会回来。"
+   "zh": "Sam 八月航行回家，知道每年夏天都会回来。",
+   "en": "When he sailed home in August, he knew he would return every summer. The boat carried him safely across the water in the evening light."
   },
   {
    "prompt_sv": "I hamnen målade han båtens namn på nytt med vita bokstäver på det blå skrovet. Namnet var detsamma som stugan på ön: Återkomst.",
    "model_sv": "Sam målade båtens namn Återkomst med vita bokstäver, samma namn som stugan på ön.",
-   "zh": "Sam 用白字重描船名“归来”，与岛上小屋同名。"
+   "zh": "Sam 用白字重描船名“归来”，与岛上小屋同名。",
+   "en": "In the harbor he repainted the boat's name in white letters on the blue hull. The name was the same as the cabin on the island: Return."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam sparade i två år och köpte den gamla träbåten med sliten färg men starkt skrov.",
    "zh": "Sam 存钱两年买下旧木船，漆旧但船体坚固美丽。",
-   "end": 41.03
+   "end": 41.03,
+   "en": "Sam had been saving for two years to buy the old wooden boat that was at the dock. The paint was worn, but the hull was strong and beautiful."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam målade båten varje helg, och grannarna skämtade att han älskade den mest.",
    "zh": "Sam 每周末刷船，邻居笑他最爱船。",
-   "end": 84.1
+   "end": 84.1,
+   "en": "Every weekend he sanded and painted the boat while the seagulls screamed across the harbor. The neighbors joked that he loved the boat more than people."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "En julimorgon seglade Sam mot barndomens ö över ett nästan spegelblankt hav.",
    "zh": "七月清晨 Sam 航向童年岛屿，海面如镜。",
-   "end": 126.22
+   "end": 126.22,
+   "en": "One morning in July, he finally sailed out towards the island where he spent his childhood summers. The wind was weak and the sea was almost mirror-like."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Sommarstugan stod kvar med igenvuxen trädgård, och doften av trä väckte Sams minnen.",
    "zh": "夏屋还在花园荒芜，木香唤起 Sam 的回忆。",
-   "end": 170.98
+   "end": 170.98,
+   "en": "The summer cottage remained on the island, but the garden had grown again during the years of absence. Sam opened the door and was greeted by the smell of wood and memories."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam hittade sitt gamla fiskespö och en bok där han skrivit att han skulle återvända.",
    "zh": "Sam 找到旧钓竿和本子，写着他会回来。",
-   "end": 212.19
+   "end": 212.19,
+   "en": "He found his old fishing rod in the shed and a notebook with childhood drawings. On the last page he had written: I will be back."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam lagade taket och badade varje morgon; ensamheten kändes lugn och nödvändig.",
    "zh": "Sam 修屋顶每天晨泳，孤独平静而必要。",
-   "end": 256.71
+   "end": 256.71,
+   "en": "During the week he repaired the roof, cleared the path and bathed every morning from the rocks. The solitude did not feel empty, but calm and necessary."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Sara kom roende med bröd, och de mindes barndomens somrar vid elden tillsammans.",
    "zh": "Sara 划船带面包来，他们在火边回忆童年夏天。",
-   "end": 296.88
+   "end": 296.88,
+   "en": "One evening the neighbor Sara came smiling with freshly baked bread and stopped to talk by the fire. They remembered the summers when they were children together."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ön hade förändrats med nya hus, men Sam kände att den fortfarande bar hans historia.",
    "zh": "岛变了有新房，Sam 仍感到它承载他的历史。",
-   "end": 339.08
+   "end": 339.08,
+   "en": "Sara told me that the island has changed, with new houses and fewer fishermen than before. Yet Sam felt that the place still carried his history."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam seglade hem i augusti och visste att han skulle återvända varje sommar med båten.",
    "zh": "Sam 八月航行回家，知道每年夏天都会回来。",
-   "end": 380.5
+   "end": 380.5,
+   "en": "When he sailed home in August, he knew he would return every summer. The boat carried him safely across the water in the evening light."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam målade båtens namn Återkomst med vita bokstäver, samma namn som stugan på ön.",
    "zh": "Sam 用白字重描船名“归来”，与岛上小屋同名。",
-   "end": 423.48
+   "end": 423.48,
+   "en": "In the harbor he repainted the boat's name in white letters on the blue hull. The name was the same as the cabin on the island: Return."
   }
  ]
 }

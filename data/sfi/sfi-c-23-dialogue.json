@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej Sara, kan du komma på lördag?",
    "model_sv": "Ja, gärna! Vilken tid?",
-   "zh": "你好Sara，周六能来吗？—好啊！几点？"
+   "zh": "你好Sara，周六能来吗？—好啊！几点？",
+   "en": "Hi Sara, can you come on Saturday? — Yes, please! What time?"
   },
   {
    "prompt_sv": "Vi äter middag klockan sex hemma hos mig.",
    "model_sv": "Tack! Ska jag ta med något?",
-   "zh": "我们六点在我家吃晚饭。—谢谢！要带点什么吗？"
+   "zh": "我们六点在我家吃晚饭。—谢谢！要带点什么吗？",
+   "en": "We have dinner at six o'clock at my house. — Thank you! Should I bring something?"
   },
   {
    "prompt_sv": "Ta gärna med frukt.",
    "model_sv": "Okej, jag köper äpplen och bananer.",
-   "zh": "带水果吧。—好，我买苹果和香蕉。"
+   "zh": "带水果吧。—好，我买苹果和香蕉。",
+   "en": "Please bring fruit. — Okay, I'll buy apples and bananas."
   },
   {
    "prompt_sv": "Jag är sjuk i dag. Jag kommer inte till skolan.",
    "model_sv": "Krya på dig! Vila hemma.",
-   "zh": "我今天病了，不来学校。—祝早日康复！在家休息。"
+   "zh": "我今天病了，不来学校。—祝早日康复！在家休息。",
+   "en": "I'm sick today. I don't come to school. — Get well! Rest at home."
   },
   {
    "prompt_sv": "Kan du skicka läxan till mig?",
    "model_sv": "Ja, jag skickar en bild på läxan.",
-   "zh": "能把作业发给我吗？—可以，我发作业照片给你。"
+   "zh": "能把作业发给我吗？—可以，我发作业照片给你。",
+   "en": "Can you send me the homework? — Yes, I will send a picture of the homework."
   },
   {
    "prompt_sv": "Vi träffas vid stationen klockan tio.",
    "model_sv": "Bra, jag är där klockan tio.",
-   "zh": "我们十点在车站见。—好，我十点到。"
+   "zh": "我们十点在车站见。—好，我十点到。",
+   "en": "We meet at the station at ten o'clock. — Good, I'll be there at ten o'clock."
   },
   {
    "prompt_sv": "Bussen är sen. Jag kommer lite senare.",
    "model_sv": "Det är okej, jag väntar på dig.",
-   "zh": "公交晚了，我晚点到。—没关系，我等你。"
+   "zh": "公交晚了，我晚点到。—没关系，我等你。",
+   "en": "The bus is late. I'll come a little later. — It's okay, I'll wait for you."
   },
   {
    "prompt_sv": "Grattis på födelsedagen!",
    "model_sv": "Tack så mycket!",
-   "zh": "生日快乐！—非常感谢！"
+   "zh": "生日快乐！—非常感谢！",
+   "en": "Happy birthday! — Thank you very much!"
   },
   {
    "prompt_sv": "Vill du dricka kaffe efter skolan?",
    "model_sv": "Ja, det vill jag gärna.",
-   "zh": "放学后想喝咖啡吗？—想，很乐意。"
+   "zh": "放学后想喝咖啡吗？—想，很乐意。",
+   "en": "Do you want to have coffee after school? — Yes, I would like to."
   },
   {
    "prompt_sv": "Vi ses i morgon!",
    "model_sv": "Ja, vi ses i morgon. Hej då!",
-   "zh": "明天见！—好，明天见。再见！"
+   "zh": "明天见！—好，明天见。再见！",
+   "en": "See you tomorrow! — Yes, see you tomorrow. Bye then!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, gärna! Vilken tid?",
    "zh": "你好Sara，周六能来吗？—好啊！几点？",
-   "end": 13.63
+   "end": 13.63,
+   "en": "Hi Sara, can you come on Saturday? — Yes, please! What time?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack! Ska jag ta med något?",
    "zh": "我们六点在我家吃晚饭。—谢谢！要带点什么吗？",
-   "end": 28.96
+   "end": 28.96,
+   "en": "We have dinner at six o'clock at my house. — Thank you! Should I bring something?"
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Okej, jag köper äpplen och bananer.",
    "zh": "带水果吧。—好，我买苹果和香蕉。",
-   "end": 41.5
+   "end": 41.5,
+   "en": "Please bring fruit. — Okay, I'll buy apples and bananas."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Krya på dig! Vila hemma.",
    "zh": "我今天病了，不来学校。—祝早日康复！在家休息。",
-   "end": 61.31
+   "end": 61.31,
+   "en": "I'm sick today. I don't come to school. — Get well! Rest at home."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag skickar en bild på läxan.",
    "zh": "能把作业发给我吗？—可以，我发作业照片给你。",
-   "end": 73.9
+   "end": 73.9,
+   "en": "Can you send me the homework? — Yes, I will send a picture of the homework."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Bra, jag är där klockan tio.",
    "zh": "我们十点在车站见。—好，我十点到。",
-   "end": 89.16
+   "end": 89.16,
+   "en": "We meet at the station at ten o'clock. — Good, I'll be there at ten o'clock."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är okej, jag väntar på dig.",
    "zh": "公交晚了，我晚点到。—没关系，我等你。",
-   "end": 107.82
+   "end": 107.82,
+   "en": "The bus is late. I'll come a little later. — It's okay, I'll wait for you."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack så mycket!",
    "zh": "生日快乐！—非常感谢！",
-   "end": 119.83
+   "end": 119.83,
+   "en": "Happy birthday! — Thank you very much!"
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, det vill jag gärna.",
    "zh": "放学后想喝咖啡吗？—想，很乐意。",
-   "end": 133.59
+   "end": 133.59,
+   "en": "Do you want to have coffee after school? — Yes, I would like to."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, vi ses i morgon. Hej då!",
    "zh": "明天见！—好，明天见。再见！",
-   "end": 147.14
+   "end": 147.14,
+   "en": "See you tomorrow! — Yes, see you tomorrow. Bye then!"
   }
  ]
 }

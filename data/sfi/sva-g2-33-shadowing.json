@@ -11,52 +11,62 @@
   {
    "prompt_sv": "I framtiden vill jag arbeta som sjuksköterska, eftersom jag tycker om att hjälpa människor i svåra och känsliga situationer.",
    "model_sv": "I framtiden vill jag arbeta som sjuksköterska, eftersom jag tycker om att hjälpa människor i svåra och känsliga situationer.",
-   "zh": "将来我想当护士，因为我喜欢在困难时刻帮助人。"
+   "zh": "将来我想当护士，因为我喜欢在困难时刻帮助人。",
+   "en": "In the future, I want to work as a nurse, because I enjoy helping people in difficult and sensitive situations."
   },
   {
    "prompt_sv": "Yrket passar mig eftersom jag är lugn, noggrann och bra på att lyssna när andra känner sig oroliga eller rädda.",
    "model_sv": "Yrket passar mig eftersom jag är lugn, noggrann och bra på att lyssna när andra känner sig oroliga eller rädda.",
-   "zh": "这职业适合我：我冷静、细心，善于倾听不安的人。"
+   "zh": "这职业适合我：我冷静、细心，善于倾听不安的人。",
+   "en": "The profession suits me because I am calm, thorough and good at listening when others feel worried or scared."
   },
   {
    "prompt_sv": "För att nå målet måste jag först förbättra min svenska och sedan läsa vidare på en längre utbildning.",
    "model_sv": "För att nå målet måste jag först förbättra min svenska och sedan läsa vidare på en längre utbildning.",
-   "zh": "为实现目标，我要先提高瑞典语，再继续深造。"
+   "zh": "为实现目标，我要先提高瑞典语，再继续深造。",
+   "en": "In order to reach the goal, I must first improve my Swedish and then study further on a longer education."
   },
   {
    "prompt_sv": "Jag vet att studierna kommer att kräva tid och disciplin, särskilt när jag samtidigt måste arbeta och ta hand om familjen.",
    "model_sv": "Jag vet att studierna kommer att kräva tid och disciplin, särskilt när jag samtidigt måste arbeta och ta hand om familjen.",
-   "zh": "我知道学习需要时间和自律，尤其还要工作照顾家庭。"
+   "zh": "我知道学习需要时间和自律，尤其还要工作照顾家庭。",
+   "en": "I know that studying will require time and discipline, especially when I have to work and take care of the family at the same time."
   },
   {
    "prompt_sv": "Ändå känns vägen meningsfull, för varje kurs för mig närmare ett arbete där jag kan göra verklig nytta.",
    "model_sv": "Ändå känns vägen meningsfull, för varje kurs för mig närmare ett arbete där jag kan göra verklig nytta.",
-   "zh": "但这条路有意义，每门课都让我更接近有价值的工作。"
+   "zh": "但这条路有意义，每门课都让我更接近有价值的工作。",
+   "en": "Still, the path feels meaningful, because each course brings me closer to work where I can be of real use."
   },
   {
    "prompt_sv": "På ett sjukhus arbetar man i team, och därför är samarbete lika viktigt som kunskap om kroppen och mediciner.",
    "model_sv": "På ett sjukhus arbetar man i team, och därför är samarbete lika viktigt som kunskap om kroppen och mediciner.",
-   "zh": "医院里要团队合作，所以合作与医学知识同样重要。"
+   "zh": "医院里要团队合作，所以合作与医学知识同样重要。",
+   "en": "In a hospital, you work in teams, and therefore cooperation is as important as knowledge of the body and medicines."
   },
   {
    "prompt_sv": "Jag vill också lära mig att möta patienter från olika kulturer med respekt, tydlighet och stor förståelse för deras behov.",
    "model_sv": "Jag vill också lära mig att möta patienter från olika kulturer med respekt, tydlighet och stor förståelse för deras behov.",
-   "zh": "我还想学会尊重、清楚地对待不同文化的病人。"
+   "zh": "我还想学会尊重、清楚地对待不同文化的病人。",
+   "en": "I also want to learn to meet patients from different cultures with respect, clarity and great understanding of their needs."
   },
   {
    "prompt_sv": "Ibland oroar jag mig för att språket inte ska räcka, men jag övar varje dag och vågar ställa frågor.",
    "model_sv": "Ibland oroar jag mig för att språket inte ska räcka, men jag övar varje dag och vågar ställa frågor.",
-   "zh": "有时我担心语言不够，但我每天练习、敢提问。"
+   "zh": "有时我担心语言不够，但我每天练习、敢提问。",
+   "en": "Sometimes I worry that the language will not be enough, but I practice every day and dare to ask questions."
   },
   {
    "prompt_sv": "Om tio år hoppas jag att jag har ett fast jobb, egna kollegor och tid att fortsätta utvecklas professionellt.",
    "model_sv": "Om tio år hoppas jag att jag har ett fast jobb, egna kollegor och tid att fortsätta utvecklas professionellt.",
-   "zh": "十年后我希望有稳定工作、同事和继续成长的时间。"
+   "zh": "十年后我希望有稳定工作、同事和继续成长的时间。",
+   "en": "In ten years, I hope to have a permanent job, my own colleagues and time to continue developing professionally."
   },
   {
    "prompt_sv": "Till sist tror jag att en tydlig dröm gör det lättare att orka, även när vägen dit är lång.",
    "model_sv": "Till sist tror jag att en tydlig dröm gör det lättare att orka, även när vägen dit är lång.",
-   "zh": "最后，清晰的梦想让人即使路远也能坚持。"
+   "zh": "最后，清晰的梦想让人即使路远也能坚持。",
+   "en": "Finally, I think that a clear dream makes it easier to endure, even when the road to get there is long."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "I framtiden vill jag arbeta som sjuksköterska, eftersom jag tycker om att hjälpa människor i svåra och känsliga situationer.",
    "zh": "将来我想当护士，因为我喜欢在困难时刻帮助人。",
-   "end": 23.99
+   "end": 23.99,
+   "en": "In the future, I want to work as a nurse, because I enjoy helping people in difficult and sensitive situations."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Yrket passar mig eftersom jag är lugn, noggrann och bra på att lyssna när andra känner sig oroliga eller rädda.",
    "zh": "这职业适合我：我冷静、细心，善于倾听不安的人。",
-   "end": 48.43
+   "end": 48.43,
+   "en": "The profession suits me because I am calm, thorough and good at listening when others feel worried or scared."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "För att nå målet måste jag först förbättra min svenska och sedan läsa vidare på en längre utbildning.",
    "zh": "为实现目标，我要先提高瑞典语，再继续深造。",
-   "end": 69.69
+   "end": 69.69,
+   "en": "In order to reach the goal, I must first improve my Swedish and then study further on a longer education."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vet att studierna kommer att kräva tid och disciplin, särskilt när jag samtidigt måste arbeta och ta hand om familjen.",
    "zh": "我知道学习需要时间和自律，尤其还要工作照顾家庭。",
-   "end": 95.25
+   "end": 95.25,
+   "en": "I know that studying will require time and discipline, especially when I have to work and take care of the family at the same time."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ändå känns vägen meningsfull, för varje kurs för mig närmare ett arbete där jag kan göra verklig nytta.",
    "zh": "但这条路有意义，每门课都让我更接近有价值的工作。",
-   "end": 118.84
+   "end": 118.84,
+   "en": "Still, the path feels meaningful, because each course brings me closer to work where I can be of real use."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "På ett sjukhus arbetar man i team, och därför är samarbete lika viktigt som kunskap om kroppen och mediciner.",
    "zh": "医院里要团队合作，所以合作与医学知识同样重要。",
-   "end": 143.79
+   "end": 143.79,
+   "en": "In a hospital, you work in teams, and therefore cooperation is as important as knowledge of the body and medicines."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vill också lära mig att möta patienter från olika kulturer med respekt, tydlighet och stor förståelse för deras behov.",
    "zh": "我还想学会尊重、清楚地对待不同文化的病人。",
-   "end": 170.83
+   "end": 170.83,
+   "en": "I also want to learn to meet patients from different cultures with respect, clarity and great understanding of their needs."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ibland oroar jag mig för att språket inte ska räcka, men jag övar varje dag och vågar ställa frågor.",
    "zh": "有时我担心语言不够，但我每天练习、敢提问。",
-   "end": 193.96
+   "end": 193.96,
+   "en": "Sometimes I worry that the language will not be enough, but I practice every day and dare to ask questions."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Om tio år hoppas jag att jag har ett fast jobb, egna kollegor och tid att fortsätta utvecklas professionellt.",
    "zh": "十年后我希望有稳定工作、同事和继续成长的时间。",
-   "end": 218.34
+   "end": 218.34,
+   "en": "In ten years, I hope to have a permanent job, my own colleagues and time to continue developing professionally."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Till sist tror jag att en tydlig dröm gör det lättare att orka, även när vägen dit är lång.",
    "zh": "最后，清晰的梦想让人即使路远也能坚持。",
-   "end": 239.07
+   "end": 239.07,
+   "en": "Finally, I think that a clear dream makes it easier to endure, even when the road to get there is long."
   }
  ]
 }

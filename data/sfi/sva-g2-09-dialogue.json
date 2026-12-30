@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vad betyder föräldraledighet för båda föräldrarna för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
    "model_sv": "Å andra sidan måste vi erkänna att föräldraledighet för båda föräldrarna kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
-   "zh": "问：如何看待父母育儿假的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待父母育儿假的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "What does parental leave for both parents mean for people from different backgrounds, and how can society avoid certain voices never being heard in the debate? — On the other hand, we need to recognize that parental leave for both parents costs money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "prompt_sv": "Om vi jämför dagens situation med för tjugo år sedan, hur har barnuppfostran med skärmtid förändrats och vilka lärdomar bör vi ta med oss?",
    "model_sv": "Slutligen visar diskussionen om barnuppfostran med skärmtid att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
-   "zh": "问：屏幕时间育儿如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：屏幕时间育儿如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "If we compare today's situation with twenty years ago, how has parenting with screen time changed and what lessons should we take away? — Finally, the discussion of parenting with screen time shows that democracy requires patience, as good decisions emerge when different voices are allowed to meet and be tested."
   },
   {
    "prompt_sv": "Vilka kompromisser är möjliga kring vård av äldre föräldrar, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
    "model_sv": "När det gäller vård av äldre föräldrar finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
-   "zh": "问：照顾年迈父母是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：照顾年迈父母是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "What compromises are possible regarding the care of elderly parents, so that different interests can meet without any group feeling completely overrun? — When it comes to caring for elderly parents, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "prompt_sv": "Hur kan vi mäta om insatser för jämställdhet i hemmet verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
    "model_sv": "Jag anser att jämställdhet i hemmet kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
-   "zh": "问：家庭平等的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：家庭平等的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "How can we measure whether initiatives for gender equality in the home really work, and which results should weigh the most when we evaluate them afterwards? — I believe that equality in the home requires clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "prompt_sv": "Vad tycker du om ensamstående föräldrar i vardagen, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
    "model_sv": "Trots att ensamstående föräldrar i vardagen ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
-   "zh": "问：单亲日常关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：单亲日常关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "What do you think about single parents in everyday life, and what advantages or disadvantages do you see for people of different ages and life situations today? — Although single parents are often described as a problem in everyday life, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "prompt_sv": "Hur påverkar relationer över internet människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
    "model_sv": "Till exempel kan relationer över internet påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
-   "zh": "问：如何改善网络关系而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善网络关系而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "How do relationships over the internet affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — For example, relationships over the Internet can affect both finances and security, which shows that the issue is more complicated than it first appears."
   },
   {
    "prompt_sv": "Vissa menar att generationer som bor tillsammans främst är individens ansvar, medan andra kräver politiska beslut. Hur ser du på den motsättningen i debatten?",
    "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar generationer som bor tillsammans, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
-   "zh": "问：研究对多代同住有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对多代同住有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "Some believe that generations living together are primarily the responsibility of the individual, while others require political decisions. How do you view that contradiction in the debate? — In conclusion, we need to balance freedom and responsibility when we discuss generations living together, because all people have different needs, resources and conditions in life."
   },
   {
    "prompt_sv": "Vilka konsekvenser kan vänskap i vuxen ålder få på lång sikt, och hur kan vi undvika att vissa grupper drabbas hårdare än andra?",
    "model_sv": "Å andra sidan kan vänskap i vuxen ålder leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
-   "zh": "问：成年友谊如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：成年友谊如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "What long-term consequences can friendships in adulthood have, and how can we avoid some groups being hit harder than others? — On the other hand, friendships in adulthood can lead to injustice if certain groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "prompt_sv": "Är skilsmässor och barnens trygghet en fråga om frihet eller ansvar, och var bör gränsen gå mellan individens val och samhällets regler?",
    "model_sv": "Dessutom är det viktigt att fråga dem som berörs av skilsmässor och barnens trygghet, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
-   "zh": "问：若你决定离婚与儿童安全会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定离婚与儿童安全会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "Are divorces and the children's safety a matter of freedom or responsibility, and where should the line be drawn between the individual's choice and society's rules? — In addition, it is important to ask those affected by divorce and children's safety, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "prompt_sv": "Hur kan traditioner i familjen förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
    "model_sv": "Om vi förändrar traditioner i familjen för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
-   "zh": "问：为何家庭传统引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何家庭传统引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "How can family traditions be improved without the costs becoming too high for taxpayers or for those with little everyday resources? — If we change family traditions too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan måste vi erkänna att föräldraledighet för båda föräldrarna kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
    "zh": "问：如何看待父母育儿假的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 36.48
+   "end": 36.48,
+   "en": "What does parental leave for both parents mean for people from different backgrounds, and how can society avoid certain voices never being heard in the debate? — On the other hand, we need to recognize that parental leave for both parents costs money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen visar diskussionen om barnuppfostran med skärmtid att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
    "zh": "问：屏幕时间育儿如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 71.99
+   "end": 71.99,
+   "en": "If we compare today's situation with twenty years ago, how has parenting with screen time changed and what lessons should we take away? — Finally, the discussion of parenting with screen time shows that democracy requires patience, as good decisions emerge when different voices are allowed to meet and be tested."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "När det gäller vård av äldre föräldrar finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
    "zh": "问：照顾年迈父母是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 106.96
+   "end": 106.96,
+   "en": "What compromises are possible regarding the care of elderly parents, so that different interests can meet without any group feeling completely overrun? — When it comes to caring for elderly parents, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag anser att jämställdhet i hemmet kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
    "zh": "问：家庭平等的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 142.49
+   "end": 142.49,
+   "en": "How can we measure whether initiatives for gender equality in the home really work, and which results should weigh the most when we evaluate them afterwards? — I believe that equality in the home requires clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att ensamstående föräldrar i vardagen ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
    "zh": "问：单亲日常关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 180.11
+   "end": 180.11,
+   "en": "What do you think about single parents in everyday life, and what advantages or disadvantages do you see for people of different ages and life situations today? — Although single parents are often described as a problem in everyday life, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan relationer över internet påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
    "zh": "问：如何改善网络关系而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 216.09
+   "end": 216.09,
+   "en": "How do relationships over the internet affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — For example, relationships over the Internet can affect both finances and security, which shows that the issue is more complicated than it first appears."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar generationer som bor tillsammans, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
    "zh": "问：研究对多代同住有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 260.92
+   "end": 260.92,
+   "en": "Some believe that generations living together are primarily the responsibility of the individual, while others require political decisions. How do you view that contradiction in the debate? — In conclusion, we need to balance freedom and responsibility when we discuss generations living together, because all people have different needs, resources and conditions in life."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan kan vänskap i vuxen ålder leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
    "zh": "问：成年友谊如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 295.74
+   "end": 295.74,
+   "en": "What long-term consequences can friendships in adulthood have, and how can we avoid some groups being hit harder than others? — On the other hand, friendships in adulthood can lead to injustice if certain groups are given better opportunities than others without clear reasons or explanations."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom är det viktigt att fråga dem som berörs av skilsmässor och barnens trygghet, eftersom deras erfarenheter kan visa problem som politiker och experter annars missar.",
    "zh": "问：若你决定离婚与儿童安全会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 332.2
+   "end": 332.2,
+   "en": "Are divorces and the children's safety a matter of freedom or responsibility, and where should the line be drawn between the individual's choice and society's rules? — In addition, it is important to ask those affected by divorce and children's safety, as their experiences can reveal problems that politicians and experts otherwise miss."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi förändrar traditioner i familjen för snabbt riskerar vi nya problem, därför är det klokt att pröva lösningar stegvis och utvärdera resultaten noggrant.",
    "zh": "问：为何家庭传统引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 367.27
+   "end": 367.27,
+   "en": "How can family traditions be improved without the costs becoming too high for taxpayers or for those with little everyday resources? — If we change family traditions too quickly, we risk new problems, so it is wise to try solutions step by step and evaluate the results carefully."
   }
  ]
 }

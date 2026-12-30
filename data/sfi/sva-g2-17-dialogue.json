@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller äldreboenden i kommunen och andra viktiga behov?",
    "model_sv": "Trots att förändringar kring äldreboenden i kommunen kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
-   "zh": "问：如何看待市镇养老院的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待市镇养老院的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "How should municipalities prioritize when money and personnel are not enough for everything, especially when it comes to homes for the elderly in the municipality and other important needs? — Although changes to nursing homes in the municipality may feel uncomfortable, it is sometimes necessary to protect both people and the opportunities of future generations."
   },
   {
    "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå hemtjänst för äldre bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
    "model_sv": "Till exempel kan samarbete mellan skolor, företag och föreningar göra hemtjänst för äldre till en gemensam styrka i stället för en källa till konflikt.",
-   "zh": "问：老年居家服务如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：老年居家服务如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "What experiences from other countries can help us understand home care for the elderly better, and what needs to be adapted to Swedish conditions and traditions? — For example, collaboration between schools, businesses and associations can make home care for the elderly a common strength instead of a source of conflict."
   },
   {
    "prompt_sv": "Är pensioner och levnadskostnader mest en fråga för experter och politiker, eller bör vanliga medborgare få större inflytande över beslut som påverkar vardagen?",
    "model_sv": "Å andra sidan måste vi erkänna att pensioner och levnadskostnader kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
-   "zh": "问：养老金与生活成本是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：养老金与生活成本是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "Are pensions and the cost of living mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — On the other hand, we need to recognize that pensions and living expenses cost money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "prompt_sv": "Hur kan unga människor påverka utvecklingen kring digitala tjänster för seniorer, och varför lyssnar vuxenvärlden ibland för lite på deras idéer och erfarenheter?",
    "model_sv": "Slutligen visar diskussionen om digitala tjänster för seniorer att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
-   "zh": "问：老年数字服务的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：老年数字服务的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "How can young people influence the development of digital services for seniors, and why does the adult world sometimes listen too little to their ideas and experiences? — Finally, the discussion on digital services for seniors shows that democracy requires patience, as good decisions emerge when different voices are allowed to meet and be tested."
   },
   {
    "prompt_sv": "Vad betyder ensamhet efter pensionering för människor med olika bakgrund, och hur kan samhället undvika att vissa röster aldrig blir hörda i debatten?",
    "model_sv": "När det gäller ensamhet efter pensionering finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
-   "zh": "问：退休孤独关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：退休孤独关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "What does post-retirement loneliness mean for people from different backgrounds, and how can society avoid certain voices never being heard in the debate? — When it comes to loneliness after retirement, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "prompt_sv": "Om vi jämför dagens situation med för tjugo år sedan, hur har anhöriga som vårdar närstående förändrats och vilka lärdomar bör vi ta med oss?",
    "model_sv": "Jag anser att anhöriga som vårdar närstående kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
-   "zh": "问：如何改善家属照护而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善家属照护而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "If we compare today's situation with twenty years ago, how have relatives caring for loved ones changed and what lessons should we take with us? — I believe that relatives who care for loved ones require clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "prompt_sv": "Vilka kompromisser är möjliga kring aktivitet och hälsa hos äldre, så att olika intressen kan mötas utan att någon grupp känner sig helt överkörd?",
    "model_sv": "Trots att aktivitet och hälsa hos äldre ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
-   "zh": "问：研究对老年活动健康有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对老年活动健康有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "What compromises are possible regarding activity and health of the elderly, so that different interests can meet without any group feeling completely overrun? — Although activity and health in the elderly is often described as a problem, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "prompt_sv": "Hur kan vi mäta om insatser för bostäder anpassade för äldre verkligen fungerar, och vilka resultat bör väga tyngst när vi utvärderar dem efteråt?",
    "model_sv": "Till exempel kan bostäder anpassade för äldre påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
-   "zh": "问：适老住房如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：适老住房如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "How can we measure whether initiatives for housing adapted to the elderly really work, and which results should weigh more heavily when we evaluate them afterwards? — For example, housing adapted for the elderly can affect both finances and security, which shows that the issue is more complicated than it first appears."
   },
   {
    "prompt_sv": "Vad tycker du om respekt för äldres erfarenheter, och vilka fördelar eller nackdelar ser du för människor i olika åldrar och livssituationer i dag?",
    "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar respekt för äldres erfarenheter, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
-   "zh": "问：若你决定尊重老年经验会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定尊重老年经验会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "What do you think about respect for the experiences of the elderly, and what advantages or disadvantages do you see for people of different ages and life situations today? — In summary, we need to balance freedom and responsibility when we discuss respect for the experiences of the elderly, because all people have different needs, resources and conditions in life."
   },
   {
    "prompt_sv": "Hur påverkar frivilligarbete bland pensionärer människors vardag, och vad bör samhället göra för att utvecklingen ska bli rättvis och hållbar för alla invånare?",
    "model_sv": "Å andra sidan kan frivilligarbete bland pensionärer leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
-   "zh": "问：为何退休志愿者引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何退休志愿者引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "How does volunteering among pensioners affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — On the other hand, volunteering among pensioners can lead to injustice if some groups are given better opportunities than others without clear reasons or explanations."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att förändringar kring äldreboenden i kommunen kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
    "zh": "问：如何看待市镇养老院的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 35.43
+   "end": 35.43,
+   "en": "How should municipalities prioritize when money and personnel are not enough for everything, especially when it comes to homes for the elderly in the municipality and other important needs? — Although changes to nursing homes in the municipality may feel uncomfortable, it is sometimes necessary to protect both people and the opportunities of future generations."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan samarbete mellan skolor, företag och föreningar göra hemtjänst för äldre till en gemensam styrka i stället för en källa till konflikt.",
    "zh": "问：老年居家服务如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 72.17
+   "end": 72.17,
+   "en": "What experiences from other countries can help us understand home care for the elderly better, and what needs to be adapted to Swedish conditions and traditions? — For example, collaboration between schools, businesses and associations can make home care for the elderly a common strength instead of a source of conflict."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan måste vi erkänna att pensioner och levnadskostnader kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
    "zh": "问：养老金与生活成本是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 110.66
+   "end": 110.66,
+   "en": "Are pensions and the cost of living mostly a matter for experts and politicians, or should ordinary citizens have more influence over decisions that affect everyday life? — On the other hand, we need to recognize that pensions and living expenses cost money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen visar diskussionen om digitala tjänster för seniorer att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
    "zh": "问：老年数字服务的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 150.86
+   "end": 150.86,
+   "en": "How can young people influence the development of digital services for seniors, and why does the adult world sometimes listen too little to their ideas and experiences? — Finally, the discussion on digital services for seniors shows that democracy requires patience, as good decisions emerge when different voices are allowed to meet and be tested."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "När det gäller ensamhet efter pensionering finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
    "zh": "问：退休孤独关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 187.09
+   "end": 187.09,
+   "en": "What does post-retirement loneliness mean for people from different backgrounds, and how can society avoid certain voices never being heard in the debate? — When it comes to loneliness after retirement, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag anser att anhöriga som vårdar närstående kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
    "zh": "问：如何改善家属照护而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 221.42
+   "end": 221.42,
+   "en": "If we compare today's situation with twenty years ago, how have relatives caring for loved ones changed and what lessons should we take with us? — I believe that relatives who care for loved ones require clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att aktivitet och hälsa hos äldre ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
    "zh": "问：研究对老年活动健康有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 259.55
+   "end": 259.55,
+   "en": "What compromises are possible regarding activity and health of the elderly, so that different interests can meet without any group feeling completely overrun? — Although activity and health in the elderly is often described as a problem, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan bostäder anpassade för äldre påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
    "zh": "问：适老住房如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 296.4
+   "end": 296.4,
+   "en": "How can we measure whether initiatives for housing adapted to the elderly really work, and which results should weigh more heavily when we evaluate them afterwards? — For example, housing adapted for the elderly can affect both finances and security, which shows that the issue is more complicated than it first appears."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar respekt för äldres erfarenheter, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
    "zh": "问：若你决定尊重老年经验会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 335.67
+   "end": 335.67,
+   "en": "What do you think about respect for the experiences of the elderly, and what advantages or disadvantages do you see for people of different ages and life situations today? — In summary, we need to balance freedom and responsibility when we discuss respect for the experiences of the elderly, because all people have different needs, resources and conditions in life."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan kan frivilligarbete bland pensionärer leda till orättvisor om vissa grupper får bättre möjligheter än andra utan tydliga skäl eller förklaringar.",
    "zh": "问：为何退休志愿者引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 373.77
+   "end": 373.77,
+   "en": "How does volunteering among pensioners affect people's everyday lives, and what should society do to make development fair and sustainable for all residents? — On the other hand, volunteering among pensioners can lead to injustice if some groups are given better opportunities than others without clear reasons or explanations."
   }
  ]
 }

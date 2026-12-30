@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Barnen kommer till förskolan på morgonen.",
    "model_sv": "Barnen kommer till förskolan på morgonen.",
-   "zh": "孩子们早上来到幼儿园。"
+   "zh": "孩子们早上来到幼儿园。",
+   "en": "The children come to preschool in the morning."
   },
   {
    "prompt_sv": "Först äter de frukost tillsammans.",
    "model_sv": "Först äter de frukost tillsammans.",
-   "zh": "先一起吃早餐。"
+   "zh": "先一起吃早餐。",
+   "en": "First they eat breakfast together."
   },
   {
    "prompt_sv": "Sedan leker de inne med bilar och dockor.",
    "model_sv": "Sedan leker de inne med bilar och dockor.",
-   "zh": "然后在室内玩汽车和娃娃。"
+   "zh": "然后在室内玩汽车和娃娃。",
+   "en": "Then they play inside with cars and dolls."
   },
   {
    "prompt_sv": "Klockan tio går alla ut på gården.",
    "model_sv": "Klockan tio går alla ut på gården.",
-   "zh": "10点大家去院子里。"
+   "zh": "10点大家去院子里。",
+   "en": "At ten o'clock everyone goes out into the yard."
   },
   {
    "prompt_sv": "De springer, gungar och leker i sanden.",
    "model_sv": "De springer, gungar och leker i sanden.",
-   "zh": "他们跑步、荡秋千、玩沙子。"
+   "zh": "他们跑步、荡秋千、玩沙子。",
+   "en": "They run, swing and play in the sand."
   },
   {
    "prompt_sv": "Till lunch äter barnen pasta och grönsaker.",
    "model_sv": "Till lunch äter barnen pasta och grönsaker.",
-   "zh": "午饭孩子吃意面和蔬菜。"
+   "zh": "午饭孩子吃意面和蔬菜。",
+   "en": "For lunch, the children eat pasta and vegetables."
   },
   {
    "prompt_sv": "Efter lunch lyssnar de på en saga.",
    "model_sv": "Efter lunch lyssnar de på en saga.",
-   "zh": "午饭后他们听故事。"
+   "zh": "午饭后他们听故事。",
+   "en": "After lunch they listen to a fairy tale."
   },
   {
    "prompt_sv": "På eftermiddagen ritar de och sjunger sånger.",
    "model_sv": "På eftermiddagen ritar de och sjunger sånger.",
-   "zh": "下午他们画画唱歌。"
+   "zh": "下午他们画画唱歌。",
+   "en": "In the afternoon they draw and sing songs."
   },
   {
    "prompt_sv": "Personalen hjälper barnen att ta på sig kläderna.",
    "model_sv": "Personalen hjälper barnen att ta på sig kläderna.",
-   "zh": "工作人员帮孩子穿衣服。"
+   "zh": "工作人员帮孩子穿衣服。",
+   "en": "The staff helps the children get dressed."
   },
   {
    "prompt_sv": "Föräldrarna hämtar barnen på eftermiddagen.",
    "model_sv": "Föräldrarna hämtar barnen på eftermiddagen.",
-   "zh": "家长下午接孩子。"
+   "zh": "家长下午接孩子。",
+   "en": "The parents pick up the children in the afternoon."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen kommer till förskolan på morgonen.",
    "zh": "孩子们早上来到幼儿园。",
-   "end": 11.34
+   "end": 11.34,
+   "en": "The children come to preschool in the morning."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Först äter de frukost tillsammans.",
    "zh": "先一起吃早餐。",
-   "end": 24.09
+   "end": 24.09,
+   "en": "First they eat breakfast together."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Sedan leker de inne med bilar och dockor.",
    "zh": "然后在室内玩汽车和娃娃。",
-   "end": 37.42
+   "end": 37.42,
+   "en": "Then they play inside with cars and dolls."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Klockan tio går alla ut på gården.",
    "zh": "10点大家去院子里。",
-   "end": 50.13
+   "end": 50.13,
+   "en": "At ten o'clock everyone goes out into the yard."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "De springer, gungar och leker i sanden.",
    "zh": "他们跑步、荡秋千、玩沙子。",
-   "end": 64.36
+   "end": 64.36,
+   "en": "They run, swing and play in the sand."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Till lunch äter barnen pasta och grönsaker.",
    "zh": "午饭孩子吃意面和蔬菜。",
-   "end": 78.45
+   "end": 78.45,
+   "en": "For lunch, the children eat pasta and vegetables."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Efter lunch lyssnar de på en saga.",
    "zh": "午饭后他们听故事。",
-   "end": 90.57
+   "end": 90.57,
+   "en": "After lunch they listen to a fairy tale."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "På eftermiddagen ritar de och sjunger sånger.",
    "zh": "下午他们画画唱歌。",
-   "end": 104.63
+   "end": 104.63,
+   "en": "In the afternoon they draw and sing songs."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Personalen hjälper barnen att ta på sig kläderna.",
    "zh": "工作人员帮孩子穿衣服。",
-   "end": 118.45
+   "end": 118.45,
+   "en": "The staff helps the children get dressed."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Föräldrarna hämtar barnen på eftermiddagen.",
    "zh": "家长下午接孩子。",
-   "end": 132.07
+   "end": 132.07,
+   "en": "The parents pick up the children in the afternoon."
   }
  ]
 }

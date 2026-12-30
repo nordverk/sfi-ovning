@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":12.39,"end":22.28,"orig_text":"Vad tycker du om att arbeta hemifrån flera dagar i veckan?","answer_text":"Å ena sidan sparar man tid och kan koncentrera sig, å andra sidan saknar man kollegorna och gränsen mellan jobb och fritid blir otydlig.","zh":"你怎么看每周多天在家工作？—一方面省时专注，另一方面想念同事、工作生活界限模糊。","speaker":"prompt","direction":"sv->sv"},{"start":23.78,"answer_start":35.52,"end":45.0,"orig_text":"Är det bättre att studera på distans eller i klassrum?","answer_text":"Det beror på personen. Distans är flexibelt, men i klassrummet får man direkt hjälp och övar mer på att prata.","zh":"远程还是教室学习好？—因人而异，远程灵活，教室能即时求助多练口语。","speaker":"prompt","direction":"sv->sv"},{"start":46.5,"answer_start":60.13,"end":66.99,"orig_text":"Ska arbetsgivare erbjuda friskvårdsbidrag till alla anställda?","answer_text":"Ja, det är en bra investering, eftersom friska anställda orkar mer och är sjuka mer sällan.","zh":"雇主应给所有员工健康补贴吗？—应该，健康员工精力好少生病，是好投资。","speaker":"prompt","direction":"sv->sv"},{"start":68.49,"answer_start":80.75,"end":87.45,"orig_text":"Vad är fördelen med att arbeta deltid när man har små barn?","answer_text":"Man får mer tid med familjen och mindre stress, även om lönen och pensionen blir lägre.","zh":"有幼儿时兼职有什么好处？—多陪家人少压力，尽管工资养老金较低。","speaker":"prompt","direction":"sv->sv"},{"start":88.95,"answer_start":102.05,"end":109.57,"orig_text":"Tycker du att man ska byta jobb ofta eller stanna länge på samma plats?","answer_text":"Att byta kan ge ny erfarenhet och högre lön, men att stanna ger trygghet och djup kunskap.","zh":"应常换工作还是久留一处？—换工作得新经验高薪，久留有安全感和深厚知识。","speaker":"prompt","direction":"sv->sv"},{"start":111.07,"answer_start":121.84,"end":130.55,"orig_text":"Är det bra att lära sig ett nytt yrke som vuxen?","answer_text":"Absolut, det är aldrig för sent. Det kan vara jobbigt i början, men det öppnar nya möjligheter.","zh":"成年学新职业好吗？—当然不晚，开始辛苦但打开新机会。","speaker":"prompt","direction":"sv->sv"},{"start":132.05,"answer_start":143.47,"end":151.15,"orig_text":"Hur viktigt är det att kunna engelska på jobbet i Sverige?","answer_text":"Det är användbart, men svenska är oftast viktigare, särskilt om man arbetar med kunder eller patienter.","zh":"在瑞典工作英语多重要？—有用，但瑞典语通常更重要，尤其面对客户患者。","speaker":"prompt","direction":"sv->sv"},{"start":152.65,"answer_start":162.32,"end":169.67,"orig_text":"Ska man ta studielån för att utbilda sig?","answer_text":"Om utbildningen leder till ett jobb man vill ha kan det vara värt det, men man ska tänka på återbetalningen.","zh":"应贷款读书吗？—若通向想要的工作值得，但要考虑还款。","speaker":"prompt","direction":"sv->sv"},{"start":171.17,"answer_start":181.22,"end":188.04,"orig_text":"Vad tycker du om fyradagars arbetsvecka?","answer_text":"Det låter lockande och kan minska stress, men det passar inte alla yrken, till exempel vården.","zh":"你怎么看四天工作周？—吸引人减压，但不适合所有职业如医疗。","speaker":"prompt","direction":"sv->sv"},{"start":189.54,"answer_start":201.8,"end":209.8,"orig_text":"Är praktik ett bra sätt att komma in på arbetsmarknaden?","answer_text":"Ja, man får erfarenhet och kontakter, förutsatt att praktiken har tydliga uppgifter och en handledare.","zh":"实习是进入职场的好方式吗？—是，能得经验人脉，前提是任务明确有导师。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-90-dialogue",
+ "episode": 90,
+ "mode": "dialogue",
+ "title_zh": "观点正反：工作与学习方式",
+ "title_sv": "Åsikter: arbete och studier",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-90-dialogue.mp3",
+ "duration": 211.76,
+ "turns": [
+  {
+   "prompt_sv": "Vad tycker du om att arbeta hemifrån flera dagar i veckan?",
+   "model_sv": "Å ena sidan sparar man tid och kan koncentrera sig, å andra sidan saknar man kollegorna och gränsen mellan jobb och fritid blir otydlig.",
+   "zh": "你怎么看每周多天在家工作？—一方面省时专注，另一方面想念同事、工作生活界限模糊。",
+   "en": "How do you feel about working from home several days a week? — On the one hand, you save time and can concentrate, on the other hand, you miss your colleagues and the line between work and leisure becomes blurred."
+  },
+  {
+   "prompt_sv": "Är det bättre att studera på distans eller i klassrum?",
+   "model_sv": "Det beror på personen. Distans är flexibelt, men i klassrummet får man direkt hjälp och övar mer på att prata.",
+   "zh": "远程还是教室学习好？—因人而异，远程灵活，教室能即时求助多练口语。",
+   "en": "Is it better to study remotely or in a classroom? — It depends on the person. Distance is flexible, but in the classroom you get direct help and practice speaking more."
+  },
+  {
+   "prompt_sv": "Ska arbetsgivare erbjuda friskvårdsbidrag till alla anställda?",
+   "model_sv": "Ja, det är en bra investering, eftersom friska anställda orkar mer och är sjuka mer sällan.",
+   "zh": "雇主应给所有员工健康补贴吗？—应该，健康员工精力好少生病，是好投资。",
+   "en": "Should employers offer wellness benefits to all employees? — Yes, it's a good investment, because healthy employees have more stamina and are sick less often."
+  },
+  {
+   "prompt_sv": "Vad är fördelen med att arbeta deltid när man har små barn?",
+   "model_sv": "Man får mer tid med familjen och mindre stress, även om lönen och pensionen blir lägre.",
+   "zh": "有幼儿时兼职有什么好处？—多陪家人少压力，尽管工资养老金较低。",
+   "en": "What is the advantage of working part-time when you have small children? — You get more time with your family and less stress, even if the salary and pension are lower."
+  },
+  {
+   "prompt_sv": "Tycker du att man ska byta jobb ofta eller stanna länge på samma plats?",
+   "model_sv": "Att byta kan ge ny erfarenhet och högre lön, men att stanna ger trygghet och djup kunskap.",
+   "zh": "应常换工作还是久留一处？—换工作得新经验高薪，久留有安全感和深厚知识。",
+   "en": "Do you think you should change jobs often or stay in the same place for a long time? — Changing can bring new experience and higher pay, but staying gives security and deep knowledge."
+  },
+  {
+   "prompt_sv": "Är det bra att lära sig ett nytt yrke som vuxen?",
+   "model_sv": "Absolut, det är aldrig för sent. Det kan vara jobbigt i början, men det öppnar nya möjligheter.",
+   "zh": "成年学新职业好吗？—当然不晚，开始辛苦但打开新机会。",
+   "en": "Is it good to learn a new profession as an adult? — Absolutely, it's never too late. It can be hard at first, but it opens up new opportunities."
+  },
+  {
+   "prompt_sv": "Hur viktigt är det att kunna engelska på jobbet i Sverige?",
+   "model_sv": "Det är användbart, men svenska är oftast viktigare, särskilt om man arbetar med kunder eller patienter.",
+   "zh": "在瑞典工作英语多重要？—有用，但瑞典语通常更重要，尤其面对客户患者。",
+   "en": "How important is it to know English at work in Sweden? — It is useful, but Swedish is usually more important, especially if you work with customers or patients."
+  },
+  {
+   "prompt_sv": "Ska man ta studielån för att utbilda sig?",
+   "model_sv": "Om utbildningen leder till ett jobb man vill ha kan det vara värt det, men man ska tänka på återbetalningen.",
+   "zh": "应贷款读书吗？—若通向想要的工作值得，但要考虑还款。",
+   "en": "Should you take out a student loan to get an education? — If the education leads to a job you want, it may be worth it, but you have to think about the repayment."
+  },
+  {
+   "prompt_sv": "Vad tycker du om fyradagars arbetsvecka?",
+   "model_sv": "Det låter lockande och kan minska stress, men det passar inte alla yrken, till exempel vården.",
+   "zh": "你怎么看四天工作周？—吸引人减压，但不适合所有职业如医疗。",
+   "en": "What do you think about the four-day work week? — It sounds tempting and can reduce stress, but it does not suit all professions, such as healthcare."
+  },
+  {
+   "prompt_sv": "Är praktik ett bra sätt att komma in på arbetsmarknaden?",
+   "model_sv": "Ja, man får erfarenhet och kontakter, förutsatt att praktiken har tydliga uppgifter och en handledare.",
+   "zh": "实习是进入职场的好方式吗？—是，能得经验人脉，前提是任务明确有导师。",
+   "en": "Is an internship a good way to enter the labor market? — Yes, you gain experience and contacts, provided the internship has clear tasks and a supervisor."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om att arbeta hemifrån flera dagar i veckan?",
+   "answer_start": 12.39,
+   "answer_lang": "sv",
+   "answer_text": "Å ena sidan sparar man tid och kan koncentrera sig, å andra sidan saknar man kollegorna och gränsen mellan jobb och fritid blir otydlig.",
+   "zh": "你怎么看每周多天在家工作？—一方面省时专注，另一方面想念同事、工作生活界限模糊。",
+   "end": 22.28,
+   "en": "How do you feel about working from home several days a week? — On the one hand, you save time and can concentrate, on the other hand, you miss your colleagues and the line between work and leisure becomes blurred."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.78,
+   "orig_lang": "sv",
+   "orig_text": "Är det bättre att studera på distans eller i klassrum?",
+   "answer_start": 35.52,
+   "answer_lang": "sv",
+   "answer_text": "Det beror på personen. Distans är flexibelt, men i klassrummet får man direkt hjälp och övar mer på att prata.",
+   "zh": "远程还是教室学习好？—因人而异，远程灵活，教室能即时求助多练口语。",
+   "end": 45.0,
+   "en": "Is it better to study remotely or in a classroom? — It depends on the person. Distance is flexible, but in the classroom you get direct help and practice speaking more."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.5,
+   "orig_lang": "sv",
+   "orig_text": "Ska arbetsgivare erbjuda friskvårdsbidrag till alla anställda?",
+   "answer_start": 60.13,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är en bra investering, eftersom friska anställda orkar mer och är sjuka mer sällan.",
+   "zh": "雇主应给所有员工健康补贴吗？—应该，健康员工精力好少生病，是好投资。",
+   "end": 66.99,
+   "en": "Should employers offer wellness benefits to all employees? — Yes, it's a good investment, because healthy employees have more stamina and are sick less often."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.49,
+   "orig_lang": "sv",
+   "orig_text": "Vad är fördelen med att arbeta deltid när man har små barn?",
+   "answer_start": 80.75,
+   "answer_lang": "sv",
+   "answer_text": "Man får mer tid med familjen och mindre stress, även om lönen och pensionen blir lägre.",
+   "zh": "有幼儿时兼职有什么好处？—多陪家人少压力，尽管工资养老金较低。",
+   "end": 87.45,
+   "en": "What is the advantage of working part-time when you have small children? — You get more time with your family and less stress, even if the salary and pension are lower."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.95,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du att man ska byta jobb ofta eller stanna länge på samma plats?",
+   "answer_start": 102.05,
+   "answer_lang": "sv",
+   "answer_text": "Att byta kan ge ny erfarenhet och högre lön, men att stanna ger trygghet och djup kunskap.",
+   "zh": "应常换工作还是久留一处？—换工作得新经验高薪，久留有安全感和深厚知识。",
+   "end": 109.57,
+   "en": "Do you think you should change jobs often or stay in the same place for a long time? — Changing can bring new experience and higher pay, but staying gives security and deep knowledge."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.07,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att lära sig ett nytt yrke som vuxen?",
+   "answer_start": 121.84,
+   "answer_lang": "sv",
+   "answer_text": "Absolut, det är aldrig för sent. Det kan vara jobbigt i början, men det öppnar nya möjligheter.",
+   "zh": "成年学新职业好吗？—当然不晚，开始辛苦但打开新机会。",
+   "end": 130.55,
+   "en": "Is it good to learn a new profession as an adult? — Absolutely, it's never too late. It can be hard at first, but it opens up new opportunities."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.05,
+   "orig_lang": "sv",
+   "orig_text": "Hur viktigt är det att kunna engelska på jobbet i Sverige?",
+   "answer_start": 143.47,
+   "answer_lang": "sv",
+   "answer_text": "Det är användbart, men svenska är oftast viktigare, särskilt om man arbetar med kunder eller patienter.",
+   "zh": "在瑞典工作英语多重要？—有用，但瑞典语通常更重要，尤其面对客户患者。",
+   "end": 151.15,
+   "en": "How important is it to know English at work in Sweden? — It is useful, but Swedish is usually more important, especially if you work with customers or patients."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 152.65,
+   "orig_lang": "sv",
+   "orig_text": "Ska man ta studielån för att utbilda sig?",
+   "answer_start": 162.32,
+   "answer_lang": "sv",
+   "answer_text": "Om utbildningen leder till ett jobb man vill ha kan det vara värt det, men man ska tänka på återbetalningen.",
+   "zh": "应贷款读书吗？—若通向想要的工作值得，但要考虑还款。",
+   "end": 169.67,
+   "en": "Should you take out a student loan to get an education? — If the education leads to a job you want, it may be worth it, but you have to think about the repayment."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 171.17,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om fyradagars arbetsvecka?",
+   "answer_start": 181.22,
+   "answer_lang": "sv",
+   "answer_text": "Det låter lockande och kan minska stress, men det passar inte alla yrken, till exempel vården.",
+   "zh": "你怎么看四天工作周？—吸引人减压，但不适合所有职业如医疗。",
+   "end": 188.04,
+   "en": "What do you think about the four-day work week? — It sounds tempting and can reduce stress, but it does not suit all professions, such as healthcare."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 189.54,
+   "orig_lang": "sv",
+   "orig_text": "Är praktik ett bra sätt att komma in på arbetsmarknaden?",
+   "answer_start": 201.8,
+   "answer_lang": "sv",
+   "answer_text": "Ja, man får erfarenhet och kontakter, förutsatt att praktiken har tydliga uppgifter och en handledare.",
+   "zh": "实习是进入职场的好方式吗？—是，能得经验人脉，前提是任务明确有导师。",
+   "end": 209.8,
+   "en": "Is an internship a good way to enter the labor market? — Yes, you gain experience and contacts, provided the internship has clear tasks and a supervisor."
+  }
+ ]
+}

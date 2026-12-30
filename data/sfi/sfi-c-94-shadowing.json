@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag tycker att svenska är viktigt.",
    "model_sv": "Jag tycker att svenska är viktigt.",
-   "zh": "我觉得瑞典语重要。"
+   "zh": "我觉得瑞典语重要。",
+   "en": "I think Swedish is important."
   },
   {
    "prompt_sv": "Jag tycker om att promenera i skogen.",
    "model_sv": "Jag tycker om att promenera i skogen.",
-   "zh": "我喜欢在森林散步。"
+   "zh": "我喜欢在森林散步。",
+   "en": "I enjoy walking in the forest."
   },
   {
    "prompt_sv": "Jag tycker inte om att vänta länge.",
    "model_sv": "Jag tycker inte om att vänta länge.",
-   "zh": "我不喜欢久等。"
+   "zh": "我不喜欢久等。",
+   "en": "I don't like to wait long."
   },
   {
    "prompt_sv": "Jag tycker att barn ska leka ute varje dag.",
    "model_sv": "Jag tycker att barn ska leka ute varje dag.",
-   "zh": "我觉得孩子应每天户外玩。"
+   "zh": "我觉得孩子应每天户外玩。",
+   "en": "I think children should play outside every day."
   },
   {
    "prompt_sv": "Jag tycker att det är bra att cykla.",
    "model_sv": "Jag tycker att det är bra att cykla.",
-   "zh": "我觉得骑车好。"
+   "zh": "我觉得骑车好。",
+   "en": "I think cycling is good."
   },
   {
    "prompt_sv": "Jag tycker att hyran är för hög.",
    "model_sv": "Jag tycker att hyran är för hög.",
-   "zh": "我觉得房租太高。"
+   "zh": "我觉得房租太高。",
+   "en": "I think the rent is too high."
   },
   {
    "prompt_sv": "Jag tycker om min lärare och min klass.",
    "model_sv": "Jag tycker om min lärare och min klass.",
-   "zh": "我喜欢我的老师和班级。"
+   "zh": "我喜欢我的老师和班级。",
+   "en": "I like my teacher and my class."
   },
   {
    "prompt_sv": "Jag tycker att man ska äta frukost.",
    "model_sv": "Jag tycker att man ska äta frukost.",
-   "zh": "我觉得应吃早餐。"
+   "zh": "我觉得应吃早餐。",
+   "en": "I think you should eat breakfast."
   },
   {
    "prompt_sv": "Jag tycker inte att mobilen ska vara på lektionen.",
    "model_sv": "Jag tycker inte att mobilen ska vara på lektionen.",
-   "zh": "我觉得课堂不应有手机。"
+   "zh": "我觉得课堂不应有手机。",
+   "en": "I don't think mobile phones should be in class."
   },
   {
    "prompt_sv": "Jag tycker att det är roligt att lära sig nya saker.",
    "model_sv": "Jag tycker att det är roligt att lära sig nya saker.",
-   "zh": "我觉得学新东西有趣。"
+   "zh": "我觉得学新东西有趣。",
+   "en": "I think it's fun to learn new things."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att svenska är viktigt.",
    "zh": "我觉得瑞典语重要。",
-   "end": 10.05
+   "end": 10.05,
+   "en": "I think Swedish is important."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker om att promenera i skogen.",
    "zh": "我喜欢在森林散步。",
-   "end": 22.34
+   "end": 22.34,
+   "en": "I enjoy walking in the forest."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker inte om att vänta länge.",
    "zh": "我不喜欢久等。",
-   "end": 33.69
+   "end": 33.69,
+   "en": "I don't like to wait long."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att barn ska leka ute varje dag.",
    "zh": "我觉得孩子应每天户外玩。",
-   "end": 46.59
+   "end": 46.59,
+   "en": "I think children should play outside every day."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att det är bra att cykla.",
    "zh": "我觉得骑车好。",
-   "end": 57.58
+   "end": 57.58,
+   "en": "I think cycling is good."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att hyran är för hög.",
    "zh": "我觉得房租太高。",
-   "end": 68.92
+   "end": 68.92,
+   "en": "I think the rent is too high."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker om min lärare och min klass.",
    "zh": "我喜欢我的老师和班级。",
-   "end": 80.96
+   "end": 80.96,
+   "en": "I like my teacher and my class."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att man ska äta frukost.",
    "zh": "我觉得应吃早餐。",
-   "end": 92.88
+   "end": 92.88,
+   "en": "I think you should eat breakfast."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker inte att mobilen ska vara på lektionen.",
    "zh": "我觉得课堂不应有手机。",
-   "end": 106.09
+   "end": 106.09,
+   "en": "I don't think mobile phones should be in class."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att det är roligt att lära sig nya saker.",
    "zh": "我觉得学新东西有趣。",
-   "end": 119.87
+   "end": 119.87,
+   "en": "I think it's fun to learn new things."
   }
  ]
 }

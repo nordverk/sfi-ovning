@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vad gör du på morgonen?",
    "model_sv": "Jag vaknar klockan sex, äter frukost och går till bussen.",
-   "zh": "你早上做什么？—6点醒，吃早餐去乘公交。"
+   "zh": "你早上做什么？—6点醒，吃早餐去乘公交。",
+   "en": "What do you do in the morning? — I wake up at six, eat breakfast and go to the bus."
   },
   {
    "prompt_sv": "Vad åt du till lunch i går?",
    "model_sv": "Jag åt soppa och bröd. Det var gott och billigt.",
-   "zh": "你昨天午餐吃什么？—汤和面包，好吃便宜。"
+   "zh": "你昨天午餐吃什么？—汤和面包，好吃便宜。",
+   "en": "What did you have for lunch yesterday? — I ate soup and bread. It was good and cheap."
   },
   {
    "prompt_sv": "När handlar du mat?",
    "model_sv": "Jag handlar på fredagar efter jobbet. Då köper jag mat för helgen.",
-   "zh": "你何时买菜？—周五下班后，买周末食物。"
+   "zh": "你何时买菜？—周五下班后，买周末食物。",
+   "en": "When do you shop for food? — I shop on Fridays after work. Then I buy food for the weekend."
   },
   {
    "prompt_sv": "Vad gör du på kvällen hemma?",
    "model_sv": "Jag lagar mat, tittar lite på tv och läser svenska.",
-   "zh": "你晚上在家做什么？—做饭，看会儿电视，读瑞典语。"
+   "zh": "你晚上在家做什么？—做饭，看会儿电视，读瑞典语。",
+   "en": "What do you do in the evening at home? — I cook, watch a little TV and read Swedish."
   },
   {
    "prompt_sv": "Hur ofta städar du?",
    "model_sv": "Jag städar på lördagar. Jag dammsuger och tvättar golvet.",
-   "zh": "你多久打扫一次？—周六打扫，吸尘拖地。"
+   "zh": "你多久打扫一次？—周六打扫，吸尘拖地。",
+   "en": "How often do you clean? — I clean on Saturdays. I vacuum and wash the floor."
   },
   {
    "prompt_sv": "Vad ska du göra i helgen?",
    "model_sv": "Jag ska träffa vänner och promenera i skogen.",
-   "zh": "你周末做什么？—见朋友去森林散步。"
+   "zh": "你周末做什么？—见朋友去森林散步。",
+   "en": "What are you going to do this weekend? — I'm going to meet friends and take a walk in the forest."
   },
   {
    "prompt_sv": "Dricker du kaffe eller te?",
    "model_sv": "Jag dricker kaffe på morgonen och te på kvällen.",
-   "zh": "你喝咖啡还是茶？—早上咖啡晚上茶。"
+   "zh": "你喝咖啡还是茶？—早上咖啡晚上茶。",
+   "en": "Do you drink coffee or tea? — I drink coffee in the morning and tea in the evening."
   },
   {
    "prompt_sv": "När går du och lägger dig?",
    "model_sv": "Jag lägger mig klockan tio, för jag ska upp tidigt.",
-   "zh": "你何时睡觉？—10点，因为要早起。"
+   "zh": "你何时睡觉？—10点，因为要早起。",
+   "en": "When do you go to bed? — I go to bed at ten, because I have to get up early."
   },
   {
    "prompt_sv": "Vad gör barnen efter skolan?",
    "model_sv": "De äter mellanmål, gör läxor och leker ute.",
-   "zh": "孩子放学后做什么？—吃点心、做作业、户外玩。"
+   "zh": "孩子放学后做什么？—吃点心、做作业、户外玩。",
+   "en": "What do the children do after school? — They eat snacks, do homework and play outside."
   },
   {
    "prompt_sv": "Hur är vädret i dag?",
    "model_sv": "Det är soligt men kallt. Jag tar på mig en varm jacka.",
-   "zh": "今天天气如何？—晴但冷，我穿暖夹克。"
+   "zh": "今天天气如何？—晴但冷，我穿暖夹克。",
+   "en": "How is the weather today? — It is sunny but cold. I put on a warm jacket."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vaknar klockan sex, äter frukost och går till bussen.",
    "zh": "你早上做什么？—6点醒，吃早餐去乘公交。",
-   "end": 12.48
+   "end": 12.48,
+   "en": "What do you do in the morning? — I wake up at six, eat breakfast and go to the bus."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag åt soppa och bröd. Det var gott och billigt.",
    "zh": "你昨天午餐吃什么？—汤和面包，好吃便宜。",
-   "end": 27.54
+   "end": 27.54,
+   "en": "What did you have for lunch yesterday? — I ate soup and bread. It was good and cheap."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag handlar på fredagar efter jobbet. Då köper jag mat för helgen.",
    "zh": "你何时买菜？—周五下班后，买周末食物。",
-   "end": 42.79
+   "end": 42.79,
+   "en": "When do you shop for food? — I shop on Fridays after work. Then I buy food for the weekend."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag lagar mat, tittar lite på tv och läser svenska.",
    "zh": "你晚上在家做什么？—做饭，看会儿电视，读瑞典语。",
-   "end": 57.07
+   "end": 57.07,
+   "en": "What do you do in the evening at home? — I cook, watch a little TV and read Swedish."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag städar på lördagar. Jag dammsuger och tvättar golvet.",
    "zh": "你多久打扫一次？—周六打扫，吸尘拖地。",
-   "end": 72.01
+   "end": 72.01,
+   "en": "How often do you clean? — I clean on Saturdays. I vacuum and wash the floor."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ska träffa vänner och promenera i skogen.",
    "zh": "你周末做什么？—见朋友去森林散步。",
-   "end": 85.03
+   "end": 85.03,
+   "en": "What are you going to do this weekend? — I'm going to meet friends and take a walk in the forest."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag dricker kaffe på morgonen och te på kvällen.",
    "zh": "你喝咖啡还是茶？—早上咖啡晚上茶。",
-   "end": 98.46
+   "end": 98.46,
+   "en": "Do you drink coffee or tea? — I drink coffee in the morning and tea in the evening."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag lägger mig klockan tio, för jag ska upp tidigt.",
    "zh": "你何时睡觉？—10点，因为要早起。",
-   "end": 111.34
+   "end": 111.34,
+   "en": "When do you go to bed? — I go to bed at ten, because I have to get up early."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "De äter mellanmål, gör läxor och leker ute.",
    "zh": "孩子放学后做什么？—吃点心、做作业、户外玩。",
-   "end": 126.4
+   "end": 126.4,
+   "en": "What do the children do after school? — They eat snacks, do homework and play outside."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är soligt men kallt. Jag tar på mig en varm jacka.",
    "zh": "今天天气如何？—晴但冷，我穿暖夹克。",
-   "end": 141.32
+   "end": 141.32,
+   "en": "How is the weather today? — It is sunny but cold. I put on a warm jacket."
   }
  ]
 }

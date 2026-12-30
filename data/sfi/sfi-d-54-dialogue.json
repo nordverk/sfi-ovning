@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":13.49,"end":20.09,"orig_text":"Hej, jag har precis flyttat till Sverige och vill öppna ett bankkonto.","answer_text":"Hej och välkommen! Har du personnummer och legitimation med dig?","zh":"你好，我刚搬到瑞典，想开银行账户。—你好欢迎！带个人号和证件了吗？","speaker":"prompt","direction":"sv->sv"},{"start":21.59,"answer_start":33.73,"end":38.91,"orig_text":"Ja, här är mitt pass och papperet med personnumret.","answer_text":"Bra. Ska lönen betalas in på kontot också?","zh":"带了，这是护照和个人号文件。—好。工资也要打入账户吗？","speaker":"prompt","direction":"sv->sv"},{"start":40.41,"answer_start":56.11,"end":60.88,"orig_text":"Ja, jag börjar arbeta nästa månad och arbetsgivaren behöver kontonumret.","answer_text":"Då öppnar vi ett lönekonto och beställer ett bankkort till dig.","zh":"是的，下月开始工作，雇主需要账号。—那开工资账户，给你订银行卡。","speaker":"prompt","direction":"sv->sv"},{"start":62.38,"answer_start":74.52,"end":79.44,"orig_text":"Kan jag få BankID så att jag kan använda appen och Swish?","answer_text":"Ja, när kontot är klart hjälper vi dig att skaffa BankID.","zh":"能办BankID用应用和Swish吗？—可以，账户办好后帮你申请。","speaker":"prompt","direction":"sv->sv"},{"start":80.94,"answer_start":91.58,"end":97.48,"orig_text":"Vad kostar det att ha konto och kort varje månad?","answer_text":"Det kostar trettio kronor i månaden för kortet, kontot är gratis.","zh":"账户和卡每月多少钱？—卡每月30克朗，账户免费。","speaker":"prompt","direction":"sv->sv"},{"start":98.98,"answer_start":110.86,"end":116.38,"orig_text":"Hur betalar jag hyran och andra räkningar enklast?","answer_text":"Du kan betala i appen eller använda autogiro för fasta räkningar.","zh":"房租和其他账单怎么付最方便？—在应用支付，固定账单可用自动扣款。","speaker":"prompt","direction":"sv->sv"},{"start":117.88,"answer_start":128.39,"end":133.0,"orig_text":"Kan jag spara pengar på ett annat konto med ränta?","answer_text":"Ja, vi kan öppna ett sparkonto där du får ränta på pengarna.","zh":"能在另一个账户存钱拿利息吗？—可以，开储蓄账户有利息。","speaker":"prompt","direction":"sv->sv"},{"start":134.5,"answer_start":143.78,"end":148.51,"orig_text":"Vad gör jag om jag tappar bort mitt kort?","answer_text":"Ring banken direkt så spärrar vi kortet och skickar ett nytt.","zh":"如果卡丢了怎么办？—立刻打银行挂失，寄新卡。","speaker":"prompt","direction":"sv->sv"},{"start":150.01,"answer_start":160.0,"end":166.58,"orig_text":"Kan jag ta ut kontanter här på banken också?","answer_text":"Vi hanterar inte kontanter här, men automaten utanför fungerar dygnet runt.","zh":"能在银行取现金吗？—这里不办现金，外面ATM全天可用。","speaker":"prompt","direction":"sv->sv"},{"start":168.08,"answer_start":181.77,"end":188.58,"orig_text":"Tack så mycket! När får jag kortet hemskickat?","answer_text":"Inom en vecka. Koden kommer i ett separat brev för säkerhets skull.","zh":"非常感谢！卡什么时候寄到？—一周内。密码单独寄信，为安全。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-54-dialogue",
+ "episode": 54,
+ "mode": "dialogue",
+ "title_zh": "情景问答：银行开户",
+ "title_sv": "Öppna bankkonto",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-54-dialogue.mp3",
+ "duration": 190.54,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag har precis flyttat till Sverige och vill öppna ett bankkonto.",
+   "model_sv": "Hej och välkommen! Har du personnummer och legitimation med dig?",
+   "zh": "你好，我刚搬到瑞典，想开银行账户。—你好欢迎！带个人号和证件了吗？",
+   "en": "Hi, I just moved to Sweden and want to open a bank account. — Hello and welcome! Do you have your social security number and identification with you?"
+  },
+  {
+   "prompt_sv": "Ja, här är mitt pass och papperet med personnumret.",
+   "model_sv": "Bra. Ska lönen betalas in på kontot också?",
+   "zh": "带了，这是护照和个人号文件。—好。工资也要打入账户吗？",
+   "en": "Yes, here is my passport and the paper with the social security number. — Good. Should the salary be paid into the account as well?"
+  },
+  {
+   "prompt_sv": "Ja, jag börjar arbeta nästa månad och arbetsgivaren behöver kontonumret.",
+   "model_sv": "Då öppnar vi ett lönekonto och beställer ett bankkort till dig.",
+   "zh": "是的，下月开始工作，雇主需要账号。—那开工资账户，给你订银行卡。",
+   "en": "Yes, I start work next month and the employer needs the account number. — We will then open a salary account and order a bank card for you."
+  },
+  {
+   "prompt_sv": "Kan jag få BankID så att jag kan använda appen och Swish?",
+   "model_sv": "Ja, när kontot är klart hjälper vi dig att skaffa BankID.",
+   "zh": "能办BankID用应用和Swish吗？—可以，账户办好后帮你申请。",
+   "en": "Can I get a BankID so I can use the app and Swish? — Yes, when the account is ready, we will help you get a BankID."
+  },
+  {
+   "prompt_sv": "Vad kostar det att ha konto och kort varje månad?",
+   "model_sv": "Det kostar trettio kronor i månaden för kortet, kontot är gratis.",
+   "zh": "账户和卡每月多少钱？—卡每月30克朗，账户免费。",
+   "en": "How much does it cost to have an account and card each month? — It costs SEK 30 a month for the card, the account is free."
+  },
+  {
+   "prompt_sv": "Hur betalar jag hyran och andra räkningar enklast?",
+   "model_sv": "Du kan betala i appen eller använda autogiro för fasta räkningar.",
+   "zh": "房租和其他账单怎么付最方便？—在应用支付，固定账单可用自动扣款。",
+   "en": "What is the easiest way to pay the rent and other bills? — You can pay in the app or use direct debit for fixed bills."
+  },
+  {
+   "prompt_sv": "Kan jag spara pengar på ett annat konto med ränta?",
+   "model_sv": "Ja, vi kan öppna ett sparkonto där du får ränta på pengarna.",
+   "zh": "能在另一个账户存钱拿利息吗？—可以，开储蓄账户有利息。",
+   "en": "Can I save money in another account with interest? — Yes, we can open a savings account where you earn interest on the money."
+  },
+  {
+   "prompt_sv": "Vad gör jag om jag tappar bort mitt kort?",
+   "model_sv": "Ring banken direkt så spärrar vi kortet och skickar ett nytt.",
+   "zh": "如果卡丢了怎么办？—立刻打银行挂失，寄新卡。",
+   "en": "What do I do if I lose my card? — Call the bank directly and we will block the card and send a new one."
+  },
+  {
+   "prompt_sv": "Kan jag ta ut kontanter här på banken också?",
+   "model_sv": "Vi hanterar inte kontanter här, men automaten utanför fungerar dygnet runt.",
+   "zh": "能在银行取现金吗？—这里不办现金，外面ATM全天可用。",
+   "en": "Can I withdraw cash here at the bank too? — We don't handle cash here, but the machine outside is open 24/7."
+  },
+  {
+   "prompt_sv": "Tack så mycket! När får jag kortet hemskickat?",
+   "model_sv": "Inom en vecka. Koden kommer i ett separat brev för säkerhets skull.",
+   "zh": "非常感谢！卡什么时候寄到？—一周内。密码单独寄信，为安全。",
+   "en": "Thank you very much! When will I receive the card home? — Within a week. The code comes in a separate letter just in case."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag har precis flyttat till Sverige och vill öppna ett bankkonto.",
+   "answer_start": 13.49,
+   "answer_lang": "sv",
+   "answer_text": "Hej och välkommen! Har du personnummer och legitimation med dig?",
+   "zh": "你好，我刚搬到瑞典，想开银行账户。—你好欢迎！带个人号和证件了吗？",
+   "end": 20.09,
+   "en": "Hi, I just moved to Sweden and want to open a bank account. — Hello and welcome! Do you have your social security number and identification with you?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.59,
+   "orig_lang": "sv",
+   "orig_text": "Ja, här är mitt pass och papperet med personnumret.",
+   "answer_start": 33.73,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Ska lönen betalas in på kontot också?",
+   "zh": "带了，这是护照和个人号文件。—好。工资也要打入账户吗？",
+   "end": 38.91,
+   "en": "Yes, here is my passport and the paper with the social security number. — Good. Should the salary be paid into the account as well?"
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.41,
+   "orig_lang": "sv",
+   "orig_text": "Ja, jag börjar arbeta nästa månad och arbetsgivaren behöver kontonumret.",
+   "answer_start": 56.11,
+   "answer_lang": "sv",
+   "answer_text": "Då öppnar vi ett lönekonto och beställer ett bankkort till dig.",
+   "zh": "是的，下月开始工作，雇主需要账号。—那开工资账户，给你订银行卡。",
+   "end": 60.88,
+   "en": "Yes, I start work next month and the employer needs the account number. — We will then open a salary account and order a bank card for you."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.38,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få BankID så att jag kan använda appen och Swish?",
+   "answer_start": 74.52,
+   "answer_lang": "sv",
+   "answer_text": "Ja, när kontot är klart hjälper vi dig att skaffa BankID.",
+   "zh": "能办BankID用应用和Swish吗？—可以，账户办好后帮你申请。",
+   "end": 79.44,
+   "en": "Can I get a BankID so I can use the app and Swish? — Yes, when the account is ready, we will help you get a BankID."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 80.94,
+   "orig_lang": "sv",
+   "orig_text": "Vad kostar det att ha konto och kort varje månad?",
+   "answer_start": 91.58,
+   "answer_lang": "sv",
+   "answer_text": "Det kostar trettio kronor i månaden för kortet, kontot är gratis.",
+   "zh": "账户和卡每月多少钱？—卡每月30克朗，账户免费。",
+   "end": 97.48,
+   "en": "How much does it cost to have an account and card each month? — It costs SEK 30 a month for the card, the account is free."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.98,
+   "orig_lang": "sv",
+   "orig_text": "Hur betalar jag hyran och andra räkningar enklast?",
+   "answer_start": 110.86,
+   "answer_lang": "sv",
+   "answer_text": "Du kan betala i appen eller använda autogiro för fasta räkningar.",
+   "zh": "房租和其他账单怎么付最方便？—在应用支付，固定账单可用自动扣款。",
+   "end": 116.38,
+   "en": "What is the easiest way to pay the rent and other bills? — You can pay in the app or use direct debit for fixed bills."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.88,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag spara pengar på ett annat konto med ränta?",
+   "answer_start": 128.39,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi kan öppna ett sparkonto där du får ränta på pengarna.",
+   "zh": "能在另一个账户存钱拿利息吗？—可以，开储蓄账户有利息。",
+   "end": 133.0,
+   "en": "Can I save money in another account with interest? — Yes, we can open a savings account where you earn interest on the money."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 134.5,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör jag om jag tappar bort mitt kort?",
+   "answer_start": 143.78,
+   "answer_lang": "sv",
+   "answer_text": "Ring banken direkt så spärrar vi kortet och skickar ett nytt.",
+   "zh": "如果卡丢了怎么办？—立刻打银行挂失，寄新卡。",
+   "end": 148.51,
+   "en": "What do I do if I lose my card? — Call the bank directly and we will block the card and send a new one."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 150.01,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag ta ut kontanter här på banken också?",
+   "answer_start": 160.0,
+   "answer_lang": "sv",
+   "answer_text": "Vi hanterar inte kontanter här, men automaten utanför fungerar dygnet runt.",
+   "zh": "能在银行取现金吗？—这里不办现金，外面ATM全天可用。",
+   "end": 166.58,
+   "en": "Can I withdraw cash here at the bank too? — We don't handle cash here, but the machine outside is open 24/7."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 168.08,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket! När får jag kortet hemskickat?",
+   "answer_start": 181.77,
+   "answer_lang": "sv",
+   "answer_text": "Inom en vecka. Koden kommer i ett separat brev för säkerhets skull.",
+   "zh": "非常感谢！卡什么时候寄到？—一周内。密码单独寄信，为安全。",
+   "end": 188.58,
+   "en": "Thank you very much! When will I receive the card home? — Within a week. The code comes in a separate letter just in case."
+  }
+ ]
+}

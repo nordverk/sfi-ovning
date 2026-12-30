@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":12.0,"end":19.56,"orig_text":"Hej, jag har blivit arbetslös och vill skriva in mig.","answer_text":"Hej och välkommen. Har du legitimation med dig, så hjälper jag dig att skriva in dig.","zh":"你好，我失业了想登记。—欢迎，带身份证了吗？我帮你登记。","speaker":"prompt","direction":"sv->sv"},{"start":21.06,"answer_start":30.6,"end":35.84,"orig_text":"Vad händer efter att jag har skrivit in mig?","answer_text":"Du får en handläggare och ni gör tillsammans en plan för hur du ska söka jobb.","zh":"登记后会怎样？—你会有一位经办人，一起制定找工作计划。","speaker":"prompt","direction":"sv->sv"},{"start":37.34,"answer_start":46.16,"end":52.14,"orig_text":"Måste jag söka jobb varje månad?","answer_text":"Ja, du ska söka jobb aktivt och lämna en aktivitetsrapport varje månad.","zh":"我每月都要找工作吗？—是，要积极求职，每月交活动报告。","speaker":"prompt","direction":"sv->sv"},{"start":53.64,"answer_start":71.99,"end":79.72,"orig_text":"Jag har arbetat som kock i mitt hemland. Kan jag få hjälp att hitta liknande jobb?","answer_text":"Självklart. Vi kan titta på lediga kockjobb och se om din utbildning behöver valideras.","zh":"我在祖国当过厨师，能帮我找类似工作吗？—当然，我们看空缺，也看学历是否需认证。","speaker":"prompt","direction":"sv->sv"},{"start":81.22,"answer_start":90.18,"end":96.3,"orig_text":"Kan jag gå en kurs medan jag söker jobb?","answer_text":"Ja, ibland kan du gå en arbetsmarknadsutbildning om den hjälper dig att få ett arbete.","zh":"找工作期间能上课吗？—可以，有时可上就业培训，如果有助于就业。","speaker":"prompt","direction":"sv->sv"},{"start":97.8,"answer_start":106.76,"end":114.87,"orig_text":"Hur får jag pengar när jag är arbetslös?","answer_text":"Du ansöker om ersättning hos din a-kassa. Arbetsförmedlingen betalar inte ut pengarna.","zh":"失业时怎么领钱？—向你的失业保险金 a-kassa 申请，就业局不发钱。","speaker":"prompt","direction":"sv->sv"},{"start":116.37,"answer_start":131.68,"end":138.61,"orig_text":"Jag förstår inte brevet som jag fick. Kan du förklara det?","answer_text":"Ja, vi läser det tillsammans. Det står att du ska komma på ett möte på torsdag.","zh":"我看不懂收到的信，能解释吗？—我们一起看，上面说你周四来开会。","speaker":"prompt","direction":"sv->sv"},{"start":140.11,"answer_start":151.99,"end":157.7,"orig_text":"Vad ska jag göra om jag blir sjuk och inte kan komma på mötet?","answer_text":"Då ska du ringa och meddela det så snart som möjligt, så bokar vi en ny tid.","zh":"如果生病不能来开会怎么办？—尽快打电话告知，我们改约。","speaker":"prompt","direction":"sv->sv"},{"start":159.2,"answer_start":174.12,"end":179.83,"orig_text":"Jag har fått ett deltidsjobb. Ska jag berätta det för er?","answer_text":"Ja, det är viktigt att du meddelar det, eftersom det kan påverka din ersättning.","zh":"我找到兼职了，要告诉你们吗？—要，这可能影响你的补助。","speaker":"prompt","direction":"sv->sv"},{"start":181.33,"answer_start":195.34,"end":202.37,"orig_text":"Tack för hjälpen. När ska vi träffas nästa gång?","answer_text":"Vi träffas om två veckor. Lycka till med jobbsökandet till dess!","zh":"谢谢帮助，下次何时见？—两周后见，祝求职顺利！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-61-dialogue",
+ "episode": 61,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在就业局 Arbetsförmedlingen",
+ "title_sv": "Hos Arbetsförmedlingen",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-61-dialogue.mp3",
+ "duration": 204.34,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag har blivit arbetslös och vill skriva in mig.",
+   "model_sv": "Hej och välkommen. Har du legitimation med dig, så hjälper jag dig att skriva in dig.",
+   "zh": "你好，我失业了想登记。—欢迎，带身份证了吗？我帮你登记。",
+   "en": "Hello, I have become unemployed and want to register. — Hello and welcome. If you have identification with you, I will help you register."
+  },
+  {
+   "prompt_sv": "Vad händer efter att jag har skrivit in mig?",
+   "model_sv": "Du får en handläggare och ni gör tillsammans en plan för hur du ska söka jobb.",
+   "zh": "登记后会怎样？—你会有一位经办人，一起制定找工作计划。",
+   "en": "What happens after I sign up? — You get a manager and together you make a plan for how to apply for a job."
+  },
+  {
+   "prompt_sv": "Måste jag söka jobb varje månad?",
+   "model_sv": "Ja, du ska söka jobb aktivt och lämna en aktivitetsrapport varje månad.",
+   "zh": "我每月都要找工作吗？—是，要积极求职，每月交活动报告。",
+   "en": "Do I have to apply for a job every month? — Yes, you must actively look for a job and submit an activity report every month."
+  },
+  {
+   "prompt_sv": "Jag har arbetat som kock i mitt hemland. Kan jag få hjälp att hitta liknande jobb?",
+   "model_sv": "Självklart. Vi kan titta på lediga kockjobb och se om din utbildning behöver valideras.",
+   "zh": "我在祖国当过厨师，能帮我找类似工作吗？—当然，我们看空缺，也看学历是否需认证。",
+   "en": "I have worked as a cook in my home country. Can I get help finding similar jobs? — Of course. We can look at available chef jobs and see if your education needs to be validated."
+  },
+  {
+   "prompt_sv": "Kan jag gå en kurs medan jag söker jobb?",
+   "model_sv": "Ja, ibland kan du gå en arbetsmarknadsutbildning om den hjälper dig att få ett arbete.",
+   "zh": "找工作期间能上课吗？—可以，有时可上就业培训，如果有助于就业。",
+   "en": "Can I take a course while I'm looking for a job? — Yes, sometimes you can attend labor market training if it helps you get a job."
+  },
+  {
+   "prompt_sv": "Hur får jag pengar när jag är arbetslös?",
+   "model_sv": "Du ansöker om ersättning hos din a-kassa. Arbetsförmedlingen betalar inte ut pengarna.",
+   "zh": "失业时怎么领钱？—向你的失业保险金 a-kassa 申请，就业局不发钱。",
+   "en": "How do I get money when I'm unemployed? — You apply for compensation from your unemployment insurance fund. The employment agency does not pay out the money."
+  },
+  {
+   "prompt_sv": "Jag förstår inte brevet som jag fick. Kan du förklara det?",
+   "model_sv": "Ja, vi läser det tillsammans. Det står att du ska komma på ett möte på torsdag.",
+   "zh": "我看不懂收到的信，能解释吗？—我们一起看，上面说你周四来开会。",
+   "en": "I do not understand the letter that I received. Can you explain that? — Yes, we read it together. It says you have to come to a meeting on Thursday."
+  },
+  {
+   "prompt_sv": "Vad ska jag göra om jag blir sjuk och inte kan komma på mötet?",
+   "model_sv": "Då ska du ringa och meddela det så snart som möjligt, så bokar vi en ny tid.",
+   "zh": "如果生病不能来开会怎么办？—尽快打电话告知，我们改约。",
+   "en": "What should I do if I get sick and can't make it to the meeting? — Then you should call and let us know as soon as possible, and we will book a new appointment."
+  },
+  {
+   "prompt_sv": "Jag har fått ett deltidsjobb. Ska jag berätta det för er?",
+   "model_sv": "Ja, det är viktigt att du meddelar det, eftersom det kan påverka din ersättning.",
+   "zh": "我找到兼职了，要告诉你们吗？—要，这可能影响你的补助。",
+   "en": "I got a part-time job. Shall I tell you? — Yes, it is important that you notify us, as it may affect your compensation."
+  },
+  {
+   "prompt_sv": "Tack för hjälpen. När ska vi träffas nästa gång?",
+   "model_sv": "Vi träffas om två veckor. Lycka till med jobbsökandet till dess!",
+   "zh": "谢谢帮助，下次何时见？—两周后见，祝求职顺利！",
+   "en": "Thanks for the help. When will we meet next time? — We will meet in two weeks. Good luck with your job search until then!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag har blivit arbetslös och vill skriva in mig.",
+   "answer_start": 12.0,
+   "answer_lang": "sv",
+   "answer_text": "Hej och välkommen. Har du legitimation med dig, så hjälper jag dig att skriva in dig.",
+   "zh": "你好，我失业了想登记。—欢迎，带身份证了吗？我帮你登记。",
+   "end": 19.56,
+   "en": "Hello, I have become unemployed and want to register. — Hello and welcome. If you have identification with you, I will help you register."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.06,
+   "orig_lang": "sv",
+   "orig_text": "Vad händer efter att jag har skrivit in mig?",
+   "answer_start": 30.6,
+   "answer_lang": "sv",
+   "answer_text": "Du får en handläggare och ni gör tillsammans en plan för hur du ska söka jobb.",
+   "zh": "登记后会怎样？—你会有一位经办人，一起制定找工作计划。",
+   "end": 35.84,
+   "en": "What happens after I sign up? — You get a manager and together you make a plan for how to apply for a job."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 37.34,
+   "orig_lang": "sv",
+   "orig_text": "Måste jag söka jobb varje månad?",
+   "answer_start": 46.16,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du ska söka jobb aktivt och lämna en aktivitetsrapport varje månad.",
+   "zh": "我每月都要找工作吗？—是，要积极求职，每月交活动报告。",
+   "end": 52.14,
+   "en": "Do I have to apply for a job every month? — Yes, you must actively look for a job and submit an activity report every month."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.64,
+   "orig_lang": "sv",
+   "orig_text": "Jag har arbetat som kock i mitt hemland. Kan jag få hjälp att hitta liknande jobb?",
+   "answer_start": 71.99,
+   "answer_lang": "sv",
+   "answer_text": "Självklart. Vi kan titta på lediga kockjobb och se om din utbildning behöver valideras.",
+   "zh": "我在祖国当过厨师，能帮我找类似工作吗？—当然，我们看空缺，也看学历是否需认证。",
+   "end": 79.72,
+   "en": "I have worked as a cook in my home country. Can I get help finding similar jobs? — Of course. We can look at available chef jobs and see if your education needs to be validated."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.22,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag gå en kurs medan jag söker jobb?",
+   "answer_start": 90.18,
+   "answer_lang": "sv",
+   "answer_text": "Ja, ibland kan du gå en arbetsmarknadsutbildning om den hjälper dig att få ett arbete.",
+   "zh": "找工作期间能上课吗？—可以，有时可上就业培训，如果有助于就业。",
+   "end": 96.3,
+   "en": "Can I take a course while I'm looking for a job? — Yes, sometimes you can attend labor market training if it helps you get a job."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 97.8,
+   "orig_lang": "sv",
+   "orig_text": "Hur får jag pengar när jag är arbetslös?",
+   "answer_start": 106.76,
+   "answer_lang": "sv",
+   "answer_text": "Du ansöker om ersättning hos din a-kassa. Arbetsförmedlingen betalar inte ut pengarna.",
+   "zh": "失业时怎么领钱？—向你的失业保险金 a-kassa 申请，就业局不发钱。",
+   "end": 114.87,
+   "en": "How do I get money when I'm unemployed? — You apply for compensation from your unemployment insurance fund. The employment agency does not pay out the money."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.37,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår inte brevet som jag fick. Kan du förklara det?",
+   "answer_start": 131.68,
+   "answer_lang": "sv",
+   "answer_text": "Ja, vi läser det tillsammans. Det står att du ska komma på ett möte på torsdag.",
+   "zh": "我看不懂收到的信，能解释吗？—我们一起看，上面说你周四来开会。",
+   "end": 138.61,
+   "en": "I do not understand the letter that I received. Can you explain that? — Yes, we read it together. It says you have to come to a meeting on Thursday."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.11,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska jag göra om jag blir sjuk och inte kan komma på mötet?",
+   "answer_start": 151.99,
+   "answer_lang": "sv",
+   "answer_text": "Då ska du ringa och meddela det så snart som möjligt, så bokar vi en ny tid.",
+   "zh": "如果生病不能来开会怎么办？—尽快打电话告知，我们改约。",
+   "end": 157.7,
+   "en": "What should I do if I get sick and can't make it to the meeting? — Then you should call and let us know as soon as possible, and we will book a new appointment."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 159.2,
+   "orig_lang": "sv",
+   "orig_text": "Jag har fått ett deltidsjobb. Ska jag berätta det för er?",
+   "answer_start": 174.12,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är viktigt att du meddelar det, eftersom det kan påverka din ersättning.",
+   "zh": "我找到兼职了，要告诉你们吗？—要，这可能影响你的补助。",
+   "end": 179.83,
+   "en": "I got a part-time job. Shall I tell you? — Yes, it is important that you notify us, as it may affect your compensation."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 181.33,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen. När ska vi träffas nästa gång?",
+   "answer_start": 195.34,
+   "answer_lang": "sv",
+   "answer_text": "Vi träffas om två veckor. Lycka till med jobbsökandet till dess!",
+   "zh": "谢谢帮助，下次何时见？—两周后见，祝求职顺利！",
+   "end": 202.37,
+   "en": "Thanks for the help. When will we meet next time? — We will meet in two weeks. Good luck with your job search until then!"
+  }
+ ]
+}

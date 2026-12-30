@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":7.4,"end":10.62,"orig_text":"Vad vill du äta i dag?","answer_text":"Jag vill äta kyckling och ris.","zh":"你今天想吃什么？—我想吃鸡肉和米饭。","speaker":"prompt","direction":"sv->sv"},{"start":12.12,"answer_start":18.74,"end":22.66,"orig_text":"Tycker du om fisk?","answer_text":"Ja, jag tycker om fisk, men inte sill.","zh":"你喜欢鱼吗？—喜欢，但不喜欢鲱鱼。","speaker":"prompt","direction":"sv->sv"},{"start":24.16,"answer_start":30.59,"end":34.07,"orig_text":"Dricker du kaffe?","answer_text":"Nej, jag dricker te på morgonen.","zh":"你喝咖啡吗？—不，我早上喝茶。","speaker":"prompt","direction":"sv->sv"},{"start":35.57,"answer_start":41.8,"end":47.25,"orig_text":"Är du hungrig?","answer_text":"Ja, jag är hungrig. Ska vi äta lunch?","zh":"你饿吗？—饿，我们吃午饭吧？","speaker":"prompt","direction":"sv->sv"},{"start":48.75,"answer_start":55.37,"end":58.78,"orig_text":"Vad åt du i går?","answer_text":"I går åt jag pasta med tomatsås.","zh":"你昨天吃了什么？—昨天我吃了番茄酱意面。","speaker":"prompt","direction":"sv->sv"},{"start":60.28,"answer_start":67.62,"end":70.62,"orig_text":"Vill du ha mer mat?","answer_text":"Nej tack, jag är mätt.","zh":"还要再吃点吗？—不用了，谢谢，我饱了。","speaker":"prompt","direction":"sv->sv"},{"start":72.12,"answer_start":78.49,"end":82.73,"orig_text":"Äter du kött?","answer_text":"Jag äter lite kött, men mest grönsaker.","zh":"你吃肉吗？—我吃一点肉，但主要吃蔬菜。","speaker":"prompt","direction":"sv->sv"},{"start":84.23,"answer_start":91.18,"end":94.47,"orig_text":"Vad dricker barnen?","answer_text":"De dricker mjölk eller vatten.","zh":"孩子喝什么？—他们喝牛奶或水。","speaker":"prompt","direction":"sv->sv"},{"start":95.97,"answer_start":102.47,"end":106.83,"orig_text":"Är maten stark?","answer_text":"Nej, maten är inte stark, den är mild.","zh":"食物辣吗？—不辣，味道温和。","speaker":"prompt","direction":"sv->sv"},{"start":108.33,"answer_start":116.58,"end":120.71,"orig_text":"Kan du laga kinesisk mat?","answer_text":"Ja, jag lagar ofta nudlar och soppa hemma.","zh":"你会做中国菜吗？—会，我常在家做面条和汤。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-11-dialogue",
+ "episode": 11,
+ "mode": "dialogue",
+ "title_zh": "情景问答：食物与饮料",
+ "title_sv": "Mat och dryck",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-11-dialogue.mp3",
+ "duration": 122.67,
+ "turns": [
+  {
+   "prompt_sv": "Vad vill du äta i dag?",
+   "model_sv": "Jag vill äta kyckling och ris.",
+   "zh": "你今天想吃什么？—我想吃鸡肉和米饭。",
+   "en": "What do you want to eat today? — I want to eat chicken and rice."
+  },
+  {
+   "prompt_sv": "Tycker du om fisk?",
+   "model_sv": "Ja, jag tycker om fisk, men inte sill.",
+   "zh": "你喜欢鱼吗？—喜欢，但不喜欢鲱鱼。",
+   "en": "Do you like fish? — Yes, I like fish, but not herring."
+  },
+  {
+   "prompt_sv": "Dricker du kaffe?",
+   "model_sv": "Nej, jag dricker te på morgonen.",
+   "zh": "你喝咖啡吗？—不，我早上喝茶。",
+   "en": "Do you drink coffee? — No, I drink tea in the morning."
+  },
+  {
+   "prompt_sv": "Är du hungrig?",
+   "model_sv": "Ja, jag är hungrig. Ska vi äta lunch?",
+   "zh": "你饿吗？—饿，我们吃午饭吧？",
+   "en": "Are you hungry? — Yes, I'm hungry. Shall we have lunch?"
+  },
+  {
+   "prompt_sv": "Vad åt du i går?",
+   "model_sv": "I går åt jag pasta med tomatsås.",
+   "zh": "你昨天吃了什么？—昨天我吃了番茄酱意面。",
+   "en": "What did you eat yesterday? — Yesterday I ate pasta with tomato sauce."
+  },
+  {
+   "prompt_sv": "Vill du ha mer mat?",
+   "model_sv": "Nej tack, jag är mätt.",
+   "zh": "还要再吃点吗？—不用了，谢谢，我饱了。",
+   "en": "Want more food? — No thanks, I'm full."
+  },
+  {
+   "prompt_sv": "Äter du kött?",
+   "model_sv": "Jag äter lite kött, men mest grönsaker.",
+   "zh": "你吃肉吗？—我吃一点肉，但主要吃蔬菜。",
+   "en": "Do you eat meat? — I eat some meat, but mostly vegetables."
+  },
+  {
+   "prompt_sv": "Vad dricker barnen?",
+   "model_sv": "De dricker mjölk eller vatten.",
+   "zh": "孩子喝什么？—他们喝牛奶或水。",
+   "en": "What do the kids drink? — They drink milk or water."
+  },
+  {
+   "prompt_sv": "Är maten stark?",
+   "model_sv": "Nej, maten är inte stark, den är mild.",
+   "zh": "食物辣吗？—不辣，味道温和。",
+   "en": "Is the food strong? — No, the food is not strong, it is mild."
+  },
+  {
+   "prompt_sv": "Kan du laga kinesisk mat?",
+   "model_sv": "Ja, jag lagar ofta nudlar och soppa hemma.",
+   "zh": "你会做中国菜吗？—会，我常在家做面条和汤。",
+   "en": "Can you cook Chinese food? — Yes, I often cook noodles and soup at home."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad vill du äta i dag?",
+   "answer_start": 7.4,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill äta kyckling och ris.",
+   "zh": "你今天想吃什么？—我想吃鸡肉和米饭。",
+   "end": 10.62,
+   "en": "What do you want to eat today? — I want to eat chicken and rice."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.12,
+   "orig_lang": "sv",
+   "orig_text": "Tycker du om fisk?",
+   "answer_start": 18.74,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag tycker om fisk, men inte sill.",
+   "zh": "你喜欢鱼吗？—喜欢，但不喜欢鲱鱼。",
+   "end": 22.66,
+   "en": "Do you like fish? — Yes, I like fish, but not herring."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.16,
+   "orig_lang": "sv",
+   "orig_text": "Dricker du kaffe?",
+   "answer_start": 30.59,
+   "answer_lang": "sv",
+   "answer_text": "Nej, jag dricker te på morgonen.",
+   "zh": "你喝咖啡吗？—不，我早上喝茶。",
+   "end": 34.07,
+   "en": "Do you drink coffee? — No, I drink tea in the morning."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.57,
+   "orig_lang": "sv",
+   "orig_text": "Är du hungrig?",
+   "answer_start": 41.8,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag är hungrig. Ska vi äta lunch?",
+   "zh": "你饿吗？—饿，我们吃午饭吧？",
+   "end": 47.25,
+   "en": "Are you hungry? — Yes, I'm hungry. Shall we have lunch?"
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.75,
+   "orig_lang": "sv",
+   "orig_text": "Vad åt du i går?",
+   "answer_start": 55.37,
+   "answer_lang": "sv",
+   "answer_text": "I går åt jag pasta med tomatsås.",
+   "zh": "你昨天吃了什么？—昨天我吃了番茄酱意面。",
+   "end": 58.78,
+   "en": "What did you eat yesterday? — Yesterday I ate pasta with tomato sauce."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.28,
+   "orig_lang": "sv",
+   "orig_text": "Vill du ha mer mat?",
+   "answer_start": 67.62,
+   "answer_lang": "sv",
+   "answer_text": "Nej tack, jag är mätt.",
+   "zh": "还要再吃点吗？—不用了，谢谢，我饱了。",
+   "end": 70.62,
+   "en": "Want more food? — No thanks, I'm full."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.12,
+   "orig_lang": "sv",
+   "orig_text": "Äter du kött?",
+   "answer_start": 78.49,
+   "answer_lang": "sv",
+   "answer_text": "Jag äter lite kött, men mest grönsaker.",
+   "zh": "你吃肉吗？—我吃一点肉，但主要吃蔬菜。",
+   "end": 82.73,
+   "en": "Do you eat meat? — I eat some meat, but mostly vegetables."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.23,
+   "orig_lang": "sv",
+   "orig_text": "Vad dricker barnen?",
+   "answer_start": 91.18,
+   "answer_lang": "sv",
+   "answer_text": "De dricker mjölk eller vatten.",
+   "zh": "孩子喝什么？—他们喝牛奶或水。",
+   "end": 94.47,
+   "en": "What do the kids drink? — They drink milk or water."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 95.97,
+   "orig_lang": "sv",
+   "orig_text": "Är maten stark?",
+   "answer_start": 102.47,
+   "answer_lang": "sv",
+   "answer_text": "Nej, maten är inte stark, den är mild.",
+   "zh": "食物辣吗？—不辣，味道温和。",
+   "end": 106.83,
+   "en": "Is the food strong? — No, the food is not strong, it is mild."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.33,
+   "orig_lang": "sv",
+   "orig_text": "Kan du laga kinesisk mat?",
+   "answer_start": 116.58,
+   "answer_lang": "sv",
+   "answer_text": "Ja, jag lagar ofta nudlar och soppa hemma.",
+   "zh": "你会做中国菜吗？—会，我常在家做面条和汤。",
+   "end": 120.71,
+   "en": "Can you cook Chinese food? — Yes, I often cook noodles and soup at home."
+  }
+ ]
+}

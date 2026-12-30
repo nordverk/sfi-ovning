@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":31.16,"end":36.87,"orig_text":"Omar arbetade på ett lager i tre år. Arbetet var tungt och chefen var sällan nöjd. Till slut bestämde han sig för att sluta.","answer_text":"Omar slutade på lagret efter tre år eftersom arbetet var tungt.","zh":"Omar在仓库三年，工作重，决定辞职。","speaker":"prompt","direction":"sv->sv"},{"start":38.37,"answer_start":68.76,"end":73.51,"orig_text":"Först sökte han andra jobb på kvällarna. Efter två månader fick han ett erbjudande. Det nya jobbet låg nära hans hem.","answer_text":"Omar sökte jobb och fick ett erbjudande nära hemmet.","zh":"Omar找工作，得到离家近的offer。","speaker":"prompt","direction":"sv->sv"},{"start":75.01,"answer_start":104.75,"end":110.12,"orig_text":"Han skrev ett artigt mejl till chefen. Han tackade för tiden på företaget. Chefen svarade samma dag.","answer_text":"Omar skrev ett artigt uppsägningsmejl och chefen svarade samma dag.","zh":"Omar写礼貌辞职邮件，经理当天回复。","speaker":"prompt","direction":"sv->sv"},{"start":111.62,"answer_start":141.56,"end":146.28,"orig_text":"Uppsägningstiden var en månad. Omar arbetade som vanligt under tiden. Han lärde upp en ny kollega.","answer_text":"Under uppsägningstiden lärde Omar upp en ny kollega.","zh":"通知期内Omar培训新同事。","speaker":"prompt","direction":"sv->sv"},{"start":147.78,"answer_start":177.19,"end":181.65,"orig_text":"Kollegorna ordnade en liten avskedsfika. De gav honom en bok i present. Omar blev rörd.","answer_text":"Kollegorna hade avskedsfika och gav Omar en bok.","zh":"同事办告别茶歇，送他一本书。","speaker":"prompt","direction":"sv->sv"},{"start":183.15,"answer_start":213.56,"end":219.06,"orig_text":"På sista dagen lämnade han tillbaka sina nycklar. Han kände sig både glad och lite ledsen. Det hade varit en viktig tid.","answer_text":"Sista dagen lämnade Omar nycklarna och kände sig glad och ledsen.","zh":"最后一天交钥匙，又喜又悲。","speaker":"prompt","direction":"sv->sv"},{"start":220.56,"answer_start":250.47,"end":255.0,"orig_text":"Det nya jobbet började på måndagen efter. Omar fick bättre tider och högre lön. Han trivdes direkt.","answer_text":"På nya jobbet fick Omar bättre tider och högre lön.","zh":"新工作时间更好、工资更高。","speaker":"prompt","direction":"sv->sv"},{"start":256.5,"answer_start":286.87,"end":291.55,"orig_text":"Ibland saknar han sina gamla kollegor. De träffas fortfarande ibland på fritiden. Vänskapen finns kvar.","answer_text":"Omar träffar fortfarande gamla kollegor på fritiden.","zh":"Omar闲暇仍见老同事。","speaker":"prompt","direction":"sv->sv"},{"start":293.05,"answer_start":323.17,"end":328.02,"orig_text":"Omar tycker att det var rätt att byta jobb. Man ska inte stanna om man mår dåligt. Hälsan är viktigast, säger han.","answer_text":"Omar tycker det var rätt att byta eftersom hälsan är viktigast.","zh":"Omar认为换工作对，健康最重要。","speaker":"prompt","direction":"sv->sv"},{"start":329.52,"answer_start":359.6,"end":364.71,"orig_text":"Nu planerar han att utbilda sig vidare. Det nya företaget betalar kurser. Framtiden känns ljus.","answer_text":"Omar ska utbilda sig vidare med stöd från nya företaget.","zh":"Omar要在新公司支持下进修。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-23-retelling",
+ "episode": 23,
+ "mode": "retelling",
+ "title_zh": "复述：辞职的故事",
+ "title_sv": "Att säga upp sig",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-23-retelling.mp3",
+ "duration": 366.67,
+ "turns": [
+  {
+   "prompt_sv": "Omar arbetade på ett lager i tre år. Arbetet var tungt och chefen var sällan nöjd. Till slut bestämde han sig för att sluta.",
+   "model_sv": "Omar slutade på lagret efter tre år eftersom arbetet var tungt.",
+   "zh": "Omar在仓库三年，工作重，决定辞职。",
+   "en": "Omar worked in a warehouse for three years. The work was heavy and the manager was rarely satisfied. Finally, he decided to quit."
+  },
+  {
+   "prompt_sv": "Först sökte han andra jobb på kvällarna. Efter två månader fick han ett erbjudande. Det nya jobbet låg nära hans hem.",
+   "model_sv": "Omar sökte jobb och fick ett erbjudande nära hemmet.",
+   "zh": "Omar找工作，得到离家近的offer。",
+   "en": "At first he looked for other jobs in the evenings. After two months, he received an offer. The new job was close to his home."
+  },
+  {
+   "prompt_sv": "Han skrev ett artigt mejl till chefen. Han tackade för tiden på företaget. Chefen svarade samma dag.",
+   "model_sv": "Omar skrev ett artigt uppsägningsmejl och chefen svarade samma dag.",
+   "zh": "Omar写礼貌辞职邮件，经理当天回复。",
+   "en": "He wrote a polite email to the manager. He thanked for the time at the company. The manager responded the same day."
+  },
+  {
+   "prompt_sv": "Uppsägningstiden var en månad. Omar arbetade som vanligt under tiden. Han lärde upp en ny kollega.",
+   "model_sv": "Under uppsägningstiden lärde Omar upp en ny kollega.",
+   "zh": "通知期内Omar培训新同事。",
+   "en": "The notice period was one month. Omar worked as usual in the meantime. He trained a new colleague."
+  },
+  {
+   "prompt_sv": "Kollegorna ordnade en liten avskedsfika. De gav honom en bok i present. Omar blev rörd.",
+   "model_sv": "Kollegorna hade avskedsfika och gav Omar en bok.",
+   "zh": "同事办告别茶歇，送他一本书。",
+   "en": "The colleagues organized a small farewell coffee. They gave him a book as a present. Omar was moved."
+  },
+  {
+   "prompt_sv": "På sista dagen lämnade han tillbaka sina nycklar. Han kände sig både glad och lite ledsen. Det hade varit en viktig tid.",
+   "model_sv": "Sista dagen lämnade Omar nycklarna och kände sig glad och ledsen.",
+   "zh": "最后一天交钥匙，又喜又悲。",
+   "en": "On the last day he returned his keys. He felt both happy and a little sad. It had been an important time."
+  },
+  {
+   "prompt_sv": "Det nya jobbet började på måndagen efter. Omar fick bättre tider och högre lön. Han trivdes direkt.",
+   "model_sv": "På nya jobbet fick Omar bättre tider och högre lön.",
+   "zh": "新工作时间更好、工资更高。",
+   "en": "The new job started the following Monday. Omar got better hours and higher pay. He immediately enjoyed himself."
+  },
+  {
+   "prompt_sv": "Ibland saknar han sina gamla kollegor. De träffas fortfarande ibland på fritiden. Vänskapen finns kvar.",
+   "model_sv": "Omar träffar fortfarande gamla kollegor på fritiden.",
+   "zh": "Omar闲暇仍见老同事。",
+   "en": "Sometimes he misses his old colleagues. They still meet occasionally in their spare time. The friendship remains."
+  },
+  {
+   "prompt_sv": "Omar tycker att det var rätt att byta jobb. Man ska inte stanna om man mår dåligt. Hälsan är viktigast, säger han.",
+   "model_sv": "Omar tycker det var rätt att byta eftersom hälsan är viktigast.",
+   "zh": "Omar认为换工作对，健康最重要。",
+   "en": "Omar thinks it was right to change jobs. You should not stay if you feel unwell. Health is most important, he says."
+  },
+  {
+   "prompt_sv": "Nu planerar han att utbilda sig vidare. Det nya företaget betalar kurser. Framtiden känns ljus.",
+   "model_sv": "Omar ska utbilda sig vidare med stöd från nya företaget.",
+   "zh": "Omar要在新公司支持下进修。",
+   "en": "Now he plans to further his education. The new company pays for courses. The future feels bright."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Omar arbetade på ett lager i tre år. Arbetet var tungt och chefen var sällan nöjd. Till slut bestämde han sig för att sluta.",
+   "answer_start": 31.16,
+   "answer_lang": "sv",
+   "answer_text": "Omar slutade på lagret efter tre år eftersom arbetet var tungt.",
+   "zh": "Omar在仓库三年，工作重，决定辞职。",
+   "end": 36.87,
+   "en": "Omar worked in a warehouse for three years. The work was heavy and the manager was rarely satisfied. Finally, he decided to quit."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.37,
+   "orig_lang": "sv",
+   "orig_text": "Först sökte han andra jobb på kvällarna. Efter två månader fick han ett erbjudande. Det nya jobbet låg nära hans hem.",
+   "answer_start": 68.76,
+   "answer_lang": "sv",
+   "answer_text": "Omar sökte jobb och fick ett erbjudande nära hemmet.",
+   "zh": "Omar找工作，得到离家近的offer。",
+   "end": 73.51,
+   "en": "At first he looked for other jobs in the evenings. After two months, he received an offer. The new job was close to his home."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.01,
+   "orig_lang": "sv",
+   "orig_text": "Han skrev ett artigt mejl till chefen. Han tackade för tiden på företaget. Chefen svarade samma dag.",
+   "answer_start": 104.75,
+   "answer_lang": "sv",
+   "answer_text": "Omar skrev ett artigt uppsägningsmejl och chefen svarade samma dag.",
+   "zh": "Omar写礼貌辞职邮件，经理当天回复。",
+   "end": 110.12,
+   "en": "He wrote a polite email to the manager. He thanked for the time at the company. The manager responded the same day."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.62,
+   "orig_lang": "sv",
+   "orig_text": "Uppsägningstiden var en månad. Omar arbetade som vanligt under tiden. Han lärde upp en ny kollega.",
+   "answer_start": 141.56,
+   "answer_lang": "sv",
+   "answer_text": "Under uppsägningstiden lärde Omar upp en ny kollega.",
+   "zh": "通知期内Omar培训新同事。",
+   "end": 146.28,
+   "en": "The notice period was one month. Omar worked as usual in the meantime. He trained a new colleague."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.78,
+   "orig_lang": "sv",
+   "orig_text": "Kollegorna ordnade en liten avskedsfika. De gav honom en bok i present. Omar blev rörd.",
+   "answer_start": 177.19,
+   "answer_lang": "sv",
+   "answer_text": "Kollegorna hade avskedsfika och gav Omar en bok.",
+   "zh": "同事办告别茶歇，送他一本书。",
+   "end": 181.65,
+   "en": "The colleagues organized a small farewell coffee. They gave him a book as a present. Omar was moved."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 183.15,
+   "orig_lang": "sv",
+   "orig_text": "På sista dagen lämnade han tillbaka sina nycklar. Han kände sig både glad och lite ledsen. Det hade varit en viktig tid.",
+   "answer_start": 213.56,
+   "answer_lang": "sv",
+   "answer_text": "Sista dagen lämnade Omar nycklarna och kände sig glad och ledsen.",
+   "zh": "最后一天交钥匙，又喜又悲。",
+   "end": 219.06,
+   "en": "On the last day he returned his keys. He felt both happy and a little sad. It had been an important time."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 220.56,
+   "orig_lang": "sv",
+   "orig_text": "Det nya jobbet började på måndagen efter. Omar fick bättre tider och högre lön. Han trivdes direkt.",
+   "answer_start": 250.47,
+   "answer_lang": "sv",
+   "answer_text": "På nya jobbet fick Omar bättre tider och högre lön.",
+   "zh": "新工作时间更好、工资更高。",
+   "end": 255.0,
+   "en": "The new job started the following Monday. Omar got better hours and higher pay. He immediately enjoyed himself."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 256.5,
+   "orig_lang": "sv",
+   "orig_text": "Ibland saknar han sina gamla kollegor. De träffas fortfarande ibland på fritiden. Vänskapen finns kvar.",
+   "answer_start": 286.87,
+   "answer_lang": "sv",
+   "answer_text": "Omar träffar fortfarande gamla kollegor på fritiden.",
+   "zh": "Omar闲暇仍见老同事。",
+   "end": 291.55,
+   "en": "Sometimes he misses his old colleagues. They still meet occasionally in their spare time. The friendship remains."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 293.05,
+   "orig_lang": "sv",
+   "orig_text": "Omar tycker att det var rätt att byta jobb. Man ska inte stanna om man mår dåligt. Hälsan är viktigast, säger han.",
+   "answer_start": 323.17,
+   "answer_lang": "sv",
+   "answer_text": "Omar tycker det var rätt att byta eftersom hälsan är viktigast.",
+   "zh": "Omar认为换工作对，健康最重要。",
+   "end": 328.02,
+   "en": "Omar thinks it was right to change jobs. You should not stay if you feel unwell. Health is most important, he says."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 329.52,
+   "orig_lang": "sv",
+   "orig_text": "Nu planerar han att utbilda sig vidare. Det nya företaget betalar kurser. Framtiden känns ljus.",
+   "answer_start": 359.6,
+   "answer_lang": "sv",
+   "answer_text": "Omar ska utbilda sig vidare med stöd från nya företaget.",
+   "zh": "Omar要在新公司支持下进修。",
+   "end": 364.71,
+   "en": "Now he plans to further his education. The new company pays for courses. The future feels bright."
+  }
+ ]
+}

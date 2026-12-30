@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag arbetar på ett lager nära stationen.",
    "model_sv": "Jag arbetar på ett lager nära stationen.",
-   "zh": "我在车站附近仓库工作。"
+   "zh": "我在车站附近仓库工作。",
+   "en": "I work in a warehouse near the station."
   },
   {
    "prompt_sv": "Mina kollegor är snälla och hjälpsamma.",
    "model_sv": "Mina kollegor är snälla och hjälpsamma.",
-   "zh": "我的同事友善乐于助人。"
+   "zh": "我的同事友善乐于助人。",
+   "en": "My colleagues are kind and helpful."
   },
   {
    "prompt_sv": "Jag börjar klockan sju varje morgon.",
    "model_sv": "Jag börjar klockan sju varje morgon.",
-   "zh": "我每天早上7点开始。"
+   "zh": "我每天早上7点开始。",
+   "en": "I start at seven o'clock every morning."
   },
   {
    "prompt_sv": "På rasten äter jag lunch med kollegorna.",
    "model_sv": "På rasten äter jag lunch med kollegorna.",
-   "zh": "休息时我和同事吃午餐。"
+   "zh": "休息时我和同事吃午餐。",
+   "en": "During the break, I eat lunch with my colleagues."
   },
   {
    "prompt_sv": "Om jag är sjuk ringer jag chefen.",
    "model_sv": "Om jag är sjuk ringer jag chefen.",
-   "zh": "如果生病我打电话给老板。"
+   "zh": "如果生病我打电话给老板。",
+   "en": "If I'm sick, I call the manager."
   },
   {
    "prompt_sv": "Jag vill lära mig ett nytt yrke.",
    "model_sv": "Jag vill lära mig ett nytt yrke.",
-   "zh": "我想学新职业。"
+   "zh": "我想学新职业。",
+   "en": "I want to learn a new profession."
   },
   {
    "prompt_sv": "Praktik är ett bra sätt att lära sig jobbet.",
    "model_sv": "Praktik är ett bra sätt att lära sig jobbet.",
-   "zh": "实习是学工作的好方式。"
+   "zh": "实习是学工作的好方式。",
+   "en": "Internship is a good way to learn the job."
   },
   {
    "prompt_sv": "Jag söker jobb på nätet varje vecka.",
    "model_sv": "Jag söker jobb på nätet varje vecka.",
-   "zh": "我每周网上找工作。"
+   "zh": "我每周网上找工作。",
+   "en": "I look for jobs online every week."
   },
   {
    "prompt_sv": "Det är viktigt att komma i tid till jobbet.",
    "model_sv": "Det är viktigt att komma i tid till jobbet.",
-   "zh": "准时上班重要。"
+   "zh": "准时上班重要。",
+   "en": "It is important to arrive at work on time."
   },
   {
    "prompt_sv": "Jag har semester i juli i år.",
    "model_sv": "Jag har semester i juli i år.",
-   "zh": "我今年7月休假。"
+   "zh": "我今年7月休假。",
+   "en": "I have holiday in July this year."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag arbetar på ett lager nära stationen.",
    "zh": "我在车站附近仓库工作。",
-   "end": 12.32
+   "end": 12.32,
+   "en": "I work in a warehouse near the station."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Mina kollegor är snälla och hjälpsamma.",
    "zh": "我的同事友善乐于助人。",
-   "end": 25.58
+   "end": 25.58,
+   "en": "My colleagues are kind and helpful."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag börjar klockan sju varje morgon.",
    "zh": "我每天早上7点开始。",
-   "end": 37.99
+   "end": 37.99,
+   "en": "I start at seven o'clock every morning."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "På rasten äter jag lunch med kollegorna.",
    "zh": "休息时我和同事吃午餐。",
-   "end": 50.4
+   "end": 50.4,
+   "en": "During the break, I eat lunch with my colleagues."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Om jag är sjuk ringer jag chefen.",
    "zh": "如果生病我打电话给老板。",
-   "end": 61.73
+   "end": 61.73,
+   "en": "If I'm sick, I call the manager."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vill lära mig ett nytt yrke.",
    "zh": "我想学新职业。",
-   "end": 72.98
+   "end": 72.98,
+   "en": "I want to learn a new profession."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Praktik är ett bra sätt att lära sig jobbet.",
    "zh": "实习是学工作的好方式。",
-   "end": 86.9
+   "end": 86.9,
+   "en": "Internship is a good way to learn the job."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag söker jobb på nätet varje vecka.",
    "zh": "我每周网上找工作。",
-   "end": 99.42
+   "end": 99.42,
+   "en": "I look for jobs online every week."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är viktigt att komma i tid till jobbet.",
    "zh": "准时上班重要。",
-   "end": 112.09
+   "end": 112.09,
+   "en": "It is important to arrive at work on time."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har semester i juli i år.",
    "zh": "我今年7月休假。",
-   "end": 124.33
+   "end": 124.33,
+   "en": "I have holiday in July this year."
   }
  ]
 }

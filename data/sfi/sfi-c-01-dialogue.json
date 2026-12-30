@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej! Vad heter du?",
    "model_sv": "Hej! Jag heter Li Na.",
-   "zh": "你好！你叫什么？—你好！我叫李娜。"
+   "zh": "你好！你叫什么？—你好！我叫李娜。",
+   "en": "Hello! What is your name? — Hello! My name is Li Na."
   },
   {
    "prompt_sv": "Var kommer du ifrån?",
    "model_sv": "Jag kommer från Kina.",
-   "zh": "你来自哪里？—我来自中国。"
+   "zh": "你来自哪里？—我来自中国。",
+   "en": "Where are you from? — I am from China."
   },
   {
    "prompt_sv": "Var bor du nu?",
    "model_sv": "Jag bor i Växjö.",
-   "zh": "你现在住哪里？—我住在韦克舍。"
+   "zh": "你现在住哪里？—我住在韦克舍。",
+   "en": "Where do you live now? — I live in Växjö."
   },
   {
    "prompt_sv": "Hur gammal är du?",
    "model_sv": "Jag är trettio år.",
-   "zh": "你多大了？—我三十岁。"
+   "zh": "你多大了？—我三十岁。",
+   "en": "How old are you? — I am thirty years old."
   },
   {
    "prompt_sv": "Vad gör du i Sverige?",
    "model_sv": "Jag studerar svenska på SFI.",
-   "zh": "你在瑞典做什么？—我在SFI学瑞典语。"
+   "zh": "你在瑞典做什么？—我在SFI学瑞典语。",
+   "en": "What are you doing in Sweden? — I study Swedish at SFI."
   },
   {
    "prompt_sv": "Talar du engelska?",
    "model_sv": "Ja, jag talar lite engelska.",
-   "zh": "你会说英语吗？—会，我说一点英语。"
+   "zh": "你会说英语吗？—会，我说一点英语。",
+   "en": "do you speak english — Yes, I speak a little English."
   },
   {
    "prompt_sv": "Har du familj här?",
    "model_sv": "Ja, jag bor med min man och min dotter.",
-   "zh": "你家人在这里吗？—在，我和丈夫、女儿一起住。"
+   "zh": "你家人在这里吗？—在，我和丈夫、女儿一起住。",
+   "en": "Do you have family here? — Yes, I live with my husband and my daughter."
   },
   {
    "prompt_sv": "Vad tycker du om att göra?",
    "model_sv": "Jag tycker om att laga mat och promenera.",
-   "zh": "你喜欢做什么？—我喜欢做饭和散步。"
+   "zh": "你喜欢做什么？—我喜欢做饭和散步。",
+   "en": "What do you like to do? — I enjoy cooking and walking."
   },
   {
    "prompt_sv": "Hur länge har du bott i Sverige?",
    "model_sv": "Jag har bott här i två år.",
-   "zh": "你在瑞典住多久了？—我在这里住了两年。"
+   "zh": "你在瑞典住多久了？—我在这里住了两年。",
+   "en": "How long have you lived in Sweden? — I have lived here for two years."
   },
   {
    "prompt_sv": "Trevligt att träffas!",
    "model_sv": "Tack, detsamma! Vi ses i morgon.",
-   "zh": "很高兴认识你！—谢谢，我也是！明天见。"
+   "zh": "很高兴认识你！—谢谢，我也是！明天见。",
+   "en": "Nice to meet you! — Thanks, the same! See you tomorrow."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej! Jag heter Li Na.",
    "zh": "你好！你叫什么？—你好！我叫李娜。",
-   "end": 13.81
+   "end": 13.81,
+   "en": "Hello! What is your name? — Hello! My name is Li Na."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag kommer från Kina.",
    "zh": "你来自哪里？—我来自中国。",
-   "end": 25.15
+   "end": 25.15,
+   "en": "Where are you from? — I am from China."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag bor i Växjö.",
    "zh": "你现在住哪里？—我住在韦克舍。",
-   "end": 35.78
+   "end": 35.78,
+   "en": "Where do you live now? — I live in Växjö."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag är trettio år.",
    "zh": "你多大了？—我三十岁。",
-   "end": 46.3
+   "end": 46.3,
+   "en": "How old are you? — I am thirty years old."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag studerar svenska på SFI.",
    "zh": "你在瑞典做什么？—我在SFI学瑞典语。",
-   "end": 58.05
+   "end": 58.05,
+   "en": "What are you doing in Sweden? — I study Swedish at SFI."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag talar lite engelska.",
    "zh": "你会说英语吗？—会，我说一点英语。",
-   "end": 69.35
+   "end": 69.35,
+   "en": "do you speak english — Yes, I speak a little English."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag bor med min man och min dotter.",
    "zh": "你家人在这里吗？—在，我和丈夫、女儿一起住。",
-   "end": 81.5
+   "end": 81.5,
+   "en": "Do you have family here? — Yes, I live with my husband and my daughter."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker om att laga mat och promenera.",
    "zh": "你喜欢做什么？—我喜欢做饭和散步。",
-   "end": 93.66
+   "end": 93.66,
+   "en": "What do you like to do? — I enjoy cooking and walking."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har bott här i två år.",
    "zh": "你在瑞典住多久了？—我在这里住了两年。",
-   "end": 106.13
+   "end": 106.13,
+   "en": "How long have you lived in Sweden? — I have lived here for two years."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack, detsamma! Vi ses i morgon.",
    "zh": "很高兴认识你！—谢谢，我也是！明天见。",
-   "end": 119.78
+   "end": 119.78,
+   "en": "Nice to meet you! — Thanks, the same! See you tomorrow."
   }
  ]
 }

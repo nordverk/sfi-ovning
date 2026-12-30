@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Boken kostar hundratjugo kronor.",
    "model_sv": "Boken kostar hundratjugo kronor.",
-   "zh": "这本书120克朗。"
+   "zh": "这本书120克朗。",
+   "en": "The book costs one hundred and twenty kroner."
   },
   {
    "prompt_sv": "Ett kilo äpplen kostar tjugofem kronor.",
    "model_sv": "Ett kilo äpplen kostar tjugofem kronor.",
-   "zh": "一公斤苹果25克朗。"
+   "zh": "一公斤苹果25克朗。",
+   "en": "A kilo of apples costs twenty-five kroner."
   },
   {
    "prompt_sv": "Hyran är fem tusen femhundra kronor.",
    "model_sv": "Hyran är fem tusen femhundra kronor.",
-   "zh": "房租5500克朗。"
+   "zh": "房租5500克朗。",
+   "en": "The rent is five thousand five hundred kroner."
   },
   {
    "prompt_sv": "Jag sparar trehundra kronor varje månad.",
    "model_sv": "Jag sparar trehundra kronor varje månad.",
-   "zh": "我每月存300克朗。"
+   "zh": "我每月存300克朗。",
+   "en": "I save three hundred kroner every month."
   },
   {
    "prompt_sv": "Biljetten kostar sjuttiofem kronor.",
    "model_sv": "Biljetten kostar sjuttiofem kronor.",
-   "zh": "票75克朗。"
+   "zh": "票75克朗。",
+   "en": "The ticket costs seventy-five kroner."
   },
   {
    "prompt_sv": "Det blir nittio kronor totalt.",
    "model_sv": "Det blir nittio kronor totalt.",
-   "zh": "一共90克朗。"
+   "zh": "一共90克朗。",
+   "en": "It will be ninety kroner in total."
   },
   {
    "prompt_sv": "Skorna kostar fyrahundrafemtio kronor på rea.",
    "model_sv": "Skorna kostar fyrahundrafemtio kronor på rea.",
-   "zh": "鞋子打折450克朗。"
+   "zh": "鞋子打折450克朗。",
+   "en": "The shoes cost four hundred and fifty kroner on sale."
   },
   {
    "prompt_sv": "Lönen kommer den tjugofemte.",
    "model_sv": "Lönen kommer den tjugofemte.",
-   "zh": "工资25号发。"
+   "zh": "工资25号发。",
+   "en": "The pay comes on the twenty-fifth."
   },
   {
    "prompt_sv": "Kaffet och bullen kostar sextio kronor.",
    "model_sv": "Kaffet och bullen kostar sextio kronor.",
-   "zh": "咖啡和面包卷60克朗。"
+   "zh": "咖啡和面包卷60克朗。",
+   "en": "The coffee and the bun cost sixty kroner."
   },
   {
    "prompt_sv": "Jag betalar tvåhundra kronor med Swish.",
    "model_sv": "Jag betalar tvåhundra kronor med Swish.",
-   "zh": "我用Swish付200克朗。"
+   "zh": "我用Swish付200克朗。",
+   "en": "I pay two hundred kroner with Swish."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Boken kostar hundratjugo kronor.",
    "zh": "这本书120克朗。",
-   "end": 12.25
+   "end": 12.25,
+   "en": "The book costs one hundred and twenty kroner."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Ett kilo äpplen kostar tjugofem kronor.",
    "zh": "一公斤苹果25克朗。",
-   "end": 27.37
+   "end": 27.37,
+   "en": "A kilo of apples costs twenty-five kroner."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Hyran är fem tusen femhundra kronor.",
    "zh": "房租5500克朗。",
-   "end": 42.38
+   "end": 42.38,
+   "en": "The rent is five thousand five hundred kroner."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag sparar trehundra kronor varje månad.",
    "zh": "我每月存300克朗。",
-   "end": 57.42
+   "end": 57.42,
+   "en": "I save three hundred kroner every month."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Biljetten kostar sjuttiofem kronor.",
    "zh": "票75克朗。",
-   "end": 71.12
+   "end": 71.12,
+   "en": "The ticket costs seventy-five kroner."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Det blir nittio kronor totalt.",
    "zh": "一共90克朗。",
-   "end": 83.85
+   "end": 83.85,
+   "en": "It will be ninety kroner in total."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Skorna kostar fyrahundrafemtio kronor på rea.",
    "zh": "鞋子打折450克朗。",
-   "end": 100.09
+   "end": 100.09,
+   "en": "The shoes cost four hundred and fifty kroner on sale."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Lönen kommer den tjugofemte.",
    "zh": "工资25号发。",
-   "end": 112.26
+   "end": 112.26,
+   "en": "The pay comes on the twenty-fifth."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Kaffet och bullen kostar sextio kronor.",
    "zh": "咖啡和面包卷60克朗。",
-   "end": 126.9
+   "end": 126.9,
+   "en": "The coffee and the bun cost sixty kroner."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag betalar tvåhundra kronor med Swish.",
    "zh": "我用Swish付200克朗。",
-   "end": 141.15
+   "end": 141.15,
+   "en": "I pay two hundred kroner with Swish."
   }
  ]
 }

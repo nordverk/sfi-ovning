@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Ursäkta, jag tror att det är ett fel på mitt lönebesked.",
    "model_sv": "Vad är det som inte stämmer, tycker du?",
-   "zh": "抱歉，我觉得工资单有错。—你觉得哪里不对？"
+   "zh": "抱歉，我觉得工资单有错。—你觉得哪里不对？",
+   "en": "Sorry, I think there is an error on my pay slip. — What do you think is wrong?"
   },
   {
    "prompt_sv": "Jag arbetade två kvällar, men jag ser inget OB-tillägg.",
    "model_sv": "Du har rätt, det saknas. Vi rättar det till nästa lön.",
-   "zh": "我上了两个晚班，但没看到OB补贴。—你说得对，下月补上。"
+   "zh": "我上了两个晚班，但没看到OB补贴。—你说得对，下月补上。",
+   "en": "I worked two nights, but I don't see an OB supplement. — You are right, it is missing. We will correct it for the next paycheck."
   },
   {
    "prompt_sv": "Varför är skatten högre den här månaden?",
    "model_sv": "Eftersom du fick övertidsersättning blev skatten också högre.",
-   "zh": "为何这个月税更高？—因为有加班费，税也更高。"
+   "zh": "为何这个月税更高？—因为有加班费，税也更高。",
+   "en": "Why is the tax higher this month? — Since you received overtime pay, the tax was also higher."
   },
   {
    "prompt_sv": "När får jag semesterersättningen?",
    "model_sv": "Den betalas ut i juni, tillsammans med junilönen.",
-   "zh": "年假补贴何时发？—六月随工资一起发。"
+   "zh": "年假补贴何时发？—六月随工资一起发。",
+   "en": "When will I receive the holiday allowance? — It is paid out in June, together with the June salary."
   },
   {
    "prompt_sv": "Kan jag få lönebeskedet på papper i stället för digitalt?",
    "model_sv": "Ja, säg till lönekontoret så ändrar de det.",
-   "zh": "工资单能要纸质的吗？—可以，告诉工资办公室。"
+   "zh": "工资单能要纸质的吗？—可以，告诉工资办公室。",
+   "en": "Can I receive the salary statement on paper instead of digitally? — Yes, tell the payroll office and they will change it."
   },
   {
    "prompt_sv": "Hur mycket får jag i timmen egentligen?",
    "model_sv": "Din timlön är hundrafemtio kronor, det står högst upp på beskedet.",
-   "zh": "我时薪到底多少？—150克朗，写在工资单上方。"
+   "zh": "我时薪到底多少？—150克朗，写在工资单上方。",
+   "en": "How much do I actually get per hour? — Your hourly wage is one hundred and fifty kroner, it is stated at the top of the notice."
   },
   {
    "prompt_sv": "Jag var sjuk tre dagar. Varför fick jag mindre lön?",
    "model_sv": "Första sjukdagen är karensdag, då får man ingen lön.",
-   "zh": "我病了三天，为何工资少了？—第一天是等待日，无工资。"
+   "zh": "我病了三天，为何工资少了？—第一天是等待日，无工资。",
+   "en": "I was sick for three days. Why was I paid less? — The first sick day is a waiting day, then you don't get paid."
   },
   {
    "prompt_sv": "Vem kan hjälpa mig att förstå lönebeskedet?",
    "model_sv": "Jag kan gå igenom det med dig efter mötet i dag.",
-   "zh": "谁能帮我看懂工资单？—今天会后我陪你看。"
+   "zh": "谁能帮我看懂工资单？—今天会后我陪你看。",
+   "en": "Who can help me understand the pay statement? — I can go over it with you after the meeting today."
   },
   {
    "prompt_sv": "Får jag betalt för kursen jag gick förra veckan?",
    "model_sv": "Ja, utbildning på arbetstid betalas som vanlig lön.",
-   "zh": "上周培训有工资吗？—有，工作时间培训按正常工资。"
+   "zh": "上周培训有工资吗？—有，工作时间培训按正常工资。",
+   "en": "Will I get paid for the course I took last week? — Yes, training during working hours is paid as regular salary."
   },
   {
    "prompt_sv": "Tack, nu förstår jag bättre hur lönen räknas ut.",
    "model_sv": "Bra! Kom gärna igen om du undrar något mer.",
-   "zh": "谢谢，现在更懂工资怎么算了。—好，有疑问再来。"
+   "zh": "谢谢，现在更懂工资怎么算了。—好，有疑问再来。",
+   "en": "Thanks, now I understand better how the salary is calculated. — Great! Please come back if you have any further questions."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Vad är det som inte stämmer, tycker du?",
    "zh": "抱歉，我觉得工资单有错。—你觉得哪里不对？",
-   "end": 14.94
+   "end": 14.94,
+   "en": "Sorry, I think there is an error on my pay slip. — What do you think is wrong?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Du har rätt, det saknas. Vi rättar det till nästa lön.",
    "zh": "我上了两个晚班，但没看到OB补贴。—你说得对，下月补上。",
-   "end": 35.92
+   "end": 35.92,
+   "en": "I worked two nights, but I don't see an OB supplement. — You are right, it is missing. We will correct it for the next paycheck."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom du fick övertidsersättning blev skatten också högre.",
    "zh": "为何这个月税更高？—因为有加班费，税也更高。",
-   "end": 52.82
+   "end": 52.82,
+   "en": "Why is the tax higher this month? — Since you received overtime pay, the tax was also higher."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Den betalas ut i juni, tillsammans med junilönen.",
    "zh": "年假补贴何时发？—六月随工资一起发。",
-   "end": 67.86
+   "end": 67.86,
+   "en": "When will I receive the holiday allowance? — It is paid out in June, together with the June salary."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, säg till lönekontoret så ändrar de det.",
    "zh": "工资单能要纸质的吗？—可以，告诉工资办公室。",
-   "end": 86.43
+   "end": 86.43,
+   "en": "Can I receive the salary statement on paper instead of digitally? — Yes, tell the payroll office and they will change it."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Din timlön är hundrafemtio kronor, det står högst upp på beskedet.",
    "zh": "我时薪到底多少？—150克朗，写在工资单上方。",
-   "end": 102.78
+   "end": 102.78,
+   "en": "How much do I actually get per hour? — Your hourly wage is one hundred and fifty kroner, it is stated at the top of the notice."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Första sjukdagen är karensdag, då får man ingen lön.",
    "zh": "我病了三天，为何工资少了？—第一天是等待日，无工资。",
-   "end": 124.18
+   "end": 124.18,
+   "en": "I was sick for three days. Why was I paid less? — The first sick day is a waiting day, then you don't get paid."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag kan gå igenom det med dig efter mötet i dag.",
    "zh": "谁能帮我看懂工资单？—今天会后我陪你看。",
-   "end": 140.24
+   "end": 140.24,
+   "en": "Who can help me understand the pay statement? — I can go over it with you after the meeting today."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, utbildning på arbetstid betalas som vanlig lön.",
    "zh": "上周培训有工资吗？—有，工作时间培训按正常工资。",
-   "end": 157.02
+   "end": 157.02,
+   "en": "Will I get paid for the course I took last week? — Yes, training during working hours is paid as regular salary."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Bra! Kom gärna igen om du undrar något mer.",
    "zh": "谢谢，现在更懂工资怎么算了。—好，有疑问再来。",
-   "end": 175.99
+   "end": 175.99,
+   "en": "Thanks, now I understand better how the salary is calculated. — Great! Please come back if you have any further questions."
   }
  ]
 }

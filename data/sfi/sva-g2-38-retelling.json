@@ -11,52 +11,62 @@
   {
    "prompt_sv": "En ny bokklubb för ungdomar har blivit oväntat populär på stadens bibliotek. Varje torsdag träffas ett tjugotal deltagare för att diskutera romaner, dikter och serier.",
    "model_sv": "En bokklubb för unga har blivit populär och samlar ett tjugotal deltagare varje torsdag.",
-   "zh": "青少年读书俱乐部很受欢迎，每周四约二十人参加。"
+   "zh": "青少年读书俱乐部很受欢迎，每周四约二十人参加。",
+   "en": "A new book club for young people has become unexpectedly popular at the city's library. Every Thursday, around twenty participants meet to discuss novels, poems and comics."
   },
   {
    "prompt_sv": "Deltagarna väljer själva böckerna och turas om att leda samtalet utan att läraren styr. Det gör att även blyga ungdomar vågar säga vad de tycker om berättelserna.",
    "model_sv": "Ungdomarna väljer böcker och leder samtalen själva, vilket gör att även blyga vågar prata.",
-   "zh": "年轻人自己选书主持讨论，害羞者也敢发言。"
+   "zh": "年轻人自己选书主持讨论，害羞者也敢发言。",
+   "en": "The participants choose the books themselves and take turns leading the conversation without the teacher directing. This means that even shy young people dare to say what they think about the stories."
   },
   {
    "prompt_sv": "Bibliotekarien Alex startade klubben när många lånade böcker men saknade någon att prata med. Han ville skapa en plats utan betyg, prov eller krav på rätta svar.",
    "model_sv": "Alex startade klubben som en kravlös plats där unga kan prata om böcker utan betyg.",
-   "zh": "Alex 创办俱乐部，让年轻人在无评分压力下谈书。"
+   "zh": "Alex 创办俱乐部，让年轻人在无评分压力下谈书。",
+   "en": "The librarian Alex started the club when many people borrowed books but lacked someone to talk to. He wanted to create a place without grades, tests or requirements for correct answers."
   },
   {
    "prompt_sv": "Flera deltagare säger att de läser mer nu eftersom de vill hinna klart före nästa träff. Andra uppskattar gemenskapen och möjligheten att träffa nya vänner med samma intressen.",
    "model_sv": "Många läser mer inför träffarna, medan andra främst uppskattar gemenskapen och nya vänner.",
-   "zh": "许多人读得更多，另一些人主要喜欢交友和归属感。"
+   "zh": "许多人读得更多，另一些人主要喜欢交友和归属感。",
+   "en": "Several participants say they read more now because they want to finish before the next meeting. Others appreciate the community and the opportunity to meet new friends with similar interests."
   },
   {
    "prompt_sv": "Klubben har också börjat skriva korta texter som läses högt för gruppen varje månad. Några texter ska tryckas i en tidning och delas ut på skolorna i kommunen.",
    "model_sv": "Deltagarna skriver egna texter som ska tryckas i en tidning för kommunens skolor.",
-   "zh": "成员写自己的短文，将印成小报发给学校。"
+   "zh": "成员写自己的短文，将印成小报发给学校。",
+   "en": "The club has also started writing short texts that are read aloud to the group every month. Some texts are to be printed in a newspaper and distributed to schools in the municipality."
   },
   {
    "prompt_sv": "Föräldrar har hört av sig och frågat om grupper kan startas för yngre barn. Biblioteket undersöker om personalen räcker till eller om volontärer kan hjälpa till på kvällarna.",
    "model_sv": "Föräldrar vill ha grupper för yngre barn, och biblioteket undersöker personal och volontärer.",
-   "zh": "家长希望有更小孩子的组，图书馆在看人手和志愿者。"
+   "zh": "家长希望有更小孩子的组，图书馆在看人手和志愿者。",
+   "en": "Parents have reached out and asked if groups can be started for younger children. The library is investigating whether the staff is sufficient or whether volunteers can help in the evenings."
   },
   {
    "prompt_sv": "En lärare menar att bokklubben visar att ungdomar läser, bara formatet känns meningsfullt och socialt. Hon vill använda idén i klassrummet genom att låta eleverna välja texter oftare.",
    "model_sv": "En lärare menar att unga läser när formatet är socialt och vill pröva idén i klassrummet.",
-   "zh": "一位老师认为形式社交化时年轻人爱读，想在课堂尝试。"
+   "zh": "一位老师认为形式社交化时年轻人爱读，想在课堂尝试。",
+   "en": "A teacher believes that the book club shows that young people read, only the format feels meaningful and social. She wants to use the idea in the classroom by having students choose texts more often."
   },
   {
    "prompt_sv": "Samtidigt varnar forskare för att läsförståelsen generellt minskar bland elever i flera länder. Därför ses initiativ som bokklubben som viktiga komplement till skolans undervisning i språk och litteratur.",
    "model_sv": "Forskare varnar för minskande läsförståelse, så bokklubben ses som ett viktigt komplement till skolan.",
-   "zh": "研究者警告阅读理解下降，读书俱乐部是学校的重要补充。"
+   "zh": "研究者警告阅读理解下降，读书俱乐部是学校的重要补充。",
+   "en": "At the same time, researchers warn that reading comprehension is generally declining among students in several countries. Therefore, initiatives such as the book club are seen as important complements to the school's teaching of language and literature."
   },
   {
    "prompt_sv": "Nästa månad ska klubben besöka en författare och ställa frågor om hur en roman blir till. Deltagarna förbereder frågorna tillsammans och hoppas få råd om sitt eget skrivande.",
    "model_sv": "Klubben ska besöka en författare nästa månad och förbereder frågor om skrivande tillsammans.",
-   "zh": "下月俱乐部拜访作家，一起准备关于写作的问题。"
+   "zh": "下月俱乐部拜访作家，一起准备关于写作的问题。",
+   "en": "Next month, the club will visit an author and ask questions about how a novel is made. Participants prepare the questions together and hope to get advice on their own writing."
   },
   {
    "prompt_sv": "Alex hoppas att verksamheten kan fortsätta även under sommaren med läsning utomhus i parken. Intresset är så stort att biblioteket redan har skapat en väntelista för nya medlemmar.",
    "model_sv": "Alex vill fortsätta utomhus i sommar, och biblioteket har redan en väntelista för nya medlemmar.",
-   "zh": "Alex 想夏天在公园继续，图书馆已有候补名单。"
+   "zh": "Alex 想夏天在公园继续，图书馆已有候补名单。",
+   "en": "Alex hopes that the activity can continue even during the summer with reading outdoors in the park. The interest is so great that the library has already created a waiting list for new members."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "En bokklubb för unga har blivit populär och samlar ett tjugotal deltagare varje torsdag.",
    "zh": "青少年读书俱乐部很受欢迎，每周四约二十人参加。",
-   "end": 43.88
+   "end": 43.88,
+   "en": "A new book club for young people has become unexpectedly popular at the city's library. Every Thursday, around twenty participants meet to discuss novels, poems and comics."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Ungdomarna väljer böcker och leder samtalen själva, vilket gör att även blyga vågar prata.",
    "zh": "年轻人自己选书主持讨论，害羞者也敢发言。",
-   "end": 89.08
+   "end": 89.08,
+   "en": "The participants choose the books themselves and take turns leading the conversation without the teacher directing. This means that even shy young people dare to say what they think about the stories."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex startade klubben som en kravlös plats där unga kan prata om böcker utan betyg.",
    "zh": "Alex 创办俱乐部，让年轻人在无评分压力下谈书。",
-   "end": 133.81
+   "end": 133.81,
+   "en": "The librarian Alex started the club when many people borrowed books but lacked someone to talk to. He wanted to create a place without grades, tests or requirements for correct answers."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Många läser mer inför träffarna, medan andra främst uppskattar gemenskapen och nya vänner.",
    "zh": "许多人读得更多，另一些人主要喜欢交友和归属感。",
-   "end": 179.44
+   "end": 179.44,
+   "en": "Several participants say they read more now because they want to finish before the next meeting. Others appreciate the community and the opportunity to meet new friends with similar interests."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Deltagarna skriver egna texter som ska tryckas i en tidning för kommunens skolor.",
    "zh": "成员写自己的短文，将印成小报发给学校。",
-   "end": 223.93
+   "end": 223.93,
+   "en": "The club has also started writing short texts that are read aloud to the group every month. Some texts are to be printed in a newspaper and distributed to schools in the municipality."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Föräldrar vill ha grupper för yngre barn, och biblioteket undersöker personal och volontärer.",
    "zh": "家长希望有更小孩子的组，图书馆在看人手和志愿者。",
-   "end": 269.41
+   "end": 269.41,
+   "en": "Parents have reached out and asked if groups can be started for younger children. The library is investigating whether the staff is sufficient or whether volunteers can help in the evenings."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "En lärare menar att unga läser när formatet är socialt och vill pröva idén i klassrummet.",
    "zh": "一位老师认为形式社交化时年轻人爱读，想在课堂尝试。",
-   "end": 315.71
+   "end": 315.71,
+   "en": "A teacher believes that the book club shows that young people read, only the format feels meaningful and social. She wants to use the idea in the classroom by having students choose texts more often."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Forskare varnar för minskande läsförståelse, så bokklubben ses som ett viktigt komplement till skolan.",
    "zh": "研究者警告阅读理解下降，读书俱乐部是学校的重要补充。",
-   "end": 363.66
+   "end": 363.66,
+   "en": "At the same time, researchers warn that reading comprehension is generally declining among students in several countries. Therefore, initiatives such as the book club are seen as important complements to the school's teaching of language and literature."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Klubben ska besöka en författare nästa månad och förbereder frågor om skrivande tillsammans.",
    "zh": "下月俱乐部拜访作家，一起准备关于写作的问题。",
-   "end": 408.52
+   "end": 408.52,
+   "en": "Next month, the club will visit an author and ask questions about how a novel is made. Participants prepare the questions together and hope to get advice on their own writing."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex vill fortsätta utomhus i sommar, och biblioteket har redan en väntelista för nya medlemmar.",
    "zh": "Alex 想夏天在公园继续，图书馆已有候补名单。",
-   "end": 455.46
+   "end": 455.46,
+   "en": "Alex hopes that the activity can continue even during the summer with reading outdoors in the park. The interest is so great that the library has already created a waiting list for new members."
   }
  ]
 }

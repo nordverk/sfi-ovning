@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej, jag heter Chen. Det är min första dag här.",
    "model_sv": "Hej Chen, välkommen! Jag är din chef, Maria.",
-   "zh": "你好，我叫陈。今天是我第一天来。—你好陈，欢迎！我是你的老板玛丽亚。"
+   "zh": "你好，我叫陈。今天是我第一天来。—你好陈，欢迎！我是你的老板玛丽亚。",
+   "en": "Hello, my name is Chen. It's my first day here. — Hi Chen, welcome! I'm your boss, Maria."
   },
   {
    "prompt_sv": "Tack! Var ska jag hänga min jacka?",
    "model_sv": "Där borta finns ett skåp till dig. Här är nyckeln.",
-   "zh": "谢谢！外套挂哪里？—那边有你的柜子。这是钥匙。"
+   "zh": "谢谢！外套挂哪里？—那边有你的柜子。这是钥匙。",
+   "en": "Thank you! Where should I hang my jacket? — There is a locker for you over there. Here's the key."
   },
   {
    "prompt_sv": "Vad ska jag göra i dag?",
    "model_sv": "Du ska jobba med Johan. Han visar dig allt.",
-   "zh": "我今天做什么？—你和约翰一起工作。他教你一切。"
+   "zh": "我今天做什么？—你和约翰一起工作。他教你一切。",
+   "en": "What should I do today? — You will work with Johan. He shows you everything."
   },
   {
    "prompt_sv": "Hej Johan! Jag är ny här.",
    "model_sv": "Hej! Kom, jag visar dig köket och toaletten först.",
-   "zh": "你好约翰！我是新来的。—你好！来，我先带你看厨房和厕所。"
+   "zh": "你好约翰！我是新来的。—你好！来，我先带你看厨房和厕所。",
+   "en": "Hi John! I'm new here. — Hello! Come, I'll show you the kitchen and toilet first."
   },
   {
    "prompt_sv": "När är lunch och rast?",
    "model_sv": "Lunch är klockan tolv. Vi har rast klockan tio.",
-   "zh": "午饭和休息是什么时候？—12点午饭，10点休息。"
+   "zh": "午饭和休息是什么时候？—12点午饭，10点休息。",
+   "en": "When is lunch and recess? — Lunch is at twelve o'clock. We have a break at ten o'clock."
   },
   {
    "prompt_sv": "Ska jag ha särskilda kläder på jobbet?",
    "model_sv": "Ja, här är arbetskläder. Du byter om i omklädningsrummet.",
-   "zh": "上班要穿特别的衣服吗？—要，这是工作服。在更衣室换。"
+   "zh": "上班要穿特别的衣服吗？—要，这是工作服。在更衣室换。",
+   "en": "Should I wear special clothes at work? — Yes, here are work clothes. You change in the changing room."
   },
   {
    "prompt_sv": "Jag förstår inte allt. Kan du prata långsamt?",
    "model_sv": "Självklart. Fråga mig om du inte förstår.",
-   "zh": "我不全懂。能慢慢说吗？—当然。不懂就问我。"
+   "zh": "我不全懂。能慢慢说吗？—当然。不懂就问我。",
+   "en": "I don't understand everything. Can you speak slowly? — Of course. Ask me if you don't understand."
   },
   {
    "prompt_sv": "När slutar vi i dag?",
    "model_sv": "Vi slutar klockan sjutton i dag.",
-   "zh": "我们今天几点下班？—今天17点下班。"
+   "zh": "我们今天几点下班？—今天17点下班。",
+   "en": "What time do we finish today? — We finish at 5pm today."
   },
   {
    "prompt_sv": "Tack för i dag! Det var trevligt.",
    "model_sv": "Tack själv! Vi ses i morgon klockan åtta.",
-   "zh": "谢谢今天！很愉快。—也谢谢你！明天8点见。"
+   "zh": "谢谢今天！很愉快。—也谢谢你！明天8点见。",
+   "en": "Thanks for today! It was nice. — Thanks yourself! See you tomorrow at eight o'clock."
   },
   {
    "prompt_sv": "Hej då! Jag kommer i tid i morgon.",
    "model_sv": "Bra. Hej då, Chen!",
-   "zh": "再见！我明天准时来。—好。再见，陈！"
+   "zh": "再见！我明天准时来。—好。再见，陈！",
+   "en": "Bye then! I will be on time tomorrow. — Good. Bye, Chen!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej Chen, välkommen! Jag är din chef, Maria.",
    "zh": "你好，我叫陈。今天是我第一天来。—你好陈，欢迎！我是你的老板玛丽亚。",
-   "end": 20.44
+   "end": 20.44,
+   "en": "Hello, my name is Chen. It's my first day here. — Hi Chen, welcome! I'm your boss, Maria."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Där borta finns ett skåp till dig. Här är nyckeln.",
    "zh": "谢谢！外套挂哪里？—那边有你的柜子。这是钥匙。",
-   "end": 39.5
+   "end": 39.5,
+   "en": "Thank you! Where should I hang my jacket? — There is a locker for you over there. Here's the key."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Du ska jobba med Johan. Han visar dig allt.",
    "zh": "我今天做什么？—你和约翰一起工作。他教你一切。",
-   "end": 53.21
+   "end": 53.21,
+   "en": "What should I do today? — You will work with Johan. He shows you everything."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej! Kom, jag visar dig köket och toaletten först.",
    "zh": "你好约翰！我是新来的。—你好！来，我先带你看厨房和厕所。",
-   "end": 72.49
+   "end": 72.49,
+   "en": "Hi John! I'm new here. — Hello! Come, I'll show you the kitchen and toilet first."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Lunch är klockan tolv. Vi har rast klockan tio.",
    "zh": "午饭和休息是什么时候？—12点午饭，10点休息。",
-   "end": 87.7
+   "end": 87.7,
+   "en": "When is lunch and recess? — Lunch is at twelve o'clock. We have a break at ten o'clock."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, här är arbetskläder. Du byter om i omklädningsrummet.",
    "zh": "上班要穿特别的衣服吗？—要，这是工作服。在更衣室换。",
-   "end": 105.84
+   "end": 105.84,
+   "en": "Should I wear special clothes at work? — Yes, here are work clothes. You change in the changing room."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Självklart. Fråga mig om du inte förstår.",
    "zh": "我不全懂。能慢慢说吗？—当然。不懂就问我。",
-   "end": 126.99
+   "end": 126.99,
+   "en": "I don't understand everything. Can you speak slowly? — Of course. Ask me if you don't understand."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi slutar klockan sjutton i dag.",
    "zh": "我们今天几点下班？—今天17点下班。",
-   "end": 139.62
+   "end": 139.62,
+   "en": "What time do we finish today? — We finish at 5pm today."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack själv! Vi ses i morgon klockan åtta.",
    "zh": "谢谢今天！很愉快。—也谢谢你！明天8点见。",
-   "end": 158.81
+   "end": 158.81,
+   "en": "Thanks for today! It was nice. — Thanks yourself! See you tomorrow at eight o'clock."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Bra. Hej då, Chen!",
    "zh": "再见！我明天准时来。—好。再见，陈！",
-   "end": 177.14
+   "end": 177.14,
+   "en": "Bye then! I will be on time tomorrow. — Good. Bye, Chen!"
   }
  ]
 }

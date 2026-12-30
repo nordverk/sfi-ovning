@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Ett exempel som visar betydelsen av gröna parker i centrum kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
    "model_sv": "Ett exempel som visar betydelsen av gröna parker i centrum kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
-   "zh": "今天我将介绍中心绿地公园，并说明它为何对我和许多人重要。"
+   "zh": "今天我将介绍中心绿地公园，并说明它为何对我和许多人重要。",
+   "en": "An example that shows the importance of green parks in the center comes from an ordinary day, when a small choice made a big difference for many."
   },
   {
    "prompt_sv": "Samtidigt måste vi komma ihåg att cykelvägar för alla inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
    "model_sv": "Samtidigt måste vi komma ihåg att cykelvägar för alla inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
-   "zh": "想到全民自行车道时，我意识到日常小改变对未来和社区意义重大。"
+   "zh": "想到全民自行车道时，我意识到日常小改变对未来和社区意义重大。",
+   "en": "At the same time, we must remember that cycle paths for everyone do not look the same everywhere, but are shaped by place, culture and people's conditions."
   },
   {
    "prompt_sv": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om bussar som drivs av el i framtiden.",
    "model_sv": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om bussar som drivs av el i framtiden.",
-   "zh": "首先我用简单例子描述电动公交，让听众能跟上演讲。"
+   "zh": "首先我用简单例子描述电动公交，让听众能跟上演讲。",
+   "en": "Therefore, it is wise to listen to different voices before deciding what we think about buses powered by electricity in the future."
   },
   {
    "prompt_sv": "När jag förberedde den här presentationen om hus med solceller upptäckte jag fakta som överraskade mig och väckte nya frågor att fundera över.",
    "model_sv": "När jag förberedde den här presentationen om hus med solceller upptäckte jag fakta som överraskade mig och väckte nya frågor att fundera över.",
-   "zh": "我选择太阳能房屋的重要原因是它影响我们的选择、习惯和关系。"
+   "zh": "我选择太阳能房屋的重要原因是它影响我们的选择、习惯和关系。",
+   "en": "While preparing this presentation on houses with solar cells, I discovered facts that surprised me and raised new questions to ponder."
   },
   {
    "prompt_sv": "För många människor handlar återvinning nära hemmet om trygghet och hopp, medan andra främst tänker på kostnader, tid och praktiska problem i vardagen.",
    "model_sv": "För många människor handlar återvinning nära hemmet om trygghet och hopp, medan andra främst tänker på kostnader, tid och praktiska problem i vardagen.",
-   "zh": "仔细看家附近回收，会看到需要知识、耐心与合作的机会和挑战。"
+   "zh": "仔细看家附近回收，会看到需要知识、耐心与合作的机会和挑战。",
+   "en": "For many people, recycling close to home is about safety and hope, while others mainly think about costs, time and practical problems in everyday life."
   },
   {
    "prompt_sv": "Om vi arbetar tillsammans med torg där människor möts kan vi skapa lösningar som är både hållbara och rättvisa för barn, vuxna och äldre.",
    "model_sv": "Om vi arbetar tillsammans med torg där människor möts kan vi skapa lösningar som är både hållbara och rättvisa för barn, vuxna och äldre.",
-   "zh": "日常生活中我多方面感受到人们相聚广场，尤其与不同背景的人相遇时。"
+   "zh": "日常生活中我多方面感受到人们相聚广场，尤其与不同背景的人相遇时。",
+   "en": "If we work together with squares where people meet, we can create solutions that are both sustainable and fair for children, adults and the elderly."
   },
   {
    "prompt_sv": "Jag tror att framtiden för träd längs gatorna beror på vår vilja att lära oss, samarbeta och våga pröva nya idéer tillsammans.",
    "model_sv": "Jag tror att framtiden för träd längs gatorna beror på vår vilja att lära oss, samarbeta och våga pröva nya idéer tillsammans.",
-   "zh": "此外街道树木能教会我们责任，因为决定常影响他人。"
+   "zh": "此外街道树木能教会我们责任，因为决定常影响他人。",
+   "en": "I believe that the future of street trees depends on our willingness to learn, collaborate and dare to try new ideas together."
   },
   {
    "prompt_sv": "En annan viktig punkt är att vatten i stadsmiljön kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
    "model_sv": "En annan viktig punkt är att vatten i stadsmiljön kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
-   "zh": "一个普通日子的例子说明城市水体的重要性，小选择带来大不同。"
+   "zh": "一个普通日子的例子说明城市水体的重要性，小选择带来大不同。",
+   "en": "Another important point is that water in the urban environment requires long-term thinking, as quick decisions sometimes create problems that are difficult to solve later."
   },
   {
    "prompt_sv": "Genom att förstå trygga vägar för barn bättre kan vi fatta klokare beslut hemma, på arbetet och i de samhällen där vi lever tillsammans.",
    "model_sv": "Genom att förstå trygga vägar för barn bättre kan vi fatta klokare beslut hemma, på arbetet och i de samhällen där vi lever tillsammans.",
-   "zh": "同时要记住儿童安全道路各地不同，受地点、文化和条件影响。"
+   "zh": "同时要记住儿童安全道路各地不同，受地点、文化和条件影响。",
+   "en": "By better understanding safe routes for children, we can make wiser decisions at home, at work and in the communities where we live together."
   },
   {
    "prompt_sv": "I slutet av min presentation vill jag sammanfatta varför framtidens bostäder i staden förtjänar vår uppmärksamhet och hur vi kan gå vidare med frågan.",
    "model_sv": "I slutet av min presentation vill jag sammanfatta varför framtidens bostäder i staden förtjänar vår uppmärksamhet och hur vi kan gå vidare med frågan.",
-   "zh": "因此在决定对城市未来住房的看法前，应倾听不同声音。"
+   "zh": "因此在决定对城市未来住房的看法前，应倾听不同声音。",
+   "en": "At the end of my presentation, I want to summarize why the housing of the future in the city deserves our attention and how we can move forward with the issue."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Ett exempel som visar betydelsen av gröna parker i centrum kommer från en vanlig dag, då ett litet val gjorde stor skillnad för många.",
    "zh": "今天我将介绍中心绿地公园，并说明它为何对我和许多人重要。",
-   "end": 26.05
+   "end": 26.05,
+   "en": "An example that shows the importance of green parks in the center comes from an ordinary day, when a small choice made a big difference for many."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Samtidigt måste vi komma ihåg att cykelvägar för alla inte ser likadant ut överallt, utan formas av plats, kultur och människors förutsättningar.",
    "zh": "想到全民自行车道时，我意识到日常小改变对未来和社区意义重大。",
-   "end": 58.79
+   "end": 58.79,
+   "en": "At the same time, we must remember that cycle paths for everyone do not look the same everywhere, but are shaped by place, culture and people's conditions."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför är det klokt att lyssna på olika röster innan vi bestämmer oss för vad vi tycker om bussar som drivs av el i framtiden.",
    "zh": "首先我用简单例子描述电动公交，让听众能跟上演讲。",
-   "end": 84.18
+   "end": 84.18,
+   "en": "Therefore, it is wise to listen to different voices before deciding what we think about buses powered by electricity in the future."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "När jag förberedde den här presentationen om hus med solceller upptäckte jag fakta som överraskade mig och väckte nya frågor att fundera över.",
    "zh": "我选择太阳能房屋的重要原因是它影响我们的选择、习惯和关系。",
-   "end": 112.01
+   "end": 112.01,
+   "en": "While preparing this presentation on houses with solar cells, I discovered facts that surprised me and raised new questions to ponder."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "För många människor handlar återvinning nära hemmet om trygghet och hopp, medan andra främst tänker på kostnader, tid och praktiska problem i vardagen.",
    "zh": "仔细看家附近回收，会看到需要知识、耐心与合作的机会和挑战。",
-   "end": 143.77
+   "end": 143.77,
+   "en": "For many people, recycling close to home is about safety and hope, while others mainly think about costs, time and practical problems in everyday life."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Om vi arbetar tillsammans med torg där människor möts kan vi skapa lösningar som är både hållbara och rättvisa för barn, vuxna och äldre.",
    "zh": "日常生活中我多方面感受到人们相聚广场，尤其与不同背景的人相遇时。",
-   "end": 173.11
+   "end": 173.11,
+   "en": "If we work together with squares where people meet, we can create solutions that are both sustainable and fair for children, adults and the elderly."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tror att framtiden för träd längs gatorna beror på vår vilja att lära oss, samarbeta och våga pröva nya idéer tillsammans.",
    "zh": "此外街道树木能教会我们责任，因为决定常影响他人。",
-   "end": 200.95
+   "end": 200.95,
+   "en": "I believe that the future of street trees depends on our willingness to learn, collaborate and dare to try new ideas together."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "En annan viktig punkt är att vatten i stadsmiljön kräver långsiktigt tänkande, eftersom snabba beslut ibland skapar problem som blir svåra att lösa senare.",
    "zh": "一个普通日子的例子说明城市水体的重要性，小选择带来大不同。",
-   "end": 233.52
+   "end": 233.52,
+   "en": "Another important point is that water in the urban environment requires long-term thinking, as quick decisions sometimes create problems that are difficult to solve later."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Genom att förstå trygga vägar för barn bättre kan vi fatta klokare beslut hemma, på arbetet och i de samhällen där vi lever tillsammans.",
    "zh": "同时要记住儿童安全道路各地不同，受地点、文化和条件影响。",
-   "end": 262.11
+   "end": 262.11,
+   "en": "By better understanding safe routes for children, we can make wiser decisions at home, at work and in the communities where we live together."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "I slutet av min presentation vill jag sammanfatta varför framtidens bostäder i staden förtjänar vår uppmärksamhet och hur vi kan gå vidare med frågan.",
    "zh": "因此在决定对城市未来住房的看法前，应倾听不同声音。",
-   "end": 292.14
+   "end": 292.14,
+   "en": "At the end of my presentation, I want to summarize why the housing of the future in the city deserves our attention and how we can move forward with the issue."
   }
  ]
 }

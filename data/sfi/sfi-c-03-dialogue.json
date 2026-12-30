@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hur många är ni i familjen?",
    "model_sv": "Vi är fyra personer i familjen.",
-   "zh": "你们家几口人？—我们家四口人。"
+   "zh": "你们家几口人？—我们家四口人。",
+   "en": "How many are you in the family? — We are four people in the family."
   },
   {
    "prompt_sv": "Har du barn?",
    "model_sv": "Ja, jag har en son och en dotter.",
-   "zh": "你有孩子吗？—有，我有一个儿子和一个女儿。"
+   "zh": "你有孩子吗？—有，我有一个儿子和一个女儿。",
+   "en": "Do you have children? — Yes, I have a son and a daughter."
   },
   {
    "prompt_sv": "Hur gamla är dina barn?",
    "model_sv": "Min son är tio år och min dotter är sju år.",
-   "zh": "你的孩子多大？—儿子十岁，女儿七岁。"
+   "zh": "你的孩子多大？—儿子十岁，女儿七岁。",
+   "en": "How old are your children? — My son is ten years old and my daughter is seven years old."
   },
   {
    "prompt_sv": "Var bor dina föräldrar?",
    "model_sv": "Mina föräldrar bor i Kina.",
-   "zh": "你父母住哪里？—我父母住在中国。"
+   "zh": "你父母住哪里？—我父母住在中国。",
+   "en": "Where do your parents live? — My parents live in China."
   },
   {
    "prompt_sv": "Har du syskon?",
    "model_sv": "Ja, jag har en storasyster.",
-   "zh": "你有兄弟姐妹吗？—有，我有一个姐姐。"
+   "zh": "你有兄弟姐妹吗？—有，我有一个姐姐。",
+   "en": "Do you have siblings? — Yes, I have an older sister."
   },
   {
    "prompt_sv": "Vad gör din man?",
    "model_sv": "Han arbetar i en affär.",
-   "zh": "你丈夫做什么？—他在商店工作。"
+   "zh": "你丈夫做什么？—他在商店工作。",
+   "en": "What does your husband do? — He works in a shop."
   },
   {
    "prompt_sv": "Går dina barn i skolan?",
    "model_sv": "Ja, de går i skolan nära hemmet.",
-   "zh": "你的孩子上学吗？—上，在家附近的学校。"
+   "zh": "你的孩子上学吗？—上，在家附近的学校。",
+   "en": "Do your children go to school? — Yes, they go to school near home."
   },
   {
    "prompt_sv": "Pratar ni svenska hemma?",
    "model_sv": "Vi pratar kinesiska hemma, men barnen pratar svenska i skolan.",
-   "zh": "你们在家说瑞典语吗？—在家说中文，孩子在学校说瑞典语。"
+   "zh": "你们在家说瑞典语吗？—在家说中文，孩子在学校说瑞典语。",
+   "en": "Do you speak Swedish at home? — We speak Chinese at home, but the children speak Swedish at school."
   },
   {
    "prompt_sv": "Ringer du dina föräldrar ofta?",
    "model_sv": "Ja, jag ringer dem varje söndag.",
-   "zh": "你常给父母打电话吗？—常，我每周日给他们打。"
+   "zh": "你常给父母打电话吗？—常，我每周日给他们打。",
+   "en": "Do you call your parents often? — Yes, I call them every Sunday."
   },
   {
    "prompt_sv": "Vad gör ni tillsammans på helgen?",
    "model_sv": "Vi äter tillsammans och går ut och leker.",
-   "zh": "周末你们一起做什么？—我们一起吃饭，出去玩。"
+   "zh": "周末你们一起做什么？—我们一起吃饭，出去玩。",
+   "en": "What do you do together at the weekend? — We eat together and go out to play."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi är fyra personer i familjen.",
    "zh": "你们家几口人？—我们家四口人。",
-   "end": 11.5
+   "end": 11.5,
+   "en": "How many are you in the family? — We are four people in the family."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag har en son och en dotter.",
    "zh": "你有孩子吗？—有，我有一个儿子和一个女儿。",
-   "end": 22.5
+   "end": 22.5,
+   "en": "Do you have children? — Yes, I have a son and a daughter."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Min son är tio år och min dotter är sju år.",
    "zh": "你的孩子多大？—儿子十岁，女儿七岁。",
-   "end": 35.8
+   "end": 35.8,
+   "en": "How old are your children? — My son is ten years old and my daughter is seven years old."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Mina föräldrar bor i Kina.",
    "zh": "你父母住哪里？—我父母住在中国。",
-   "end": 47.93
+   "end": 47.93,
+   "en": "Where do your parents live? — My parents live in China."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag har en storasyster.",
    "zh": "你有兄弟姐妹吗？—有，我有一个姐姐。",
-   "end": 59.04
+   "end": 59.04,
+   "en": "Do you have siblings? — Yes, I have an older sister."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Han arbetar i en affär.",
    "zh": "你丈夫做什么？—他在商店工作。",
-   "end": 70.18
+   "end": 70.18,
+   "en": "What does your husband do? — He works in a shop."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, de går i skolan nära hemmet.",
    "zh": "你的孩子上学吗？—上，在家附近的学校。",
-   "end": 83.06
+   "end": 83.06,
+   "en": "Do your children go to school? — Yes, they go to school near home."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi pratar kinesiska hemma, men barnen pratar svenska i skolan.",
    "zh": "你们在家说瑞典语吗？—在家说中文，孩子在学校说瑞典语。",
-   "end": 97.38
+   "end": 97.38,
+   "en": "Do you speak Swedish at home? — We speak Chinese at home, but the children speak Swedish at school."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag ringer dem varje söndag.",
    "zh": "你常给父母打电话吗？—常，我每周日给他们打。",
-   "end": 110.86
+   "end": 110.86,
+   "en": "Do you call your parents often? — Yes, I call them every Sunday."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi äter tillsammans och går ut och leker.",
    "zh": "周末你们一起做什么？—我们一起吃饭，出去玩。",
-   "end": 124.54
+   "end": 124.54,
+   "en": "What do you do together at the weekend? — We eat together and go out to play."
   }
  ]
 }

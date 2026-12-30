@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.83,"end":14.63,"orig_text":"Den senaste tiden har jag känt mig stressad och sovit dåligt.","answer_text":"Den senaste tiden har jag känt mig stressad och sovit dåligt.","zh":"最近我感到压力大，睡不好。","speaker":"prompt","direction":"sv->sv"},{"start":16.13,"answer_start":25.76,"end":30.39,"orig_text":"Det är viktigt att prata med någon när man mår psykiskt dåligt.","answer_text":"Det är viktigt att prata med någon när man mår psykiskt dåligt.","zh":"心理状态不好时和人聊聊很重要。","speaker":"prompt","direction":"sv->sv"},{"start":31.89,"answer_start":42.52,"end":47.64,"orig_text":"Jag försöker ta en promenad varje dag, eftersom det hjälper mot stress.","answer_text":"Jag försöker ta en promenad varje dag, eftersom det hjälper mot stress.","zh":"我尽量每天散步，因为有助于缓解压力。","speaker":"prompt","direction":"sv->sv"},{"start":49.14,"answer_start":59.07,"end":64.18,"orig_text":"På vårdcentralen kan man få hjälp av en kurator eller psykolog.","answer_text":"På vårdcentralen kan man få hjälp av en kurator eller psykolog.","zh":"在诊所可以得到社工或心理医生的帮助。","speaker":"prompt","direction":"sv->sv"},{"start":65.68,"answer_start":76.36,"end":81.76,"orig_text":"Ibland behöver man säga nej till extra arbete för att orka med vardagen.","answer_text":"Ibland behöver man säga nej till extra arbete för att orka med vardagen.","zh":"有时需要拒绝额外工作，才能应付日常。","speaker":"prompt","direction":"sv->sv"},{"start":83.26,"answer_start":92.69,"end":97.44,"orig_text":"Att träffa vänner och familj gör att jag känner mig mindre ensam.","answer_text":"Att träffa vänner och familj gör att jag känner mig mindre ensam.","zh":"见朋友家人让我不那么孤单。","speaker":"prompt","direction":"sv->sv"},{"start":98.94,"answer_start":108.47,"end":113.15,"orig_text":"Jag har börjat lägga bort mobilen en timme innan jag ska sova.","answer_text":"Jag har börjat lägga bort mobilen en timme innan jag ska sova.","zh":"我开始睡前一小时放下手机。","speaker":"prompt","direction":"sv->sv"},{"start":114.65,"answer_start":128.05,"end":135.06,"orig_text":"Om man har svåra tankar ska man söka hjälp direkt, till exempel via 1177.","answer_text":"Om man har svåra tankar ska man söka hjälp direkt, till exempel via 1177.","zh":"如果有严重负面想法要立即求助，比如打1177。","speaker":"prompt","direction":"sv->sv"},{"start":136.56,"answer_start":146.74,"end":152.0,"orig_text":"Min chef förstod när jag berättade att jag behövde en lugnare period.","answer_text":"Min chef förstod när jag berättade att jag behövde en lugnare period.","zh":"我告诉老板需要一段平静期，他表示理解。","speaker":"prompt","direction":"sv->sv"},{"start":153.5,"answer_start":163.93,"end":169.12,"orig_text":"Nu mår jag bättre, även om jag fortfarande tar en dag i taget.","answer_text":"Nu mår jag bättre, även om jag fortfarande tar en dag i taget.","zh":"现在我好多了，虽然仍是一天一天来。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-41-shadowing",
+ "episode": 41,
+ "mode": "shadowing",
+ "title_zh": "跟读：心理健康与压力",
+ "title_sv": "Psykisk hälsa och stress",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-41-shadowing.mp3",
+ "duration": 171.08,
+ "turns": [
+  {
+   "prompt_sv": "Den senaste tiden har jag känt mig stressad och sovit dåligt.",
+   "model_sv": "Den senaste tiden har jag känt mig stressad och sovit dåligt.",
+   "zh": "最近我感到压力大，睡不好。",
+   "en": "Lately I've been feeling stressed and sleeping poorly."
+  },
+  {
+   "prompt_sv": "Det är viktigt att prata med någon när man mår psykiskt dåligt.",
+   "model_sv": "Det är viktigt att prata med någon när man mår psykiskt dåligt.",
+   "zh": "心理状态不好时和人聊聊很重要。",
+   "en": "It is important to talk to someone when you feel mentally ill."
+  },
+  {
+   "prompt_sv": "Jag försöker ta en promenad varje dag, eftersom det hjälper mot stress.",
+   "model_sv": "Jag försöker ta en promenad varje dag, eftersom det hjälper mot stress.",
+   "zh": "我尽量每天散步，因为有助于缓解压力。",
+   "en": "I try to take a walk every day, as it helps with stress."
+  },
+  {
+   "prompt_sv": "På vårdcentralen kan man få hjälp av en kurator eller psykolog.",
+   "model_sv": "På vårdcentralen kan man få hjälp av en kurator eller psykolog.",
+   "zh": "在诊所可以得到社工或心理医生的帮助。",
+   "en": "At the health center you can get help from a counselor or psychologist."
+  },
+  {
+   "prompt_sv": "Ibland behöver man säga nej till extra arbete för att orka med vardagen.",
+   "model_sv": "Ibland behöver man säga nej till extra arbete för att orka med vardagen.",
+   "zh": "有时需要拒绝额外工作，才能应付日常。",
+   "en": "Sometimes you have to say no to extra work in order to cope with everyday life."
+  },
+  {
+   "prompt_sv": "Att träffa vänner och familj gör att jag känner mig mindre ensam.",
+   "model_sv": "Att träffa vänner och familj gör att jag känner mig mindre ensam.",
+   "zh": "见朋友家人让我不那么孤单。",
+   "en": "Meeting friends and family makes me feel less alone."
+  },
+  {
+   "prompt_sv": "Jag har börjat lägga bort mobilen en timme innan jag ska sova.",
+   "model_sv": "Jag har börjat lägga bort mobilen en timme innan jag ska sova.",
+   "zh": "我开始睡前一小时放下手机。",
+   "en": "I've started putting my phone away an hour before I go to sleep."
+  },
+  {
+   "prompt_sv": "Om man har svåra tankar ska man söka hjälp direkt, till exempel via 1177.",
+   "model_sv": "Om man har svåra tankar ska man söka hjälp direkt, till exempel via 1177.",
+   "zh": "如果有严重负面想法要立即求助，比如打1177。",
+   "en": "If you have difficult thoughts, you should seek help immediately, for example via 1177."
+  },
+  {
+   "prompt_sv": "Min chef förstod när jag berättade att jag behövde en lugnare period.",
+   "model_sv": "Min chef förstod när jag berättade att jag behövde en lugnare period.",
+   "zh": "我告诉老板需要一段平静期，他表示理解。",
+   "en": "My boss understood when I told him that I needed a quieter period."
+  },
+  {
+   "prompt_sv": "Nu mår jag bättre, även om jag fortfarande tar en dag i taget.",
+   "model_sv": "Nu mår jag bättre, även om jag fortfarande tar en dag i taget.",
+   "zh": "现在我好多了，虽然仍是一天一天来。",
+   "en": "Now I'm feeling better, although I'm still taking it one day at a time."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Den senaste tiden har jag känt mig stressad och sovit dåligt.",
+   "answer_start": 9.83,
+   "answer_lang": "sv",
+   "answer_text": "Den senaste tiden har jag känt mig stressad och sovit dåligt.",
+   "zh": "最近我感到压力大，睡不好。",
+   "end": 14.63,
+   "en": "Lately I've been feeling stressed and sleeping poorly."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.13,
+   "orig_lang": "sv",
+   "orig_text": "Det är viktigt att prata med någon när man mår psykiskt dåligt.",
+   "answer_start": 25.76,
+   "answer_lang": "sv",
+   "answer_text": "Det är viktigt att prata med någon när man mår psykiskt dåligt.",
+   "zh": "心理状态不好时和人聊聊很重要。",
+   "end": 30.39,
+   "en": "It is important to talk to someone when you feel mentally ill."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.89,
+   "orig_lang": "sv",
+   "orig_text": "Jag försöker ta en promenad varje dag, eftersom det hjälper mot stress.",
+   "answer_start": 42.52,
+   "answer_lang": "sv",
+   "answer_text": "Jag försöker ta en promenad varje dag, eftersom det hjälper mot stress.",
+   "zh": "我尽量每天散步，因为有助于缓解压力。",
+   "end": 47.64,
+   "en": "I try to take a walk every day, as it helps with stress."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.14,
+   "orig_lang": "sv",
+   "orig_text": "På vårdcentralen kan man få hjälp av en kurator eller psykolog.",
+   "answer_start": 59.07,
+   "answer_lang": "sv",
+   "answer_text": "På vårdcentralen kan man få hjälp av en kurator eller psykolog.",
+   "zh": "在诊所可以得到社工或心理医生的帮助。",
+   "end": 64.18,
+   "en": "At the health center you can get help from a counselor or psychologist."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.68,
+   "orig_lang": "sv",
+   "orig_text": "Ibland behöver man säga nej till extra arbete för att orka med vardagen.",
+   "answer_start": 76.36,
+   "answer_lang": "sv",
+   "answer_text": "Ibland behöver man säga nej till extra arbete för att orka med vardagen.",
+   "zh": "有时需要拒绝额外工作，才能应付日常。",
+   "end": 81.76,
+   "en": "Sometimes you have to say no to extra work in order to cope with everyday life."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.26,
+   "orig_lang": "sv",
+   "orig_text": "Att träffa vänner och familj gör att jag känner mig mindre ensam.",
+   "answer_start": 92.69,
+   "answer_lang": "sv",
+   "answer_text": "Att träffa vänner och familj gör att jag känner mig mindre ensam.",
+   "zh": "见朋友家人让我不那么孤单。",
+   "end": 97.44,
+   "en": "Meeting friends and family makes me feel less alone."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.94,
+   "orig_lang": "sv",
+   "orig_text": "Jag har börjat lägga bort mobilen en timme innan jag ska sova.",
+   "answer_start": 108.47,
+   "answer_lang": "sv",
+   "answer_text": "Jag har börjat lägga bort mobilen en timme innan jag ska sova.",
+   "zh": "我开始睡前一小时放下手机。",
+   "end": 113.15,
+   "en": "I've started putting my phone away an hour before I go to sleep."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.65,
+   "orig_lang": "sv",
+   "orig_text": "Om man har svåra tankar ska man söka hjälp direkt, till exempel via 1177.",
+   "answer_start": 128.05,
+   "answer_lang": "sv",
+   "answer_text": "Om man har svåra tankar ska man söka hjälp direkt, till exempel via 1177.",
+   "zh": "如果有严重负面想法要立即求助，比如打1177。",
+   "end": 135.06,
+   "en": "If you have difficult thoughts, you should seek help immediately, for example via 1177."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.56,
+   "orig_lang": "sv",
+   "orig_text": "Min chef förstod när jag berättade att jag behövde en lugnare period.",
+   "answer_start": 146.74,
+   "answer_lang": "sv",
+   "answer_text": "Min chef förstod när jag berättade att jag behövde en lugnare period.",
+   "zh": "我告诉老板需要一段平静期，他表示理解。",
+   "end": 152.0,
+   "en": "My boss understood when I told him that I needed a quieter period."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 153.5,
+   "orig_lang": "sv",
+   "orig_text": "Nu mår jag bättre, även om jag fortfarande tar en dag i taget.",
+   "answer_start": 163.93,
+   "answer_lang": "sv",
+   "answer_text": "Nu mår jag bättre, även om jag fortfarande tar en dag i taget.",
+   "zh": "现在我好多了，虽然仍是一天一天来。",
+   "end": 169.12,
+   "en": "Now I'm feeling better, although I'm still taking it one day at a time."
+  }
+ ]
+}

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":15.96,"end":25.29,"orig_text":"Hej, jag vill skaffa Mobilt BankID. Hur gör jag?","answer_text":"Du behöver ett bankkonto och en giltig legitimation. Sedan laddar du ner appen och aktiverar den med hjälp av banken.","zh":"你好，我想办手机 BankID，怎么做？—需要银行账户和有效身份证，然后下载应用，在银行帮助下激活。","speaker":"prompt","direction":"sv->sv"},{"start":26.79,"answer_start":35.81,"end":43.9,"orig_text":"Vad kan jag använda BankID till?","answer_text":"Du kan logga in på banken, myndigheter och 1177, och du kan skriva under dokument digitalt.","zh":"BankID 能用来做什么？—登录银行、政府机构和1177，还能数字签署文件。","speaker":"prompt","direction":"sv->sv"},{"start":45.4,"answer_start":55.01,"end":62.66,"orig_text":"Är det säkert att använda BankID?","answer_text":"Ja, om du aldrig delar din kod med någon. Banken frågar aldrig efter din kod.","zh":"用 BankID 安全吗？—安全，只要永不把密码告诉别人，银行绝不会问密码。","speaker":"prompt","direction":"sv->sv"},{"start":64.16,"answer_start":77.14,"end":81.92,"orig_text":"Jag har glömt min kod. Vad ska jag göra?","answer_text":"Då måste du spärra ditt BankID och skaffa ett nytt hos banken.","zh":"我忘了密码怎么办？—必须冻结 BankID，在银行重新办一个。","speaker":"prompt","direction":"sv->sv"},{"start":83.42,"answer_start":94.19,"end":100.96,"orig_text":"Min telefon är trasig och jag kan inte logga in.","answer_text":"Kontakta banken, så hjälper de dig att spärra det gamla och aktivera BankID på en ny telefon.","zh":"我手机坏了登录不了。—联系银行，他们帮你冻结旧的，在新手机激活。","speaker":"prompt","direction":"sv->sv"},{"start":102.46,"answer_start":111.87,"end":118.37,"orig_text":"Kan jag betala räkningar i bankens app?","answer_text":"Ja, du kan betala räkningar, se ditt saldo och föra över pengar till andra konton.","zh":"能在银行应用付账单吗？—可以付账单、看余额、转账。","speaker":"prompt","direction":"sv->sv"},{"start":119.87,"answer_start":126.17,"end":135.05,"orig_text":"Vad är Swish?","answer_text":"Swish är ett sätt att skicka pengar direkt till ett mobilnummer. Du behöver BankID för att godkänna betalningen.","zh":"Swish 是什么？—直接给手机号转钱的方式，需要 BankID 确认付款。","speaker":"prompt","direction":"sv->sv"},{"start":136.55,"answer_start":148.68,"end":155.81,"orig_text":"Någon ringde och sa att de var från banken och ville ha min kod.","answer_text":"Det var ett bedrägeri. Lägg på direkt och ring banken på numret som står på ditt kort.","zh":"有人打电话自称银行要我的密码。—那是诈骗，马上挂断，拨打卡上的银行号码。","speaker":"prompt","direction":"sv->sv"},{"start":157.31,"answer_start":166.4,"end":172.88,"orig_text":"Kan min man använda mitt BankID?","answer_text":"Nej, BankID är personligt och bara du får använda det, även inom familjen.","zh":"我丈夫能用我的 BankID 吗？—不能，BankID 是个人的，即使家人也不能共用。","speaker":"prompt","direction":"sv->sv"},{"start":174.38,"answer_start":185.61,"end":192.54,"orig_text":"Tack, nu känner jag mig tryggare med att använda det.","answer_text":"Bra. Kom ihåg: läs alltid vad du godkänner innan du skriver in koden.","zh":"谢谢，我现在用起来更安心了。—好，记住输入密码前总是看清你批准的内容。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-67-dialogue",
+ "episode": 67,
+ "mode": "dialogue",
+ "title_zh": "情景问答：BankID 与银行",
+ "title_sv": "BankID och banken",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-67-dialogue.mp3",
+ "duration": 194.5,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag vill skaffa Mobilt BankID. Hur gör jag?",
+   "model_sv": "Du behöver ett bankkonto och en giltig legitimation. Sedan laddar du ner appen och aktiverar den med hjälp av banken.",
+   "zh": "你好，我想办手机 BankID，怎么做？—需要银行账户和有效身份证，然后下载应用，在银行帮助下激活。",
+   "en": "Hello, I want to get Mobile BankID. How do I do? — You need a bank account and a valid ID. Then you download the app and activate it using the bank."
+  },
+  {
+   "prompt_sv": "Vad kan jag använda BankID till?",
+   "model_sv": "Du kan logga in på banken, myndigheter och 1177, och du kan skriva under dokument digitalt.",
+   "zh": "BankID 能用来做什么？—登录银行、政府机构和1177，还能数字签署文件。",
+   "en": "What can I use BankID for? — You can log in to the bank, authorities and 1177, and you can sign documents digitally."
+  },
+  {
+   "prompt_sv": "Är det säkert att använda BankID?",
+   "model_sv": "Ja, om du aldrig delar din kod med någon. Banken frågar aldrig efter din kod.",
+   "zh": "用 BankID 安全吗？—安全，只要永不把密码告诉别人，银行绝不会问密码。",
+   "en": "Is it safe to use BankID? — Yes, if you never share your code with anyone. The bank never asks for your code."
+  },
+  {
+   "prompt_sv": "Jag har glömt min kod. Vad ska jag göra?",
+   "model_sv": "Då måste du spärra ditt BankID och skaffa ett nytt hos banken.",
+   "zh": "我忘了密码怎么办？—必须冻结 BankID，在银行重新办一个。",
+   "en": "I forgot my code. What should I do? — Then you must block your BankID and get a new one from the bank."
+  },
+  {
+   "prompt_sv": "Min telefon är trasig och jag kan inte logga in.",
+   "model_sv": "Kontakta banken, så hjälper de dig att spärra det gamla och aktivera BankID på en ny telefon.",
+   "zh": "我手机坏了登录不了。—联系银行，他们帮你冻结旧的，在新手机激活。",
+   "en": "My phone is broken and I can't log in. — Contact the bank, and they will help you block the old one and activate BankID on a new phone."
+  },
+  {
+   "prompt_sv": "Kan jag betala räkningar i bankens app?",
+   "model_sv": "Ja, du kan betala räkningar, se ditt saldo och föra över pengar till andra konton.",
+   "zh": "能在银行应用付账单吗？—可以付账单、看余额、转账。",
+   "en": "Can I pay bills in the bank's app? — Yes, you can pay bills, see your balance and transfer money to other accounts."
+  },
+  {
+   "prompt_sv": "Vad är Swish?",
+   "model_sv": "Swish är ett sätt att skicka pengar direkt till ett mobilnummer. Du behöver BankID för att godkänna betalningen.",
+   "zh": "Swish 是什么？—直接给手机号转钱的方式，需要 BankID 确认付款。",
+   "en": "What is Swish? — Swish is a way to send money directly to a mobile number. You need BankID to approve the payment."
+  },
+  {
+   "prompt_sv": "Någon ringde och sa att de var från banken och ville ha min kod.",
+   "model_sv": "Det var ett bedrägeri. Lägg på direkt och ring banken på numret som står på ditt kort.",
+   "zh": "有人打电话自称银行要我的密码。—那是诈骗，马上挂断，拨打卡上的银行号码。",
+   "en": "Someone called and said they were from the bank and wanted my code. — It was a fraud. Hang up immediately and call the bank on the number on your card."
+  },
+  {
+   "prompt_sv": "Kan min man använda mitt BankID?",
+   "model_sv": "Nej, BankID är personligt och bara du får använda det, även inom familjen.",
+   "zh": "我丈夫能用我的 BankID 吗？—不能，BankID 是个人的，即使家人也不能共用。",
+   "en": "Can my husband use my BankID? — No, BankID is personal and only you may use it, even within the family."
+  },
+  {
+   "prompt_sv": "Tack, nu känner jag mig tryggare med att använda det.",
+   "model_sv": "Bra. Kom ihåg: läs alltid vad du godkänner innan du skriver in koden.",
+   "zh": "谢谢，我现在用起来更安心了。—好，记住输入密码前总是看清你批准的内容。",
+   "en": "Thanks, now I feel more confident using it. — Good. Remember: always read what you agree to before entering the code."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag vill skaffa Mobilt BankID. Hur gör jag?",
+   "answer_start": 15.96,
+   "answer_lang": "sv",
+   "answer_text": "Du behöver ett bankkonto och en giltig legitimation. Sedan laddar du ner appen och aktiverar den med hjälp av banken.",
+   "zh": "你好，我想办手机 BankID，怎么做？—需要银行账户和有效身份证，然后下载应用，在银行帮助下激活。",
+   "end": 25.29,
+   "en": "Hello, I want to get Mobile BankID. How do I do? — You need a bank account and a valid ID. Then you download the app and activate it using the bank."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.79,
+   "orig_lang": "sv",
+   "orig_text": "Vad kan jag använda BankID till?",
+   "answer_start": 35.81,
+   "answer_lang": "sv",
+   "answer_text": "Du kan logga in på banken, myndigheter och 1177, och du kan skriva under dokument digitalt.",
+   "zh": "BankID 能用来做什么？—登录银行、政府机构和1177，还能数字签署文件。",
+   "end": 43.9,
+   "en": "What can I use BankID for? — You can log in to the bank, authorities and 1177, and you can sign documents digitally."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.4,
+   "orig_lang": "sv",
+   "orig_text": "Är det säkert att använda BankID?",
+   "answer_start": 55.01,
+   "answer_lang": "sv",
+   "answer_text": "Ja, om du aldrig delar din kod med någon. Banken frågar aldrig efter din kod.",
+   "zh": "用 BankID 安全吗？—安全，只要永不把密码告诉别人，银行绝不会问密码。",
+   "end": 62.66,
+   "en": "Is it safe to use BankID? — Yes, if you never share your code with anyone. The bank never asks for your code."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.16,
+   "orig_lang": "sv",
+   "orig_text": "Jag har glömt min kod. Vad ska jag göra?",
+   "answer_start": 77.14,
+   "answer_lang": "sv",
+   "answer_text": "Då måste du spärra ditt BankID och skaffa ett nytt hos banken.",
+   "zh": "我忘了密码怎么办？—必须冻结 BankID，在银行重新办一个。",
+   "end": 81.92,
+   "en": "I forgot my code. What should I do? — Then you must block your BankID and get a new one from the bank."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.42,
+   "orig_lang": "sv",
+   "orig_text": "Min telefon är trasig och jag kan inte logga in.",
+   "answer_start": 94.19,
+   "answer_lang": "sv",
+   "answer_text": "Kontakta banken, så hjälper de dig att spärra det gamla och aktivera BankID på en ny telefon.",
+   "zh": "我手机坏了登录不了。—联系银行，他们帮你冻结旧的，在新手机激活。",
+   "end": 100.96,
+   "en": "My phone is broken and I can't log in. — Contact the bank, and they will help you block the old one and activate BankID on a new phone."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.46,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag betala räkningar i bankens app?",
+   "answer_start": 111.87,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du kan betala räkningar, se ditt saldo och föra över pengar till andra konton.",
+   "zh": "能在银行应用付账单吗？—可以付账单、看余额、转账。",
+   "end": 118.37,
+   "en": "Can I pay bills in the bank's app? — Yes, you can pay bills, see your balance and transfer money to other accounts."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.87,
+   "orig_lang": "sv",
+   "orig_text": "Vad är Swish?",
+   "answer_start": 126.17,
+   "answer_lang": "sv",
+   "answer_text": "Swish är ett sätt att skicka pengar direkt till ett mobilnummer. Du behöver BankID för att godkänna betalningen.",
+   "zh": "Swish 是什么？—直接给手机号转钱的方式，需要 BankID 确认付款。",
+   "end": 135.05,
+   "en": "What is Swish? — Swish is a way to send money directly to a mobile number. You need BankID to approve the payment."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.55,
+   "orig_lang": "sv",
+   "orig_text": "Någon ringde och sa att de var från banken och ville ha min kod.",
+   "answer_start": 148.68,
+   "answer_lang": "sv",
+   "answer_text": "Det var ett bedrägeri. Lägg på direkt och ring banken på numret som står på ditt kort.",
+   "zh": "有人打电话自称银行要我的密码。—那是诈骗，马上挂断，拨打卡上的银行号码。",
+   "end": 155.81,
+   "en": "Someone called and said they were from the bank and wanted my code. — It was a fraud. Hang up immediately and call the bank on the number on your card."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 157.31,
+   "orig_lang": "sv",
+   "orig_text": "Kan min man använda mitt BankID?",
+   "answer_start": 166.4,
+   "answer_lang": "sv",
+   "answer_text": "Nej, BankID är personligt och bara du får använda det, även inom familjen.",
+   "zh": "我丈夫能用我的 BankID 吗？—不能，BankID 是个人的，即使家人也不能共用。",
+   "end": 172.88,
+   "en": "Can my husband use my BankID? — No, BankID is personal and only you may use it, even within the family."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 174.38,
+   "orig_lang": "sv",
+   "orig_text": "Tack, nu känner jag mig tryggare med att använda det.",
+   "answer_start": 185.61,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Kom ihåg: läs alltid vad du godkänner innan du skriver in koden.",
+   "zh": "谢谢，我现在用起来更安心了。—好，记住输入密码前总是看清你批准的内容。",
+   "end": 192.54,
+   "en": "Thanks, now I feel more confident using it. — Good. Remember: always read what you agree to before entering the code."
+  }
+ ]
+}

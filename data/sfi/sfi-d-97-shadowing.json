@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.78,"end":14.87,"orig_text":"Schemat läggs fyra veckor i förväg så att alla kan planera.","answer_text":"Schemat läggs fyra veckor i förväg så att alla kan planera.","zh":"排班提前四周公布，大家好安排。","speaker":"prompt","direction":"sv->sv"},{"start":16.37,"answer_start":25.79,"end":30.88,"orig_text":"Om man arbetar övertid har man rätt till extra ersättning.","answer_text":"Om man arbetar övertid har man rätt till extra ersättning.","zh":"加班有权获得额外补偿。","speaker":"prompt","direction":"sv->sv"},{"start":32.38,"answer_start":43.47,"end":49.06,"orig_text":"Alla anställda har rätt till minst tjugofem semesterdagar om året.","answer_text":"Alla anställda har rätt till minst tjugofem semesterdagar om året.","zh":"所有员工每年至少25天年假。","speaker":"prompt","direction":"sv->sv"},{"start":50.56,"answer_start":60.89,"end":65.91,"orig_text":"Vid sjukdom ska man anmäla sig till chefen så tidigt som möjligt.","answer_text":"Vid sjukdom ska man anmäla sig till chefen så tidigt som möjligt.","zh":"生病应尽早向老板报告。","speaker":"prompt","direction":"sv->sv"},{"start":67.41,"answer_start":77.64,"end":82.9,"orig_text":"Det är arbetsgivarens ansvar att arbetsmiljön är säker.","answer_text":"Det är arbetsgivarens ansvar att arbetsmiljön är säker.","zh":"工作环境安全是雇主责任。","speaker":"prompt","direction":"sv->sv"},{"start":84.4,"answer_start":94.28,"end":99.03,"orig_text":"Facket kan hjälpa till om man har problem på arbetsplatsen.","answer_text":"Facket kan hjälpa till om man har problem på arbetsplatsen.","zh":"职场有问题工会可帮忙。","speaker":"prompt","direction":"sv->sv"},{"start":100.53,"answer_start":109.25,"end":113.5,"orig_text":"Man har rätt till rast under ett långt arbetspass.","answer_text":"Man har rätt till rast under ett långt arbetspass.","zh":"长班期间有权休息。","speaker":"prompt","direction":"sv->sv"},{"start":115.0,"answer_start":124.12,"end":128.68,"orig_text":"Lönen betalas ut den tjugofemte varje månad.","answer_text":"Lönen betalas ut den tjugofemte varje månad.","zh":"工资每月25日发放。","speaker":"prompt","direction":"sv->sv"},{"start":130.18,"answer_start":139.3,"end":143.98,"orig_text":"Innan man skriver under kontraktet bör man läsa det noga.","answer_text":"Innan man skriver under kontraktet bör man läsa det noga.","zh":"签合同前应仔细阅读。","speaker":"prompt","direction":"sv->sv"},{"start":145.48,"answer_start":154.96,"end":159.54,"orig_text":"Om man vill sluta måste man säga upp sig skriftligt i tid.","answer_text":"Om man vill sluta måste man säga upp sig skriftligt i tid.","zh":"想辞职必须及时书面通知。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-97-shadowing",
+ "episode": 97,
+ "mode": "shadowing",
+ "title_zh": "综合复习·工作：排班、权利与义务",
+ "title_sv": "Arbete: schema och rättigheter",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-97-shadowing.mp3",
+ "duration": 161.51,
+ "turns": [
+  {
+   "prompt_sv": "Schemat läggs fyra veckor i förväg så att alla kan planera.",
+   "model_sv": "Schemat läggs fyra veckor i förväg så att alla kan planera.",
+   "zh": "排班提前四周公布，大家好安排。",
+   "en": "The schedule is posted four weeks in advance so that everyone can plan."
+  },
+  {
+   "prompt_sv": "Om man arbetar övertid har man rätt till extra ersättning.",
+   "model_sv": "Om man arbetar övertid har man rätt till extra ersättning.",
+   "zh": "加班有权获得额外补偿。",
+   "en": "If you work overtime, you are entitled to extra compensation."
+  },
+  {
+   "prompt_sv": "Alla anställda har rätt till minst tjugofem semesterdagar om året.",
+   "model_sv": "Alla anställda har rätt till minst tjugofem semesterdagar om året.",
+   "zh": "所有员工每年至少25天年假。",
+   "en": "All employees are entitled to at least twenty-five vacation days a year."
+  },
+  {
+   "prompt_sv": "Vid sjukdom ska man anmäla sig till chefen så tidigt som möjligt.",
+   "model_sv": "Vid sjukdom ska man anmäla sig till chefen så tidigt som möjligt.",
+   "zh": "生病应尽早向老板报告。",
+   "en": "In case of illness, you must report to the manager as early as possible."
+  },
+  {
+   "prompt_sv": "Det är arbetsgivarens ansvar att arbetsmiljön är säker.",
+   "model_sv": "Det är arbetsgivarens ansvar att arbetsmiljön är säker.",
+   "zh": "工作环境安全是雇主责任。",
+   "en": "It is the employer's responsibility to ensure that the working environment is safe."
+  },
+  {
+   "prompt_sv": "Facket kan hjälpa till om man har problem på arbetsplatsen.",
+   "model_sv": "Facket kan hjälpa till om man har problem på arbetsplatsen.",
+   "zh": "职场有问题工会可帮忙。",
+   "en": "The union can help if you have problems at the workplace."
+  },
+  {
+   "prompt_sv": "Man har rätt till rast under ett långt arbetspass.",
+   "model_sv": "Man har rätt till rast under ett långt arbetspass.",
+   "zh": "长班期间有权休息。",
+   "en": "You have the right to a break during a long work shift."
+  },
+  {
+   "prompt_sv": "Lönen betalas ut den tjugofemte varje månad.",
+   "model_sv": "Lönen betalas ut den tjugofemte varje månad.",
+   "zh": "工资每月25日发放。",
+   "en": "The salary is paid on the twenty-fifth of each month."
+  },
+  {
+   "prompt_sv": "Innan man skriver under kontraktet bör man läsa det noga.",
+   "model_sv": "Innan man skriver under kontraktet bör man läsa det noga.",
+   "zh": "签合同前应仔细阅读。",
+   "en": "Before signing the contract, you should read it carefully."
+  },
+  {
+   "prompt_sv": "Om man vill sluta måste man säga upp sig skriftligt i tid.",
+   "model_sv": "Om man vill sluta måste man säga upp sig skriftligt i tid.",
+   "zh": "想辞职必须及时书面通知。",
+   "en": "If you want to quit, you must give notice in writing in time."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Schemat läggs fyra veckor i förväg så att alla kan planera.",
+   "answer_start": 9.78,
+   "answer_lang": "sv",
+   "answer_text": "Schemat läggs fyra veckor i förväg så att alla kan planera.",
+   "zh": "排班提前四周公布，大家好安排。",
+   "end": 14.87,
+   "en": "The schedule is posted four weeks in advance so that everyone can plan."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.37,
+   "orig_lang": "sv",
+   "orig_text": "Om man arbetar övertid har man rätt till extra ersättning.",
+   "answer_start": 25.79,
+   "answer_lang": "sv",
+   "answer_text": "Om man arbetar övertid har man rätt till extra ersättning.",
+   "zh": "加班有权获得额外补偿。",
+   "end": 30.88,
+   "en": "If you work overtime, you are entitled to extra compensation."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 32.38,
+   "orig_lang": "sv",
+   "orig_text": "Alla anställda har rätt till minst tjugofem semesterdagar om året.",
+   "answer_start": 43.47,
+   "answer_lang": "sv",
+   "answer_text": "Alla anställda har rätt till minst tjugofem semesterdagar om året.",
+   "zh": "所有员工每年至少25天年假。",
+   "end": 49.06,
+   "en": "All employees are entitled to at least twenty-five vacation days a year."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 50.56,
+   "orig_lang": "sv",
+   "orig_text": "Vid sjukdom ska man anmäla sig till chefen så tidigt som möjligt.",
+   "answer_start": 60.89,
+   "answer_lang": "sv",
+   "answer_text": "Vid sjukdom ska man anmäla sig till chefen så tidigt som möjligt.",
+   "zh": "生病应尽早向老板报告。",
+   "end": 65.91,
+   "en": "In case of illness, you must report to the manager as early as possible."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.41,
+   "orig_lang": "sv",
+   "orig_text": "Det är arbetsgivarens ansvar att arbetsmiljön är säker.",
+   "answer_start": 77.64,
+   "answer_lang": "sv",
+   "answer_text": "Det är arbetsgivarens ansvar att arbetsmiljön är säker.",
+   "zh": "工作环境安全是雇主责任。",
+   "end": 82.9,
+   "en": "It is the employer's responsibility to ensure that the working environment is safe."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.4,
+   "orig_lang": "sv",
+   "orig_text": "Facket kan hjälpa till om man har problem på arbetsplatsen.",
+   "answer_start": 94.28,
+   "answer_lang": "sv",
+   "answer_text": "Facket kan hjälpa till om man har problem på arbetsplatsen.",
+   "zh": "职场有问题工会可帮忙。",
+   "end": 99.03,
+   "en": "The union can help if you have problems at the workplace."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 100.53,
+   "orig_lang": "sv",
+   "orig_text": "Man har rätt till rast under ett långt arbetspass.",
+   "answer_start": 109.25,
+   "answer_lang": "sv",
+   "answer_text": "Man har rätt till rast under ett långt arbetspass.",
+   "zh": "长班期间有权休息。",
+   "end": 113.5,
+   "en": "You have the right to a break during a long work shift."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 115.0,
+   "orig_lang": "sv",
+   "orig_text": "Lönen betalas ut den tjugofemte varje månad.",
+   "answer_start": 124.12,
+   "answer_lang": "sv",
+   "answer_text": "Lönen betalas ut den tjugofemte varje månad.",
+   "zh": "工资每月25日发放。",
+   "end": 128.68,
+   "en": "The salary is paid on the twenty-fifth of each month."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 130.18,
+   "orig_lang": "sv",
+   "orig_text": "Innan man skriver under kontraktet bör man läsa det noga.",
+   "answer_start": 139.3,
+   "answer_lang": "sv",
+   "answer_text": "Innan man skriver under kontraktet bör man läsa det noga.",
+   "zh": "签合同前应仔细阅读。",
+   "end": 143.98,
+   "en": "Before signing the contract, you should read it carefully."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 145.48,
+   "orig_lang": "sv",
+   "orig_text": "Om man vill sluta måste man säga upp sig skriftligt i tid.",
+   "answer_start": 154.96,
+   "answer_lang": "sv",
+   "answer_text": "Om man vill sluta måste man säga upp sig skriftligt i tid.",
+   "zh": "想辞职必须及时书面通知。",
+   "end": 159.54,
+   "en": "If you want to quit, you must give notice in writing in time."
+  }
+ ]
+}

@@ -1,1 +1,254 @@
-{"timeline":[{"start":0.0,"answer_start":11.36,"end":17.86,"orig_text":"Hej, jag ringer om lägenheten som är ledig.","answer_text":"Hej! Lägenheten har två rum och kök och ligger nära centrum.","zh":"你好，我问空置的公寓。—两室一厅，近市中心。","speaker":"prompt","direction":"sv->sv"},{"start":19.36,"answer_start":28.77,"end":34.07,"orig_text":"Hur hög är hyran varje månad?","answer_text":"Hyran är sex tusen kronor i månaden, el ingår inte.","zh":"月租多少？—每月六千克朗，不含电费。","speaker":"prompt","direction":"sv->sv"},{"start":35.57,"answer_start":46.22,"end":50.15,"orig_text":"Tvättmaskinen i tvättstugan fungerar inte.","answer_text":"Jag ska anmäla det till hyresvärden direkt.","zh":"洗衣房洗衣机坏了。—我马上报告房东。","speaker":"prompt","direction":"sv->sv"},{"start":51.65,"answer_start":60.03,"end":65.98,"orig_text":"Kan jag få låna borren i helgen?","answer_text":"Ja, självklart. Kom förbi efter klockan fem.","zh":"周末能借电钻吗？—当然，五点后过来。","speaker":"prompt","direction":"sv->sv"},{"start":67.48,"answer_start":79.74,"end":84.4,"orig_text":"Ursäkta att det lät mycket i går kväll, vi hade fest.","answer_text":"Det är okej, men tänk på att det ska vara tyst efter tio.","zh":"抱歉昨晚太吵，我们办聚会。—没事，十点后要安静。","speaker":"prompt","direction":"sv->sv"},{"start":85.9,"answer_start":95.44,"end":99.54,"orig_text":"När ska soporna hämtas den här veckan?","answer_text":"Sopbilen kommer på torsdag morgon som vanligt.","zh":"这周垃圾何时收？—周四早上照常。","speaker":"prompt","direction":"sv->sv"},{"start":101.04,"answer_start":110.58,"end":114.59,"orig_text":"Jag vill säga upp mitt hyreskontrakt.","answer_text":"Du måste säga upp det tre månader i förväg.","zh":"我想退租。—必须提前三个月通知。","speaker":"prompt","direction":"sv->sv"},{"start":116.09,"answer_start":125.24,"end":130.62,"orig_text":"Finns det parkering nära huset?","answer_text":"Ja, det finns parkering bakom huset, men du behöver tillstånd.","zh":"房子附近有停车位吗？—有，在屋后，需许可证。","speaker":"prompt","direction":"sv->sv"},{"start":132.12,"answer_start":141.92,"end":145.98,"orig_text":"Vattnet är kallt i duschen sedan i går.","answer_text":"Då skickar vi en rörmokare i morgon förmiddag.","zh":"淋浴水从昨天起是冷的。—明天上午派水管工。","speaker":"prompt","direction":"sv->sv"},{"start":147.48,"answer_start":155.46,"end":159.73,"orig_text":"Hur trivs du i området?","answer_text":"Jag trivs bra, det är lugnt och nära till affärer.","zh":"你喜欢这个小区吗？—喜欢，安静，离商店近。","speaker":"prompt","direction":"sv->sv"},{"start":161.23,"answer_start":169.35,"end":173.74,"orig_text":"Kan barnen leka på gården?","answer_text":"Ja, gården är stor och det finns en lekplats.","zh":"孩子能在院子玩吗？—能，院子大，有游乐场。","speaker":"prompt","direction":"sv->sv"},{"start":175.24,"answer_start":184.85,"end":189.93,"orig_text":"Vem kontaktar jag om något går sönder?","answer_text":"Kontakta hyresvärden eller journumret på anslagstavlan.","zh":"东西坏了联系谁？—联系房东或公告栏值班电话。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-07-dialogue",
+ "episode": 7,
+ "mode": "dialogue",
+ "title_zh": "情景问答：住房与邻里",
+ "title_sv": "Boende",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-07-dialogue.mp3",
+ "duration": 191.99,
+ "turns": [
+  {
+   "prompt_sv": "Hej, jag ringer om lägenheten som är ledig.",
+   "model_sv": "Hej! Lägenheten har två rum och kök och ligger nära centrum.",
+   "zh": "你好，我问空置的公寓。—两室一厅，近市中心。",
+   "en": "Hi, I'm calling about the apartment that is available. — Hello! The apartment has two rooms and a kitchen and is close to the center."
+  },
+  {
+   "prompt_sv": "Hur hög är hyran varje månad?",
+   "model_sv": "Hyran är sex tusen kronor i månaden, el ingår inte.",
+   "zh": "月租多少？—每月六千克朗，不含电费。",
+   "en": "How much is the rent each month? — The rent is six thousand kroner a month, electricity is not included."
+  },
+  {
+   "prompt_sv": "Tvättmaskinen i tvättstugan fungerar inte.",
+   "model_sv": "Jag ska anmäla det till hyresvärden direkt.",
+   "zh": "洗衣房洗衣机坏了。—我马上报告房东。",
+   "en": "The washing machine in the laundry room does not work. — I will report it to the landlord immediately."
+  },
+  {
+   "prompt_sv": "Kan jag få låna borren i helgen?",
+   "model_sv": "Ja, självklart. Kom förbi efter klockan fem.",
+   "zh": "周末能借电钻吗？—当然，五点后过来。",
+   "en": "Can I borrow the drill this weekend? — Yes, of course. Come by after five o'clock."
+  },
+  {
+   "prompt_sv": "Ursäkta att det lät mycket i går kväll, vi hade fest.",
+   "model_sv": "Det är okej, men tänk på att det ska vara tyst efter tio.",
+   "zh": "抱歉昨晚太吵，我们办聚会。—没事，十点后要安静。",
+   "en": "Sorry it sounded a lot last night, we had a party. — It's okay, but remember it's supposed to be quiet after ten."
+  },
+  {
+   "prompt_sv": "När ska soporna hämtas den här veckan?",
+   "model_sv": "Sopbilen kommer på torsdag morgon som vanligt.",
+   "zh": "这周垃圾何时收？—周四早上照常。",
+   "en": "When will the garbage be collected this week? — The garbage truck comes on Thursday morning as usual."
+  },
+  {
+   "prompt_sv": "Jag vill säga upp mitt hyreskontrakt.",
+   "model_sv": "Du måste säga upp det tre månader i förväg.",
+   "zh": "我想退租。—必须提前三个月通知。",
+   "en": "I want to cancel my lease. — You must cancel it three months in advance."
+  },
+  {
+   "prompt_sv": "Finns det parkering nära huset?",
+   "model_sv": "Ja, det finns parkering bakom huset, men du behöver tillstånd.",
+   "zh": "房子附近有停车位吗？—有，在屋后，需许可证。",
+   "en": "Is there parking near the house? — Yes, there is parking behind the house, but you need a permit."
+  },
+  {
+   "prompt_sv": "Vattnet är kallt i duschen sedan i går.",
+   "model_sv": "Då skickar vi en rörmokare i morgon förmiddag.",
+   "zh": "淋浴水从昨天起是冷的。—明天上午派水管工。",
+   "en": "The water is cold in the shower since yesterday. — Then we will send a plumber tomorrow morning."
+  },
+  {
+   "prompt_sv": "Hur trivs du i området?",
+   "model_sv": "Jag trivs bra, det är lugnt och nära till affärer.",
+   "zh": "你喜欢这个小区吗？—喜欢，安静，离商店近。",
+   "en": "How do you enjoy the area? — I like it, it's quiet and close to shops."
+  },
+  {
+   "prompt_sv": "Kan barnen leka på gården?",
+   "model_sv": "Ja, gården är stor och det finns en lekplats.",
+   "zh": "孩子能在院子玩吗？—能，院子大，有游乐场。",
+   "en": "Can the children play in the yard? — Yes, the yard is big and there is a playground."
+  },
+  {
+   "prompt_sv": "Vem kontaktar jag om något går sönder?",
+   "model_sv": "Kontakta hyresvärden eller journumret på anslagstavlan.",
+   "zh": "东西坏了联系谁？—联系房东或公告栏值班电话。",
+   "en": "Who do I contact if something breaks? — Contact the landlord or the emergency number on the notice board."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, jag ringer om lägenheten som är ledig.",
+   "answer_start": 11.36,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Lägenheten har två rum och kök och ligger nära centrum.",
+   "zh": "你好，我问空置的公寓。—两室一厅，近市中心。",
+   "end": 17.86,
+   "en": "Hi, I'm calling about the apartment that is available. — Hello! The apartment has two rooms and a kitchen and is close to the center."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.36,
+   "orig_lang": "sv",
+   "orig_text": "Hur hög är hyran varje månad?",
+   "answer_start": 28.77,
+   "answer_lang": "sv",
+   "answer_text": "Hyran är sex tusen kronor i månaden, el ingår inte.",
+   "zh": "月租多少？—每月六千克朗，不含电费。",
+   "end": 34.07,
+   "en": "How much is the rent each month? — The rent is six thousand kroner a month, electricity is not included."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.57,
+   "orig_lang": "sv",
+   "orig_text": "Tvättmaskinen i tvättstugan fungerar inte.",
+   "answer_start": 46.22,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska anmäla det till hyresvärden direkt.",
+   "zh": "洗衣房洗衣机坏了。—我马上报告房东。",
+   "end": 50.15,
+   "en": "The washing machine in the laundry room does not work. — I will report it to the landlord immediately."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.65,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få låna borren i helgen?",
+   "answer_start": 60.03,
+   "answer_lang": "sv",
+   "answer_text": "Ja, självklart. Kom förbi efter klockan fem.",
+   "zh": "周末能借电钻吗？—当然，五点后过来。",
+   "end": 65.98,
+   "en": "Can I borrow the drill this weekend? — Yes, of course. Come by after five o'clock."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.48,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta att det lät mycket i går kväll, vi hade fest.",
+   "answer_start": 79.74,
+   "answer_lang": "sv",
+   "answer_text": "Det är okej, men tänk på att det ska vara tyst efter tio.",
+   "zh": "抱歉昨晚太吵，我们办聚会。—没事，十点后要安静。",
+   "end": 84.4,
+   "en": "Sorry it sounded a lot last night, we had a party. — It's okay, but remember it's supposed to be quiet after ten."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.9,
+   "orig_lang": "sv",
+   "orig_text": "När ska soporna hämtas den här veckan?",
+   "answer_start": 95.44,
+   "answer_lang": "sv",
+   "answer_text": "Sopbilen kommer på torsdag morgon som vanligt.",
+   "zh": "这周垃圾何时收？—周四早上照常。",
+   "end": 99.54,
+   "en": "When will the garbage be collected this week? — The garbage truck comes on Thursday morning as usual."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.04,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill säga upp mitt hyreskontrakt.",
+   "answer_start": 110.58,
+   "answer_lang": "sv",
+   "answer_text": "Du måste säga upp det tre månader i förväg.",
+   "zh": "我想退租。—必须提前三个月通知。",
+   "end": 114.59,
+   "en": "I want to cancel my lease. — You must cancel it three months in advance."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.09,
+   "orig_lang": "sv",
+   "orig_text": "Finns det parkering nära huset?",
+   "answer_start": 125.24,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det finns parkering bakom huset, men du behöver tillstånd.",
+   "zh": "房子附近有停车位吗？—有，在屋后，需许可证。",
+   "end": 130.62,
+   "en": "Is there parking near the house? — Yes, there is parking behind the house, but you need a permit."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.12,
+   "orig_lang": "sv",
+   "orig_text": "Vattnet är kallt i duschen sedan i går.",
+   "answer_start": 141.92,
+   "answer_lang": "sv",
+   "answer_text": "Då skickar vi en rörmokare i morgon förmiddag.",
+   "zh": "淋浴水从昨天起是冷的。—明天上午派水管工。",
+   "end": 145.98,
+   "en": "The water is cold in the shower since yesterday. — Then we will send a plumber tomorrow morning."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.48,
+   "orig_lang": "sv",
+   "orig_text": "Hur trivs du i området?",
+   "answer_start": 155.46,
+   "answer_lang": "sv",
+   "answer_text": "Jag trivs bra, det är lugnt och nära till affärer.",
+   "zh": "你喜欢这个小区吗？—喜欢，安静，离商店近。",
+   "end": 159.73,
+   "en": "How do you enjoy the area? — I like it, it's quiet and close to shops."
+  },
+  {
+   "turn": 11,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 161.23,
+   "orig_lang": "sv",
+   "orig_text": "Kan barnen leka på gården?",
+   "answer_start": 169.35,
+   "answer_lang": "sv",
+   "answer_text": "Ja, gården är stor och det finns en lekplats.",
+   "zh": "孩子能在院子玩吗？—能，院子大，有游乐场。",
+   "end": 173.74,
+   "en": "Can the children play in the yard? — Yes, the yard is big and there is a playground."
+  },
+  {
+   "turn": 12,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 175.24,
+   "orig_lang": "sv",
+   "orig_text": "Vem kontaktar jag om något går sönder?",
+   "answer_start": 184.85,
+   "answer_lang": "sv",
+   "answer_text": "Kontakta hyresvärden eller journumret på anslagstavlan.",
+   "zh": "东西坏了联系谁？—联系房东或公告栏值班电话。",
+   "end": 189.93,
+   "en": "Who do I contact if something breaks? — Contact the landlord or the emergency number on the notice board."
+  }
+ ]
+}

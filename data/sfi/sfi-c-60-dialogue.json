@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":11.81,"end":18.34,"orig_text":"Hej! Jag vill öppna ett bankkonto.","answer_text":"Hej! Det går bra. Har du legitimation med dig?","zh":"你好！我想开一个银行账户。—好的，你带身份证件了吗？","speaker":"prompt","direction":"sv->sv"},{"start":19.84,"answer_start":28.73,"end":34.13,"orig_text":"Ja, här är mitt id-kort.","answer_text":"Tack. Då fyller vi i en blankett tillsammans.","zh":"带了，这是我的身份证。—谢谢，我们一起填表。","speaker":"prompt","direction":"sv->sv"},{"start":35.63,"answer_start":42.64,"end":47.64,"orig_text":"Hur får jag min lön?","answer_text":"Lönen kommer till ditt bankkonto den tjugofemte varje månad.","zh":"我的工资怎么发？—工资每月25号打到你的银行账户。","speaker":"prompt","direction":"sv->sv"},{"start":49.14,"answer_start":55.44,"end":59.52,"orig_text":"Vad är Swish?","answer_text":"Med Swish skickar du pengar till ett telefonnummer.","zh":"Swish是什么？—用Swish可以给一个电话号码转钱。","speaker":"prompt","direction":"sv->sv"},{"start":61.02,"answer_start":69.59,"end":74.29,"orig_text":"Kan jag betala räkningar i appen?","answer_text":"Ja, du kan betala räkningar och se dina pengar i appen.","zh":"我能在应用里付账单吗？—能，你可以在应用里付账单、看余额。","speaker":"prompt","direction":"sv->sv"},{"start":75.79,"answer_start":86.24,"end":90.82,"orig_text":"Hyran är femtusen kronor i månaden.","answer_text":"Ja, du ska betala hyran före den sista i månaden.","zh":"房租每月5000克朗。—对，你要在月底前付房租。","speaker":"prompt","direction":"sv->sv"},{"start":92.32,"answer_start":102.19,"end":107.03,"orig_text":"Jag sparar hundra kronor varje månad.","answer_text":"Vad bra! Det är bra att spara lite pengar.","zh":"我每月存100克朗。—真好！存一点钱很好。","speaker":"prompt","direction":"sv->sv"},{"start":108.53,"answer_start":116.46,"end":120.94,"orig_text":"Var kan jag ta ut kontanter?","answer_text":"Du kan ta ut pengar i en bankomat utanför banken.","zh":"我在哪里取现金？—可以在银行外面的取款机取钱。","speaker":"prompt","direction":"sv->sv"},{"start":122.44,"answer_start":135.42,"end":138.99,"orig_text":"Jag har glömt min kod. Vad ska jag göra?","answer_text":"Ring banken direkt, så hjälper vi dig.","zh":"我忘了密码，怎么办？—马上打给银行，我们帮你。","speaker":"prompt","direction":"sv->sv"},{"start":140.49,"answer_start":146.86,"end":151.35,"orig_text":"Tack för hjälpen!","answer_text":"Varsågod! Ha en bra dag.","zh":"谢谢帮助！—不客气！祝今天愉快。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-60-dialogue",
+ "episode": 60,
+ "mode": "dialogue",
+ "title_zh": "情景问答：金钱和银行入门",
+ "title_sv": "Pengar och banken",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-60-dialogue.mp3",
+ "duration": 153.31,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Jag vill öppna ett bankkonto.",
+   "model_sv": "Hej! Det går bra. Har du legitimation med dig?",
+   "zh": "你好！我想开一个银行账户。—好的，你带身份证件了吗？",
+   "en": "Hello! I want to open a bank account. — Hello! It's going well. Do you have identification with you?"
+  },
+  {
+   "prompt_sv": "Ja, här är mitt id-kort.",
+   "model_sv": "Tack. Då fyller vi i en blankett tillsammans.",
+   "zh": "带了，这是我的身份证。—谢谢，我们一起填表。",
+   "en": "Yes, here is my ID card. — Thank you. Then we fill in a form together."
+  },
+  {
+   "prompt_sv": "Hur får jag min lön?",
+   "model_sv": "Lönen kommer till ditt bankkonto den tjugofemte varje månad.",
+   "zh": "我的工资怎么发？—工资每月25号打到你的银行账户。",
+   "en": "How do I get my salary? — The salary arrives in your bank account on the twenty-fifth of every month."
+  },
+  {
+   "prompt_sv": "Vad är Swish?",
+   "model_sv": "Med Swish skickar du pengar till ett telefonnummer.",
+   "zh": "Swish是什么？—用Swish可以给一个电话号码转钱。",
+   "en": "What is Swish? — With Swish you send money to a phone number."
+  },
+  {
+   "prompt_sv": "Kan jag betala räkningar i appen?",
+   "model_sv": "Ja, du kan betala räkningar och se dina pengar i appen.",
+   "zh": "我能在应用里付账单吗？—能，你可以在应用里付账单、看余额。",
+   "en": "Can I pay bills in the app? — Yes, you can pay bills and see your money in the app."
+  },
+  {
+   "prompt_sv": "Hyran är femtusen kronor i månaden.",
+   "model_sv": "Ja, du ska betala hyran före den sista i månaden.",
+   "zh": "房租每月5000克朗。—对，你要在月底前付房租。",
+   "en": "The rent is five thousand kroner a month. — Yes, you must pay the rent before the last of the month."
+  },
+  {
+   "prompt_sv": "Jag sparar hundra kronor varje månad.",
+   "model_sv": "Vad bra! Det är bra att spara lite pengar.",
+   "zh": "我每月存100克朗。—真好！存一点钱很好。",
+   "en": "I save a hundred kroner every month. — How good! It's good to save some money."
+  },
+  {
+   "prompt_sv": "Var kan jag ta ut kontanter?",
+   "model_sv": "Du kan ta ut pengar i en bankomat utanför banken.",
+   "zh": "我在哪里取现金？—可以在银行外面的取款机取钱。",
+   "en": "Where can I withdraw cash? — You can withdraw money from an ATM outside the bank."
+  },
+  {
+   "prompt_sv": "Jag har glömt min kod. Vad ska jag göra?",
+   "model_sv": "Ring banken direkt, så hjälper vi dig.",
+   "zh": "我忘了密码，怎么办？—马上打给银行，我们帮你。",
+   "en": "I forgot my code. What should I do? — Call the bank directly and we will help you."
+  },
+  {
+   "prompt_sv": "Tack för hjälpen!",
+   "model_sv": "Varsågod! Ha en bra dag.",
+   "zh": "谢谢帮助！—不客气！祝今天愉快。",
+   "en": "Thanks for the help! — Go ahead! Have a good day."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Jag vill öppna ett bankkonto.",
+   "answer_start": 11.81,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Det går bra. Har du legitimation med dig?",
+   "zh": "你好！我想开一个银行账户。—好的，你带身份证件了吗？",
+   "end": 18.34,
+   "en": "Hello! I want to open a bank account. — Hello! It's going well. Do you have identification with you?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.84,
+   "orig_lang": "sv",
+   "orig_text": "Ja, här är mitt id-kort.",
+   "answer_start": 28.73,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Då fyller vi i en blankett tillsammans.",
+   "zh": "带了，这是我的身份证。—谢谢，我们一起填表。",
+   "end": 34.13,
+   "en": "Yes, here is my ID card. — Thank you. Then we fill in a form together."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.63,
+   "orig_lang": "sv",
+   "orig_text": "Hur får jag min lön?",
+   "answer_start": 42.64,
+   "answer_lang": "sv",
+   "answer_text": "Lönen kommer till ditt bankkonto den tjugofemte varje månad.",
+   "zh": "我的工资怎么发？—工资每月25号打到你的银行账户。",
+   "end": 47.64,
+   "en": "How do I get my salary? — The salary arrives in your bank account on the twenty-fifth of every month."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.14,
+   "orig_lang": "sv",
+   "orig_text": "Vad är Swish?",
+   "answer_start": 55.44,
+   "answer_lang": "sv",
+   "answer_text": "Med Swish skickar du pengar till ett telefonnummer.",
+   "zh": "Swish是什么？—用Swish可以给一个电话号码转钱。",
+   "end": 59.52,
+   "en": "What is Swish? — With Swish you send money to a phone number."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 61.02,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag betala räkningar i appen?",
+   "answer_start": 69.59,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du kan betala räkningar och se dina pengar i appen.",
+   "zh": "我能在应用里付账单吗？—能，你可以在应用里付账单、看余额。",
+   "end": 74.29,
+   "en": "Can I pay bills in the app? — Yes, you can pay bills and see your money in the app."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.79,
+   "orig_lang": "sv",
+   "orig_text": "Hyran är femtusen kronor i månaden.",
+   "answer_start": 86.24,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du ska betala hyran före den sista i månaden.",
+   "zh": "房租每月5000克朗。—对，你要在月底前付房租。",
+   "end": 90.82,
+   "en": "The rent is five thousand kroner a month. — Yes, you must pay the rent before the last of the month."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.32,
+   "orig_lang": "sv",
+   "orig_text": "Jag sparar hundra kronor varje månad.",
+   "answer_start": 102.19,
+   "answer_lang": "sv",
+   "answer_text": "Vad bra! Det är bra att spara lite pengar.",
+   "zh": "我每月存100克朗。—真好！存一点钱很好。",
+   "end": 107.03,
+   "en": "I save a hundred kroner every month. — How good! It's good to save some money."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.53,
+   "orig_lang": "sv",
+   "orig_text": "Var kan jag ta ut kontanter?",
+   "answer_start": 116.46,
+   "answer_lang": "sv",
+   "answer_text": "Du kan ta ut pengar i en bankomat utanför banken.",
+   "zh": "我在哪里取现金？—可以在银行外面的取款机取钱。",
+   "end": 120.94,
+   "en": "Where can I withdraw cash? — You can withdraw money from an ATM outside the bank."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.44,
+   "orig_lang": "sv",
+   "orig_text": "Jag har glömt min kod. Vad ska jag göra?",
+   "answer_start": 135.42,
+   "answer_lang": "sv",
+   "answer_text": "Ring banken direkt, så hjälper vi dig.",
+   "zh": "我忘了密码，怎么办？—马上打给银行，我们帮你。",
+   "end": 138.99,
+   "en": "I forgot my code. What should I do? — Call the bank directly and we will help you."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.49,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen!",
+   "answer_start": 146.86,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod! Ha en bra dag.",
+   "zh": "谢谢帮助！—不客气！祝今天愉快。",
+   "end": 151.35,
+   "en": "Thanks for the help! — Go ahead! Have a good day."
+  }
+ ]
+}

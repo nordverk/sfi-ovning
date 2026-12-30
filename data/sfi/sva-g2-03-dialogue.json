@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vad skulle hända om elbilar i städerna helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
    "model_sv": "Eftersom resurserna är begränsade måste vi prioritera elbilar i städerna där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
-   "zh": "问：如何看待城市电动车的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待城市电动车的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "What would happen if urban electric cars were completely left to the market, and what risks or opportunities would that pose to ordinary people? — Because resources are limited, we must prioritize electric cars in the cities where the needs are greatest, but no group must be completely forgotten in the planning."
   },
   {
    "prompt_sv": "Hur kan skolan och arbetslivet förbereda människor för flyg för semesterresor, så att fler känner sig delaktiga i stället för oroliga inför framtiden?",
    "model_sv": "Jag tycker att flyg för semesterresor ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
-   "zh": "问：度假飞行如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：度假飞行如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "How can school and work prepare people for flying for vacations, so that more people feel involved rather than anxious about the future? — I think flights for vacations should be judged by results, not by nice words, therefore follow-up is needed that all citizens can read and understand."
   },
   {
    "prompt_sv": "Är det rättvist att alla betalar lika mycket för återvinning av plast, eller bör kostnaderna fördelas efter inkomst, behov och faktisk användning?",
    "model_sv": "Däremot är det farligt att tro att en enda lösning passar för återvinning av plast överallt, eftersom platser och människor skiljer sig mycket åt.",
-   "zh": "问：塑料回收是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：塑料回收是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "Is it fair that everyone pays the same amount for plastic recycling, or should the costs be distributed according to income, need and actual use? — However, it is dangerous to think that a single solution fits the recycling of plastics everywhere, as places and people differ greatly."
   },
   {
    "prompt_sv": "Vilken roll spelar medierna för bilden av köttkonsumtion och klimat, och hur kan vi som läsare granska påståenden innan vi delar dem vidare?",
    "model_sv": "Därför är utbildning en viktig del av svaret på köttkonsumtion och klimat, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
-   "zh": "问：肉类消费与气候的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：肉类消费与气候的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "What role does the media play in the image of meat consumption and climate, and how can we as readers review claims before sharing them? — Therefore, education is an important part of the answer to meat consumption and climate, because knowledge empowers people to participate, question and influence their future."
   },
   {
    "prompt_sv": "Om förnybar energi från vind blir viktigare i framtiden, vilka kunskaper och egenskaper kommer människor att behöva utveckla under de närmaste tio åren?",
    "model_sv": "Trots att förändringar kring förnybar energi från vind kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
-   "zh": "问：风能关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：风能关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "If renewable energy from wind becomes more important in the future, what skills and characteristics will people need to develop in the next ten years? — Although changes around renewable energy from wind can feel uncomfortable, it is sometimes necessary to protect both people and the opportunities of future generations."
   },
   {
    "prompt_sv": "Hur kan vi diskutera skydd av skogar och sjöar med någon som tycker helt annorlunda, utan att samtalet fastnar i ilska eller enkla slagord?",
    "model_sv": "Till exempel kan samarbete mellan skolor, företag och föreningar göra skydd av skogar och sjöar till en gemensam styrka i stället för en källa till konflikt.",
-   "zh": "问：如何改善森林湖泊保护而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善森林湖泊保护而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "How can we discuss the protection of forests and lakes with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — For example, cooperation between schools, businesses and associations can make the protection of forests and lakes a common strength instead of a source of conflict."
   },
   {
    "prompt_sv": "Vad är det starkaste argumentet för matsvinn i hemmen, vad är det starkaste argumentet emot, och vilket väger tyngst för dig personligen?",
    "model_sv": "Å andra sidan måste vi erkänna att matsvinn i hemmen kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
-   "zh": "问：研究对家庭食物浪费有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对家庭食物浪费有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "What is the strongest argument for food waste in the home, what is the strongest argument against, and which weighs heaviest for you personally? — On the other hand, we need to recognize that food waste at home costs money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "prompt_sv": "På vilket sätt hänger kollektivtrafik på landsbygden ihop med demokrati och förtroende, och varför kan små beslut få stora följder för samhället?",
    "model_sv": "Slutligen visar diskussionen om kollektivtrafik på landsbygden att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
-   "zh": "问：农村公共交通如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：农村公共交通如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "In what way is public transport in rural areas connected to democracy and trust, and why can small decisions have big consequences for society? — Finally, the discussion about public transport in rural areas shows that democracy requires patience, as good decisions emerge when different voices are allowed to meet and be tested."
   },
   {
    "prompt_sv": "Hur bör kommuner prioritera när pengar och personal inte räcker till allt, särskilt när det gäller fast fashion och klädindustrin och andra viktiga behov?",
    "model_sv": "När det gäller fast fashion och klädindustrin finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
-   "zh": "问：若你决定快时尚服装业会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定快时尚服装业会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "How should municipalities prioritize when money and personnel are not enough for everything, especially when it comes to fast fashion and the clothing industry and other important needs? — When it comes to fast fashion and the clothing industry, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "prompt_sv": "Vilka erfarenheter från andra länder kan hjälpa oss att förstå klimatanpassning i kommuner bättre, och vad måste anpassas till svenska förhållanden och traditioner?",
    "model_sv": "Jag anser att klimatanpassning i kommuner kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
-   "zh": "问：为何市镇气候适应引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何市镇气候适应引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "What experiences from other countries can help us better understand climate adaptation in municipalities, and what must be adapted to Swedish conditions and traditions? — I believe that climate adaptation in municipalities requires clear rules, therefore society should provide support and information to those most affected by the change."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Eftersom resurserna är begränsade måste vi prioritera elbilar i städerna där behoven är störst, däremot får ingen grupp glömmas bort helt i planeringen.",
    "zh": "问：如何看待城市电动车的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 33.61
+   "end": 33.61,
+   "en": "What would happen if urban electric cars were completely left to the market, and what risks or opportunities would that pose to ordinary people? — Because resources are limited, we must prioritize electric cars in the cities where the needs are greatest, but no group must be completely forgotten in the planning."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att flyg för semesterresor ska bedömas efter resultat, inte efter fina ord, därför behövs uppföljning som alla medborgare kan läsa och förstå.",
    "zh": "问：度假飞行如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 71.22
+   "end": 71.22,
+   "en": "How can school and work prepare people for flying for vacations, so that more people feel involved rather than anxious about the future? — I think flights for vacations should be judged by results, not by nice words, therefore follow-up is needed that all citizens can read and understand."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Däremot är det farligt att tro att en enda lösning passar för återvinning av plast överallt, eftersom platser och människor skiljer sig mycket åt.",
    "zh": "问：塑料回收是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 106.82
+   "end": 106.82,
+   "en": "Is it fair that everyone pays the same amount for plastic recycling, or should the costs be distributed according to income, need and actual use? — However, it is dangerous to think that a single solution fits the recycling of plastics everywhere, as places and people differ greatly."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför är utbildning en viktig del av svaret på köttkonsumtion och klimat, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
    "zh": "问：肉类消费与气候的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 143.45
+   "end": 143.45,
+   "en": "What role does the media play in the image of meat consumption and climate, and how can we as readers review claims before sharing them? — Therefore, education is an important part of the answer to meat consumption and climate, because knowledge empowers people to participate, question and influence their future."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att förändringar kring förnybar energi från vind kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
    "zh": "问：风能关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 183.41
+   "end": 183.41,
+   "en": "If renewable energy from wind becomes more important in the future, what skills and characteristics will people need to develop in the next ten years? — Although changes around renewable energy from wind can feel uncomfortable, it is sometimes necessary to protect both people and the opportunities of future generations."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan samarbete mellan skolor, företag och föreningar göra skydd av skogar och sjöar till en gemensam styrka i stället för en källa till konflikt.",
    "zh": "问：如何改善森林湖泊保护而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 219.97
+   "end": 219.97,
+   "en": "How can we discuss the protection of forests and lakes with someone who thinks completely differently, without the conversation getting bogged down in anger or simple slogans? — For example, cooperation between schools, businesses and associations can make the protection of forests and lakes a common strength instead of a source of conflict."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan måste vi erkänna att matsvinn i hemmen kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
    "zh": "问：研究对家庭食物浪费有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 253.64
+   "end": 253.64,
+   "en": "What is the strongest argument for food waste in the home, what is the strongest argument against, and which weighs heaviest for you personally? — On the other hand, we need to recognize that food waste at home costs money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen visar diskussionen om kollektivtrafik på landsbygden att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
    "zh": "问：农村公共交通如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 292.57
+   "end": 292.57,
+   "en": "In what way is public transport in rural areas connected to democracy and trust, and why can small decisions have big consequences for society? — Finally, the discussion about public transport in rural areas shows that democracy requires patience, as good decisions emerge when different voices are allowed to meet and be tested."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "När det gäller fast fashion och klädindustrin finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
    "zh": "问：若你决定快时尚服装业会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 329.49
+   "end": 329.49,
+   "en": "How should municipalities prioritize when money and personnel are not enough for everything, especially when it comes to fast fashion and the clothing industry and other important needs? — When it comes to fast fashion and the clothing industry, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag anser att klimatanpassning i kommuner kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
    "zh": "问：为何市镇气候适应引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 367.14
+   "end": 367.14,
+   "en": "What experiences from other countries can help us better understand climate adaptation in municipalities, and what must be adapted to Swedish conditions and traditions? — I believe that climate adaptation in municipalities requires clear rules, therefore society should provide support and information to those most affected by the change."
   }
  ]
 }

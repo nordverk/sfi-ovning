@@ -1,1 +1,254 @@
-{"timeline":[{"start":0.0,"answer_start":8.97,"end":13.29,"orig_text":"Jag har haft ont i halsen och hostat i tre dagar.","answer_text":"Jag har haft ont i halsen och hostat i tre dagar.","zh":"我喉咙痛、咳嗽三天了。","speaker":"prompt","direction":"sv->sv"},{"start":14.79,"answer_start":23.26,"end":27.53,"orig_text":"Jag ringde vårdcentralen och fick en tid på torsdag.","answer_text":"Jag ringde vårdcentralen och fick en tid på torsdag.","zh":"我给社区诊所打电话，约了周四。","speaker":"prompt","direction":"sv->sv"},{"start":29.03,"answer_start":38.05,"end":42.37,"orig_text":"Läkaren sa att jag ska vila och dricka mycket vatten.","answer_text":"Läkaren sa att jag ska vila och dricka mycket vatten.","zh":"医生说我要休息、多喝水。","speaker":"prompt","direction":"sv->sv"},{"start":43.87,"answer_start":51.44,"end":55.16,"orig_text":"Om febern inte går ner ska jag ringa igen.","answer_text":"Om febern inte går ner ska jag ringa igen.","zh":"如果烧不退，我要再打电话。","speaker":"prompt","direction":"sv->sv"},{"start":56.66,"answer_start":66.33,"end":70.97,"orig_text":"Jag hämtade medicinen på apoteket efter besöket.","answer_text":"Jag hämtade medicinen på apoteket efter besöket.","zh":"看完病我在药房取了药。","speaker":"prompt","direction":"sv->sv"},{"start":72.47,"answer_start":81.74,"end":86.2,"orig_text":"Det är bra att röra på sig minst trettio minuter varje dag.","answer_text":"Det är bra att röra på sig minst trettio minuter varje dag.","zh":"每天至少活动三十分钟很好。","speaker":"prompt","direction":"sv->sv"},{"start":87.7,"answer_start":96.93,"end":101.22,"orig_text":"Jag försöker äta mer grönsaker och mindre socker.","answer_text":"Jag försöker äta mer grönsaker och mindre socker.","zh":"我尽量多吃蔬菜、少吃糖。","speaker":"prompt","direction":"sv->sv"},{"start":102.72,"answer_start":111.7,"end":115.97,"orig_text":"När man är stressad är det viktigt att sova ordentligt.","answer_text":"När man är stressad är det viktigt att sova ordentligt.","zh":"压力大时好好睡觉很重要。","speaker":"prompt","direction":"sv->sv"},{"start":117.47,"answer_start":125.53,"end":129.59,"orig_text":"Min son ska till tandläkaren nästa måndag.","answer_text":"Min son ska till tandläkaren nästa måndag.","zh":"我儿子下周一要去看牙医。","speaker":"prompt","direction":"sv->sv"},{"start":131.09,"answer_start":141.77,"end":147.03,"orig_text":"Om det är akut kan man ringa 112 eller åka till akuten.","answer_text":"Om det är akut kan man ringa 112 eller åka till akuten.","zh":"紧急情况可以打112或去急诊。","speaker":"prompt","direction":"sv->sv"},{"start":148.53,"answer_start":156.85,"end":160.71,"orig_text":"Jag mår mycket bättre nu, tack för att du frågar.","answer_text":"Jag mår mycket bättre nu, tack för att du frågar.","zh":"我现在好多了，谢谢关心。","speaker":"prompt","direction":"sv->sv"},{"start":162.21,"answer_start":172.44,"end":177.58,"orig_text":"Man kan boka tid på 1177 om man har BankID.","answer_text":"Man kan boka tid på 1177 om man har BankID.","zh":"有BankID可以在1177上预约。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-02-shadowing",
+ "episode": 2,
+ "mode": "shadowing",
+ "title_zh": "跟读：健康与看病",
+ "title_sv": "Hälsa och vård",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-02-shadowing.mp3",
+ "duration": 179.63,
+ "turns": [
+  {
+   "prompt_sv": "Jag har haft ont i halsen och hostat i tre dagar.",
+   "model_sv": "Jag har haft ont i halsen och hostat i tre dagar.",
+   "zh": "我喉咙痛、咳嗽三天了。",
+   "en": "I have had a sore throat and cough for three days."
+  },
+  {
+   "prompt_sv": "Jag ringde vårdcentralen och fick en tid på torsdag.",
+   "model_sv": "Jag ringde vårdcentralen och fick en tid på torsdag.",
+   "zh": "我给社区诊所打电话，约了周四。",
+   "en": "I called the health center and got an appointment on Thursday."
+  },
+  {
+   "prompt_sv": "Läkaren sa att jag ska vila och dricka mycket vatten.",
+   "model_sv": "Läkaren sa att jag ska vila och dricka mycket vatten.",
+   "zh": "医生说我要休息、多喝水。",
+   "en": "The doctor told me to rest and drink a lot of water."
+  },
+  {
+   "prompt_sv": "Om febern inte går ner ska jag ringa igen.",
+   "model_sv": "Om febern inte går ner ska jag ringa igen.",
+   "zh": "如果烧不退，我要再打电话。",
+   "en": "If the fever doesn't go down, I'll call again."
+  },
+  {
+   "prompt_sv": "Jag hämtade medicinen på apoteket efter besöket.",
+   "model_sv": "Jag hämtade medicinen på apoteket efter besöket.",
+   "zh": "看完病我在药房取了药。",
+   "en": "I picked up the medicine at the pharmacy after the visit."
+  },
+  {
+   "prompt_sv": "Det är bra att röra på sig minst trettio minuter varje dag.",
+   "model_sv": "Det är bra att röra på sig minst trettio minuter varje dag.",
+   "zh": "每天至少活动三十分钟很好。",
+   "en": "It is good to move at least thirty minutes every day."
+  },
+  {
+   "prompt_sv": "Jag försöker äta mer grönsaker och mindre socker.",
+   "model_sv": "Jag försöker äta mer grönsaker och mindre socker.",
+   "zh": "我尽量多吃蔬菜、少吃糖。",
+   "en": "I try to eat more vegetables and less sugar."
+  },
+  {
+   "prompt_sv": "När man är stressad är det viktigt att sova ordentligt.",
+   "model_sv": "När man är stressad är det viktigt att sova ordentligt.",
+   "zh": "压力大时好好睡觉很重要。",
+   "en": "When you are stressed, it is important to sleep properly."
+  },
+  {
+   "prompt_sv": "Min son ska till tandläkaren nästa måndag.",
+   "model_sv": "Min son ska till tandläkaren nästa måndag.",
+   "zh": "我儿子下周一要去看牙医。",
+   "en": "My son is going to the dentist next Monday."
+  },
+  {
+   "prompt_sv": "Om det är akut kan man ringa 112 eller åka till akuten.",
+   "model_sv": "Om det är akut kan man ringa 112 eller åka till akuten.",
+   "zh": "紧急情况可以打112或去急诊。",
+   "en": "If it is urgent, you can call 112 or go to the emergency room."
+  },
+  {
+   "prompt_sv": "Jag mår mycket bättre nu, tack för att du frågar.",
+   "model_sv": "Jag mår mycket bättre nu, tack för att du frågar.",
+   "zh": "我现在好多了，谢谢关心。",
+   "en": "I feel much better now, thanks for asking."
+  },
+  {
+   "prompt_sv": "Man kan boka tid på 1177 om man har BankID.",
+   "model_sv": "Man kan boka tid på 1177 om man har BankID.",
+   "zh": "有BankID可以在1177上预约。",
+   "en": "You can book an appointment on 1177 if you have a BankID."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag har haft ont i halsen och hostat i tre dagar.",
+   "answer_start": 8.97,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft ont i halsen och hostat i tre dagar.",
+   "zh": "我喉咙痛、咳嗽三天了。",
+   "end": 13.29,
+   "en": "I have had a sore throat and cough for three days."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 14.79,
+   "orig_lang": "sv",
+   "orig_text": "Jag ringde vårdcentralen och fick en tid på torsdag.",
+   "answer_start": 23.26,
+   "answer_lang": "sv",
+   "answer_text": "Jag ringde vårdcentralen och fick en tid på torsdag.",
+   "zh": "我给社区诊所打电话，约了周四。",
+   "end": 27.53,
+   "en": "I called the health center and got an appointment on Thursday."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.03,
+   "orig_lang": "sv",
+   "orig_text": "Läkaren sa att jag ska vila och dricka mycket vatten.",
+   "answer_start": 38.05,
+   "answer_lang": "sv",
+   "answer_text": "Läkaren sa att jag ska vila och dricka mycket vatten.",
+   "zh": "医生说我要休息、多喝水。",
+   "end": 42.37,
+   "en": "The doctor told me to rest and drink a lot of water."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.87,
+   "orig_lang": "sv",
+   "orig_text": "Om febern inte går ner ska jag ringa igen.",
+   "answer_start": 51.44,
+   "answer_lang": "sv",
+   "answer_text": "Om febern inte går ner ska jag ringa igen.",
+   "zh": "如果烧不退，我要再打电话。",
+   "end": 55.16,
+   "en": "If the fever doesn't go down, I'll call again."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 56.66,
+   "orig_lang": "sv",
+   "orig_text": "Jag hämtade medicinen på apoteket efter besöket.",
+   "answer_start": 66.33,
+   "answer_lang": "sv",
+   "answer_text": "Jag hämtade medicinen på apoteket efter besöket.",
+   "zh": "看完病我在药房取了药。",
+   "end": 70.97,
+   "en": "I picked up the medicine at the pharmacy after the visit."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.47,
+   "orig_lang": "sv",
+   "orig_text": "Det är bra att röra på sig minst trettio minuter varje dag.",
+   "answer_start": 81.74,
+   "answer_lang": "sv",
+   "answer_text": "Det är bra att röra på sig minst trettio minuter varje dag.",
+   "zh": "每天至少活动三十分钟很好。",
+   "end": 86.2,
+   "en": "It is good to move at least thirty minutes every day."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.7,
+   "orig_lang": "sv",
+   "orig_text": "Jag försöker äta mer grönsaker och mindre socker.",
+   "answer_start": 96.93,
+   "answer_lang": "sv",
+   "answer_text": "Jag försöker äta mer grönsaker och mindre socker.",
+   "zh": "我尽量多吃蔬菜、少吃糖。",
+   "end": 101.22,
+   "en": "I try to eat more vegetables and less sugar."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.72,
+   "orig_lang": "sv",
+   "orig_text": "När man är stressad är det viktigt att sova ordentligt.",
+   "answer_start": 111.7,
+   "answer_lang": "sv",
+   "answer_text": "När man är stressad är det viktigt att sova ordentligt.",
+   "zh": "压力大时好好睡觉很重要。",
+   "end": 115.97,
+   "en": "When you are stressed, it is important to sleep properly."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 117.47,
+   "orig_lang": "sv",
+   "orig_text": "Min son ska till tandläkaren nästa måndag.",
+   "answer_start": 125.53,
+   "answer_lang": "sv",
+   "answer_text": "Min son ska till tandläkaren nästa måndag.",
+   "zh": "我儿子下周一要去看牙医。",
+   "end": 129.59,
+   "en": "My son is going to the dentist next Monday."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 131.09,
+   "orig_lang": "sv",
+   "orig_text": "Om det är akut kan man ringa 112 eller åka till akuten.",
+   "answer_start": 141.77,
+   "answer_lang": "sv",
+   "answer_text": "Om det är akut kan man ringa 112 eller åka till akuten.",
+   "zh": "紧急情况可以打112或去急诊。",
+   "end": 147.03,
+   "en": "If it is urgent, you can call 112 or go to the emergency room."
+  },
+  {
+   "turn": 11,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.53,
+   "orig_lang": "sv",
+   "orig_text": "Jag mår mycket bättre nu, tack för att du frågar.",
+   "answer_start": 156.85,
+   "answer_lang": "sv",
+   "answer_text": "Jag mår mycket bättre nu, tack för att du frågar.",
+   "zh": "我现在好多了，谢谢关心。",
+   "end": 160.71,
+   "en": "I feel much better now, thanks for asking."
+  },
+  {
+   "turn": 12,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 162.21,
+   "orig_lang": "sv",
+   "orig_text": "Man kan boka tid på 1177 om man har BankID.",
+   "answer_start": 172.44,
+   "answer_lang": "sv",
+   "answer_text": "Man kan boka tid på 1177 om man har BankID.",
+   "zh": "有BankID可以在1177上预约。",
+   "end": 177.58,
+   "en": "You can book an appointment on 1177 if you have a BankID."
+  }
+ ]
+}

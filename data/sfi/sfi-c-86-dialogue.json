@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hur mår du i dag?",
    "model_sv": "Jag mår bra, tack. Jag sov gott i natt.",
-   "zh": "你今天感觉如何？—很好，昨晚睡得好。"
+   "zh": "你今天感觉如何？—很好，昨晚睡得好。",
+   "en": "How are you today? — I'm fine, thanks. I slept well last night."
   },
   {
    "prompt_sv": "Vad gör du om du har feber?",
    "model_sv": "Jag stannar hemma, dricker vatten och vilar.",
-   "zh": "发烧时你做什么？—在家喝水休息。"
+   "zh": "发烧时你做什么？—在家喝水休息。",
+   "en": "What do you do if you have a fever? — I stay at home, drink water and rest."
   },
   {
    "prompt_sv": "När ska du till vårdcentralen?",
    "model_sv": "Jag har en tid på onsdag klockan tio.",
-   "zh": "你何时去诊所？—周三10点有预约。"
+   "zh": "你何时去诊所？—周三10点有预约。",
+   "en": "When are you going to the health center? — I have an appointment on Wednesday at ten o'clock."
   },
   {
    "prompt_sv": "Har du ont någonstans?",
    "model_sv": "Ja, jag har ont i ryggen. Jag sitter mycket på jobbet.",
-   "zh": "你哪里疼吗？—背疼，工作久坐。"
+   "zh": "你哪里疼吗？—背疼，工作久坐。",
+   "en": "Do you have pain anywhere? — Yes, my back hurts. I sit a lot at work."
   },
   {
    "prompt_sv": "Hur ofta tränar du?",
    "model_sv": "Jag promenerar varje dag och simmar en gång i veckan.",
-   "zh": "你多久锻炼一次？—每天散步，每周游泳一次。"
+   "zh": "你多久锻炼一次？—每天散步，每周游泳一次。",
+   "en": "How often do you exercise? — I walk every day and swim once a week."
   },
   {
    "prompt_sv": "Vad är bra mat för hälsan?",
    "model_sv": "Grönsaker, fisk och frukt är bra. Man ska inte äta för mycket socker.",
-   "zh": "什么食物健康？—蔬菜鱼水果好，少吃糖。"
+   "zh": "什么食物健康？—蔬菜鱼水果好，少吃糖。",
+   "en": "What is good food for health? — Vegetables, fish and fruit are good. You shouldn't eat too much sugar."
   },
   {
    "prompt_sv": "Var köper du medicin?",
    "model_sv": "Jag köper medicin på apoteket. Ibland behöver jag recept.",
-   "zh": "你在哪里买药？—药房，有时需处方。"
+   "zh": "你在哪里买药？—药房，有时需处方。",
+   "en": "Where do you buy medicine? — I buy medicine at the pharmacy. Sometimes I need prescriptions."
   },
   {
    "prompt_sv": "Sover du bra?",
    "model_sv": "Oftast sover jag bra, men ibland vaknar jag tidigt.",
-   "zh": "你睡得好吗？—通常好，有时早醒。"
+   "zh": "你睡得好吗？—通常好，有时早醒。",
+   "en": "Are you sleeping well? — Most of the time I sleep well, but sometimes I wake up early."
   },
   {
    "prompt_sv": "Vad säger läkaren?",
    "model_sv": "Läkaren säger att jag ska vila och dricka mycket vatten.",
-   "zh": "医生说什么？—让我休息多喝水。"
+   "zh": "医生说什么？—让我休息多喝水。",
+   "en": "What does the doctor say? — The doctor says I should rest and drink a lot of water."
   },
   {
    "prompt_sv": "Är du allergisk mot något?",
    "model_sv": "Ja, jag är allergisk mot pollen på våren.",
-   "zh": "你对什么过敏吗？—春天对花粉过敏。"
+   "zh": "你对什么过敏吗？—春天对花粉过敏。",
+   "en": "Are you allergic to anything? — Yes, I am allergic to pollen in the spring."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag mår bra, tack. Jag sov gott i natt.",
    "zh": "你今天感觉如何？—很好，昨晚睡得好。",
-   "end": 12.28
+   "end": 12.28,
+   "en": "How are you today? — I'm fine, thanks. I slept well last night."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag stannar hemma, dricker vatten och vilar.",
    "zh": "发烧时你做什么？—在家喝水休息。",
-   "end": 25.95
+   "end": 25.95,
+   "en": "What do you do if you have a fever? — I stay at home, drink water and rest."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har en tid på onsdag klockan tio.",
    "zh": "你何时去诊所？—周三10点有预约。",
-   "end": 39.49
+   "end": 39.49,
+   "en": "When are you going to the health center? — I have an appointment on Wednesday at ten o'clock."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag har ont i ryggen. Jag sitter mycket på jobbet.",
    "zh": "你哪里疼吗？—背疼，工作久坐。",
-   "end": 54.39
+   "end": 54.39,
+   "en": "Do you have pain anywhere? — Yes, my back hurts. I sit a lot at work."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag promenerar varje dag och simmar en gång i veckan.",
    "zh": "你多久锻炼一次？—每天散步，每周游泳一次。",
-   "end": 67.61
+   "end": 67.61,
+   "en": "How often do you exercise? — I walk every day and swim once a week."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Grönsaker, fisk och frukt är bra. Man ska inte äta för mycket socker.",
    "zh": "什么食物健康？—蔬菜鱼水果好，少吃糖。",
-   "end": 84.8
+   "end": 84.8,
+   "en": "What is good food for health? — Vegetables, fish and fruit are good. You shouldn't eat too much sugar."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag köper medicin på apoteket. Ibland behöver jag recept.",
    "zh": "你在哪里买药？—药房，有时需处方。",
-   "end": 100.35
+   "end": 100.35,
+   "en": "Where do you buy medicine? — I buy medicine at the pharmacy. Sometimes I need prescriptions."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Oftast sover jag bra, men ibland vaknar jag tidigt.",
    "zh": "你睡得好吗？—通常好，有时早醒。",
-   "end": 112.95
+   "end": 112.95,
+   "en": "Are you sleeping well? — Most of the time I sleep well, but sometimes I wake up early."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Läkaren säger att jag ska vila och dricka mycket vatten.",
    "zh": "医生说什么？—让我休息多喝水。",
-   "end": 126.14
+   "end": 126.14,
+   "en": "What does the doctor say? — The doctor says I should rest and drink a lot of water."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag är allergisk mot pollen på våren.",
    "zh": "你对什么过敏吗？—春天对花粉过敏。",
-   "end": 140.23
+   "end": 140.23,
+   "en": "Are you allergic to anything? — Yes, I am allergic to pollen in the spring."
   }
  ]
 }

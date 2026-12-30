@@ -1,1 +1,254 @@
-{"timeline":[{"start":0.0,"answer_start":29.6,"end":36.7,"orig_text":"Kommunen ska bygga en ny skola i området. Skolan öppnar nästa år. Många föräldrar är glada.","answer_text":"Kommunen bygger en ny skola som öppnar nästa år. Föräldrarna är glada.","zh":"市政府建新学校，明年开学，家长高兴。","speaker":"prompt","direction":"sv->sv"},{"start":38.2,"answer_start":69.31,"end":75.02,"orig_text":"Priserna på mat har ökat det senaste året. Många familjer handlar billigare mat. Butikerna säljer mer extraprisvaror.","answer_text":"Matpriserna har ökat, så många familjer köper billigare mat.","zh":"食品价格上涨，很多家庭买便宜食品。","speaker":"prompt","direction":"sv->sv"},{"start":76.52,"answer_start":105.97,"end":110.58,"orig_text":"Det ska bli varmare i helgen. Temperaturen stiger till tjugo grader. Många planerar att vara ute.","answer_text":"I helgen blir det varmare, upp till tjugo grader.","zh":"周末变暖，最高二十度。","speaker":"prompt","direction":"sv->sv"},{"start":112.08,"answer_start":141.96,"end":147.03,"orig_text":"Biblioteket har öppet längre på kvällarna nu. Fler studenter kan läsa där. Personalen tycker det fungerar bra.","answer_text":"Biblioteket har längre öppettider på kvällarna för studenter.","zh":"图书馆晚上开更久，方便学生。","speaker":"prompt","direction":"sv->sv"},{"start":148.53,"answer_start":178.94,"end":184.27,"orig_text":"En ny busslinje börjar köra i september. Den går mellan centrum och sjukhuset. Resan tar femton minuter.","answer_text":"En ny busslinje mellan centrum och sjukhuset börjar i september.","zh":"九月新公交线开通，市中心到医院。","speaker":"prompt","direction":"sv->sv"},{"start":185.77,"answer_start":215.99,"end":221.03,"orig_text":"Många unga vill arbeta inom vården. Det behövs mer personal på sjukhusen. Utbildningarna är populära.","answer_text":"Det behövs mer personal i vården och många unga vill arbeta där.","zh":"医疗需要更多人手，很多年轻人想从事。","speaker":"prompt","direction":"sv->sv"},{"start":222.53,"answer_start":253.59,"end":258.12,"orig_text":"Kommunen erbjuder gratis simskola för barn på sommaren. Kurserna är på badhuset. Föräldrar kan anmäla barnen på nätet.","answer_text":"Kommunen har gratis simskola för barn på sommaren.","zh":"市政府夏天提供免费儿童游泳课。","speaker":"prompt","direction":"sv->sv"},{"start":259.62,"answer_start":289.68,"end":294.74,"orig_text":"Det var en olycka på motorvägen i morse. Trafiken stod stilla i en timme. Ingen blev allvarligt skadad.","answer_text":"Det var en olycka på motorvägen och trafiken stod stilla en timme.","zh":"今早高速事故，堵车一小时，无重伤。","speaker":"prompt","direction":"sv->sv"},{"start":296.24,"answer_start":326.58,"end":331.79,"orig_text":"Fler människor cyklar till jobbet än förut. Det är bra för hälsan och miljön. Kommunen bygger fler cykelvägar.","answer_text":"Fler cyklar till jobbet, vilket är bra för hälsan och miljön.","zh":"更多人骑车上班，对健康环境好。","speaker":"prompt","direction":"sv->sv"},{"start":333.29,"answer_start":363.72,"end":368.62,"orig_text":"En undersökning visar att många trivs i sin kommun. De tycker om naturen och skolorna. Men bostäderna är dyra.","answer_text":"Många trivs i kommunen men tycker att bostäderna är dyra.","zh":"调查显示很多人喜欢本市，但住房贵。","speaker":"prompt","direction":"sv->sv"},{"start":370.12,"answer_start":400.29,"end":405.07,"orig_text":"Skolorna behöver fler lärare. Därför utbildas fler lärare nu. Det tar några år innan det blir bättre.","answer_text":"Skolorna behöver fler lärare och fler utbildas nu.","zh":"学校需要更多老师，正在培养。","speaker":"prompt","direction":"sv->sv"},{"start":406.57,"answer_start":436.72,"end":440.73,"orig_text":"På torget ska det bli en ny marknad varje lördag. Där kan man köpa grönsaker och bröd. Många ser fram emot det.","answer_text":"Det blir en ny marknad på torget varje lördag.","zh":"广场每周六有新集市。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-06-retelling",
+ "episode": 6,
+ "mode": "retelling",
+ "title_zh": "复述：新闻与社会",
+ "title_sv": "Nyheter och samhälle",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-06-retelling.mp3",
+ "duration": 442.78,
+ "turns": [
+  {
+   "prompt_sv": "Kommunen ska bygga en ny skola i området. Skolan öppnar nästa år. Många föräldrar är glada.",
+   "model_sv": "Kommunen bygger en ny skola som öppnar nästa år. Föräldrarna är glada.",
+   "zh": "市政府建新学校，明年开学，家长高兴。",
+   "en": "The municipality is to build a new school in the area. The school opens next year. Many parents are happy."
+  },
+  {
+   "prompt_sv": "Priserna på mat har ökat det senaste året. Många familjer handlar billigare mat. Butikerna säljer mer extraprisvaror.",
+   "model_sv": "Matpriserna har ökat, så många familjer köper billigare mat.",
+   "zh": "食品价格上涨，很多家庭买便宜食品。",
+   "en": "The prices of food have increased in the past year. Many families buy cheaper food. The stores sell more premium items."
+  },
+  {
+   "prompt_sv": "Det ska bli varmare i helgen. Temperaturen stiger till tjugo grader. Många planerar att vara ute.",
+   "model_sv": "I helgen blir det varmare, upp till tjugo grader.",
+   "zh": "周末变暖，最高二十度。",
+   "en": "It will be warmer this weekend. The temperature rises to twenty degrees. Many plan to be outside."
+  },
+  {
+   "prompt_sv": "Biblioteket har öppet längre på kvällarna nu. Fler studenter kan läsa där. Personalen tycker det fungerar bra.",
+   "model_sv": "Biblioteket har längre öppettider på kvällarna för studenter.",
+   "zh": "图书馆晚上开更久，方便学生。",
+   "en": "The library is open longer in the evenings now. More students can study there. The staff think it works well."
+  },
+  {
+   "prompt_sv": "En ny busslinje börjar köra i september. Den går mellan centrum och sjukhuset. Resan tar femton minuter.",
+   "model_sv": "En ny busslinje mellan centrum och sjukhuset börjar i september.",
+   "zh": "九月新公交线开通，市中心到医院。",
+   "en": "A new bus line will start running in September. It runs between the center and the hospital. The journey takes fifteen minutes."
+  },
+  {
+   "prompt_sv": "Många unga vill arbeta inom vården. Det behövs mer personal på sjukhusen. Utbildningarna är populära.",
+   "model_sv": "Det behövs mer personal i vården och många unga vill arbeta där.",
+   "zh": "医疗需要更多人手，很多年轻人想从事。",
+   "en": "Many young people want to work in healthcare. More staff are needed in the hospitals. The courses are popular."
+  },
+  {
+   "prompt_sv": "Kommunen erbjuder gratis simskola för barn på sommaren. Kurserna är på badhuset. Föräldrar kan anmäla barnen på nätet.",
+   "model_sv": "Kommunen har gratis simskola för barn på sommaren.",
+   "zh": "市政府夏天提供免费儿童游泳课。",
+   "en": "The municipality offers free swimming school for children in the summer. The courses are at the bathhouse. Parents can register their children online."
+  },
+  {
+   "prompt_sv": "Det var en olycka på motorvägen i morse. Trafiken stod stilla i en timme. Ingen blev allvarligt skadad.",
+   "model_sv": "Det var en olycka på motorvägen och trafiken stod stilla en timme.",
+   "zh": "今早高速事故，堵车一小时，无重伤。",
+   "en": "There was an accident on the highway this morning. Traffic was at a standstill for an hour. No one was seriously injured."
+  },
+  {
+   "prompt_sv": "Fler människor cyklar till jobbet än förut. Det är bra för hälsan och miljön. Kommunen bygger fler cykelvägar.",
+   "model_sv": "Fler cyklar till jobbet, vilket är bra för hälsan och miljön.",
+   "zh": "更多人骑车上班，对健康环境好。",
+   "en": "More people cycle to work than before. It is good for health and the environment. The municipality is building more cycle paths."
+  },
+  {
+   "prompt_sv": "En undersökning visar att många trivs i sin kommun. De tycker om naturen och skolorna. Men bostäderna är dyra.",
+   "model_sv": "Många trivs i kommunen men tycker att bostäderna är dyra.",
+   "zh": "调查显示很多人喜欢本市，但住房贵。",
+   "en": "A survey shows that many people are happy in their municipality. They like nature and the schools. But housing is expensive."
+  },
+  {
+   "prompt_sv": "Skolorna behöver fler lärare. Därför utbildas fler lärare nu. Det tar några år innan det blir bättre.",
+   "model_sv": "Skolorna behöver fler lärare och fler utbildas nu.",
+   "zh": "学校需要更多老师，正在培养。",
+   "en": "The schools need more teachers. Therefore, more teachers are being trained now. It will take a few years before it gets better."
+  },
+  {
+   "prompt_sv": "På torget ska det bli en ny marknad varje lördag. Där kan man köpa grönsaker och bröd. Många ser fram emot det.",
+   "model_sv": "Det blir en ny marknad på torget varje lördag.",
+   "zh": "广场每周六有新集市。",
+   "en": "In the square there will be a new market every Saturday. You can buy vegetables and bread there. Many are looking forward to it."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen ska bygga en ny skola i området. Skolan öppnar nästa år. Många föräldrar är glada.",
+   "answer_start": 29.6,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen bygger en ny skola som öppnar nästa år. Föräldrarna är glada.",
+   "zh": "市政府建新学校，明年开学，家长高兴。",
+   "end": 36.7,
+   "en": "The municipality is to build a new school in the area. The school opens next year. Many parents are happy."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 38.2,
+   "orig_lang": "sv",
+   "orig_text": "Priserna på mat har ökat det senaste året. Många familjer handlar billigare mat. Butikerna säljer mer extraprisvaror.",
+   "answer_start": 69.31,
+   "answer_lang": "sv",
+   "answer_text": "Matpriserna har ökat, så många familjer köper billigare mat.",
+   "zh": "食品价格上涨，很多家庭买便宜食品。",
+   "end": 75.02,
+   "en": "The prices of food have increased in the past year. Many families buy cheaper food. The stores sell more premium items."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 76.52,
+   "orig_lang": "sv",
+   "orig_text": "Det ska bli varmare i helgen. Temperaturen stiger till tjugo grader. Många planerar att vara ute.",
+   "answer_start": 105.97,
+   "answer_lang": "sv",
+   "answer_text": "I helgen blir det varmare, upp till tjugo grader.",
+   "zh": "周末变暖，最高二十度。",
+   "end": 110.58,
+   "en": "It will be warmer this weekend. The temperature rises to twenty degrees. Many plan to be outside."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.08,
+   "orig_lang": "sv",
+   "orig_text": "Biblioteket har öppet längre på kvällarna nu. Fler studenter kan läsa där. Personalen tycker det fungerar bra.",
+   "answer_start": 141.96,
+   "answer_lang": "sv",
+   "answer_text": "Biblioteket har längre öppettider på kvällarna för studenter.",
+   "zh": "图书馆晚上开更久，方便学生。",
+   "end": 147.03,
+   "en": "The library is open longer in the evenings now. More students can study there. The staff think it works well."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.53,
+   "orig_lang": "sv",
+   "orig_text": "En ny busslinje börjar köra i september. Den går mellan centrum och sjukhuset. Resan tar femton minuter.",
+   "answer_start": 178.94,
+   "answer_lang": "sv",
+   "answer_text": "En ny busslinje mellan centrum och sjukhuset börjar i september.",
+   "zh": "九月新公交线开通，市中心到医院。",
+   "end": 184.27,
+   "en": "A new bus line will start running in September. It runs between the center and the hospital. The journey takes fifteen minutes."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 185.77,
+   "orig_lang": "sv",
+   "orig_text": "Många unga vill arbeta inom vården. Det behövs mer personal på sjukhusen. Utbildningarna är populära.",
+   "answer_start": 215.99,
+   "answer_lang": "sv",
+   "answer_text": "Det behövs mer personal i vården och många unga vill arbeta där.",
+   "zh": "医疗需要更多人手，很多年轻人想从事。",
+   "end": 221.03,
+   "en": "Many young people want to work in healthcare. More staff are needed in the hospitals. The courses are popular."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 222.53,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen erbjuder gratis simskola för barn på sommaren. Kurserna är på badhuset. Föräldrar kan anmäla barnen på nätet.",
+   "answer_start": 253.59,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen har gratis simskola för barn på sommaren.",
+   "zh": "市政府夏天提供免费儿童游泳课。",
+   "end": 258.12,
+   "en": "The municipality offers free swimming school for children in the summer. The courses are at the bathhouse. Parents can register their children online."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 259.62,
+   "orig_lang": "sv",
+   "orig_text": "Det var en olycka på motorvägen i morse. Trafiken stod stilla i en timme. Ingen blev allvarligt skadad.",
+   "answer_start": 289.68,
+   "answer_lang": "sv",
+   "answer_text": "Det var en olycka på motorvägen och trafiken stod stilla en timme.",
+   "zh": "今早高速事故，堵车一小时，无重伤。",
+   "end": 294.74,
+   "en": "There was an accident on the highway this morning. Traffic was at a standstill for an hour. No one was seriously injured."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 296.24,
+   "orig_lang": "sv",
+   "orig_text": "Fler människor cyklar till jobbet än förut. Det är bra för hälsan och miljön. Kommunen bygger fler cykelvägar.",
+   "answer_start": 326.58,
+   "answer_lang": "sv",
+   "answer_text": "Fler cyklar till jobbet, vilket är bra för hälsan och miljön.",
+   "zh": "更多人骑车上班，对健康环境好。",
+   "end": 331.79,
+   "en": "More people cycle to work than before. It is good for health and the environment. The municipality is building more cycle paths."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 333.29,
+   "orig_lang": "sv",
+   "orig_text": "En undersökning visar att många trivs i sin kommun. De tycker om naturen och skolorna. Men bostäderna är dyra.",
+   "answer_start": 363.72,
+   "answer_lang": "sv",
+   "answer_text": "Många trivs i kommunen men tycker att bostäderna är dyra.",
+   "zh": "调查显示很多人喜欢本市，但住房贵。",
+   "end": 368.62,
+   "en": "A survey shows that many people are happy in their municipality. They like nature and the schools. But housing is expensive."
+  },
+  {
+   "turn": 11,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 370.12,
+   "orig_lang": "sv",
+   "orig_text": "Skolorna behöver fler lärare. Därför utbildas fler lärare nu. Det tar några år innan det blir bättre.",
+   "answer_start": 400.29,
+   "answer_lang": "sv",
+   "answer_text": "Skolorna behöver fler lärare och fler utbildas nu.",
+   "zh": "学校需要更多老师，正在培养。",
+   "end": 405.07,
+   "en": "The schools need more teachers. Therefore, more teachers are being trained now. It will take a few years before it gets better."
+  },
+  {
+   "turn": 12,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 406.57,
+   "orig_lang": "sv",
+   "orig_text": "På torget ska det bli en ny marknad varje lördag. Där kan man köpa grönsaker och bröd. Många ser fram emot det.",
+   "answer_start": 436.72,
+   "answer_lang": "sv",
+   "answer_text": "Det blir en ny marknad på torget varje lördag.",
+   "zh": "广场每周六有新集市。",
+   "end": 440.73,
+   "en": "In the square there will be a new market every Saturday. You can buy vegetables and bread there. Many are looking forward to it."
+  }
+ ]
+}

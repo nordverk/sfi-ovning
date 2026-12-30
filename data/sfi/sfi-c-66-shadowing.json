@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag lånar en bok på biblioteket.",
    "model_sv": "Jag lånar en bok på biblioteket.",
-   "zh": "我在图书馆借一本书。"
+   "zh": "我在图书馆借一本书。",
+   "en": "I borrow a book from the library."
   },
   {
    "prompt_sv": "Biblioteket är öppet till klockan åtta.",
    "model_sv": "Biblioteket är öppet till klockan åtta.",
-   "zh": "图书馆开到8点。"
+   "zh": "图书馆开到8点。",
+   "en": "The library is open until eight o'clock."
   },
   {
    "prompt_sv": "Jag ansöker om förskola på webbplatsen.",
    "model_sv": "Jag ansöker om förskola på webbplatsen.",
-   "zh": "我在网站上申请幼儿园。"
+   "zh": "我在网站上申请幼儿园。",
+   "en": "I apply for preschool on the website."
   },
   {
    "prompt_sv": "Kommunhuset ligger vid torget.",
    "model_sv": "Kommunhuset ligger vid torget.",
-   "zh": "市政厅在广场边。"
+   "zh": "市政厅在广场边。",
+   "en": "The municipal building is located by the square."
   },
   {
    "prompt_sv": "Jag lämnar gamla kläder till återvinning.",
    "model_sv": "Jag lämnar gamla kläder till återvinning.",
-   "zh": "我把旧衣服送去回收。"
+   "zh": "我把旧衣服送去回收。",
+   "en": "I leave old clothes for recycling."
   },
   {
    "prompt_sv": "Simhallen är öppen varje dag.",
    "model_sv": "Simhallen är öppen varje dag.",
-   "zh": "游泳馆每天开放。"
+   "zh": "游泳馆每天开放。",
+   "en": "The swimming pool is open every day."
   },
   {
    "prompt_sv": "Personalen på biblioteket är hjälpsam.",
    "model_sv": "Personalen på biblioteket är hjälpsam.",
-   "zh": "图书馆工作人员很乐于助人。"
+   "zh": "图书馆工作人员很乐于助人。",
+   "en": "The staff at the library are helpful."
   },
   {
    "prompt_sv": "Jag behöver ett lånekort för att låna böcker.",
    "model_sv": "Jag behöver ett lånekort för att låna böcker.",
-   "zh": "我需要借书卡才能借书。"
+   "zh": "我需要借书卡才能借书。",
+   "en": "I need a library card to borrow books."
   },
   {
    "prompt_sv": "Barnen leker i parken efter skolan.",
    "model_sv": "Barnen leker i parken efter skolan.",
-   "zh": "孩子们放学后在公园玩。"
+   "zh": "孩子们放学后在公园玩。",
+   "en": "The children play in the park after school."
   },
   {
    "prompt_sv": "Ring kommunen om du behöver hjälp.",
    "model_sv": "Ring kommunen om du behöver hjälp.",
-   "zh": "需要帮助就打给市政府。"
+   "zh": "需要帮助就打给市政府。",
+   "en": "Call the municipality if you need help."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag lånar en bok på biblioteket.",
    "zh": "我在图书馆借一本书。",
-   "end": 10.76
+   "end": 10.76,
+   "en": "I borrow a book from the library."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Biblioteket är öppet till klockan åtta.",
    "zh": "图书馆开到8点。",
-   "end": 24.11
+   "end": 24.11,
+   "en": "The library is open until eight o'clock."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ansöker om förskola på webbplatsen.",
    "zh": "我在网站上申请幼儿园。",
-   "end": 37.77
+   "end": 37.77,
+   "en": "I apply for preschool on the website."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Kommunhuset ligger vid torget.",
    "zh": "市政厅在广场边。",
-   "end": 49.76
+   "end": 49.76,
+   "en": "The municipal building is located by the square."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag lämnar gamla kläder till återvinning.",
    "zh": "我把旧衣服送去回收。",
-   "end": 62.84
+   "end": 62.84,
+   "en": "I leave old clothes for recycling."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Simhallen är öppen varje dag.",
    "zh": "游泳馆每天开放。",
-   "end": 74.71
+   "end": 74.71,
+   "en": "The swimming pool is open every day."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Personalen på biblioteket är hjälpsam.",
    "zh": "图书馆工作人员很乐于助人。",
-   "end": 88.46
+   "end": 88.46,
+   "en": "The staff at the library are helpful."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag behöver ett lånekort för att låna böcker.",
    "zh": "我需要借书卡才能借书。",
-   "end": 101.44
+   "end": 101.44,
+   "en": "I need a library card to borrow books."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen leker i parken efter skolan.",
    "zh": "孩子们放学后在公园玩。",
-   "end": 114.07
+   "end": 114.07,
+   "en": "The children play in the park after school."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ring kommunen om du behöver hjälp.",
    "zh": "需要帮助就打给市政府。",
-   "end": 126.26
+   "end": 126.26,
+   "en": "Call the municipality if you need help."
   }
  ]
 }

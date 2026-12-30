@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag mår bra och sover gott på natten.",
    "model_sv": "Jag mår bra och sover gott på natten.",
-   "zh": "我感觉好夜里睡得香。"
+   "zh": "我感觉好夜里睡得香。",
+   "en": "I feel well and sleep well at night."
   },
   {
    "prompt_sv": "Det är bra att promenera varje dag.",
    "model_sv": "Det är bra att promenera varje dag.",
-   "zh": "每天散步好。"
+   "zh": "每天散步好。",
+   "en": "It is good to walk every day."
   },
   {
    "prompt_sv": "Jag äter grönsaker och frukt varje dag.",
    "model_sv": "Jag äter grönsaker och frukt varje dag.",
-   "zh": "我每天吃蔬菜水果。"
+   "zh": "我每天吃蔬菜水果。",
+   "en": "I eat vegetables and fruit every day."
   },
   {
    "prompt_sv": "Om jag har feber stannar jag hemma.",
    "model_sv": "Om jag har feber stannar jag hemma.",
-   "zh": "如果发烧我留在家。"
+   "zh": "如果发烧我留在家。",
+   "en": "If I have a fever, I stay home."
   },
   {
    "prompt_sv": "Jag har en tid på vårdcentralen i morgon.",
    "model_sv": "Jag har en tid på vårdcentralen i morgon.",
-   "zh": "我明天诊所有预约。"
+   "zh": "我明天诊所有预约。",
+   "en": "I have an appointment at the health center tomorrow."
   },
   {
    "prompt_sv": "Läkaren säger att jag ska vila.",
    "model_sv": "Läkaren säger att jag ska vila.",
-   "zh": "医生说我应休息。"
+   "zh": "医生说我应休息。",
+   "en": "The doctor says I should rest."
   },
   {
    "prompt_sv": "Medicinen köper jag på apoteket.",
    "model_sv": "Medicinen köper jag på apoteket.",
-   "zh": "药我在药房买。"
+   "zh": "药我在药房买。",
+   "en": "I buy the medicine at the pharmacy."
   },
   {
    "prompt_sv": "Jag dricker mycket vatten när det är varmt.",
    "model_sv": "Jag dricker mycket vatten när det är varmt.",
-   "zh": "天热时我多喝水。"
+   "zh": "天热时我多喝水。",
+   "en": "I drink a lot of water when it's hot."
   },
   {
    "prompt_sv": "Barnen borstar tänderna morgon och kväll.",
    "model_sv": "Barnen borstar tänderna morgon och kväll.",
-   "zh": "孩子早晚刷牙。"
+   "zh": "孩子早晚刷牙。",
+   "en": "The children brush their teeth morning and evening."
   },
   {
    "prompt_sv": "Det är viktigt att sova tillräckligt.",
    "model_sv": "Det är viktigt att sova tillräckligt.",
-   "zh": "睡够重要。"
+   "zh": "睡够重要。",
+   "en": "It is important to get enough sleep."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag mår bra och sover gott på natten.",
    "zh": "我感觉好夜里睡得香。",
-   "end": 10.59
+   "end": 10.59,
+   "en": "I feel well and sleep well at night."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är bra att promenera varje dag.",
    "zh": "每天散步好。",
-   "end": 22.4
+   "end": 22.4,
+   "en": "It is good to walk every day."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag äter grönsaker och frukt varje dag.",
    "zh": "我每天吃蔬菜水果。",
-   "end": 35.93
+   "end": 35.93,
+   "en": "I eat vegetables and fruit every day."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Om jag har feber stannar jag hemma.",
    "zh": "如果发烧我留在家。",
-   "end": 47.13
+   "end": 47.13,
+   "en": "If I have a fever, I stay home."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har en tid på vårdcentralen i morgon.",
    "zh": "我明天诊所有预约。",
-   "end": 60.49
+   "end": 60.49,
+   "en": "I have an appointment at the health center tomorrow."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Läkaren säger att jag ska vila.",
    "zh": "医生说我应休息。",
-   "end": 71.86
+   "end": 71.86,
+   "en": "The doctor says I should rest."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Medicinen köper jag på apoteket.",
    "zh": "药我在药房买。",
-   "end": 84.35
+   "end": 84.35,
+   "en": "I buy the medicine at the pharmacy."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag dricker mycket vatten när det är varmt.",
    "zh": "天热时我多喝水。",
-   "end": 96.78
+   "end": 96.78,
+   "en": "I drink a lot of water when it's hot."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen borstar tänderna morgon och kväll.",
    "zh": "孩子早晚刷牙。",
-   "end": 109.61
+   "end": 109.61,
+   "en": "The children brush their teeth morning and evening."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är viktigt att sova tillräckligt.",
    "zh": "睡够重要。",
-   "end": 121.45
+   "end": 121.45,
+   "en": "It is important to get enough sleep."
   }
  ]
 }

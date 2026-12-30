@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Klockan är halv åtta på morgonen.",
    "model_sv": "Klockan är halv åtta på morgonen.",
-   "zh": "早上7点半。"
+   "zh": "早上7点半。",
+   "en": "It is half past eight in the morning."
   },
   {
    "prompt_sv": "Mötet är på måndag klockan tio.",
    "model_sv": "Mötet är på måndag klockan tio.",
-   "zh": "会议周一10点。"
+   "zh": "会议周一10点。",
+   "en": "The meeting is on Monday at ten o'clock."
   },
   {
    "prompt_sv": "Jag börjar jobbet klockan sju och slutar klockan fyra.",
    "model_sv": "Jag börjar jobbet klockan sju och slutar klockan fyra.",
-   "zh": "我7点上班4点下班。"
+   "zh": "我7点上班4点下班。",
+   "en": "I start work at seven and finish at four."
   },
   {
    "prompt_sv": "Kursen börjar den första september.",
    "model_sv": "Kursen börjar den första september.",
-   "zh": "课程9月1日开始。"
+   "zh": "课程9月1日开始。",
+   "en": "The course starts on the first of September."
   },
   {
    "prompt_sv": "Biljetten kostar etthundra kronor.",
    "model_sv": "Biljetten kostar etthundra kronor.",
-   "zh": "票100克朗。"
+   "zh": "票100克朗。",
+   "en": "The ticket costs one hundred kroner."
   },
   {
    "prompt_sv": "Vi ses klockan kvart över fem utanför skolan.",
    "model_sv": "Vi ses klockan kvart över fem utanför skolan.",
-   "zh": "我们5点15在学校外见。"
+   "zh": "我们5点15在学校外见。",
+   "en": "See you at a quarter past five outside the school."
   },
   {
    "prompt_sv": "Det är tre kilometer till centrum.",
    "model_sv": "Det är tre kilometer till centrum.",
-   "zh": "到市中心3公里。"
+   "zh": "到市中心3公里。",
+   "en": "It is three kilometers to the center."
   },
   {
    "prompt_sv": "Hon fyller trettio år den femte juni.",
    "model_sv": "Hon fyller trettio år den femte juni.",
-   "zh": "她6月5日满30岁。"
+   "zh": "她6月5日满30岁。",
+   "en": "She turns thirty on the fifth of June."
   },
   {
    "prompt_sv": "Affären stänger klockan åtta på kvällen.",
    "model_sv": "Affären stänger klockan åtta på kvällen.",
-   "zh": "商店晚上8点关门。"
+   "zh": "商店晚上8点关门。",
+   "en": "The shop closes at eight in the evening."
   },
   {
    "prompt_sv": "Provet är nästa vecka på fredag.",
    "model_sv": "Provet är nästa vecka på fredag.",
-   "zh": "考试下周五。"
+   "zh": "考试下周五。",
+   "en": "The test is next week on Friday."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Klockan är halv åtta på morgonen.",
    "zh": "早上7点半。",
-   "end": 10.49
+   "end": 10.49,
+   "en": "It is half past eight in the morning."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Mötet är på måndag klockan tio.",
    "zh": "会议周一10点。",
-   "end": 22.83
+   "end": 22.83,
+   "en": "The meeting is on Monday at ten o'clock."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag börjar jobbet klockan sju och slutar klockan fyra.",
    "zh": "我7点上班4点下班。",
-   "end": 37.91
+   "end": 37.91,
+   "en": "I start work at seven and finish at four."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Kursen börjar den första september.",
    "zh": "课程9月1日开始。",
-   "end": 49.9
+   "end": 49.9,
+   "en": "The course starts on the first of September."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Biljetten kostar etthundra kronor.",
    "zh": "票100克朗。",
-   "end": 62.6
+   "end": 62.6,
+   "en": "The ticket costs one hundred kroner."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi ses klockan kvart över fem utanför skolan.",
    "zh": "我们5点15在学校外见。",
-   "end": 77.71
+   "end": 77.71,
+   "en": "See you at a quarter past five outside the school."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är tre kilometer till centrum.",
    "zh": "到市中心3公里。",
-   "end": 89.88
+   "end": 89.88,
+   "en": "It is three kilometers to the center."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon fyller trettio år den femte juni.",
    "zh": "她6月5日满30岁。",
-   "end": 102.71
+   "end": 102.71,
+   "en": "She turns thirty on the fifth of June."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Affären stänger klockan åtta på kvällen.",
    "zh": "商店晚上8点关门。",
-   "end": 115.59
+   "end": 115.59,
+   "en": "The shop closes at eight in the evening."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Provet är nästa vecka på fredag.",
    "zh": "考试下周五。",
-   "end": 127.75
+   "end": 127.75,
+   "en": "The test is next week on Friday."
   }
  ]
 }

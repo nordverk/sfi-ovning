@@ -11,52 +11,62 @@
   {
    "prompt_sv": "På fritiden tycker jag om att läsa.",
    "model_sv": "På fritiden tycker jag om att läsa.",
-   "zh": "业余时间我喜欢看书。"
+   "zh": "业余时间我喜欢看书。",
+   "en": "In my spare time I enjoy reading."
   },
   {
    "prompt_sv": "Jag springer i parken varje morgon.",
    "model_sv": "Jag springer i parken varje morgon.",
-   "zh": "我每天早上在公园跑步。"
+   "zh": "我每天早上在公园跑步。",
+   "en": "I run in the park every morning."
   },
   {
    "prompt_sv": "Hon spelar fotboll på söndagar.",
    "model_sv": "Hon spelar fotboll på söndagar.",
-   "zh": "她周日踢足球。"
+   "zh": "她周日踢足球。",
+   "en": "She plays soccer on Sundays."
   },
   {
    "prompt_sv": "Vi simmar i simhallen på fredagar.",
    "model_sv": "Vi simmar i simhallen på fredagar.",
-   "zh": "我们周五在游泳馆游泳。"
+   "zh": "我们周五在游泳馆游泳。",
+   "en": "We swim in the swimming pool on Fridays."
   },
   {
    "prompt_sv": "Jag lyssnar på musik hemma.",
    "model_sv": "Jag lyssnar på musik hemma.",
-   "zh": "我在家听音乐。"
+   "zh": "我在家听音乐。",
+   "en": "I listen to music at home."
   },
   {
    "prompt_sv": "Han cyklar till jobbet varje dag.",
    "model_sv": "Han cyklar till jobbet varje dag.",
-   "zh": "他每天骑车上班。"
+   "zh": "他每天骑车上班。",
+   "en": "He cycles to work every day."
   },
   {
    "prompt_sv": "Jag målar och fotograferar på helgen.",
    "model_sv": "Jag målar och fotograferar på helgen.",
-   "zh": "我周末画画和拍照。"
+   "zh": "我周末画画和拍照。",
+   "en": "I paint and photograph on the weekend."
   },
   {
    "prompt_sv": "Träning är bra för hälsan.",
    "model_sv": "Träning är bra för hälsan.",
-   "zh": "锻炼对健康好。"
+   "zh": "锻炼对健康好。",
+   "en": "Exercise is good for health."
   },
   {
    "prompt_sv": "Vi promenerar i skogen tillsammans.",
    "model_sv": "Vi promenerar i skogen tillsammans.",
-   "zh": "我们一起在森林散步。"
+   "zh": "我们一起在森林散步。",
+   "en": "We walk in the forest together."
   },
   {
    "prompt_sv": "Jag går på gym två gånger i veckan.",
    "model_sv": "Jag går på gym två gånger i veckan.",
-   "zh": "我一周去两次健身房。"
+   "zh": "我一周去两次健身房。",
+   "en": "I go to the gym twice a week."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "På fritiden tycker jag om att läsa.",
    "zh": "业余时间我喜欢看书。",
-   "end": 10.35
+   "end": 10.35,
+   "en": "In my spare time I enjoy reading."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag springer i parken varje morgon.",
    "zh": "我每天早上在公园跑步。",
-   "end": 22.56
+   "end": 22.56,
+   "en": "I run in the park every morning."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon spelar fotboll på söndagar.",
    "zh": "她周日踢足球。",
-   "end": 34.72
+   "end": 34.72,
+   "en": "She plays soccer on Sundays."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi simmar i simhallen på fredagar.",
    "zh": "我们周五在游泳馆游泳。",
-   "end": 47.42
+   "end": 47.42,
+   "en": "We swim in the swimming pool on Fridays."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag lyssnar på musik hemma.",
    "zh": "我在家听音乐。",
-   "end": 58.07
+   "end": 58.07,
+   "en": "I listen to music at home."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Han cyklar till jobbet varje dag.",
    "zh": "他每天骑车上班。",
-   "end": 69.7
+   "end": 69.7,
+   "en": "He cycles to work every day."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag målar och fotograferar på helgen.",
    "zh": "我周末画画和拍照。",
-   "end": 82.65
+   "end": 82.65,
+   "en": "I paint and photograph on the weekend."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Träning är bra för hälsan.",
    "zh": "锻炼对健康好。",
-   "end": 93.97
+   "end": 93.97,
+   "en": "Exercise is good for health."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi promenerar i skogen tillsammans.",
    "zh": "我们一起在森林散步。",
-   "end": 106.78
+   "end": 106.78,
+   "en": "We walk in the forest together."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag går på gym två gånger i veckan.",
    "zh": "我一周去两次健身房。",
-   "end": 118.95
+   "end": 118.95,
+   "en": "I go to the gym twice a week."
   }
  ]
 }

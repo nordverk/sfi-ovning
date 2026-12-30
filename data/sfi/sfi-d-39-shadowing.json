@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.79,"end":16.19,"orig_text":"Jag har haft ont i en tand sedan i fredags, så jag ringde tandläkaren.","answer_text":"Jag har haft ont i en tand sedan i fredags, så jag ringde tandläkaren.","zh":"我一颗牙从周五疼到现在，所以给牙医打了电话。","speaker":"prompt","direction":"sv->sv"},{"start":17.69,"answer_start":26.91,"end":31.66,"orig_text":"Tandläkaren undersökte tanden och tog en röntgenbild.","answer_text":"Tandläkaren undersökte tanden och tog en röntgenbild.","zh":"牙医检查了牙齿，拍了X光片。","speaker":"prompt","direction":"sv->sv"},{"start":33.16,"answer_start":42.19,"end":46.63,"orig_text":"Det fanns ett hål i tanden som behövde lagas direkt.","answer_text":"Det fanns ett hål i tanden som behövde lagas direkt.","zh":"牙上有个洞，需要马上补。","speaker":"prompt","direction":"sv->sv"},{"start":48.13,"answer_start":57.9,"end":62.58,"orig_text":"Jag fick bedövning, så det gjorde inte ont under behandlingen.","answer_text":"Jag fick bedövning, så det gjorde inte ont under behandlingen.","zh":"我打了麻药，治疗时不疼。","speaker":"prompt","direction":"sv->sv"},{"start":64.08,"answer_start":75.53,"end":81.21,"orig_text":"Efteråt fick jag inte äta på två timmar, eftersom munnen var bedövad.","answer_text":"Efteråt fick jag inte äta på två timmar, eftersom munnen var bedövad.","zh":"之后两小时不能吃东西，因为嘴麻着。","speaker":"prompt","direction":"sv->sv"},{"start":82.71,"answer_start":92.64,"end":97.71,"orig_text":"Tandvård är gratis för barn och unga upp till en viss ålder.","answer_text":"Tandvård är gratis för barn och unga upp till en viss ålder.","zh":"儿童和青少年到一定年龄看牙免费。","speaker":"prompt","direction":"sv->sv"},{"start":99.21,"answer_start":109.59,"end":114.77,"orig_text":"För vuxna kan det bli dyrt, så det lönar sig att gå på kontroller.","answer_text":"För vuxna kan det bli dyrt, så det lönar sig att gå på kontroller.","zh":"成人看牙可能很贵，定期检查划算。","speaker":"prompt","direction":"sv->sv"},{"start":116.27,"answer_start":126.25,"end":131.32,"orig_text":"Jag borstar tänderna två gånger om dagen och använder tandtråd.","answer_text":"Jag borstar tänderna två gånger om dagen och använder tandtråd.","zh":"我每天刷牙两次，用牙线。","speaker":"prompt","direction":"sv->sv"},{"start":132.82,"answer_start":143.1,"end":148.33,"orig_text":"Om tandvärken blir akut på helgen kan man ringa jourtandläkaren.","answer_text":"Om tandvärken blir akut på helgen kan man ringa jourtandläkaren.","zh":"周末牙痛急性发作可以打值班牙医电话。","speaker":"prompt","direction":"sv->sv"},{"start":149.83,"answer_start":160.52,"end":166.04,"orig_text":"Nästa kontroll är om ett år, och då hoppas jag att allt ser bra ut.","answer_text":"Nästa kontroll är om ett år, och då hoppas jag att allt ser bra ut.","zh":"下次检查在一年后，希望一切都好。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-39-shadowing",
+ "episode": 39,
+ "mode": "shadowing",
+ "title_zh": "跟读：看牙医",
+ "title_sv": "Hos tandläkaren",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-39-shadowing.mp3",
+ "duration": 168.0,
+ "turns": [
+  {
+   "prompt_sv": "Jag har haft ont i en tand sedan i fredags, så jag ringde tandläkaren.",
+   "model_sv": "Jag har haft ont i en tand sedan i fredags, så jag ringde tandläkaren.",
+   "zh": "我一颗牙从周五疼到现在，所以给牙医打了电话。",
+   "en": "I've had a toothache since Friday, so I called the dentist."
+  },
+  {
+   "prompt_sv": "Tandläkaren undersökte tanden och tog en röntgenbild.",
+   "model_sv": "Tandläkaren undersökte tanden och tog en röntgenbild.",
+   "zh": "牙医检查了牙齿，拍了X光片。",
+   "en": "The dentist examined the tooth and took an X-ray."
+  },
+  {
+   "prompt_sv": "Det fanns ett hål i tanden som behövde lagas direkt.",
+   "model_sv": "Det fanns ett hål i tanden som behövde lagas direkt.",
+   "zh": "牙上有个洞，需要马上补。",
+   "en": "There was a hole in the tooth that needed to be repaired immediately."
+  },
+  {
+   "prompt_sv": "Jag fick bedövning, så det gjorde inte ont under behandlingen.",
+   "model_sv": "Jag fick bedövning, så det gjorde inte ont under behandlingen.",
+   "zh": "我打了麻药，治疗时不疼。",
+   "en": "I was given anesthesia, so it didn't hurt during the treatment."
+  },
+  {
+   "prompt_sv": "Efteråt fick jag inte äta på två timmar, eftersom munnen var bedövad.",
+   "model_sv": "Efteråt fick jag inte äta på två timmar, eftersom munnen var bedövad.",
+   "zh": "之后两小时不能吃东西，因为嘴麻着。",
+   "en": "Afterwards, I was not allowed to eat for two hours, because my mouth was numb."
+  },
+  {
+   "prompt_sv": "Tandvård är gratis för barn och unga upp till en viss ålder.",
+   "model_sv": "Tandvård är gratis för barn och unga upp till en viss ålder.",
+   "zh": "儿童和青少年到一定年龄看牙免费。",
+   "en": "Dental care is free for children and young people up to a certain age."
+  },
+  {
+   "prompt_sv": "För vuxna kan det bli dyrt, så det lönar sig att gå på kontroller.",
+   "model_sv": "För vuxna kan det bli dyrt, så det lönar sig att gå på kontroller.",
+   "zh": "成人看牙可能很贵，定期检查划算。",
+   "en": "For adults, it can be expensive, so it pays to go for checks."
+  },
+  {
+   "prompt_sv": "Jag borstar tänderna två gånger om dagen och använder tandtråd.",
+   "model_sv": "Jag borstar tänderna två gånger om dagen och använder tandtråd.",
+   "zh": "我每天刷牙两次，用牙线。",
+   "en": "I brush my teeth twice a day and floss."
+  },
+  {
+   "prompt_sv": "Om tandvärken blir akut på helgen kan man ringa jourtandläkaren.",
+   "model_sv": "Om tandvärken blir akut på helgen kan man ringa jourtandläkaren.",
+   "zh": "周末牙痛急性发作可以打值班牙医电话。",
+   "en": "If the toothache becomes acute at the weekend, you can call the emergency dentist."
+  },
+  {
+   "prompt_sv": "Nästa kontroll är om ett år, och då hoppas jag att allt ser bra ut.",
+   "model_sv": "Nästa kontroll är om ett år, och då hoppas jag att allt ser bra ut.",
+   "zh": "下次检查在一年后，希望一切都好。",
+   "en": "The next check-up is in a year, and then I hope everything looks good."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag har haft ont i en tand sedan i fredags, så jag ringde tandläkaren.",
+   "answer_start": 10.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag har haft ont i en tand sedan i fredags, så jag ringde tandläkaren.",
+   "zh": "我一颗牙从周五疼到现在，所以给牙医打了电话。",
+   "end": 16.19,
+   "en": "I've had a toothache since Friday, so I called the dentist."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 17.69,
+   "orig_lang": "sv",
+   "orig_text": "Tandläkaren undersökte tanden och tog en röntgenbild.",
+   "answer_start": 26.91,
+   "answer_lang": "sv",
+   "answer_text": "Tandläkaren undersökte tanden och tog en röntgenbild.",
+   "zh": "牙医检查了牙齿，拍了X光片。",
+   "end": 31.66,
+   "en": "The dentist examined the tooth and took an X-ray."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.16,
+   "orig_lang": "sv",
+   "orig_text": "Det fanns ett hål i tanden som behövde lagas direkt.",
+   "answer_start": 42.19,
+   "answer_lang": "sv",
+   "answer_text": "Det fanns ett hål i tanden som behövde lagas direkt.",
+   "zh": "牙上有个洞，需要马上补。",
+   "end": 46.63,
+   "en": "There was a hole in the tooth that needed to be repaired immediately."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.13,
+   "orig_lang": "sv",
+   "orig_text": "Jag fick bedövning, så det gjorde inte ont under behandlingen.",
+   "answer_start": 57.9,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick bedövning, så det gjorde inte ont under behandlingen.",
+   "zh": "我打了麻药，治疗时不疼。",
+   "end": 62.58,
+   "en": "I was given anesthesia, so it didn't hurt during the treatment."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.08,
+   "orig_lang": "sv",
+   "orig_text": "Efteråt fick jag inte äta på två timmar, eftersom munnen var bedövad.",
+   "answer_start": 75.53,
+   "answer_lang": "sv",
+   "answer_text": "Efteråt fick jag inte äta på två timmar, eftersom munnen var bedövad.",
+   "zh": "之后两小时不能吃东西，因为嘴麻着。",
+   "end": 81.21,
+   "en": "Afterwards, I was not allowed to eat for two hours, because my mouth was numb."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 82.71,
+   "orig_lang": "sv",
+   "orig_text": "Tandvård är gratis för barn och unga upp till en viss ålder.",
+   "answer_start": 92.64,
+   "answer_lang": "sv",
+   "answer_text": "Tandvård är gratis för barn och unga upp till en viss ålder.",
+   "zh": "儿童和青少年到一定年龄看牙免费。",
+   "end": 97.71,
+   "en": "Dental care is free for children and young people up to a certain age."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.21,
+   "orig_lang": "sv",
+   "orig_text": "För vuxna kan det bli dyrt, så det lönar sig att gå på kontroller.",
+   "answer_start": 109.59,
+   "answer_lang": "sv",
+   "answer_text": "För vuxna kan det bli dyrt, så det lönar sig att gå på kontroller.",
+   "zh": "成人看牙可能很贵，定期检查划算。",
+   "end": 114.77,
+   "en": "For adults, it can be expensive, so it pays to go for checks."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.27,
+   "orig_lang": "sv",
+   "orig_text": "Jag borstar tänderna två gånger om dagen och använder tandtråd.",
+   "answer_start": 126.25,
+   "answer_lang": "sv",
+   "answer_text": "Jag borstar tänderna två gånger om dagen och använder tandtråd.",
+   "zh": "我每天刷牙两次，用牙线。",
+   "end": 131.32,
+   "en": "I brush my teeth twice a day and floss."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.82,
+   "orig_lang": "sv",
+   "orig_text": "Om tandvärken blir akut på helgen kan man ringa jourtandläkaren.",
+   "answer_start": 143.1,
+   "answer_lang": "sv",
+   "answer_text": "Om tandvärken blir akut på helgen kan man ringa jourtandläkaren.",
+   "zh": "周末牙痛急性发作可以打值班牙医电话。",
+   "end": 148.33,
+   "en": "If the toothache becomes acute at the weekend, you can call the emergency dentist."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 149.83,
+   "orig_lang": "sv",
+   "orig_text": "Nästa kontroll är om ett år, och då hoppas jag att allt ser bra ut.",
+   "answer_start": 160.52,
+   "answer_lang": "sv",
+   "answer_text": "Nästa kontroll är om ett år, och då hoppas jag att allt ser bra ut.",
+   "zh": "下次检查在一年后，希望一切都好。",
+   "end": 166.04,
+   "en": "The next check-up is in a year, and then I hope everything looks good."
+  }
+ ]
+}

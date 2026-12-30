@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hur kan motion i vardagen förbättras utan att kostnaderna blir för höga för skattebetalarna eller för dem med små resurser i vardagen?",
    "model_sv": "Därför är utbildning en viktig del av svaret på motion i vardagen, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
-   "zh": "问：如何看待日常运动的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。"
+   "zh": "问：如何看待日常运动的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
+   "en": "How can exercise in everyday life be improved without the costs becoming too high for taxpayers or for those with little resources in everyday life? — Therefore, education is an important part of the answer to exercise in everyday life, because knowledge gives people the opportunity to participate, question and influence their future."
   },
   {
    "prompt_sv": "Vad säger forskningen om sömn och återhämtning, och varför är det ändå svårt att enas om vilka åtgärder som fungerar bäst?",
    "model_sv": "Trots att förändringar kring sömn och återhämtning kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
-   "zh": "问：睡眠恢复如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。"
+   "zh": "问：睡眠恢复如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
+   "en": "What does the research say about sleep and recovery, and why is it still difficult to agree on which measures work best? — Although changes around sleep and recovery may feel uncomfortable, they are sometimes necessary to protect both people and the opportunities of future generations."
   },
   {
    "prompt_sv": "På vilket sätt förändrar psykisk hälsa hos unga relationen mellan generationer, och vilka missförstånd kan uppstå när erfarenheter och värderingar skiljer sig åt?",
    "model_sv": "Till exempel kan samarbete mellan skolor, företag och föreningar göra psykisk hälsa hos unga till en gemensam styrka i stället för en källa till konflikt.",
-   "zh": "问：青少年心理健康是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。"
+   "zh": "问：青少年心理健康是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
+   "en": "In what way does mental health in young people change the relationship between generations, and what misunderstandings can arise when experiences and values differ? — For example, collaboration between schools, businesses and associations can make mental health in young people a common strength instead of a source of conflict."
   },
   {
    "prompt_sv": "Om du fick bestämma om socker i mat och dryck under ett år, vilken förändring skulle du prioritera först och hur skulle du motivera den?",
    "model_sv": "Å andra sidan måste vi erkänna att socker i mat och dryck kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
-   "zh": "问：饮食糖分的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。"
+   "zh": "问：饮食糖分的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
+   "en": "If you had to decide on sugar in food and drink for one year, which change would you prioritize first and how would you justify it? — On the other hand, we need to recognize that sugar in food and drink costs money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "prompt_sv": "Varför väcker vård på distans så starka känslor hos många människor, och hur kan debatten bli mer saklig och respektfull för alla?",
    "model_sv": "Slutligen visar diskussionen om vård på distans att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
-   "zh": "问：远程医疗关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。"
+   "zh": "问：远程医疗关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
+   "en": "Why does remote care arouse such strong feelings in many people, and how can the debate become more objective and respectful for everyone? — Finally, the discussion about remote care shows that democracy requires patience, because good decisions emerge when different voices are allowed to meet and be tested."
   },
   {
    "prompt_sv": "Alex hävdar att förebyggande hälsokontroller kräver snabba beslut, medan Sara vill vänta på mer kunskap. Vem har starkast argument enligt dig?",
    "model_sv": "När det gäller förebyggande hälsokontroller finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
-   "zh": "问：如何改善预防健康检查而不增加负担？答：另一方面要避免不公平和机会差距。"
+   "zh": "问：如何改善预防健康检查而不增加负担？答：另一方面要避免不公平和机会差距。",
+   "en": "Alex argues that preventive health checks require quick decisions, while Sara wants to wait for more knowledge. Who do you think has the strongest argument? — When it comes to preventive health checks, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "prompt_sv": "Hur skiljer sig synen på alkohol och samhällskostnader mellan stad och landsbygd, och varför är det viktigt att förstå båda perspektiven ordentligt?",
    "model_sv": "Jag anser att alkohol och samhällskostnader kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
-   "zh": "问：研究对酒精社会成本有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。"
+   "zh": "问：研究对酒精社会成本有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
+   "en": "How do views of alcohol and social costs differ between urban and rural areas, and why is it important to understand both perspectives properly? — I believe that alcohol and social costs require clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "prompt_sv": "Vilka grupper vinner på ensamhet bland äldre i dag, vilka förlorar, och hur kan politiken minska skillnaderna utan att skapa nya problem?",
    "model_sv": "Trots att ensamhet bland äldre ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
-   "zh": "问：老年孤独如何改变代际关系？答：改变太快有风险，应逐步试验并评估。"
+   "zh": "问：老年孤独如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
+   "en": "Which groups are gaining from loneliness among the elderly today, which are losing, and how can policy reduce the differences without creating new problems? — Although loneliness among the elderly is often described as a problem, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "prompt_sv": "Sam frågar om stress från sociala medier verkligen kan lösas med teknik, eller om det främst handlar om vanor, värderingar och gemensamt ansvar.",
    "model_sv": "Till exempel kan stress från sociala medier påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
-   "zh": "问：若你决定社交媒体压力会优先做什么？答：个人有责任，社会也须创造公平条件。"
+   "zh": "问：若你决定社交媒体压力会优先做什么？答：个人有责任，社会也须创造公平条件。",
+   "en": "Sam asks if stress from social media can really be solved with technology, or if it's mainly about habits, values and shared responsibility. — For example, stress from social media can affect both finances and security, showing that the issue is more complicated than it first appears."
   },
   {
    "prompt_sv": "Vad skulle hända om hälsosam mat till lågt pris helt lämnades till marknaden, och vilka risker eller möjligheter skulle det innebära för vanliga människor?",
    "model_sv": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar hälsosam mat till lågt pris, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
-   "zh": "问：为何低价健康食品引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。"
+   "zh": "问：为何低价健康食品引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
+   "en": "What would happen if healthy, low-cost food were completely left to the market, and what risks or opportunities would it pose to ordinary people? — In conclusion, we need to balance freedom and responsibility when we discuss healthy food at a low price, because all people have different needs, resources and conditions in life."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför är utbildning en viktig del av svaret på motion i vardagen, eftersom kunskap ger människor möjlighet att delta, ifrågasätta och påverka sin framtid.",
    "zh": "问：如何看待日常运动的利弊与影响？答：有利有弊，须考虑对日常生活的实际影响。",
-   "end": 33.05
+   "end": 33.05,
+   "en": "How can exercise in everyday life be improved without the costs becoming too high for taxpayers or for those with little resources in everyday life? — Therefore, education is an important part of the answer to exercise in everyday life, because knowledge gives people the opportunity to participate, question and influence their future."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att förändringar kring sömn och återhämtning kan kännas obekväma, är det ibland nödvändigt för att skydda både människor och kommande generationers möjligheter.",
    "zh": "问：睡眠恢复如何影响日常、社会应做什么？答：需明确规则与支持，兼顾公平可持续。",
-   "end": 67.14
+   "end": 67.14,
+   "en": "What does the research say about sleep and recovery, and why is it still difficult to agree on which measures work best? — Although changes around sleep and recovery may feel uncomfortable, they are sometimes necessary to protect both people and the opportunities of future generations."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan samarbete mellan skolor, företag och föreningar göra psykisk hälsa hos unga till en gemensam styrka i stället för en källa till konflikt.",
    "zh": "问：青少年心理健康是个人责任还是政治决定？答：虽有问题，也能创造机会，需长远规划。",
-   "end": 106.33
+   "end": 106.33,
+   "en": "In what way does mental health in young people change the relationship between generations, and what misunderstandings can arise when experiences and values differ? — For example, collaboration between schools, businesses and associations can make mental health in young people a common strength instead of a source of conflict."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Å andra sidan måste vi erkänna att socker i mat och dryck kostar pengar, och därför vara ärliga om vilka andra satsningar som kan behöva vänta.",
    "zh": "问：饮食糖分的长期后果是什么？答：举例说明它影响经济与安全，问题比表面复杂。",
-   "end": 139.43
+   "end": 139.43,
+   "en": "If you had to decide on sugar in food and drink for one year, which change would you prioritize first and how would you justify it? — On the other hand, we need to recognize that sugar in food and drink costs money, and therefore be honest about what other ventures may have to wait."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen visar diskussionen om vård på distans att demokrati kräver tålamod, eftersom goda beslut växer fram när olika röster får mötas och prövas.",
    "zh": "问：远程医疗关乎自由还是责任？答：总结须平衡自由与责任，照顾不同需求。",
-   "end": 174.64
+   "end": 174.64,
+   "en": "Why does remote care arouse such strong feelings in many people, and how can the debate become more objective and respectful for everyone? — Finally, the discussion about remote care shows that democracy requires patience, because good decisions emerge when different voices are allowed to meet and be tested."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "När det gäller förebyggande hälsokontroller finns det både fördelar och nackdelar, däremot måste vi tänka på hur beslut påverkar människor i vardagen.",
    "zh": "问：如何改善预防健康检查而不增加负担？答：另一方面要避免不公平和机会差距。",
-   "end": 214.19
+   "end": 214.19,
+   "en": "Alex argues that preventive health checks require quick decisions, while Sara wants to wait for more knowledge. Who do you think has the strongest argument? — When it comes to preventive health checks, there are both advantages and disadvantages, however, we have to think about how decisions affect people in everyday life."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag anser att alkohol och samhällskostnader kräver tydliga regler, därför bör samhället ge stöd och information till dem som berörs mest av förändringen.",
    "zh": "问：研究对酒精社会成本有何说法？答：此外应倾听受影响者的经验，以免遗漏问题。",
-   "end": 250.8
+   "end": 250.8,
+   "en": "How do views of alcohol and social costs differ between urban and rural areas, and why is it important to understand both perspectives properly? — I believe that alcohol and social costs require clear rules, therefore society should provide support and information to those most affected by the change."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Trots att ensamhet bland äldre ofta beskrivs som ett problem, kan det också skapa nya möjligheter om vi planerar långsiktigt och lyssnar på olika erfarenheter.",
    "zh": "问：老年孤独如何改变代际关系？答：改变太快有风险，应逐步试验并评估。",
-   "end": 286.78
+   "end": 286.78,
+   "en": "Which groups are gaining from loneliness among the elderly today, which are losing, and how can policy reduce the differences without creating new problems? — Although loneliness among the elderly is often described as a problem, it can also create new opportunities if we plan long-term and listen to different experiences."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Till exempel kan stress från sociala medier påverka både ekonomi och trygghet, vilket visar att frågan är mer komplicerad än den först verkar vara.",
    "zh": "问：若你决定社交媒体压力会优先做什么？答：个人有责任，社会也须创造公平条件。",
-   "end": 323.4
+   "end": 323.4,
+   "en": "Sam asks if stress from social media can really be solved with technology, or if it's mainly about habits, values and shared responsibility. — For example, stress from social media can affect both finances and security, showing that the issue is more complicated than it first appears."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Sammanfattningsvis behöver vi balansera frihet och ansvar när vi diskuterar hälsosam mat till lågt pris, eftersom alla människor har olika behov, resurser och förutsättningar i livet.",
    "zh": "问：为何低价健康食品引发强烈情绪？答：最后记住它关乎日常，需要知识、尊重与勇气。",
-   "end": 362.72
+   "end": 362.72,
+   "en": "What would happen if healthy, low-cost food were completely left to the market, and what risks or opportunities would it pose to ordinary people? — In conclusion, we need to balance freedom and responsibility when we discuss healthy food at a low price, because all people have different needs, resources and conditions in life."
   }
  ]
 }

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej, jag är mamma till Adam i klass två.",
    "model_sv": "Hej! Välkommen. Adam trivs bra i klassen.",
-   "zh": "你好，我是二年级亚当的妈妈。—你好！欢迎。亚当在班里很适应。"
+   "zh": "你好，我是二年级亚当的妈妈。—你好！欢迎。亚当在班里很适应。",
+   "en": "Hi, I'm the mother of Adam in second grade. — Hello! Welcome. Adam enjoys the class."
   },
   {
    "prompt_sv": "Hur går det för honom i svenska?",
    "model_sv": "Han läser bra, men han ska öva mer på att skriva.",
-   "zh": "他瑞典语怎么样？—他阅读好，但写作要多练。"
+   "zh": "他瑞典语怎么样？—他阅读好，但写作要多练。",
+   "en": "How is he doing in Swedish? — He reads well, but he needs to practice writing more."
   },
   {
    "prompt_sv": "Har han läxor varje dag?",
    "model_sv": "Han har läsläxa på måndagar och matteläxa på onsdagar.",
-   "zh": "他每天有作业吗？—周一阅读作业，周三数学作业。"
+   "zh": "他每天有作业吗？—周一阅读作业，周三数学作业。",
+   "en": "Does he have homework every day? — He has reading homework on Mondays and math homework on Wednesdays."
   },
   {
    "prompt_sv": "När börjar och slutar skolan?",
    "model_sv": "Skolan börjar klockan åtta och slutar klockan fjorton.",
-   "zh": "学校几点开始几点结束？—8点开始，14点结束。"
+   "zh": "学校几点开始几点结束？—8点开始，14点结束。",
+   "en": "When does school start and end? — School starts at eight o'clock and ends at two o'clock."
   },
   {
    "prompt_sv": "Äter barnen lunch i skolan?",
    "model_sv": "Ja, skollunchen är gratis för alla barn.",
-   "zh": "孩子在学校吃午饭吗？—是的，学校午餐对所有孩子免费。"
+   "zh": "孩子在学校吃午饭吗？—是的，学校午餐对所有孩子免费。",
+   "en": "Do the children eat lunch at school? — Yes, the school lunch is free for all children."
   },
   {
    "prompt_sv": "Vad ska han ha med sig på idrotten?",
    "model_sv": "Han ska ha gympaskor och mjuka kläder på tisdagar.",
-   "zh": "体育课他要带什么？—周二带运动鞋和柔软的衣服。"
+   "zh": "体育课他要带什么？—周二带运动鞋和柔软的衣服。",
+   "en": "What should he bring to sports? — He must wear gym shoes and soft clothes on Tuesdays."
   },
   {
    "prompt_sv": "Kan han gå på fritids efter skolan?",
    "model_sv": "Ja, fritids är öppet till klockan sjutton.",
-   "zh": "放学后他能去课后托管吗？—可以，托管开到17点。"
+   "zh": "放学后他能去课后托管吗？—可以，托管开到17点。",
+   "en": "Can he go to leisure after school? — Yes, leisure is open until 5 p.m."
   },
   {
    "prompt_sv": "Om han är sjuk, vem ska jag ringa?",
    "model_sv": "Ring skolan på morgonen och säg att han är sjuk.",
-   "zh": "如果他生病，我打给谁？—早上打给学校，说他生病了。"
+   "zh": "如果他生病，我打给谁？—早上打给学校，说他生病了。",
+   "en": "If he is sick, who should I call? — Call the school in the morning and say he is sick."
   },
   {
    "prompt_sv": "Finns det ett föräldramöte snart?",
    "model_sv": "Ja, nästa tisdag klockan arton i klassrummet.",
-   "zh": "最近有家长会吗？—有，下周二18点在教室。"
+   "zh": "最近有家长会吗？—有，下周二18点在教室。",
+   "en": "Is there a parent meeting soon? — Yes, next Tuesday at eight o'clock in the classroom."
   },
   {
    "prompt_sv": "Tack! Jag kommer på mötet.",
    "model_sv": "Bra. Vi ses då!",
-   "zh": "谢谢！我来参加会议。—好，到时见！"
+   "zh": "谢谢！我来参加会议。—好，到时见！",
+   "en": "Thank you! I will come to the meeting. — Good. See you then!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej! Välkommen. Adam trivs bra i klassen.",
    "zh": "你好，我是二年级亚当的妈妈。—你好！欢迎。亚当在班里很适应。",
-   "end": 17.07
+   "end": 17.07,
+   "en": "Hi, I'm the mother of Adam in second grade. — Hello! Welcome. Adam enjoys the class."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Han läser bra, men han ska öva mer på att skriva.",
    "zh": "他瑞典语怎么样？—他阅读好，但写作要多练。",
-   "end": 31.8
+   "end": 31.8,
+   "en": "How is he doing in Swedish? — He reads well, but he needs to practice writing more."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Han har läsläxa på måndagar och matteläxa på onsdagar.",
    "zh": "他每天有作业吗？—周一阅读作业，周三数学作业。",
-   "end": 45.85
+   "end": 45.85,
+   "en": "Does he have homework every day? — He has reading homework on Mondays and math homework on Wednesdays."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Skolan börjar klockan åtta och slutar klockan fjorton.",
    "zh": "学校几点开始几点结束？—8点开始，14点结束。",
-   "end": 61.28
+   "end": 61.28,
+   "en": "When does school start and end? — School starts at eight o'clock and ends at two o'clock."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, skollunchen är gratis för alla barn.",
    "zh": "孩子在学校吃午饭吗？—是的，学校午餐对所有孩子免费。",
-   "end": 75.76
+   "end": 75.76,
+   "en": "Do the children eat lunch at school? — Yes, the school lunch is free for all children."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Han ska ha gympaskor och mjuka kläder på tisdagar.",
    "zh": "体育课他要带什么？—周二带运动鞋和柔软的衣服。",
-   "end": 90.63
+   "end": 90.63,
+   "en": "What should he bring to sports? — He must wear gym shoes and soft clothes on Tuesdays."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, fritids är öppet till klockan sjutton.",
    "zh": "放学后他能去课后托管吗？—可以，托管开到17点。",
-   "end": 105.63
+   "end": 105.63,
+   "en": "Can he go to leisure after school? — Yes, leisure is open until 5 p.m."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ring skolan på morgonen och säg att han är sjuk.",
    "zh": "如果他生病，我打给谁？—早上打给学校，说他生病了。",
-   "end": 119.62
+   "end": 119.62,
+   "en": "If he is sick, who should I call? — Call the school in the morning and say he is sick."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, nästa tisdag klockan arton i klassrummet.",
    "zh": "最近有家长会吗？—有，下周二18点在教室。",
-   "end": 134.27
+   "end": 134.27,
+   "en": "Is there a parent meeting soon? — Yes, next Tuesday at eight o'clock in the classroom."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Bra. Vi ses då!",
    "zh": "谢谢！我来参加会议。—好，到时见！",
-   "end": 150.53
+   "end": 150.53,
+   "en": "Thank you! I will come to the meeting. — Good. See you then!"
   }
  ]
 }

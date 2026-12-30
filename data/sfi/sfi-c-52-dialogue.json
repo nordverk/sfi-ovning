@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":14.01,"end":20.49,"orig_text":"Hej! Var kan jag fråga om förskola till mitt barn?","answer_text":"Hej! Du kan fråga här, eller ansöka på kommunens webbplats.","zh":"你好！我在哪里问孩子幼儿园的事？—可以在这里问，或在市政府网站申请。","speaker":"prompt","direction":"sv->sv"},{"start":21.99,"answer_start":36.85,"end":41.38,"orig_text":"Mitt barn är två år. Kan hon börja på förskolan?","answer_text":"Ja, barn kan börja på förskolan från ett år.","zh":"我孩子两岁，能上幼儿园吗？—能，孩子一岁起可以上幼儿园。","speaker":"prompt","direction":"sv->sv"},{"start":42.88,"answer_start":50.74,"end":58.32,"orig_text":"Kostar förskolan pengar?","answer_text":"Ja, du betalar en avgift varje månad. Avgiften beror på din inkomst.","zh":"幼儿园要花钱吗？—要，每月付费，费用看你的收入。","speaker":"prompt","direction":"sv->sv"},{"start":59.82,"answer_start":67.87,"end":73.08,"orig_text":"Var ligger biblioteket?","answer_text":"Biblioteket ligger vid torget, bredvid kommunhuset.","zh":"图书馆在哪里？—在广场边，市政厅旁边。","speaker":"prompt","direction":"sv->sv"},{"start":74.58,"answer_start":83.15,"end":87.47,"orig_text":"Kan jag låna böcker på mitt språk?","answer_text":"Ja, biblioteket har böcker på många språk.","zh":"我能借我母语的书吗？—能，图书馆有多种语言的书。","speaker":"prompt","direction":"sv->sv"},{"start":88.97,"answer_start":102.07,"end":105.65,"orig_text":"Soptunnan är full. Vem ska jag ringa?","answer_text":"Du ringer kommunen, så hjälper de dig.","zh":"垃圾桶满了，我该打给谁？—打给市政府，他们会帮你。","speaker":"prompt","direction":"sv->sv"},{"start":107.15,"answer_start":116.56,"end":121.31,"orig_text":"Gatlyktan vid mitt hus är trasig.","answer_text":"Tack för att du säger det. Vi ska laga den.","zh":"我家旁边的路灯坏了。—谢谢你告诉我们，我们会修。","speaker":"prompt","direction":"sv->sv"},{"start":122.81,"answer_start":131.58,"end":138.56,"orig_text":"Finns det en simhall i kommunen?","answer_text":"Ja, simhallen ligger nära skolan. Den är öppen varje dag.","zh":"市里有游泳馆吗？—有，在学校附近，每天开放。","speaker":"prompt","direction":"sv->sv"},{"start":140.06,"answer_start":154.4,"end":160.57,"orig_text":"Jag behöver hjälp med en blankett. Kan du hjälpa mig?","answer_text":"Ja, självklart. Vi tittar på blanketten tillsammans.","zh":"我填表需要帮助，你能帮我吗？—当然，我们一起看表格。","speaker":"prompt","direction":"sv->sv"},{"start":162.07,"answer_start":168.43,"end":172.94,"orig_text":"Tack för hjälpen!","answer_text":"Varsågod. Ha en bra dag!","zh":"谢谢帮助！—不客气，祝你今天愉快！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-52-dialogue",
+ "episode": 52,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在市政府 kommun 办事",
+ "title_sv": "Hos kommunen",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-52-dialogue.mp3",
+ "duration": 174.91,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Var kan jag fråga om förskola till mitt barn?",
+   "model_sv": "Hej! Du kan fråga här, eller ansöka på kommunens webbplats.",
+   "zh": "你好！我在哪里问孩子幼儿园的事？—可以在这里问，或在市政府网站申请。",
+   "en": "Hello! Where can I ask about preschool for my child? — Hello! You can ask here, or apply on the municipality's website."
+  },
+  {
+   "prompt_sv": "Mitt barn är två år. Kan hon börja på förskolan?",
+   "model_sv": "Ja, barn kan börja på förskolan från ett år.",
+   "zh": "我孩子两岁，能上幼儿园吗？—能，孩子一岁起可以上幼儿园。",
+   "en": "My child is two years old. Can she start preschool? — Yes, children can start preschool from one year."
+  },
+  {
+   "prompt_sv": "Kostar förskolan pengar?",
+   "model_sv": "Ja, du betalar en avgift varje månad. Avgiften beror på din inkomst.",
+   "zh": "幼儿园要花钱吗？—要，每月付费，费用看你的收入。",
+   "en": "Does preschool cost money? — Yes, you pay a fee every month. The fee depends on your income."
+  },
+  {
+   "prompt_sv": "Var ligger biblioteket?",
+   "model_sv": "Biblioteket ligger vid torget, bredvid kommunhuset.",
+   "zh": "图书馆在哪里？—在广场边，市政厅旁边。",
+   "en": "Where is the library? — The library is located on the square, next to the municipal hall."
+  },
+  {
+   "prompt_sv": "Kan jag låna böcker på mitt språk?",
+   "model_sv": "Ja, biblioteket har böcker på många språk.",
+   "zh": "我能借我母语的书吗？—能，图书馆有多种语言的书。",
+   "en": "Can I borrow books in my language? — Yes, the library has books in many languages."
+  },
+  {
+   "prompt_sv": "Soptunnan är full. Vem ska jag ringa?",
+   "model_sv": "Du ringer kommunen, så hjälper de dig.",
+   "zh": "垃圾桶满了，我该打给谁？—打给市政府，他们会帮你。",
+   "en": "The dustbin is full. Who should I call? — You call the municipality, and they will help you."
+  },
+  {
+   "prompt_sv": "Gatlyktan vid mitt hus är trasig.",
+   "model_sv": "Tack för att du säger det. Vi ska laga den.",
+   "zh": "我家旁边的路灯坏了。—谢谢你告诉我们，我们会修。",
+   "en": "The street lamp by my house is broken. — Thanks for saying that. We'll fix it."
+  },
+  {
+   "prompt_sv": "Finns det en simhall i kommunen?",
+   "model_sv": "Ja, simhallen ligger nära skolan. Den är öppen varje dag.",
+   "zh": "市里有游泳馆吗？—有，在学校附近，每天开放。",
+   "en": "Is there a swimming hall in the municipality? — Yes, the swimming pool is near the school. It is open every day."
+  },
+  {
+   "prompt_sv": "Jag behöver hjälp med en blankett. Kan du hjälpa mig?",
+   "model_sv": "Ja, självklart. Vi tittar på blanketten tillsammans.",
+   "zh": "我填表需要帮助，你能帮我吗？—当然，我们一起看表格。",
+   "en": "I need help with a form. Can you help me? — Yes, of course. We look at the form together."
+  },
+  {
+   "prompt_sv": "Tack för hjälpen!",
+   "model_sv": "Varsågod. Ha en bra dag!",
+   "zh": "谢谢帮助！—不客气，祝你今天愉快！",
+   "en": "Thanks for the help! — Go ahead. Have a great day!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Var kan jag fråga om förskola till mitt barn?",
+   "answer_start": 14.01,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Du kan fråga här, eller ansöka på kommunens webbplats.",
+   "zh": "你好！我在哪里问孩子幼儿园的事？—可以在这里问，或在市政府网站申请。",
+   "end": 20.49,
+   "en": "Hello! Where can I ask about preschool for my child? — Hello! You can ask here, or apply on the municipality's website."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.99,
+   "orig_lang": "sv",
+   "orig_text": "Mitt barn är två år. Kan hon börja på förskolan?",
+   "answer_start": 36.85,
+   "answer_lang": "sv",
+   "answer_text": "Ja, barn kan börja på förskolan från ett år.",
+   "zh": "我孩子两岁，能上幼儿园吗？—能，孩子一岁起可以上幼儿园。",
+   "end": 41.38,
+   "en": "My child is two years old. Can she start preschool? — Yes, children can start preschool from one year."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.88,
+   "orig_lang": "sv",
+   "orig_text": "Kostar förskolan pengar?",
+   "answer_start": 50.74,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du betalar en avgift varje månad. Avgiften beror på din inkomst.",
+   "zh": "幼儿园要花钱吗？—要，每月付费，费用看你的收入。",
+   "end": 58.32,
+   "en": "Does preschool cost money? — Yes, you pay a fee every month. The fee depends on your income."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.82,
+   "orig_lang": "sv",
+   "orig_text": "Var ligger biblioteket?",
+   "answer_start": 67.87,
+   "answer_lang": "sv",
+   "answer_text": "Biblioteket ligger vid torget, bredvid kommunhuset.",
+   "zh": "图书馆在哪里？—在广场边，市政厅旁边。",
+   "end": 73.08,
+   "en": "Where is the library? — The library is located on the square, next to the municipal hall."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.58,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag låna böcker på mitt språk?",
+   "answer_start": 83.15,
+   "answer_lang": "sv",
+   "answer_text": "Ja, biblioteket har böcker på många språk.",
+   "zh": "我能借我母语的书吗？—能，图书馆有多种语言的书。",
+   "end": 87.47,
+   "en": "Can I borrow books in my language? — Yes, the library has books in many languages."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.97,
+   "orig_lang": "sv",
+   "orig_text": "Soptunnan är full. Vem ska jag ringa?",
+   "answer_start": 102.07,
+   "answer_lang": "sv",
+   "answer_text": "Du ringer kommunen, så hjälper de dig.",
+   "zh": "垃圾桶满了，我该打给谁？—打给市政府，他们会帮你。",
+   "end": 105.65,
+   "en": "The dustbin is full. Who should I call? — You call the municipality, and they will help you."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.15,
+   "orig_lang": "sv",
+   "orig_text": "Gatlyktan vid mitt hus är trasig.",
+   "answer_start": 116.56,
+   "answer_lang": "sv",
+   "answer_text": "Tack för att du säger det. Vi ska laga den.",
+   "zh": "我家旁边的路灯坏了。—谢谢你告诉我们，我们会修。",
+   "end": 121.31,
+   "en": "The street lamp by my house is broken. — Thanks for saying that. We'll fix it."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 122.81,
+   "orig_lang": "sv",
+   "orig_text": "Finns det en simhall i kommunen?",
+   "answer_start": 131.58,
+   "answer_lang": "sv",
+   "answer_text": "Ja, simhallen ligger nära skolan. Den är öppen varje dag.",
+   "zh": "市里有游泳馆吗？—有，在学校附近，每天开放。",
+   "end": 138.56,
+   "en": "Is there a swimming hall in the municipality? — Yes, the swimming pool is near the school. It is open every day."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.06,
+   "orig_lang": "sv",
+   "orig_text": "Jag behöver hjälp med en blankett. Kan du hjälpa mig?",
+   "answer_start": 154.4,
+   "answer_lang": "sv",
+   "answer_text": "Ja, självklart. Vi tittar på blanketten tillsammans.",
+   "zh": "我填表需要帮助，你能帮我吗？—当然，我们一起看表格。",
+   "end": 160.57,
+   "en": "I need help with a form. Can you help me? — Yes, of course. We look at the form together."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 162.07,
+   "orig_lang": "sv",
+   "orig_text": "Tack för hjälpen!",
+   "answer_start": 168.43,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod. Ha en bra dag!",
+   "zh": "谢谢帮助！—不客气，祝你今天愉快！",
+   "end": 172.94,
+   "en": "Thanks for the help! — Go ahead. Have a great day!"
+  }
+ ]
+}

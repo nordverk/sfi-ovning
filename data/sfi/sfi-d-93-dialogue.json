@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":13.69,"end":19.98,"orig_text":"Hej! Ska vi ta en fika efter jobbet på fredag?","answer_text":"Gärna! Jag slutar klockan fyra, så vi kan ses vid torget.","zh":"嗨！周五下班后喝咖啡吗？—好啊！我四点下班，广场见。","speaker":"prompt","direction":"sv->sv"},{"start":21.48,"answer_start":33.61,"end":38.26,"orig_text":"Du, kan du vattna mina blommor medan jag är bortrest?","answer_text":"Självklart, lämna bara nyckeln hos mig innan du åker.","zh":"你能我旅行时帮浇花吗？—当然，走前把钥匙留我这。","speaker":"prompt","direction":"sv->sv"},{"start":39.76,"answer_start":51.51,"end":57.99,"orig_text":"Förlåt att jag är sen, bussen fastnade i trafiken.","answer_text":"Ingen fara, jag har bara väntat några minuter. Ska vi beställa?","zh":"抱歉迟到，公交堵车了。—没事，只等几分钟，点餐吧？","speaker":"prompt","direction":"sv->sv"},{"start":59.49,"answer_start":73.5,"end":79.31,"orig_text":"Vad ska du göra i helgen? Har du några planer?","answer_text":"Jag tänkte hälsa på min syster. Vill du följa med på söndag?","zh":"周末做什么？有计划吗？—想去看姐姐，周日一起去吗？","speaker":"prompt","direction":"sv->sv"},{"start":80.81,"answer_start":96.7,"end":102.36,"orig_text":"Grattis på födelsedagen! Jag har bakat en kaka till dig.","answer_text":"Åh, tack så mycket! Det var verkligen snällt av dig.","zh":"生日快乐！我给你烤了蛋糕。—太感谢了，你真好！","speaker":"prompt","direction":"sv->sv"},{"start":103.86,"answer_start":113.53,"end":119.46,"orig_text":"Hörde du att det ska bli soligt i morgon?","answer_text":"Ja, äntligen! Då passar det bra att grilla i parken.","zh":"听说明天晴天？—对，终于！正好去公园烧烤。","speaker":"prompt","direction":"sv->sv"},{"start":120.96,"answer_start":130.96,"end":135.21,"orig_text":"Kan jag låna din borrmaskin en stund i kväll?","answer_text":"Visst, kom förbi efter sex så får du den.","zh":"今晚能借你的电钻一会儿吗？—当然，六点后过来拿。","speaker":"prompt","direction":"sv->sv"},{"start":136.71,"answer_start":147.22,"end":152.81,"orig_text":"Jag är lite trött i dag, jag sov dåligt i natt.","answer_text":"Stackars dig. Ta det lugnt i kväll och lägg dig tidigt.","zh":"我今天有点累，昨晚睡不好。—可怜，今晚放松早睡。","speaker":"prompt","direction":"sv->sv"},{"start":154.31,"answer_start":165.8,"end":171.77,"orig_text":"Ska vi promenera runt sjön i stället för att sitta inne?","answer_text":"Bra idé! Jag tar med kaffe i termos så fikar vi ute.","zh":"去湖边散步代替坐室内吗？—好主意！我带保温咖啡户外喝。","speaker":"prompt","direction":"sv->sv"},{"start":173.27,"answer_start":184.3,"end":189.99,"orig_text":"Tack för i går, det var jättetrevligt hemma hos er.","answer_text":"Vad roligt att du tyckte det! Vi får göra om det snart.","zh":"谢谢昨天，在你们家很愉快。—你喜欢太好了！很快再聚。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-93-dialogue",
+ "episode": 93,
+ "mode": "dialogue",
+ "title_zh": "非正式场景：朋友与邻里日常",
+ "title_sv": "Informellt: vänner och grannar",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-93-dialogue.mp3",
+ "duration": 191.95,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Ska vi ta en fika efter jobbet på fredag?",
+   "model_sv": "Gärna! Jag slutar klockan fyra, så vi kan ses vid torget.",
+   "zh": "嗨！周五下班后喝咖啡吗？—好啊！我四点下班，广场见。",
+   "en": "Hello! Shall we have coffee after work on Friday? — Please! I finish at four, so we can meet at the square."
+  },
+  {
+   "prompt_sv": "Du, kan du vattna mina blommor medan jag är bortrest?",
+   "model_sv": "Självklart, lämna bara nyckeln hos mig innan du åker.",
+   "zh": "你能我旅行时帮浇花吗？—当然，走前把钥匙留我这。",
+   "en": "You, can you water my flowers while I'm away? — Of course, just leave the key with me before you leave."
+  },
+  {
+   "prompt_sv": "Förlåt att jag är sen, bussen fastnade i trafiken.",
+   "model_sv": "Ingen fara, jag har bara väntat några minuter. Ska vi beställa?",
+   "zh": "抱歉迟到，公交堵车了。—没事，只等几分钟，点餐吧？",
+   "en": "Sorry I'm late, the bus got stuck in traffic. — No problem, I just waited a few minutes. Shall we order?"
+  },
+  {
+   "prompt_sv": "Vad ska du göra i helgen? Har du några planer?",
+   "model_sv": "Jag tänkte hälsa på min syster. Vill du följa med på söndag?",
+   "zh": "周末做什么？有计划吗？—想去看姐姐，周日一起去吗？",
+   "en": "What are you going to do this weekend? Do you have any plans? — I was going to visit my sister. Do you want to come along on Sunday?"
+  },
+  {
+   "prompt_sv": "Grattis på födelsedagen! Jag har bakat en kaka till dig.",
+   "model_sv": "Åh, tack så mycket! Det var verkligen snällt av dig.",
+   "zh": "生日快乐！我给你烤了蛋糕。—太感谢了，你真好！",
+   "en": "Happy birthday! I have baked you a cake. — Oh, thank you so much! That was really kind of you."
+  },
+  {
+   "prompt_sv": "Hörde du att det ska bli soligt i morgon?",
+   "model_sv": "Ja, äntligen! Då passar det bra att grilla i parken.",
+   "zh": "听说明天晴天？—对，终于！正好去公园烧烤。",
+   "en": "Did you hear that it will be sunny tomorrow? — Yes, finally! Then it's good to have a barbecue in the park."
+  },
+  {
+   "prompt_sv": "Kan jag låna din borrmaskin en stund i kväll?",
+   "model_sv": "Visst, kom förbi efter sex så får du den.",
+   "zh": "今晚能借你的电钻一会儿吗？—当然，六点后过来拿。",
+   "en": "Can I borrow your drill for a while tonight? — Sure, come by after sex and you'll get it."
+  },
+  {
+   "prompt_sv": "Jag är lite trött i dag, jag sov dåligt i natt.",
+   "model_sv": "Stackars dig. Ta det lugnt i kväll och lägg dig tidigt.",
+   "zh": "我今天有点累，昨晚睡不好。—可怜，今晚放松早睡。",
+   "en": "I'm a bit tired today, I didn't sleep well last night. — Poor you. Take it easy tonight and go to bed early."
+  },
+  {
+   "prompt_sv": "Ska vi promenera runt sjön i stället för att sitta inne?",
+   "model_sv": "Bra idé! Jag tar med kaffe i termos så fikar vi ute.",
+   "zh": "去湖边散步代替坐室内吗？—好主意！我带保温咖啡户外喝。",
+   "en": "Shall we walk around the lake instead of sitting inside? — Good idea! I'll bring coffee in a thermos and we'll have coffee outside."
+  },
+  {
+   "prompt_sv": "Tack för i går, det var jättetrevligt hemma hos er.",
+   "model_sv": "Vad roligt att du tyckte det! Vi får göra om det snart.",
+   "zh": "谢谢昨天，在你们家很愉快。—你喜欢太好了！很快再聚。",
+   "en": "Thank you for yesterday, it was very nice at your place. — Glad you liked it! We'll have to redo it soon."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Ska vi ta en fika efter jobbet på fredag?",
+   "answer_start": 13.69,
+   "answer_lang": "sv",
+   "answer_text": "Gärna! Jag slutar klockan fyra, så vi kan ses vid torget.",
+   "zh": "嗨！周五下班后喝咖啡吗？—好啊！我四点下班，广场见。",
+   "end": 19.98,
+   "en": "Hello! Shall we have coffee after work on Friday? — Please! I finish at four, so we can meet at the square."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.48,
+   "orig_lang": "sv",
+   "orig_text": "Du, kan du vattna mina blommor medan jag är bortrest?",
+   "answer_start": 33.61,
+   "answer_lang": "sv",
+   "answer_text": "Självklart, lämna bara nyckeln hos mig innan du åker.",
+   "zh": "你能我旅行时帮浇花吗？—当然，走前把钥匙留我这。",
+   "end": 38.26,
+   "en": "You, can you water my flowers while I'm away? — Of course, just leave the key with me before you leave."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.76,
+   "orig_lang": "sv",
+   "orig_text": "Förlåt att jag är sen, bussen fastnade i trafiken.",
+   "answer_start": 51.51,
+   "answer_lang": "sv",
+   "answer_text": "Ingen fara, jag har bara väntat några minuter. Ska vi beställa?",
+   "zh": "抱歉迟到，公交堵车了。—没事，只等几分钟，点餐吧？",
+   "end": 57.99,
+   "en": "Sorry I'm late, the bus got stuck in traffic. — No problem, I just waited a few minutes. Shall we order?"
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.49,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska du göra i helgen? Har du några planer?",
+   "answer_start": 73.5,
+   "answer_lang": "sv",
+   "answer_text": "Jag tänkte hälsa på min syster. Vill du följa med på söndag?",
+   "zh": "周末做什么？有计划吗？—想去看姐姐，周日一起去吗？",
+   "end": 79.31,
+   "en": "What are you going to do this weekend? Do you have any plans? — I was going to visit my sister. Do you want to come along on Sunday?"
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 80.81,
+   "orig_lang": "sv",
+   "orig_text": "Grattis på födelsedagen! Jag har bakat en kaka till dig.",
+   "answer_start": 96.7,
+   "answer_lang": "sv",
+   "answer_text": "Åh, tack så mycket! Det var verkligen snällt av dig.",
+   "zh": "生日快乐！我给你烤了蛋糕。—太感谢了，你真好！",
+   "end": 102.36,
+   "en": "Happy birthday! I have baked you a cake. — Oh, thank you so much! That was really kind of you."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.86,
+   "orig_lang": "sv",
+   "orig_text": "Hörde du att det ska bli soligt i morgon?",
+   "answer_start": 113.53,
+   "answer_lang": "sv",
+   "answer_text": "Ja, äntligen! Då passar det bra att grilla i parken.",
+   "zh": "听说明天晴天？—对，终于！正好去公园烧烤。",
+   "end": 119.46,
+   "en": "Did you hear that it will be sunny tomorrow? — Yes, finally! Then it's good to have a barbecue in the park."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.96,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag låna din borrmaskin en stund i kväll?",
+   "answer_start": 130.96,
+   "answer_lang": "sv",
+   "answer_text": "Visst, kom förbi efter sex så får du den.",
+   "zh": "今晚能借你的电钻一会儿吗？—当然，六点后过来拿。",
+   "end": 135.21,
+   "en": "Can I borrow your drill for a while tonight? — Sure, come by after sex and you'll get it."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 136.71,
+   "orig_lang": "sv",
+   "orig_text": "Jag är lite trött i dag, jag sov dåligt i natt.",
+   "answer_start": 147.22,
+   "answer_lang": "sv",
+   "answer_text": "Stackars dig. Ta det lugnt i kväll och lägg dig tidigt.",
+   "zh": "我今天有点累，昨晚睡不好。—可怜，今晚放松早睡。",
+   "end": 152.81,
+   "en": "I'm a bit tired today, I didn't sleep well last night. — Poor you. Take it easy tonight and go to bed early."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 154.31,
+   "orig_lang": "sv",
+   "orig_text": "Ska vi promenera runt sjön i stället för att sitta inne?",
+   "answer_start": 165.8,
+   "answer_lang": "sv",
+   "answer_text": "Bra idé! Jag tar med kaffe i termos så fikar vi ute.",
+   "zh": "去湖边散步代替坐室内吗？—好主意！我带保温咖啡户外喝。",
+   "end": 171.77,
+   "en": "Shall we walk around the lake instead of sitting inside? — Good idea! I'll bring coffee in a thermos and we'll have coffee outside."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 173.27,
+   "orig_lang": "sv",
+   "orig_text": "Tack för i går, det var jättetrevligt hemma hos er.",
+   "answer_start": 184.3,
+   "answer_lang": "sv",
+   "answer_text": "Vad roligt att du tyckte det! Vi får göra om det snart.",
+   "zh": "谢谢昨天，在你们家很愉快。—你喜欢太好了！很快再聚。",
+   "end": 189.99,
+   "en": "Thank you for yesterday, it was very nice at your place. — Glad you liked it! We'll have to redo it soon."
+  }
+ ]
+}

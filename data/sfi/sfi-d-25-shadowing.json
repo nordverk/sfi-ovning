@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.18,"end":15.27,"orig_text":"Jag arbetar deltid eftersom jag studerar svenska samtidigt.","answer_text":"Jag arbetar deltid eftersom jag studerar svenska samtidigt.","zh":"我兼职，因为同时学瑞典语。","speaker":"prompt","direction":"sv->sv"},{"start":16.77,"answer_start":25.49,"end":29.81,"orig_text":"Tre dagar i veckan arbetar jag på ett äldreboende.","answer_text":"Tre dagar i veckan arbetar jag på ett äldreboende.","zh":"每周三天我在养老院工作。","speaker":"prompt","direction":"sv->sv"},{"start":31.31,"answer_start":39.68,"end":43.81,"orig_text":"På lediga dagar läser jag och tar hand om barnen.","answer_text":"På lediga dagar läser jag och tar hand om barnen.","zh":"休息日我读书、照顾孩子。","speaker":"prompt","direction":"sv->sv"},{"start":45.31,"answer_start":52.77,"end":56.25,"orig_text":"Det är skönt att inte stressa varje dag.","answer_text":"Det är skönt att inte stressa varje dag.","zh":"不用每天紧张真舒服。","speaker":"prompt","direction":"sv->sv"},{"start":57.75,"answer_start":66.82,"end":71.16,"orig_text":"Men lönen blir lägre när man arbetar deltid.","answer_text":"Men lönen blir lägre när man arbetar deltid.","zh":"但兼职工资更低。","speaker":"prompt","direction":"sv->sv"},{"start":72.66,"answer_start":81.94,"end":86.42,"orig_text":"Därför måste vi planera ekonomin noggrant hemma.","answer_text":"Därför måste vi planera ekonomin noggrant hemma.","zh":"所以家里要仔细规划经济。","speaker":"prompt","direction":"sv->sv"},{"start":87.92,"answer_start":96.09,"end":99.93,"orig_text":"I framtiden vill jag arbeta heltid igen.","answer_text":"I framtiden vill jag arbeta heltid igen.","zh":"将来我想再全职工作。","speaker":"prompt","direction":"sv->sv"},{"start":101.43,"answer_start":110.4,"end":115.06,"orig_text":"Min chef förstår min situation och är flexibel.","answer_text":"Min chef förstår min situation och är flexibel.","zh":"经理理解我的情况，很灵活。","speaker":"prompt","direction":"sv->sv"},{"start":116.56,"answer_start":125.48,"end":130.06,"orig_text":"Att kombinera jobb och studier kräver bra rutiner.","answer_text":"Att kombinera jobb och studier kräver bra rutiner.","zh":"兼顾工作学习需要好习惯。","speaker":"prompt","direction":"sv->sv"},{"start":131.56,"answer_start":140.64,"end":145.41,"orig_text":"Ändå tycker jag att det är värt det, eftersom jag utvecklas.","answer_text":"Ändå tycker jag att det är värt det, eftersom jag utvecklas.","zh":"但我觉得值得，因为我在进步。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-25-shadowing",
+ "episode": 25,
+ "mode": "shadowing",
+ "title_zh": "跟读：兼职与半职生活",
+ "title_sv": "Att arbeta deltid",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-25-shadowing.mp3",
+ "duration": 147.38,
+ "turns": [
+  {
+   "prompt_sv": "Jag arbetar deltid eftersom jag studerar svenska samtidigt.",
+   "model_sv": "Jag arbetar deltid eftersom jag studerar svenska samtidigt.",
+   "zh": "我兼职，因为同时学瑞典语。",
+   "en": "I work part-time because I am studying Swedish at the same time."
+  },
+  {
+   "prompt_sv": "Tre dagar i veckan arbetar jag på ett äldreboende.",
+   "model_sv": "Tre dagar i veckan arbetar jag på ett äldreboende.",
+   "zh": "每周三天我在养老院工作。",
+   "en": "Three days a week I work in a nursing home."
+  },
+  {
+   "prompt_sv": "På lediga dagar läser jag och tar hand om barnen.",
+   "model_sv": "På lediga dagar läser jag och tar hand om barnen.",
+   "zh": "休息日我读书、照顾孩子。",
+   "en": "On days off I read and take care of the children."
+  },
+  {
+   "prompt_sv": "Det är skönt att inte stressa varje dag.",
+   "model_sv": "Det är skönt att inte stressa varje dag.",
+   "zh": "不用每天紧张真舒服。",
+   "en": "It's nice not to stress every day."
+  },
+  {
+   "prompt_sv": "Men lönen blir lägre när man arbetar deltid.",
+   "model_sv": "Men lönen blir lägre när man arbetar deltid.",
+   "zh": "但兼职工资更低。",
+   "en": "But the salary is lower when you work part-time."
+  },
+  {
+   "prompt_sv": "Därför måste vi planera ekonomin noggrant hemma.",
+   "model_sv": "Därför måste vi planera ekonomin noggrant hemma.",
+   "zh": "所以家里要仔细规划经济。",
+   "en": "Therefore, we must plan the finances carefully at home."
+  },
+  {
+   "prompt_sv": "I framtiden vill jag arbeta heltid igen.",
+   "model_sv": "I framtiden vill jag arbeta heltid igen.",
+   "zh": "将来我想再全职工作。",
+   "en": "In the future, I want to work full-time again."
+  },
+  {
+   "prompt_sv": "Min chef förstår min situation och är flexibel.",
+   "model_sv": "Min chef förstår min situation och är flexibel.",
+   "zh": "经理理解我的情况，很灵活。",
+   "en": "My manager understands my situation and is flexible."
+  },
+  {
+   "prompt_sv": "Att kombinera jobb och studier kräver bra rutiner.",
+   "model_sv": "Att kombinera jobb och studier kräver bra rutiner.",
+   "zh": "兼顾工作学习需要好习惯。",
+   "en": "Combining work and studies requires good routines."
+  },
+  {
+   "prompt_sv": "Ändå tycker jag att det är värt det, eftersom jag utvecklas.",
+   "model_sv": "Ändå tycker jag att det är värt det, eftersom jag utvecklas.",
+   "zh": "但我觉得值得，因为我在进步。",
+   "en": "Still, I think it's worth it, because I'm progressing."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag arbetar deltid eftersom jag studerar svenska samtidigt.",
+   "answer_start": 10.18,
+   "answer_lang": "sv",
+   "answer_text": "Jag arbetar deltid eftersom jag studerar svenska samtidigt.",
+   "zh": "我兼职，因为同时学瑞典语。",
+   "end": 15.27,
+   "en": "I work part-time because I am studying Swedish at the same time."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.77,
+   "orig_lang": "sv",
+   "orig_text": "Tre dagar i veckan arbetar jag på ett äldreboende.",
+   "answer_start": 25.49,
+   "answer_lang": "sv",
+   "answer_text": "Tre dagar i veckan arbetar jag på ett äldreboende.",
+   "zh": "每周三天我在养老院工作。",
+   "end": 29.81,
+   "en": "Three days a week I work in a nursing home."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.31,
+   "orig_lang": "sv",
+   "orig_text": "På lediga dagar läser jag och tar hand om barnen.",
+   "answer_start": 39.68,
+   "answer_lang": "sv",
+   "answer_text": "På lediga dagar läser jag och tar hand om barnen.",
+   "zh": "休息日我读书、照顾孩子。",
+   "end": 43.81,
+   "en": "On days off I read and take care of the children."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.31,
+   "orig_lang": "sv",
+   "orig_text": "Det är skönt att inte stressa varje dag.",
+   "answer_start": 52.77,
+   "answer_lang": "sv",
+   "answer_text": "Det är skönt att inte stressa varje dag.",
+   "zh": "不用每天紧张真舒服。",
+   "end": 56.25,
+   "en": "It's nice not to stress every day."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.75,
+   "orig_lang": "sv",
+   "orig_text": "Men lönen blir lägre när man arbetar deltid.",
+   "answer_start": 66.82,
+   "answer_lang": "sv",
+   "answer_text": "Men lönen blir lägre när man arbetar deltid.",
+   "zh": "但兼职工资更低。",
+   "end": 71.16,
+   "en": "But the salary is lower when you work part-time."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.66,
+   "orig_lang": "sv",
+   "orig_text": "Därför måste vi planera ekonomin noggrant hemma.",
+   "answer_start": 81.94,
+   "answer_lang": "sv",
+   "answer_text": "Därför måste vi planera ekonomin noggrant hemma.",
+   "zh": "所以家里要仔细规划经济。",
+   "end": 86.42,
+   "en": "Therefore, we must plan the finances carefully at home."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.92,
+   "orig_lang": "sv",
+   "orig_text": "I framtiden vill jag arbeta heltid igen.",
+   "answer_start": 96.09,
+   "answer_lang": "sv",
+   "answer_text": "I framtiden vill jag arbeta heltid igen.",
+   "zh": "将来我想再全职工作。",
+   "end": 99.93,
+   "en": "In the future, I want to work full-time again."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.43,
+   "orig_lang": "sv",
+   "orig_text": "Min chef förstår min situation och är flexibel.",
+   "answer_start": 110.4,
+   "answer_lang": "sv",
+   "answer_text": "Min chef förstår min situation och är flexibel.",
+   "zh": "经理理解我的情况，很灵活。",
+   "end": 115.06,
+   "en": "My manager understands my situation and is flexible."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.56,
+   "orig_lang": "sv",
+   "orig_text": "Att kombinera jobb och studier kräver bra rutiner.",
+   "answer_start": 125.48,
+   "answer_lang": "sv",
+   "answer_text": "Att kombinera jobb och studier kräver bra rutiner.",
+   "zh": "兼顾工作学习需要好习惯。",
+   "end": 130.06,
+   "en": "Combining work and studies requires good routines."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 131.56,
+   "orig_lang": "sv",
+   "orig_text": "Ändå tycker jag att det är värt det, eftersom jag utvecklas.",
+   "answer_start": 140.64,
+   "answer_lang": "sv",
+   "answer_text": "Ändå tycker jag att det är värt det, eftersom jag utvecklas.",
+   "zh": "但我觉得值得，因为我在进步。",
+   "end": 145.41,
+   "en": "Still, I think it's worth it, because I'm progressing."
+  }
+ ]
+}

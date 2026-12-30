@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Tränar du ofta?",
    "model_sv": "Ja, jag tränar tre gånger i veckan.",
-   "zh": "你经常锻炼吗？—经常，我一周锻炼三次。"
+   "zh": "你经常锻炼吗？—经常，我一周锻炼三次。",
+   "en": "Do you exercise often? — Yes, I train three times a week."
   },
   {
    "prompt_sv": "Vad gör du för sport?",
    "model_sv": "Jag springer och simmar.",
-   "zh": "你做什么运动？—我跑步和游泳。"
+   "zh": "你做什么运动？—我跑步和游泳。",
+   "en": "What sport do you do? — I run and swim."
   },
   {
    "prompt_sv": "Var springer du?",
    "model_sv": "Jag springer i parken nära mitt hus.",
-   "zh": "你在哪里跑步？—在我家附近的公园跑。"
+   "zh": "你在哪里跑步？—在我家附近的公园跑。",
+   "en": "Where do you run? — I run in the park near my house."
   },
   {
    "prompt_sv": "Tycker du om fotboll?",
    "model_sv": "Ja, jag spelar fotboll med vänner på söndagar.",
-   "zh": "你喜欢足球吗？—喜欢，我周日和朋友踢足球。"
+   "zh": "你喜欢足球吗？—喜欢，我周日和朋友踢足球。",
+   "en": "Do you like football? — Yes, I play soccer with friends on Sundays."
   },
   {
    "prompt_sv": "Går du på gym?",
    "model_sv": "Ja, jag går på gym på måndagar och onsdagar.",
-   "zh": "你去健身房吗？—去，我周一和周三去健身房。"
+   "zh": "你去健身房吗？—去，我周一和周三去健身房。",
+   "en": "Do you go to the gym? — Yes, I go to the gym on Mondays and Wednesdays."
   },
   {
    "prompt_sv": "Är det dyrt att gå på gym?",
    "model_sv": "Det kostar tvåhundra kronor i månaden.",
-   "zh": "去健身房贵吗？—每月200克朗。"
+   "zh": "去健身房贵吗？—每月200克朗。",
+   "en": "Is it expensive to go to the gym? — It costs two hundred kroner a month."
   },
   {
    "prompt_sv": "Jag vill börja simma. Var finns simhallen?",
    "model_sv": "Simhallen ligger bredvid skolan.",
-   "zh": "我想开始游泳，游泳馆在哪里？—游泳馆在学校旁边。"
+   "zh": "我想开始游泳，游泳馆在哪里？—游泳馆在学校旁边。",
+   "en": "I want to start swimming. Where is the swimming pool? — The swimming pool is next to the school."
   },
   {
    "prompt_sv": "Ska vi cykla tillsammans i helgen?",
    "model_sv": "Ja gärna! Vi cyklar till sjön på lördag.",
-   "zh": "周末我们一起骑车吗？—好啊！周六我们骑车去湖边。"
+   "zh": "周末我们一起骑车吗？—好啊！周六我们骑车去湖边。",
+   "en": "Shall we cycle together this weekend? — Yes please! We cycle to the lake on Saturday."
   },
   {
    "prompt_sv": "Jag är trött efter träningen, men glad.",
    "model_sv": "Jag också. Träning är bra för kroppen.",
-   "zh": "锻炼后我累但开心。—我也是，锻炼对身体好。"
+   "zh": "锻炼后我累但开心。—我也是，锻炼对身体好。",
+   "en": "I'm tired after training, but happy. — Me too. Exercise is good for the body."
   },
   {
    "prompt_sv": "Vi ses på gymmet i morgon!",
    "model_sv": "Ja, klockan sex. Hej då!",
-   "zh": "明天健身房见！—好，6点，再见！"
+   "zh": "明天健身房见！—好，6点，再见！",
+   "en": "See you at the gym tomorrow! — Yes, six o'clock. Bye then!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag tränar tre gånger i veckan.",
    "zh": "你经常锻炼吗？—经常，我一周锻炼三次。",
-   "end": 10.2
+   "end": 10.2,
+   "en": "Do you exercise often? — Yes, I train three times a week."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag springer och simmar.",
    "zh": "你做什么运动？—我跑步和游泳。",
-   "end": 21.62
+   "end": 21.62,
+   "en": "What sport do you do? — I run and swim."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag springer i parken nära mitt hus.",
    "zh": "你在哪里跑步？—在我家附近的公园跑。",
-   "end": 33.26
+   "end": 33.26,
+   "en": "Where do you run? — I run in the park near my house."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag spelar fotboll med vänner på söndagar.",
    "zh": "你喜欢足球吗？—喜欢，我周日和朋友踢足球。",
-   "end": 46.16
+   "end": 46.16,
+   "en": "Do you like football? — Yes, I play soccer with friends on Sundays."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag går på gym på måndagar och onsdagar.",
    "zh": "你去健身房吗？—去，我周一和周三去健身房。",
-   "end": 58.27
+   "end": 58.27,
+   "en": "Do you go to the gym? — Yes, I go to the gym on Mondays and Wednesdays."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Det kostar tvåhundra kronor i månaden.",
    "zh": "去健身房贵吗？—每月200克朗。",
-   "end": 70.88
+   "end": 70.88,
+   "en": "Is it expensive to go to the gym? — It costs two hundred kroner a month."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Simhallen ligger bredvid skolan.",
    "zh": "我想开始游泳，游泳馆在哪里？—游泳馆在学校旁边。",
-   "end": 89.61
+   "end": 89.61,
+   "en": "I want to start swimming. Where is the swimming pool? — The swimming pool is next to the school."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja gärna! Vi cyklar till sjön på lördag.",
    "zh": "周末我们一起骑车吗？—好啊！周六我们骑车去湖边。",
-   "end": 105.05
+   "end": 105.05,
+   "en": "Shall we cycle together this weekend? — Yes please! We cycle to the lake on Saturday."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag också. Träning är bra för kroppen.",
    "zh": "锻炼后我累但开心。—我也是，锻炼对身体好。",
-   "end": 121.86
+   "end": 121.86,
+   "en": "I'm tired after training, but happy. — Me too. Exercise is good for the body."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, klockan sex. Hej då!",
    "zh": "明天健身房见！—好，6点，再见！",
-   "end": 136.28
+   "end": 136.28,
+   "en": "See you at the gym tomorrow! — Yes, six o'clock. Bye then!"
   }
  ]
 }

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej Sara!",
    "model_sv": "Hej Sara!",
-   "zh": "你好，Sara！"
+   "zh": "你好，Sara！",
+   "en": "Hi Sarah!"
   },
   {
    "prompt_sv": "Tack för ditt mejl.",
    "model_sv": "Tack för ditt mejl.",
-   "zh": "谢谢你的邮件。"
+   "zh": "谢谢你的邮件。",
+   "en": "Thank you for your email."
   },
   {
    "prompt_sv": "Jag skriver för att fråga om mötet.",
    "model_sv": "Jag skriver för att fråga om mötet.",
-   "zh": "我写信是想问会议的事。"
+   "zh": "我写信是想问会议的事。",
+   "en": "I am writing to ask about the meeting."
   },
   {
    "prompt_sv": "Passar tisdag klockan tio för dig?",
    "model_sv": "Passar tisdag klockan tio för dig?",
-   "zh": "周二10点对你合适吗？"
+   "zh": "周二10点对你合适吗？",
+   "en": "Is Tuesday ten o'clock right for you?"
   },
   {
    "prompt_sv": "Jag kan inte komma på måndag.",
    "model_sv": "Jag kan inte komma på måndag.",
-   "zh": "我周一来不了。"
+   "zh": "我周一来不了。",
+   "en": "I can't come on Monday."
   },
   {
    "prompt_sv": "Kan vi träffas på fredag i stället?",
    "model_sv": "Kan vi träffas på fredag i stället?",
-   "zh": "我们改在周五见面好吗？"
+   "zh": "我们改在周五见面好吗？",
+   "en": "Can we meet on Friday instead?"
   },
   {
    "prompt_sv": "Skicka gärna adressen till mig.",
    "model_sv": "Skicka gärna adressen till mig.",
-   "zh": "请把地址发给我。"
+   "zh": "请把地址发给我。",
+   "en": "Please send me the address."
   },
   {
    "prompt_sv": "Jag svarar så snart jag kan.",
    "model_sv": "Jag svarar så snart jag kan.",
-   "zh": "我会尽快回复。"
+   "zh": "我会尽快回复。",
+   "en": "I will answer as soon as I can."
   },
   {
    "prompt_sv": "Ha en bra dag!",
    "model_sv": "Ha en bra dag!",
-   "zh": "祝你今天愉快！"
+   "zh": "祝你今天愉快！",
+   "en": "Have a great day!"
   },
   {
    "prompt_sv": "Med vänliga hälsningar, Anna",
    "model_sv": "Med vänliga hälsningar, Anna",
-   "zh": "此致敬意，Anna"
+   "zh": "此致敬意，Anna",
+   "en": "Kind regards, Anna"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej Sara!",
    "zh": "你好，Sara！",
-   "end": 7.6
+   "end": 7.6,
+   "en": "Hi Sarah!"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack för ditt mejl.",
    "zh": "谢谢你的邮件。",
-   "end": 17.07
+   "end": 17.07,
+   "en": "Thank you for your email."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag skriver för att fråga om mötet.",
    "zh": "我写信是想问会议的事。",
-   "end": 29.31
+   "end": 29.31,
+   "en": "I am writing to ask about the meeting."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Passar tisdag klockan tio för dig?",
    "zh": "周二10点对你合适吗？",
-   "end": 41.03
+   "end": 41.03,
+   "en": "Is Tuesday ten o'clock right for you?"
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag kan inte komma på måndag.",
    "zh": "我周一来不了。",
-   "end": 51.21
+   "end": 51.21,
+   "en": "I can't come on Monday."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Kan vi träffas på fredag i stället?",
    "zh": "我们改在周五见面好吗？",
-   "end": 63.37
+   "end": 63.37,
+   "en": "Can we meet on Friday instead?"
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Skicka gärna adressen till mig.",
    "zh": "请把地址发给我。",
-   "end": 74.58
+   "end": 74.58,
+   "en": "Please send me the address."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag svarar så snart jag kan.",
    "zh": "我会尽快回复。",
-   "end": 85.7
+   "end": 85.7,
+   "en": "I will answer as soon as I can."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ha en bra dag!",
    "zh": "祝你今天愉快！",
-   "end": 95.33
+   "end": 95.33,
+   "en": "Have a great day!"
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Med vänliga hälsningar, Anna",
    "zh": "此致敬意，Anna",
-   "end": 107.38
+   "end": 107.38,
+   "en": "Kind regards, Anna"
   }
  ]
 }

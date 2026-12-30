@@ -1,1 +1,254 @@
-{"timeline":[{"start":0.0,"answer_start":8.83,"end":13.77,"orig_text":"Ursäkta, var hittar jag mjölken?","answer_text":"Mjölken finns längst in i affären, bredvid osten.","zh":"请问牛奶在哪？—在店最里面，奶酪旁边。","speaker":"prompt","direction":"sv->sv"},{"start":15.27,"answer_start":24.81,"end":29.59,"orig_text":"Har ni någon billigare ost än den här?","answer_text":"Ja, den här osten är på extrapris den här veckan.","zh":"有比这个便宜的奶酪吗？—有，这个本周特价。","speaker":"prompt","direction":"sv->sv"},{"start":31.09,"answer_start":38.3,"end":43.72,"orig_text":"Kan jag betala med kort?","answer_text":"Ja, det går bra. Du kan också betala med Swish.","zh":"可以刷卡吗？—可以，也可以用Swish。","speaker":"prompt","direction":"sv->sv"},{"start":45.22,"answer_start":52.23,"end":56.17,"orig_text":"Behöver du en kasse?","answer_text":"Nej tack, jag har en egen väska med mig.","zh":"需要袋子吗？—不用，谢谢，我带了包。","speaker":"prompt","direction":"sv->sv"},{"start":57.67,"answer_start":67.67,"end":72.13,"orig_text":"Varför är grönsakerna så dyra just nu?","answer_text":"Det beror på vädret, det har varit kallt i Europa.","zh":"为什么现在蔬菜这么贵？—因为天气，欧洲一直很冷。","speaker":"prompt","direction":"sv->sv"},{"start":73.63,"answer_start":82.59,"end":86.71,"orig_text":"När stänger affären på söndagar?","answer_text":"På söndagar stänger vi klockan åtta på kvällen.","zh":"周日几点关门？—周日晚上八点关门。","speaker":"prompt","direction":"sv->sv"},{"start":88.21,"answer_start":100.09,"end":103.42,"orig_text":"Jag vill lämna tillbaka den här varan, den var trasig.","answer_text":"Det går bra om du har kvittot kvar.","zh":"我想退这个商品，它坏了。—有小票就可以。","speaker":"prompt","direction":"sv->sv"},{"start":104.92,"answer_start":114.6,"end":118.51,"orig_text":"Kan du hjälpa mig att hitta ris och pasta?","answer_text":"Självklart, följ med mig så visar jag dig.","zh":"能帮我找大米和意面吗？—当然，跟我来。","speaker":"prompt","direction":"sv->sv"},{"start":120.01,"answer_start":127.73,"end":131.96,"orig_text":"Är den här fisken färsk?","answer_text":"Ja, den kom i morse, så den är väldigt färsk.","zh":"这鱼新鲜吗？—新鲜，今早到的。","speaker":"prompt","direction":"sv->sv"},{"start":133.46,"answer_start":142.29,"end":146.41,"orig_text":"Hur mycket kostar det sammanlagt?","answer_text":"Det blir tvåhundrafemtio kronor sammanlagt.","zh":"一共多少钱？—一共250克朗。","speaker":"prompt","direction":"sv->sv"},{"start":147.91,"answer_start":155.96,"end":161.44,"orig_text":"Har ni öppet på julafton?","answer_text":"Nej, på julafton har vi stängt, men dagen före har vi öppet.","zh":"平安夜开门吗？—不开，但前一天开。","speaker":"prompt","direction":"sv->sv"},{"start":162.94,"answer_start":170.53,"end":174.13,"orig_text":"Tack så mycket för hjälpen!","answer_text":"Ingen orsak, välkommen åter!","zh":"非常感谢帮忙！—不客气，欢迎再来！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-03-dialogue",
+ "episode": 3,
+ "mode": "dialogue",
+ "title_zh": "情景问答：超市与购物",
+ "title_sv": "I mataffären",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-03-dialogue.mp3",
+ "duration": 176.18,
+ "turns": [
+  {
+   "prompt_sv": "Ursäkta, var hittar jag mjölken?",
+   "model_sv": "Mjölken finns längst in i affären, bredvid osten.",
+   "zh": "请问牛奶在哪？—在店最里面，奶酪旁边。",
+   "en": "Excuse me, where can I find the milk? — The milk is at the back of the store, next to the cheese."
+  },
+  {
+   "prompt_sv": "Har ni någon billigare ost än den här?",
+   "model_sv": "Ja, den här osten är på extrapris den här veckan.",
+   "zh": "有比这个便宜的奶酪吗？—有，这个本周特价。",
+   "en": "Do you have any cheaper cheese than this one? — Yes, this cheese is on extra price this week."
+  },
+  {
+   "prompt_sv": "Kan jag betala med kort?",
+   "model_sv": "Ja, det går bra. Du kan också betala med Swish.",
+   "zh": "可以刷卡吗？—可以，也可以用Swish。",
+   "en": "Can I pay by card? — Yes, it's going well. You can also pay with Swish."
+  },
+  {
+   "prompt_sv": "Behöver du en kasse?",
+   "model_sv": "Nej tack, jag har en egen väska med mig.",
+   "zh": "需要袋子吗？—不用，谢谢，我带了包。",
+   "en": "Do you need a box? — No thanks, I have my own bag with me."
+  },
+  {
+   "prompt_sv": "Varför är grönsakerna så dyra just nu?",
+   "model_sv": "Det beror på vädret, det har varit kallt i Europa.",
+   "zh": "为什么现在蔬菜这么贵？—因为天气，欧洲一直很冷。",
+   "en": "Why are vegetables so expensive right now? — It depends on the weather, it has been cold in Europe."
+  },
+  {
+   "prompt_sv": "När stänger affären på söndagar?",
+   "model_sv": "På söndagar stänger vi klockan åtta på kvällen.",
+   "zh": "周日几点关门？—周日晚上八点关门。",
+   "en": "When does the store close on Sundays? — On Sundays we close at eight in the evening."
+  },
+  {
+   "prompt_sv": "Jag vill lämna tillbaka den här varan, den var trasig.",
+   "model_sv": "Det går bra om du har kvittot kvar.",
+   "zh": "我想退这个商品，它坏了。—有小票就可以。",
+   "en": "I want to return this item, it was broken. — It's fine if you still have the receipt."
+  },
+  {
+   "prompt_sv": "Kan du hjälpa mig att hitta ris och pasta?",
+   "model_sv": "Självklart, följ med mig så visar jag dig.",
+   "zh": "能帮我找大米和意面吗？—当然，跟我来。",
+   "en": "Can you help me find rice and pasta? — Of course, come with me and I'll show you."
+  },
+  {
+   "prompt_sv": "Är den här fisken färsk?",
+   "model_sv": "Ja, den kom i morse, så den är väldigt färsk.",
+   "zh": "这鱼新鲜吗？—新鲜，今早到的。",
+   "en": "Is this fish fresh? — Yes, it arrived this morning, so it's very fresh."
+  },
+  {
+   "prompt_sv": "Hur mycket kostar det sammanlagt?",
+   "model_sv": "Det blir tvåhundrafemtio kronor sammanlagt.",
+   "zh": "一共多少钱？—一共250克朗。",
+   "en": "How much does it cost in total? — It will be two hundred and fifty kroner in total."
+  },
+  {
+   "prompt_sv": "Har ni öppet på julafton?",
+   "model_sv": "Nej, på julafton har vi stängt, men dagen före har vi öppet.",
+   "zh": "平安夜开门吗？—不开，但前一天开。",
+   "en": "Are you open on Christmas Eve? — No, we are closed on Christmas Eve, but the day before we are open."
+  },
+  {
+   "prompt_sv": "Tack så mycket för hjälpen!",
+   "model_sv": "Ingen orsak, välkommen åter!",
+   "zh": "非常感谢帮忙！—不客气，欢迎再来！",
+   "en": "Thanks so much for the help! — No reason, welcome back!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ursäkta, var hittar jag mjölken?",
+   "answer_start": 8.83,
+   "answer_lang": "sv",
+   "answer_text": "Mjölken finns längst in i affären, bredvid osten.",
+   "zh": "请问牛奶在哪？—在店最里面，奶酪旁边。",
+   "end": 13.77,
+   "en": "Excuse me, where can I find the milk? — The milk is at the back of the store, next to the cheese."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 15.27,
+   "orig_lang": "sv",
+   "orig_text": "Har ni någon billigare ost än den här?",
+   "answer_start": 24.81,
+   "answer_lang": "sv",
+   "answer_text": "Ja, den här osten är på extrapris den här veckan.",
+   "zh": "有比这个便宜的奶酪吗？—有，这个本周特价。",
+   "end": 29.59,
+   "en": "Do you have any cheaper cheese than this one? — Yes, this cheese is on extra price this week."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.09,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag betala med kort?",
+   "answer_start": 38.3,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det går bra. Du kan också betala med Swish.",
+   "zh": "可以刷卡吗？—可以，也可以用Swish。",
+   "end": 43.72,
+   "en": "Can I pay by card? — Yes, it's going well. You can also pay with Swish."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.22,
+   "orig_lang": "sv",
+   "orig_text": "Behöver du en kasse?",
+   "answer_start": 52.23,
+   "answer_lang": "sv",
+   "answer_text": "Nej tack, jag har en egen väska med mig.",
+   "zh": "需要袋子吗？—不用，谢谢，我带了包。",
+   "end": 56.17,
+   "en": "Do you need a box? — No thanks, I have my own bag with me."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.67,
+   "orig_lang": "sv",
+   "orig_text": "Varför är grönsakerna så dyra just nu?",
+   "answer_start": 67.67,
+   "answer_lang": "sv",
+   "answer_text": "Det beror på vädret, det har varit kallt i Europa.",
+   "zh": "为什么现在蔬菜这么贵？—因为天气，欧洲一直很冷。",
+   "end": 72.13,
+   "en": "Why are vegetables so expensive right now? — It depends on the weather, it has been cold in Europe."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.63,
+   "orig_lang": "sv",
+   "orig_text": "När stänger affären på söndagar?",
+   "answer_start": 82.59,
+   "answer_lang": "sv",
+   "answer_text": "På söndagar stänger vi klockan åtta på kvällen.",
+   "zh": "周日几点关门？—周日晚上八点关门。",
+   "end": 86.71,
+   "en": "When does the store close on Sundays? — On Sundays we close at eight in the evening."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 88.21,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill lämna tillbaka den här varan, den var trasig.",
+   "answer_start": 100.09,
+   "answer_lang": "sv",
+   "answer_text": "Det går bra om du har kvittot kvar.",
+   "zh": "我想退这个商品，它坏了。—有小票就可以。",
+   "end": 103.42,
+   "en": "I want to return this item, it was broken. — It's fine if you still have the receipt."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 104.92,
+   "orig_lang": "sv",
+   "orig_text": "Kan du hjälpa mig att hitta ris och pasta?",
+   "answer_start": 114.6,
+   "answer_lang": "sv",
+   "answer_text": "Självklart, följ med mig så visar jag dig.",
+   "zh": "能帮我找大米和意面吗？—当然，跟我来。",
+   "end": 118.51,
+   "en": "Can you help me find rice and pasta? — Of course, come with me and I'll show you."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.01,
+   "orig_lang": "sv",
+   "orig_text": "Är den här fisken färsk?",
+   "answer_start": 127.73,
+   "answer_lang": "sv",
+   "answer_text": "Ja, den kom i morse, så den är väldigt färsk.",
+   "zh": "这鱼新鲜吗？—新鲜，今早到的。",
+   "end": 131.96,
+   "en": "Is this fish fresh? — Yes, it arrived this morning, so it's very fresh."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.46,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket kostar det sammanlagt?",
+   "answer_start": 142.29,
+   "answer_lang": "sv",
+   "answer_text": "Det blir tvåhundrafemtio kronor sammanlagt.",
+   "zh": "一共多少钱？—一共250克朗。",
+   "end": 146.41,
+   "en": "How much does it cost in total? — It will be two hundred and fifty kroner in total."
+  },
+  {
+   "turn": 11,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.91,
+   "orig_lang": "sv",
+   "orig_text": "Har ni öppet på julafton?",
+   "answer_start": 155.96,
+   "answer_lang": "sv",
+   "answer_text": "Nej, på julafton har vi stängt, men dagen före har vi öppet.",
+   "zh": "平安夜开门吗？—不开，但前一天开。",
+   "end": 161.44,
+   "en": "Are you open on Christmas Eve? — No, we are closed on Christmas Eve, but the day before we are open."
+  },
+  {
+   "turn": 12,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 162.94,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket för hjälpen!",
+   "answer_start": 170.53,
+   "answer_lang": "sv",
+   "answer_text": "Ingen orsak, välkommen åter!",
+   "zh": "非常感谢帮忙！—不客气，欢迎再来！",
+   "end": 174.13,
+   "en": "Thanks so much for the help! — No reason, welcome back!"
+  }
+ ]
+}

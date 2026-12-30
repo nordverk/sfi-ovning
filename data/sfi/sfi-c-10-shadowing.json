@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":7.01,"end":10.61,"orig_text":"Det finns fyra årstider i Sverige.","answer_text":"Det finns fyra årstider i Sverige.","zh":"瑞典有四个季节。","speaker":"prompt","direction":"sv->sv"},{"start":12.11,"answer_start":18.2,"end":21.15,"orig_text":"På våren blir det varmare.","answer_text":"På våren blir det varmare.","zh":"春天变暖。","speaker":"prompt","direction":"sv->sv"},{"start":22.65,"answer_start":29.56,"end":32.96,"orig_text":"Blommorna kommer i april och maj.","answer_text":"Blommorna kommer i april och maj.","zh":"花在四月和五月开。","speaker":"prompt","direction":"sv->sv"},{"start":34.46,"answer_start":40.87,"end":44.13,"orig_text":"På sommaren är dagarna långa.","answer_text":"På sommaren är dagarna långa.","zh":"夏天白天长。","speaker":"prompt","direction":"sv->sv"},{"start":45.63,"answer_start":52.38,"end":55.79,"orig_text":"Vi badar i sjön på sommaren.","answer_text":"Vi badar i sjön på sommaren.","zh":"夏天我们在湖里游泳。","speaker":"prompt","direction":"sv->sv"},{"start":57.29,"answer_start":63.54,"end":66.45,"orig_text":"På hösten regnar det ofta.","answer_text":"På hösten regnar det ofta.","zh":"秋天常下雨。","speaker":"prompt","direction":"sv->sv"},{"start":67.95,"answer_start":74.6,"end":77.98,"orig_text":"Löven blir gula och röda.","answer_text":"Löven blir gula och röda.","zh":"树叶变黄变红。","speaker":"prompt","direction":"sv->sv"},{"start":79.48,"answer_start":86.44,"end":89.99,"orig_text":"På vintern är det kallt och mörkt.","answer_text":"På vintern är det kallt och mörkt.","zh":"冬天寒冷黑暗。","speaker":"prompt","direction":"sv->sv"},{"start":91.49,"answer_start":98.55,"end":101.98,"orig_text":"Barnen leker i snön på vintern.","answer_text":"Barnen leker i snön på vintern.","zh":"孩子冬天在雪里玩。","speaker":"prompt","direction":"sv->sv"},{"start":103.48,"answer_start":109.73,"end":112.64,"orig_text":"Jag tycker mest om sommaren.","answer_text":"Jag tycker mest om sommaren.","zh":"我最喜欢夏天。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-10-shadowing",
+ "episode": 10,
+ "mode": "shadowing",
+ "title_zh": "跟读：四季",
+ "title_sv": "Fyra årstider",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-10-shadowing.mp3",
+ "duration": 114.6,
+ "turns": [
+  {
+   "prompt_sv": "Det finns fyra årstider i Sverige.",
+   "model_sv": "Det finns fyra årstider i Sverige.",
+   "zh": "瑞典有四个季节。",
+   "en": "There are four seasons in Sweden."
+  },
+  {
+   "prompt_sv": "På våren blir det varmare.",
+   "model_sv": "På våren blir det varmare.",
+   "zh": "春天变暖。",
+   "en": "In the spring it gets warmer."
+  },
+  {
+   "prompt_sv": "Blommorna kommer i april och maj.",
+   "model_sv": "Blommorna kommer i april och maj.",
+   "zh": "花在四月和五月开。",
+   "en": "The flowers come in April and May."
+  },
+  {
+   "prompt_sv": "På sommaren är dagarna långa.",
+   "model_sv": "På sommaren är dagarna långa.",
+   "zh": "夏天白天长。",
+   "en": "In summer, the days are long."
+  },
+  {
+   "prompt_sv": "Vi badar i sjön på sommaren.",
+   "model_sv": "Vi badar i sjön på sommaren.",
+   "zh": "夏天我们在湖里游泳。",
+   "en": "We swim in the lake in the summer."
+  },
+  {
+   "prompt_sv": "På hösten regnar det ofta.",
+   "model_sv": "På hösten regnar det ofta.",
+   "zh": "秋天常下雨。",
+   "en": "In autumn it often rains."
+  },
+  {
+   "prompt_sv": "Löven blir gula och röda.",
+   "model_sv": "Löven blir gula och röda.",
+   "zh": "树叶变黄变红。",
+   "en": "The leaves turn yellow and red."
+  },
+  {
+   "prompt_sv": "På vintern är det kallt och mörkt.",
+   "model_sv": "På vintern är det kallt och mörkt.",
+   "zh": "冬天寒冷黑暗。",
+   "en": "In winter it is cold and dark."
+  },
+  {
+   "prompt_sv": "Barnen leker i snön på vintern.",
+   "model_sv": "Barnen leker i snön på vintern.",
+   "zh": "孩子冬天在雪里玩。",
+   "en": "The children play in the snow in winter."
+  },
+  {
+   "prompt_sv": "Jag tycker mest om sommaren.",
+   "model_sv": "Jag tycker mest om sommaren.",
+   "zh": "我最喜欢夏天。",
+   "en": "I like summer the most."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Det finns fyra årstider i Sverige.",
+   "answer_start": 7.01,
+   "answer_lang": "sv",
+   "answer_text": "Det finns fyra årstider i Sverige.",
+   "zh": "瑞典有四个季节。",
+   "end": 10.61,
+   "en": "There are four seasons in Sweden."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 12.11,
+   "orig_lang": "sv",
+   "orig_text": "På våren blir det varmare.",
+   "answer_start": 18.2,
+   "answer_lang": "sv",
+   "answer_text": "På våren blir det varmare.",
+   "zh": "春天变暖。",
+   "end": 21.15,
+   "en": "In the spring it gets warmer."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 22.65,
+   "orig_lang": "sv",
+   "orig_text": "Blommorna kommer i april och maj.",
+   "answer_start": 29.56,
+   "answer_lang": "sv",
+   "answer_text": "Blommorna kommer i april och maj.",
+   "zh": "花在四月和五月开。",
+   "end": 32.96,
+   "en": "The flowers come in April and May."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 34.46,
+   "orig_lang": "sv",
+   "orig_text": "På sommaren är dagarna långa.",
+   "answer_start": 40.87,
+   "answer_lang": "sv",
+   "answer_text": "På sommaren är dagarna långa.",
+   "zh": "夏天白天长。",
+   "end": 44.13,
+   "en": "In summer, the days are long."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.63,
+   "orig_lang": "sv",
+   "orig_text": "Vi badar i sjön på sommaren.",
+   "answer_start": 52.38,
+   "answer_lang": "sv",
+   "answer_text": "Vi badar i sjön på sommaren.",
+   "zh": "夏天我们在湖里游泳。",
+   "end": 55.79,
+   "en": "We swim in the lake in the summer."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.29,
+   "orig_lang": "sv",
+   "orig_text": "På hösten regnar det ofta.",
+   "answer_start": 63.54,
+   "answer_lang": "sv",
+   "answer_text": "På hösten regnar det ofta.",
+   "zh": "秋天常下雨。",
+   "end": 66.45,
+   "en": "In autumn it often rains."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.95,
+   "orig_lang": "sv",
+   "orig_text": "Löven blir gula och röda.",
+   "answer_start": 74.6,
+   "answer_lang": "sv",
+   "answer_text": "Löven blir gula och röda.",
+   "zh": "树叶变黄变红。",
+   "end": 77.98,
+   "en": "The leaves turn yellow and red."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.48,
+   "orig_lang": "sv",
+   "orig_text": "På vintern är det kallt och mörkt.",
+   "answer_start": 86.44,
+   "answer_lang": "sv",
+   "answer_text": "På vintern är det kallt och mörkt.",
+   "zh": "冬天寒冷黑暗。",
+   "end": 89.99,
+   "en": "In winter it is cold and dark."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.49,
+   "orig_lang": "sv",
+   "orig_text": "Barnen leker i snön på vintern.",
+   "answer_start": 98.55,
+   "answer_lang": "sv",
+   "answer_text": "Barnen leker i snön på vintern.",
+   "zh": "孩子冬天在雪里玩。",
+   "end": 101.98,
+   "en": "The children play in the snow in winter."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.48,
+   "orig_lang": "sv",
+   "orig_text": "Jag tycker mest om sommaren.",
+   "answer_start": 109.73,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker mest om sommaren.",
+   "zh": "我最喜欢夏天。",
+   "end": 112.64,
+   "en": "I like summer the most."
+  }
+ ]
+}

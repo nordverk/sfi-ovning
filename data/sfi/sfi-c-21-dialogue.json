@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vad gjorde du i går?",
    "model_sv": "I går arbetade jag och sedan lagade jag mat.",
-   "zh": "你昨天做了什么？—昨天我工作，然后做饭。"
+   "zh": "你昨天做了什么？—昨天我工作，然后做饭。",
+   "en": "what did you do yesterday — Yesterday I worked and then I cooked."
   },
   {
    "prompt_sv": "Gick du till skolan i går?",
    "model_sv": "Ja, jag gick till skolan på morgonen.",
-   "zh": "你昨天去学校了吗？—去了，我早上去了学校。"
+   "zh": "你昨天去学校了吗？—去了，我早上去了学校。",
+   "en": "did you go to school yesterday — Yes, I went to school in the morning."
   },
   {
    "prompt_sv": "Vad åt du till lunch i går?",
    "model_sv": "Jag åt kyckling och ris till lunch.",
-   "zh": "你昨天午饭吃了什么？—我吃了鸡肉和米饭。"
+   "zh": "你昨天午饭吃了什么？—我吃了鸡肉和米饭。",
+   "en": "What did you have for lunch yesterday? — I had chicken and rice for lunch."
   },
   {
    "prompt_sv": "Träffade du dina vänner?",
    "model_sv": "Ja, vi drack kaffe tillsammans.",
-   "zh": "你见朋友了吗？—见了，我们一起喝咖啡。"
+   "zh": "你见朋友了吗？—见了，我们一起喝咖啡。",
+   "en": "Did you meet your friends? — Yes, we drank coffee together."
   },
   {
    "prompt_sv": "Hur var vädret i går?",
    "model_sv": "Det regnade hela dagen i går.",
-   "zh": "昨天天气怎么样？—昨天下了一整天雨。"
+   "zh": "昨天天气怎么样？—昨天下了一整天雨。",
+   "en": "How was the weather yesterday? — It rained all day yesterday."
   },
   {
    "prompt_sv": "Köpte du något i affären?",
    "model_sv": "Ja, jag köpte en ny tröja.",
-   "zh": "你在商店买东西了吗？—买了，我买了一件新毛衣。"
+   "zh": "你在商店买东西了吗？—买了，我买了一件新毛衣。",
+   "en": "Did you buy anything at the store? — Yes, I bought a new shirt."
   },
   {
    "prompt_sv": "Sov du bra i natt?",
    "model_sv": "Nej, jag sov dåligt i natt.",
-   "zh": "你昨晚睡得好吗？—不好，我昨晚睡得不好。"
+   "zh": "你昨晚睡得好吗？—不好，我昨晚睡得不好。",
+   "en": "Did you sleep well last night? — No, I slept badly last night."
   },
   {
    "prompt_sv": "Var du ledig i går?",
    "model_sv": "Nej, jag var inte ledig, jag arbetade.",
-   "zh": "你昨天休息吗？—不休息，我工作了。"
+   "zh": "你昨天休息吗？—不休息，我工作了。",
+   "en": "Were you free yesterday? — No, I wasn't off, I was working."
   },
   {
    "prompt_sv": "Tittade du på tv på kvällen?",
    "model_sv": "Ja, jag tittade på nyheterna.",
-   "zh": "你晚上看电视了吗？—看了，我看了新闻。"
+   "zh": "你晚上看电视了吗？—看了，我看了新闻。",
+   "en": "Did you watch TV in the evening? — Yes, I watched the news."
   },
   {
    "prompt_sv": "Var dagen bra?",
    "model_sv": "Ja, dagen var bra, men jag var trött.",
-   "zh": "这一天好吗？—好，但我很累。"
+   "zh": "这一天好吗？—好，但我很累。",
+   "en": "Was the day good? — Yes, the day was good, but I was tired."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "I går arbetade jag och sedan lagade jag mat.",
    "zh": "你昨天做了什么？—昨天我工作，然后做饭。",
-   "end": 11.11
+   "end": 11.11,
+   "en": "what did you do yesterday — Yesterday I worked and then I cooked."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag gick till skolan på morgonen.",
    "zh": "你昨天去学校了吗？—去了，我早上去了学校。",
-   "end": 23.81
+   "end": 23.81,
+   "en": "did you go to school yesterday — Yes, I went to school in the morning."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag åt kyckling och ris till lunch.",
    "zh": "你昨天午饭吃了什么？—我吃了鸡肉和米饭。",
-   "end": 36.77
+   "end": 36.77,
+   "en": "What did you have for lunch yesterday? — I had chicken and rice for lunch."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, vi drack kaffe tillsammans.",
    "zh": "你见朋友了吗？—见了，我们一起喝咖啡。",
-   "end": 49.61
+   "end": 49.61,
+   "en": "Did you meet your friends? — Yes, we drank coffee together."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Det regnade hela dagen i går.",
    "zh": "昨天天气怎么样？—昨天下了一整天雨。",
-   "end": 61.41
+   "end": 61.41,
+   "en": "How was the weather yesterday? — It rained all day yesterday."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag köpte en ny tröja.",
    "zh": "你在商店买东西了吗？—买了，我买了一件新毛衣。",
-   "end": 74.45
+   "end": 74.45,
+   "en": "Did you buy anything at the store? — Yes, I bought a new shirt."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej, jag sov dåligt i natt.",
    "zh": "你昨晚睡得好吗？—不好，我昨晚睡得不好。",
-   "end": 86.75
+   "end": 86.75,
+   "en": "Did you sleep well last night? — No, I slept badly last night."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej, jag var inte ledig, jag arbetade.",
    "zh": "你昨天休息吗？—不休息，我工作了。",
-   "end": 99.64
+   "end": 99.64,
+   "en": "Were you free yesterday? — No, I wasn't off, I was working."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag tittade på nyheterna.",
    "zh": "你晚上看电视了吗？—看了，我看了新闻。",
-   "end": 112.77
+   "end": 112.77,
+   "en": "Did you watch TV in the evening? — Yes, I watched the news."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, dagen var bra, men jag var trött.",
    "zh": "这一天好吗？—好，但我很累。",
-   "end": 124.59
+   "end": 124.59,
+   "en": "Was the day good? — Yes, the day was good, but I was tired."
   }
  ]
 }

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":16.28,"end":25.69,"orig_text":"Jag fick ett sms om ett paket och en länk. Ska jag klicka?","answer_text":"Nej, klicka inte på länkar i sms om du inte är säker. Gå i stället direkt till företagets riktiga webbplats.","zh":"我收到包裹短信和链接，要点吗？—不确定就别点，直接去公司真正的网站。","speaker":"prompt","direction":"sv->sv"},{"start":27.19,"answer_start":40.62,"end":47.96,"orig_text":"Någon ringde och sa att mitt konto var i fara och att jag måste flytta pengarna.","answer_text":"Det är ett vanligt bedrägeri. Banken ber dig aldrig flytta pengar till ett säkert konto.","zh":"有人打电话说我账户危险，必须转钱。—这是常见诈骗，银行绝不会让你转到“安全账户”。","speaker":"prompt","direction":"sv->sv"},{"start":49.46,"answer_start":60.49,"end":68.6,"orig_text":"Vad ska jag göra om jag redan har lämnat ut min kod?","answer_text":"Ring banken direkt och spärra ditt BankID och ditt kort. Gör sedan en polisanmälan.","zh":"如果我已泄露密码怎么办？—马上打给银行冻结 BankID 和卡，然后报警。","speaker":"prompt","direction":"sv->sv"},{"start":70.1,"answer_start":78.74,"end":85.6,"orig_text":"Hur vet jag om ett mejl är äkta?","answer_text":"Kontrollera avsändarens adress och var försiktig om mejlet stressar dig eller ber om koder.","zh":"怎样知道邮件真假？—检查发件人地址，催促你或索要密码的邮件要警惕。","speaker":"prompt","direction":"sv->sv"},{"start":87.1,"answer_start":101.37,"end":110.11,"orig_text":"En person på nätet vill köpa min cykel och betala i förväg med en länk.","answer_text":"Var försiktig. Använd plattformens egen betalning och lämna aldrig ut dina bankuppgifter via en länk.","zh":"网上有人想买我的自行车，用链接预付。—小心，用平台自己的付款，绝不通过链接给银行信息。","speaker":"prompt","direction":"sv->sv"},{"start":111.61,"answer_start":121.86,"end":127.79,"orig_text":"Ska jag använda samma lösenord överallt?","answer_text":"Nej, använd olika lösenord och gärna tvåstegsverifiering där det går.","zh":"到处用同一密码行吗？—不行，用不同密码，尽可能用两步验证。","speaker":"prompt","direction":"sv->sv"},{"start":129.29,"answer_start":141.68,"end":149.65,"orig_text":"Någon knackade på dörren och sa att han skulle kontrollera min el.","answer_text":"Släpp inte in okända. Be om legitimation och ring företaget själv för att kontrollera.","zh":"有人敲门说要检查我的电。—别让陌生人进，要求证件，自己打电话给公司核实。","speaker":"prompt","direction":"sv->sv"},{"start":151.15,"answer_start":165.1,"end":174.29,"orig_text":"Jag skäms för att jag blev lurad. Är det mitt fel?","answer_text":"Nej, bedragarna är skickliga och lurar många. Det viktigaste är att anmäla och spärra allt snabbt.","zh":"我被骗了很羞愧，是我的错吗？—不是，骗子很狡猾，骗很多人，重要的是报警并快速冻结。","speaker":"prompt","direction":"sv->sv"},{"start":175.79,"answer_start":186.11,"end":193.43,"orig_text":"Hur kan jag hjälpa mina föräldrar att skydda sig?","answer_text":"Prata med dem om vanliga bedrägerier och bestäm att de alltid ringer dig om någon ber om pengar eller koder.","zh":"怎样帮父母防诈骗？—和他们谈常见骗局，约定有人要钱或密码时先打给你。","speaker":"prompt","direction":"sv->sv"},{"start":194.93,"answer_start":210.24,"end":218.08,"orig_text":"Tack för råden. Nu ska jag vara mer försiktig på nätet.","answer_text":"Bra. Kom ihåg regeln: stanna upp, tänk efter och kontrollera innan du gör något.","zh":"谢谢建议，我上网会更小心。—好，记住：停一下、想一想、核实后再行动。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-70-dialogue",
+ "episode": 70,
+ "mode": "dialogue",
+ "title_zh": "情景问答：防诈骗 skydda dig mot bedrägeri",
+ "title_sv": "Skydda dig mot bedrägeri",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-70-dialogue.mp3",
+ "duration": 220.05,
+ "turns": [
+  {
+   "prompt_sv": "Jag fick ett sms om ett paket och en länk. Ska jag klicka?",
+   "model_sv": "Nej, klicka inte på länkar i sms om du inte är säker. Gå i stället direkt till företagets riktiga webbplats.",
+   "zh": "我收到包裹短信和链接，要点吗？—不确定就别点，直接去公司真正的网站。",
+   "en": "I received a text about a package and a link. Should I click? — No, don't click on links in text messages if you're not sure. Instead, go directly to the company's actual website."
+  },
+  {
+   "prompt_sv": "Någon ringde och sa att mitt konto var i fara och att jag måste flytta pengarna.",
+   "model_sv": "Det är ett vanligt bedrägeri. Banken ber dig aldrig flytta pengar till ett säkert konto.",
+   "zh": "有人打电话说我账户危险，必须转钱。—这是常见诈骗，银行绝不会让你转到“安全账户”。",
+   "en": "Someone called and said my account was compromised and I needed to move the money. — It's a common scam. The bank never asks you to move money to a safe account."
+  },
+  {
+   "prompt_sv": "Vad ska jag göra om jag redan har lämnat ut min kod?",
+   "model_sv": "Ring banken direkt och spärra ditt BankID och ditt kort. Gör sedan en polisanmälan.",
+   "zh": "如果我已泄露密码怎么办？—马上打给银行冻结 BankID 和卡，然后报警。",
+   "en": "What should I do if I have already given out my code? — Call the bank directly and block your BankID and card. Then file a police report."
+  },
+  {
+   "prompt_sv": "Hur vet jag om ett mejl är äkta?",
+   "model_sv": "Kontrollera avsändarens adress och var försiktig om mejlet stressar dig eller ber om koder.",
+   "zh": "怎样知道邮件真假？—检查发件人地址，催促你或索要密码的邮件要警惕。",
+   "en": "How do I know if an email is genuine? — Check the sender's address and be careful if the email stresses you out or asks for codes."
+  },
+  {
+   "prompt_sv": "En person på nätet vill köpa min cykel och betala i förväg med en länk.",
+   "model_sv": "Var försiktig. Använd plattformens egen betalning och lämna aldrig ut dina bankuppgifter via en länk.",
+   "zh": "网上有人想买我的自行车，用链接预付。—小心，用平台自己的付款，绝不通过链接给银行信息。",
+   "en": "A person online wants to buy my bike and pay in advance with a link. — Be careful. Use the platform's own payment and never give out your bank details via a link."
+  },
+  {
+   "prompt_sv": "Ska jag använda samma lösenord överallt?",
+   "model_sv": "Nej, använd olika lösenord och gärna tvåstegsverifiering där det går.",
+   "zh": "到处用同一密码行吗？—不行，用不同密码，尽可能用两步验证。",
+   "en": "Should I use the same password everywhere? — No, use different passwords and preferably two-step verification where possible."
+  },
+  {
+   "prompt_sv": "Någon knackade på dörren och sa att han skulle kontrollera min el.",
+   "model_sv": "Släpp inte in okända. Be om legitimation och ring företaget själv för att kontrollera.",
+   "zh": "有人敲门说要检查我的电。—别让陌生人进，要求证件，自己打电话给公司核实。",
+   "en": "Someone knocked on the door and said he was going to check my electricity. — Don't let strangers in. Ask for identification and call the company yourself to check."
+  },
+  {
+   "prompt_sv": "Jag skäms för att jag blev lurad. Är det mitt fel?",
+   "model_sv": "Nej, bedragarna är skickliga och lurar många. Det viktigaste är att anmäla och spärra allt snabbt.",
+   "zh": "我被骗了很羞愧，是我的错吗？—不是，骗子很狡猾，骗很多人，重要的是报警并快速冻结。",
+   "en": "I am ashamed that I was deceived. Is it my fault? — No, the fraudsters are skilled and deceive many. The most important thing is to report and block everything quickly."
+  },
+  {
+   "prompt_sv": "Hur kan jag hjälpa mina föräldrar att skydda sig?",
+   "model_sv": "Prata med dem om vanliga bedrägerier och bestäm att de alltid ringer dig om någon ber om pengar eller koder.",
+   "zh": "怎样帮父母防诈骗？—和他们谈常见骗局，约定有人要钱或密码时先打给你。",
+   "en": "How can I help my parents protect themselves? — Talk to them about common scams and decide that they will always call you if someone asks for money or codes."
+  },
+  {
+   "prompt_sv": "Tack för råden. Nu ska jag vara mer försiktig på nätet.",
+   "model_sv": "Bra. Kom ihåg regeln: stanna upp, tänk efter och kontrollera innan du gör något.",
+   "zh": "谢谢建议，我上网会更小心。—好，记住：停一下、想一想、核实后再行动。",
+   "en": "Thanks for the advice. Now I have to be more careful online. — Good. Remember the rule: stop, think and check before you act."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag fick ett sms om ett paket och en länk. Ska jag klicka?",
+   "answer_start": 16.28,
+   "answer_lang": "sv",
+   "answer_text": "Nej, klicka inte på länkar i sms om du inte är säker. Gå i stället direkt till företagets riktiga webbplats.",
+   "zh": "我收到包裹短信和链接，要点吗？—不确定就别点，直接去公司真正的网站。",
+   "end": 25.69,
+   "en": "I received a text about a package and a link. Should I click? — No, don't click on links in text messages if you're not sure. Instead, go directly to the company's actual website."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 27.19,
+   "orig_lang": "sv",
+   "orig_text": "Någon ringde och sa att mitt konto var i fara och att jag måste flytta pengarna.",
+   "answer_start": 40.62,
+   "answer_lang": "sv",
+   "answer_text": "Det är ett vanligt bedrägeri. Banken ber dig aldrig flytta pengar till ett säkert konto.",
+   "zh": "有人打电话说我账户危险，必须转钱。—这是常见诈骗，银行绝不会让你转到“安全账户”。",
+   "end": 47.96,
+   "en": "Someone called and said my account was compromised and I needed to move the money. — It's a common scam. The bank never asks you to move money to a safe account."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.46,
+   "orig_lang": "sv",
+   "orig_text": "Vad ska jag göra om jag redan har lämnat ut min kod?",
+   "answer_start": 60.49,
+   "answer_lang": "sv",
+   "answer_text": "Ring banken direkt och spärra ditt BankID och ditt kort. Gör sedan en polisanmälan.",
+   "zh": "如果我已泄露密码怎么办？—马上打给银行冻结 BankID 和卡，然后报警。",
+   "end": 68.6,
+   "en": "What should I do if I have already given out my code? — Call the bank directly and block your BankID and card. Then file a police report."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 70.1,
+   "orig_lang": "sv",
+   "orig_text": "Hur vet jag om ett mejl är äkta?",
+   "answer_start": 78.74,
+   "answer_lang": "sv",
+   "answer_text": "Kontrollera avsändarens adress och var försiktig om mejlet stressar dig eller ber om koder.",
+   "zh": "怎样知道邮件真假？—检查发件人地址，催促你或索要密码的邮件要警惕。",
+   "end": 85.6,
+   "en": "How do I know if an email is genuine? — Check the sender's address and be careful if the email stresses you out or asks for codes."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.1,
+   "orig_lang": "sv",
+   "orig_text": "En person på nätet vill köpa min cykel och betala i förväg med en länk.",
+   "answer_start": 101.37,
+   "answer_lang": "sv",
+   "answer_text": "Var försiktig. Använd plattformens egen betalning och lämna aldrig ut dina bankuppgifter via en länk.",
+   "zh": "网上有人想买我的自行车，用链接预付。—小心，用平台自己的付款，绝不通过链接给银行信息。",
+   "end": 110.11,
+   "en": "A person online wants to buy my bike and pay in advance with a link. — Be careful. Use the platform's own payment and never give out your bank details via a link."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.61,
+   "orig_lang": "sv",
+   "orig_text": "Ska jag använda samma lösenord överallt?",
+   "answer_start": 121.86,
+   "answer_lang": "sv",
+   "answer_text": "Nej, använd olika lösenord och gärna tvåstegsverifiering där det går.",
+   "zh": "到处用同一密码行吗？—不行，用不同密码，尽可能用两步验证。",
+   "end": 127.79,
+   "en": "Should I use the same password everywhere? — No, use different passwords and preferably two-step verification where possible."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 129.29,
+   "orig_lang": "sv",
+   "orig_text": "Någon knackade på dörren och sa att han skulle kontrollera min el.",
+   "answer_start": 141.68,
+   "answer_lang": "sv",
+   "answer_text": "Släpp inte in okända. Be om legitimation och ring företaget själv för att kontrollera.",
+   "zh": "有人敲门说要检查我的电。—别让陌生人进，要求证件，自己打电话给公司核实。",
+   "end": 149.65,
+   "en": "Someone knocked on the door and said he was going to check my electricity. — Don't let strangers in. Ask for identification and call the company yourself to check."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 151.15,
+   "orig_lang": "sv",
+   "orig_text": "Jag skäms för att jag blev lurad. Är det mitt fel?",
+   "answer_start": 165.1,
+   "answer_lang": "sv",
+   "answer_text": "Nej, bedragarna är skickliga och lurar många. Det viktigaste är att anmäla och spärra allt snabbt.",
+   "zh": "我被骗了很羞愧，是我的错吗？—不是，骗子很狡猾，骗很多人，重要的是报警并快速冻结。",
+   "end": 174.29,
+   "en": "I am ashamed that I was deceived. Is it my fault? — No, the fraudsters are skilled and deceive many. The most important thing is to report and block everything quickly."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 175.79,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan jag hjälpa mina föräldrar att skydda sig?",
+   "answer_start": 186.11,
+   "answer_lang": "sv",
+   "answer_text": "Prata med dem om vanliga bedrägerier och bestäm att de alltid ringer dig om någon ber om pengar eller koder.",
+   "zh": "怎样帮父母防诈骗？—和他们谈常见骗局，约定有人要钱或密码时先打给你。",
+   "end": 193.43,
+   "en": "How can I help my parents protect themselves? — Talk to them about common scams and decide that they will always call you if someone asks for money or codes."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 194.93,
+   "orig_lang": "sv",
+   "orig_text": "Tack för råden. Nu ska jag vara mer försiktig på nätet.",
+   "answer_start": 210.24,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Kom ihåg regeln: stanna upp, tänk efter och kontrollera innan du gör något.",
+   "zh": "谢谢建议，我上网会更小心。—好，记住：停一下、想一想、核实后再行动。",
+   "end": 218.08,
+   "en": "Thanks for the advice. Now I have to be more careful online. — Good. Remember the rule: stop, think and check before you act."
+  }
+ ]
+}

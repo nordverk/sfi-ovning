@@ -11,52 +11,62 @@
   {
    "prompt_sv": "När Alex städade vinden i mormoderns hus hittade han en låda med gamla fotografier och brev. Ett kuvert bar hans eget namn med blek bläck.",
    "model_sv": "Alex hittade en låda på vinden med fotografier och ett brev med hans eget namn.",
-   "zh": "Alex 在阁楼找到盒子，里面有照片和写着他名字的信。"
+   "zh": "Alex 在阁楼找到盒子，里面有照片和写着他名字的信。",
+   "en": "When Alex was cleaning the attic of his grandmother's house, he found a box of old photographs and letters. An envelope bore his own name in pale ink."
   },
   {
    "prompt_sv": "Han satte sig på golvet bland dammet och öppnade kuvertet med försiktiga fingrar. Brevet var skrivet för trettio år sedan av en okänd hand.",
    "model_sv": "Alex öppnade försiktigt brevet, som var skrivet för trettio år sedan av en okänd person.",
-   "zh": "Alex 小心打开三十年前陌生人写的信。"
+   "zh": "Alex 小心打开三十年前陌生人写的信。",
+   "en": "He sat down on the floor in the dust and opened the envelope with careful fingers. The letter was written thirty years ago by an unknown hand."
   },
   {
    "prompt_sv": "Avsändaren berättade om en sommar vid sjön, om vänskap och om ett löfte som aldrig hölls. Alex kände igen platserna från mormoderns berättelser.",
    "model_sv": "Brevet berättade om en sommar vid sjön och ett brutet löfte som Alex kände igen.",
-   "zh": "信讲述湖边夏天和未守的承诺，Alex 认出那些地方。"
+   "zh": "信讲述湖边夏天和未守的承诺，Alex 认出那些地方。",
+   "en": "The sender told about a summer at the lake, about friendship and about a promise that was never kept. Alex recognized the places from his grandmother's stories."
   },
   {
    "prompt_sv": "Mormodern hade aldrig talat om mannen som skrev brevet eller varför kontakten bröts. Alex undrade om hon fortfarande tänkte på honom ibland.",
    "model_sv": "Mormodern hade aldrig talat om mannen, och Alex undrade om hon fortfarande tänkte på honom.",
-   "zh": "外婆从未谈过那个男人，Alex 想她是否还想起他。"
+   "zh": "外婆从未谈过那个男人，Alex 想她是否还想起他。",
+   "en": "The grandmother had never spoken about the man who wrote the letter or why contact was broken. Alex wondered if she still thought about him sometimes."
   },
   {
    "prompt_sv": "På kvällen visade han brevet för mormodern, som blev tyst och såg ut genom fönstret. Sedan log hon sorgset och började berätta.",
    "model_sv": "Alex visade brevet för mormodern, som först blev tyst och sedan började berätta.",
-   "zh": "Alex 把信给外婆看，她先沉默，然后开始讲述。"
+   "zh": "Alex 把信给外婆看，她先沉默，然后开始讲述。",
+   "en": "In the evening he showed the letter to the grandmother, who fell silent and looked out the window. Then she smiled sadly and began to tell."
   },
   {
    "prompt_sv": "Hon hade älskat mannen, men familjen ville att hon skulle gifta sig med en annan. Brevet kom för sent och livet tog en annan väg.",
    "model_sv": "Mormodern hade älskat mannen, men familjen ville annat och brevet kom för sent.",
-   "zh": "外婆爱过他，但家人反对，信来得太晚。"
+   "zh": "外婆爱过他，但家人反对，信来得太晚。",
+   "en": "She had loved the man, but the family wanted her to marry someone else. The letter came too late and life took a different path."
   },
   {
    "prompt_sv": "Ändå sade hon att hon inte ångrade sitt liv, eftersom det gett henne barn och barnbarn. Minnet var bara en del av hennes historia.",
    "model_sv": "Hon ångrade inte sitt liv, för det gav henne familjen; minnet var en del av historien.",
-   "zh": "她不后悔人生，因为有了家人；回忆只是历史一部分。"
+   "zh": "她不后悔人生，因为有了家人；回忆只是历史一部分。",
+   "en": "Nevertheless, she said that she did not regret her life, because it gave her children and grandchildren. The memory was only part of her story."
   },
   {
    "prompt_sv": "Alex frågade om hon ville svara på brevet efter alla dessa år av tystnad. Mormodern skakade på huvudet men bad honom spara det.",
    "model_sv": "Alex frågade om hon ville svara, men mormodern bad honom bara spara brevet.",
-   "zh": "Alex 问她是否回复，外婆只请他保存信。"
+   "zh": "Alex 问她是否回复，外婆只请他保存信。",
+   "en": "Alex asked if she wanted to answer the letter after all these years of silence. The grandmother shook her head but asked him to save it."
   },
   {
    "prompt_sv": "De lade tillbaka fotografierna i lådan och drack te medan solen gick ner utanför fönstret. Något tungt hade lättat mellan dem den kvällen.",
    "model_sv": "De lade tillbaka fotografierna, drack te och kände att något tungt hade lättat.",
-   "zh": "他们放回照片喝茶，感到沉重的东西减轻了。"
+   "zh": "他们放回照片喝茶，感到沉重的东西减轻了。",
+   "en": "They put the photographs back in the drawer and drank tea as the sun set outside the window. Something heavy had lifted between them that night."
   },
   {
    "prompt_sv": "Alex förstod att varje människa bär på berättelser som inte syns på ytan. Att lyssna var kanske det finaste man kunde ge någon.",
    "model_sv": "Alex förstod att alla bär osynliga berättelser och att lyssna är en fin gåva.",
-   "zh": "Alex 明白人人都有看不见的故事，倾听是珍贵礼物。"
+   "zh": "Alex 明白人人都有看不见的故事，倾听是珍贵礼物。",
+   "en": "Alex understood that every person carries stories that are not visible on the surface. Listening was perhaps the best thing you could give someone."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex hittade en låda på vinden med fotografier och ett brev med hans eget namn.",
    "zh": "Alex 在阁楼找到盒子，里面有照片和写着他名字的信。",
-   "end": 41.71
+   "end": 41.71,
+   "en": "When Alex was cleaning the attic of his grandmother's house, he found a box of old photographs and letters. An envelope bore his own name in pale ink."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex öppnade försiktigt brevet, som var skrivet för trettio år sedan av en okänd person.",
    "zh": "Alex 小心打开三十年前陌生人写的信。",
-   "end": 84.02
+   "end": 84.02,
+   "en": "He sat down on the floor in the dust and opened the envelope with careful fingers. The letter was written thirty years ago by an unknown hand."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Brevet berättade om en sommar vid sjön och ett brutet löfte som Alex kände igen.",
    "zh": "信讲述湖边夏天和未守的承诺，Alex 认出那些地方。",
-   "end": 127.54
+   "end": 127.54,
+   "en": "The sender told about a summer at the lake, about friendship and about a promise that was never kept. Alex recognized the places from his grandmother's stories."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Mormodern hade aldrig talat om mannen, och Alex undrade om hon fortfarande tänkte på honom.",
    "zh": "外婆从未谈过那个男人，Alex 想她是否还想起他。",
-   "end": 169.46
+   "end": 169.46,
+   "en": "The grandmother had never spoken about the man who wrote the letter or why contact was broken. Alex wondered if she still thought about him sometimes."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex visade brevet för mormodern, som först blev tyst och sedan började berätta.",
    "zh": "Alex 把信给外婆看，她先沉默，然后开始讲述。",
-   "end": 210.32
+   "end": 210.32,
+   "en": "In the evening he showed the letter to the grandmother, who fell silent and looked out the window. Then she smiled sadly and began to tell."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Mormodern hade älskat mannen, men familjen ville annat och brevet kom för sent.",
    "zh": "外婆爱过他，但家人反对，信来得太晚。",
-   "end": 250.76
+   "end": 250.76,
+   "en": "She had loved the man, but the family wanted her to marry someone else. The letter came too late and life took a different path."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Hon ångrade inte sitt liv, för det gav henne familjen; minnet var en del av historien.",
    "zh": "她不后悔人生，因为有了家人；回忆只是历史一部分。",
-   "end": 290.95
+   "end": 290.95,
+   "en": "Nevertheless, she said that she did not regret her life, because it gave her children and grandchildren. The memory was only part of her story."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex frågade om hon ville svara, men mormodern bad honom bara spara brevet.",
    "zh": "Alex 问她是否回复，外婆只请他保存信。",
-   "end": 332.13
+   "end": 332.13,
+   "en": "Alex asked if she wanted to answer the letter after all these years of silence. The grandmother shook her head but asked him to save it."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "De lade tillbaka fotografierna, drack te och kände att något tungt hade lättat.",
    "zh": "他们放回照片喝茶，感到沉重的东西减轻了。",
-   "end": 374.46
+   "end": 374.46,
+   "en": "They put the photographs back in the drawer and drank tea as the sun set outside the window. Something heavy had lifted between them that night."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex förstod att alla bär osynliga berättelser och att lyssna är en fin gåva.",
    "zh": "Alex 明白人人都有看不见的故事，倾听是珍贵礼物。",
-   "end": 415.53
+   "end": 415.53,
+   "en": "Alex understood that every person carries stories that are not visible on the surface. Listening was perhaps the best thing you could give someone."
   }
  ]
 }

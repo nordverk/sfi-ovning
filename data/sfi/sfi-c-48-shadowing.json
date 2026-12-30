@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag vaknar klockan sex och äter frukost.",
    "model_sv": "Jag vaknar klockan sex och äter frukost.",
-   "zh": "我6点醒，吃早餐。"
+   "zh": "我6点醒，吃早餐。",
+   "en": "I wake up at six o'clock and eat breakfast."
   },
   {
    "prompt_sv": "Jag tar bussen till jobbet klockan sju.",
    "model_sv": "Jag tar bussen till jobbet klockan sju.",
-   "zh": "我7点坐公交去上班。"
+   "zh": "我7点坐公交去上班。",
+   "en": "I take the bus to work at seven o'clock."
   },
   {
    "prompt_sv": "På jobbet hälsar jag på mina kollegor.",
    "model_sv": "På jobbet hälsar jag på mina kollegor.",
-   "zh": "在单位我和同事打招呼。"
+   "zh": "在单位我和同事打招呼。",
+   "en": "At work I greet my colleagues."
   },
   {
    "prompt_sv": "Jag jobbar i en butik och hjälper kunder.",
    "model_sv": "Jag jobbar i en butik och hjälper kunder.",
-   "zh": "我在一家商店工作，帮助顾客。"
+   "zh": "我在一家商店工作，帮助顾客。",
+   "en": "I work in a store and help customers."
   },
   {
    "prompt_sv": "Klockan tio dricker vi kaffe tillsammans.",
    "model_sv": "Klockan tio dricker vi kaffe tillsammans.",
-   "zh": "10点我们一起喝咖啡。"
+   "zh": "10点我们一起喝咖啡。",
+   "en": "At ten o'clock we drink coffee together."
   },
   {
    "prompt_sv": "Till lunch äter jag matlåda i köket.",
    "model_sv": "Till lunch äter jag matlåda i köket.",
-   "zh": "午饭我在厨房吃便当。"
+   "zh": "午饭我在厨房吃便当。",
+   "en": "For lunch, I eat lunch boxes in the kitchen."
   },
   {
    "prompt_sv": "På eftermiddagen städar jag och fyller på varor.",
    "model_sv": "På eftermiddagen städar jag och fyller på varor.",
-   "zh": "下午我打扫、补货。"
+   "zh": "下午我打扫、补货。",
+   "en": "In the afternoon I clean and stock up on goods."
   },
   {
    "prompt_sv": "Min chef är snäll och svarar på mina frågor.",
    "model_sv": "Min chef är snäll och svarar på mina frågor.",
-   "zh": "我的老板很友好，回答我的问题。"
+   "zh": "我的老板很友好，回答我的问题。",
+   "en": "My manager is kind and answers my questions."
   },
   {
    "prompt_sv": "Jag slutar klockan sjutton och åker hem.",
    "model_sv": "Jag slutar klockan sjutton och åker hem.",
-   "zh": "我17点下班回家。"
+   "zh": "我17点下班回家。",
+   "en": "I finish at seven o'clock and go home."
   },
   {
    "prompt_sv": "På kvällen lagar jag mat och vilar hemma.",
    "model_sv": "På kvällen lagar jag mat och vilar hemma.",
-   "zh": "晚上我做饭，在家休息。"
+   "zh": "晚上我做饭，在家休息。",
+   "en": "In the evening I cook and rest at home."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vaknar klockan sex och äter frukost.",
    "zh": "我6点醒，吃早餐。",
-   "end": 12.7
+   "end": 12.7,
+   "en": "I wake up at six o'clock and eat breakfast."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tar bussen till jobbet klockan sju.",
    "zh": "我7点坐公交去上班。",
-   "end": 25.02
+   "end": 25.02,
+   "en": "I take the bus to work at seven o'clock."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "På jobbet hälsar jag på mina kollegor.",
    "zh": "在单位我和同事打招呼。",
-   "end": 37.06
+   "end": 37.06,
+   "en": "At work I greet my colleagues."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag jobbar i en butik och hjälper kunder.",
    "zh": "我在一家商店工作，帮助顾客。",
-   "end": 50.36
+   "end": 50.36,
+   "en": "I work in a store and help customers."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Klockan tio dricker vi kaffe tillsammans.",
    "zh": "10点我们一起喝咖啡。",
-   "end": 63.31
+   "end": 63.31,
+   "en": "At ten o'clock we drink coffee together."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Till lunch äter jag matlåda i köket.",
    "zh": "午饭我在厨房吃便当。",
-   "end": 76.27
+   "end": 76.27,
+   "en": "For lunch, I eat lunch boxes in the kitchen."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "På eftermiddagen städar jag och fyller på varor.",
    "zh": "下午我打扫、补货。",
-   "end": 90.45
+   "end": 90.45,
+   "en": "In the afternoon I clean and stock up on goods."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Min chef är snäll och svarar på mina frågor.",
    "zh": "我的老板很友好，回答我的问题。",
-   "end": 104.91
+   "end": 104.91,
+   "en": "My manager is kind and answers my questions."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag slutar klockan sjutton och åker hem.",
    "zh": "我17点下班回家。",
-   "end": 117.99
+   "end": 117.99,
+   "en": "I finish at seven o'clock and go home."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "På kvällen lagar jag mat och vilar hemma.",
    "zh": "晚上我做饭，在家休息。",
-   "end": 130.77
+   "end": 130.77,
+   "en": "In the evening I cook and rest at home."
   }
  ]
 }

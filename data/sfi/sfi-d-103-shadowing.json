@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.03,"end":15.05,"orig_text":"Hyreskontraktet gäller från den första oktober tills vidare.","answer_text":"Hyreskontraktet gäller från den första oktober tills vidare.","zh":"租赁合同10月1日起长期有效。","speaker":"prompt","direction":"sv->sv"},{"start":16.55,"answer_start":25.72,"end":30.26,"orig_text":"Uppsägningstiden är tre månader om man vill flytta.","answer_text":"Uppsägningstiden är tre månader om man vill flytta.","zh":"想搬家需提前三个月通知。","speaker":"prompt","direction":"sv->sv"},{"start":31.76,"answer_start":41.84,"end":46.85,"orig_text":"Hyran betalas i förskott den sista vardagen varje månad.","answer_text":"Hyran betalas i förskott den sista vardagen varje månad.","zh":"房租每月最后一个工作日预付。","speaker":"prompt","direction":"sv->sv"},{"start":48.35,"answer_start":58.94,"end":64.29,"orig_text":"El och bredband ingår inte i hyran utan betalas separat.","answer_text":"El och bredband ingår inte i hyran utan betalas separat.","zh":"电费宽带不含在租金内，另付。","speaker":"prompt","direction":"sv->sv"},{"start":65.79,"answer_start":77.13,"end":82.91,"orig_text":"Innan inflyttningen ska lägenheten besiktigas tillsammans med hyresvärden.","answer_text":"Innan inflyttningen ska lägenheten besiktigas tillsammans med hyresvärden.","zh":"入住前应与房东共同验房。","speaker":"prompt","direction":"sv->sv"},{"start":84.41,"answer_start":94.7,"end":99.95,"orig_text":"Man måste anmäla adressändring till Skatteverket när man flyttar.","answer_text":"Man måste anmäla adressändring till Skatteverket när man flyttar.","zh":"搬家必须向税务局报地址变更。","speaker":"prompt","direction":"sv->sv"},{"start":101.45,"answer_start":110.93,"end":115.42,"orig_text":"Hemförsäkring är viktig om något händer i bostaden.","answer_text":"Hemförsäkring är viktig om något händer i bostaden.","zh":"住房出事时家庭保险很重要。","speaker":"prompt","direction":"sv->sv"},{"start":116.92,"answer_start":126.85,"end":131.79,"orig_text":"Andrahandsuthyrning kräver alltid hyresvärdens tillstånd.","answer_text":"Andrahandsuthyrning kräver alltid hyresvärdens tillstånd.","zh":"转租必须经房东许可。","speaker":"prompt","direction":"sv->sv"},{"start":133.29,"answer_start":142.87,"end":147.38,"orig_text":"Vid utflyttning ska lägenheten vara städad och tom.","answer_text":"Vid utflyttning ska lägenheten vara städad och tom.","zh":"搬出时公寓应打扫干净腾空。","speaker":"prompt","direction":"sv->sv"},{"start":148.88,"answer_start":159.52,"end":164.99,"orig_text":"Köket renoverades förra året med nya vitvaror och skåp.","answer_text":"Köket renoverades förra året med nya vitvaror och skåp.","zh":"厨房去年翻修，换新电器橱柜。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-103-shadowing",
+ "episode": 103,
+ "mode": "shadowing",
+ "title_zh": "综合复习·住房：租房合同与搬家",
+ "title_sv": "Bostad: hyreskontrakt och flytt",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-103-shadowing.mp3",
+ "duration": 166.95,
+ "turns": [
+  {
+   "prompt_sv": "Hyreskontraktet gäller från den första oktober tills vidare.",
+   "model_sv": "Hyreskontraktet gäller från den första oktober tills vidare.",
+   "zh": "租赁合同10月1日起长期有效。",
+   "en": "The lease is valid from the first of October until further notice."
+  },
+  {
+   "prompt_sv": "Uppsägningstiden är tre månader om man vill flytta.",
+   "model_sv": "Uppsägningstiden är tre månader om man vill flytta.",
+   "zh": "想搬家需提前三个月通知。",
+   "en": "The notice period is three months if you want to move."
+  },
+  {
+   "prompt_sv": "Hyran betalas i förskott den sista vardagen varje månad.",
+   "model_sv": "Hyran betalas i förskott den sista vardagen varje månad.",
+   "zh": "房租每月最后一个工作日预付。",
+   "en": "The rent is paid in advance on the last weekday of each month."
+  },
+  {
+   "prompt_sv": "El och bredband ingår inte i hyran utan betalas separat.",
+   "model_sv": "El och bredband ingår inte i hyran utan betalas separat.",
+   "zh": "电费宽带不含在租金内，另付。",
+   "en": "Electricity and broadband are not included in the rent but are paid separately."
+  },
+  {
+   "prompt_sv": "Innan inflyttningen ska lägenheten besiktigas tillsammans med hyresvärden.",
+   "model_sv": "Innan inflyttningen ska lägenheten besiktigas tillsammans med hyresvärden.",
+   "zh": "入住前应与房东共同验房。",
+   "en": "Before moving in, the apartment must be inspected together with the landlord."
+  },
+  {
+   "prompt_sv": "Man måste anmäla adressändring till Skatteverket när man flyttar.",
+   "model_sv": "Man måste anmäla adressändring till Skatteverket när man flyttar.",
+   "zh": "搬家必须向税务局报地址变更。",
+   "en": "You must report a change of address to the Swedish Tax Agency when you move."
+  },
+  {
+   "prompt_sv": "Hemförsäkring är viktig om något händer i bostaden.",
+   "model_sv": "Hemförsäkring är viktig om något händer i bostaden.",
+   "zh": "住房出事时家庭保险很重要。",
+   "en": "Home insurance is important if something happens in the home."
+  },
+  {
+   "prompt_sv": "Andrahandsuthyrning kräver alltid hyresvärdens tillstånd.",
+   "model_sv": "Andrahandsuthyrning kräver alltid hyresvärdens tillstånd.",
+   "zh": "转租必须经房东许可。",
+   "en": "Subletting always requires the landlord's permission."
+  },
+  {
+   "prompt_sv": "Vid utflyttning ska lägenheten vara städad och tom.",
+   "model_sv": "Vid utflyttning ska lägenheten vara städad och tom.",
+   "zh": "搬出时公寓应打扫干净腾空。",
+   "en": "When moving out, the apartment must be cleaned and empty."
+  },
+  {
+   "prompt_sv": "Köket renoverades förra året med nya vitvaror och skåp.",
+   "model_sv": "Köket renoverades förra året med nya vitvaror och skåp.",
+   "zh": "厨房去年翻修，换新电器橱柜。",
+   "en": "The kitchen was renovated last year with new appliances and cabinets."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hyreskontraktet gäller från den första oktober tills vidare.",
+   "answer_start": 10.03,
+   "answer_lang": "sv",
+   "answer_text": "Hyreskontraktet gäller från den första oktober tills vidare.",
+   "zh": "租赁合同10月1日起长期有效。",
+   "end": 15.05,
+   "en": "The lease is valid from the first of October until further notice."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.55,
+   "orig_lang": "sv",
+   "orig_text": "Uppsägningstiden är tre månader om man vill flytta.",
+   "answer_start": 25.72,
+   "answer_lang": "sv",
+   "answer_text": "Uppsägningstiden är tre månader om man vill flytta.",
+   "zh": "想搬家需提前三个月通知。",
+   "end": 30.26,
+   "en": "The notice period is three months if you want to move."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 31.76,
+   "orig_lang": "sv",
+   "orig_text": "Hyran betalas i förskott den sista vardagen varje månad.",
+   "answer_start": 41.84,
+   "answer_lang": "sv",
+   "answer_text": "Hyran betalas i förskott den sista vardagen varje månad.",
+   "zh": "房租每月最后一个工作日预付。",
+   "end": 46.85,
+   "en": "The rent is paid in advance on the last weekday of each month."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.35,
+   "orig_lang": "sv",
+   "orig_text": "El och bredband ingår inte i hyran utan betalas separat.",
+   "answer_start": 58.94,
+   "answer_lang": "sv",
+   "answer_text": "El och bredband ingår inte i hyran utan betalas separat.",
+   "zh": "电费宽带不含在租金内，另付。",
+   "end": 64.29,
+   "en": "Electricity and broadband are not included in the rent but are paid separately."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 65.79,
+   "orig_lang": "sv",
+   "orig_text": "Innan inflyttningen ska lägenheten besiktigas tillsammans med hyresvärden.",
+   "answer_start": 77.13,
+   "answer_lang": "sv",
+   "answer_text": "Innan inflyttningen ska lägenheten besiktigas tillsammans med hyresvärden.",
+   "zh": "入住前应与房东共同验房。",
+   "end": 82.91,
+   "en": "Before moving in, the apartment must be inspected together with the landlord."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.41,
+   "orig_lang": "sv",
+   "orig_text": "Man måste anmäla adressändring till Skatteverket när man flyttar.",
+   "answer_start": 94.7,
+   "answer_lang": "sv",
+   "answer_text": "Man måste anmäla adressändring till Skatteverket när man flyttar.",
+   "zh": "搬家必须向税务局报地址变更。",
+   "end": 99.95,
+   "en": "You must report a change of address to the Swedish Tax Agency when you move."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 101.45,
+   "orig_lang": "sv",
+   "orig_text": "Hemförsäkring är viktig om något händer i bostaden.",
+   "answer_start": 110.93,
+   "answer_lang": "sv",
+   "answer_text": "Hemförsäkring är viktig om något händer i bostaden.",
+   "zh": "住房出事时家庭保险很重要。",
+   "end": 115.42,
+   "en": "Home insurance is important if something happens in the home."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.92,
+   "orig_lang": "sv",
+   "orig_text": "Andrahandsuthyrning kräver alltid hyresvärdens tillstånd.",
+   "answer_start": 126.85,
+   "answer_lang": "sv",
+   "answer_text": "Andrahandsuthyrning kräver alltid hyresvärdens tillstånd.",
+   "zh": "转租必须经房东许可。",
+   "end": 131.79,
+   "en": "Subletting always requires the landlord's permission."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.29,
+   "orig_lang": "sv",
+   "orig_text": "Vid utflyttning ska lägenheten vara städad och tom.",
+   "answer_start": 142.87,
+   "answer_lang": "sv",
+   "answer_text": "Vid utflyttning ska lägenheten vara städad och tom.",
+   "zh": "搬出时公寓应打扫干净腾空。",
+   "end": 147.38,
+   "en": "When moving out, the apartment must be cleaned and empty."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 148.88,
+   "orig_lang": "sv",
+   "orig_text": "Köket renoverades förra året med nya vitvaror och skåp.",
+   "answer_start": 159.52,
+   "answer_lang": "sv",
+   "answer_text": "Köket renoverades förra året med nya vitvaror och skåp.",
+   "zh": "厨房去年翻修，换新电器橱柜。",
+   "end": 164.99,
+   "en": "The kitchen was renovated last year with new appliances and cabinets."
+  }
+ ]
+}

@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":34.2,"end":39.84,"orig_text":"Li Wei hade inget BankID och kunde inte boka tid på 1177. På biblioteket visade personalen hur man ringer vårdcentralen. Nästa vecka skaffade han BankID på banken.","answer_text":"Li Wei fick hjälp på biblioteket och skaffade sedan BankID på banken.","zh":"李伟没有 BankID 不能在1177预约，图书馆教他打电话，下周他在银行办了 BankID。","speaker":"prompt","direction":"sv->sv"},{"start":41.34,"answer_start":73.41,"end":78.48,"orig_text":"En äldre kvinna fick ett sms om ett paket. Hon klickade inte på länken utan frågade sin dotter. Det visade sig vara ett bedrägeriförsök.","answer_text":"Kvinnan klickade inte på länken i sms:et och undvek ett bedrägeri.","zh":"一位老妇收到包裹短信，没点链接问女儿，结果是诈骗企图。","speaker":"prompt","direction":"sv->sv"},{"start":79.98,"answer_start":112.86,"end":118.91,"orig_text":"Biblioteket ordnar en kurs om digitala tjänster varje tisdag. Deltagarna lär sig betala räkningar och läsa myndighetspost. Kursen är gratis och populär.","answer_text":"Biblioteket har en gratis och populär kurs om digitala tjänster på tisdagar.","zh":"图书馆每周二办数字服务课，学员学付账单、看机构邮件，免费且受欢迎。","speaker":"prompt","direction":"sv->sv"},{"start":120.41,"answer_start":153.1,"end":159.72,"orig_text":"Samir bokade om sin läkartid på 1177 på kvällen. Han slapp ringa och vänta i telefonkö. Han fick en påminnelse dagen före besöket.","answer_text":"Samir bokade om läkartiden på 1177 och fick en påminnelse före besöket.","zh":"萨米尔晚上在1177改了医生预约，不用打电话排队，就诊前收到提醒。","speaker":"prompt","direction":"sv->sv"},{"start":161.22,"answer_start":192.55,"end":198.24,"orig_text":"Anna glömde sin BankID-kod på semestern. Hon spärrade BankID:t direkt via banken. När hon kom hem skaffade hon ett nytt.","answer_text":"Anna spärrade sitt BankID när hon glömde koden och skaffade ett nytt hemma.","zh":"安娜度假时忘 BankID 密码，马上冻结，回家后重新办。","speaker":"prompt","direction":"sv->sv"},{"start":199.74,"answer_start":231.42,"end":237.71,"orig_text":"Familjen läser all myndighetspost i sin digitala brevlåda. De slipper vänta på pappersbrev. Viktiga beslut sparar de också på papper.","answer_text":"Familjen läser myndighetspost digitalt men sparar viktiga beslut på papper.","zh":"一家人数字邮箱看机构邮件，不用等纸信，重要决定也纸质保存。","speaker":"prompt","direction":"sv->sv"},{"start":239.21,"answer_start":270.92,"end":277.2,"orig_text":"En man ringde och sa att han var från banken. Nadia la på och ringde bankens riktiga nummer. Banken bekräftade att det var ett bedrägeriförsök.","answer_text":"Nadia la på när en bedragare ringde och kontrollerade med bankens riktiga nummer.","zh":"有人自称银行来电，纳迪娅挂断拨打银行真号码，确认是诈骗。","speaker":"prompt","direction":"sv->sv"},{"start":278.7,"answer_start":311.54,"end":318.09,"orig_text":"På kursen lärde sig deltagarna att använda olika lösenord. De aktiverade också tvåstegsverifiering på sina mejlkonton. Nu känner de sig tryggare på nätet.","answer_text":"Deltagarna lärde sig olika lösenord och tvåstegsverifiering och känner sig tryggare.","zh":"学员学会不同密码和两步验证，上网更安心。","speaker":"prompt","direction":"sv->sv"},{"start":319.59,"answer_start":352.28,"end":359.51,"orig_text":"Erik förnyade sitt recept via 1177 på söndagen. På måndagen var receptet klart på apoteket. Han behövde inte besöka vårdcentralen.","answer_text":"Erik förnyade receptet via 1177 och hämtade medicinen på apoteket nästa dag.","zh":"埃里克周日在1177续处方，周一药房就备好，无需去诊所。","speaker":"prompt","direction":"sv->sv"},{"start":361.01,"answer_start":393.44,"end":400.16,"orig_text":"Kommunens webbplats har information på lätt svenska. Där kan man ansöka om förskola och anmäla fel. Många invånare använder den varje vecka.","answer_text":"Kommunens webbplats på lätt svenska används av många för ansökningar och felanmälan.","zh":"市政府网站有简单瑞典语信息，很多人每周用来申请和报修。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-73-retelling",
+ "episode": 73,
+ "mode": "retelling",
+ "title_zh": "复述：图书馆的数字帮助",
+ "title_sv": "Digital hjälp på biblioteket",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-73-retelling.mp3",
+ "duration": 402.12,
+ "turns": [
+  {
+   "prompt_sv": "Li Wei hade inget BankID och kunde inte boka tid på 1177. På biblioteket visade personalen hur man ringer vårdcentralen. Nästa vecka skaffade han BankID på banken.",
+   "model_sv": "Li Wei fick hjälp på biblioteket och skaffade sedan BankID på banken.",
+   "zh": "李伟没有 BankID 不能在1177预约，图书馆教他打电话，下周他在银行办了 BankID。",
+   "en": "Li Wei did not have a BankID and could not make an appointment at 1177. At the library, the staff showed how to call the health center. The next week he obtained a BankID at the bank."
+  },
+  {
+   "prompt_sv": "En äldre kvinna fick ett sms om ett paket. Hon klickade inte på länken utan frågade sin dotter. Det visade sig vara ett bedrägeriförsök.",
+   "model_sv": "Kvinnan klickade inte på länken i sms:et och undvek ett bedrägeri.",
+   "zh": "一位老妇收到包裹短信，没点链接问女儿，结果是诈骗企图。",
+   "en": "An elderly woman received a text about a package. She did not click the link but asked her daughter. It turned out to be an attempted fraud."
+  },
+  {
+   "prompt_sv": "Biblioteket ordnar en kurs om digitala tjänster varje tisdag. Deltagarna lär sig betala räkningar och läsa myndighetspost. Kursen är gratis och populär.",
+   "model_sv": "Biblioteket har en gratis och populär kurs om digitala tjänster på tisdagar.",
+   "zh": "图书馆每周二办数字服务课，学员学付账单、看机构邮件，免费且受欢迎。",
+   "en": "The library arranges a course on digital services every Tuesday. Participants learn to pay bills and read official mail. The course is free and popular."
+  },
+  {
+   "prompt_sv": "Samir bokade om sin läkartid på 1177 på kvällen. Han slapp ringa och vänta i telefonkö. Han fick en påminnelse dagen före besöket.",
+   "model_sv": "Samir bokade om läkartiden på 1177 och fick en påminnelse före besöket.",
+   "zh": "萨米尔晚上在1177改了医生预约，不用打电话排队，就诊前收到提醒。",
+   "en": "Samir rebooked his doctor's appointment at 1177 in the evening. He didn't have to call and wait in a phone queue. He received a reminder the day before the visit."
+  },
+  {
+   "prompt_sv": "Anna glömde sin BankID-kod på semestern. Hon spärrade BankID:t direkt via banken. När hon kom hem skaffade hon ett nytt.",
+   "model_sv": "Anna spärrade sitt BankID när hon glömde koden och skaffade ett nytt hemma.",
+   "zh": "安娜度假时忘 BankID 密码，马上冻结，回家后重新办。",
+   "en": "Anna forgot her BankID code on holiday. She blocked the BankID directly via the bank. When she got home, she got a new one."
+  },
+  {
+   "prompt_sv": "Familjen läser all myndighetspost i sin digitala brevlåda. De slipper vänta på pappersbrev. Viktiga beslut sparar de också på papper.",
+   "model_sv": "Familjen läser myndighetspost digitalt men sparar viktiga beslut på papper.",
+   "zh": "一家人数字邮箱看机构邮件，不用等纸信，重要决定也纸质保存。",
+   "en": "The family reads all official mail in their digital mailbox. They don't have to wait for paper letters. They also save important decisions on paper."
+  },
+  {
+   "prompt_sv": "En man ringde och sa att han var från banken. Nadia la på och ringde bankens riktiga nummer. Banken bekräftade att det var ett bedrägeriförsök.",
+   "model_sv": "Nadia la på när en bedragare ringde och kontrollerade med bankens riktiga nummer.",
+   "zh": "有人自称银行来电，纳迪娅挂断拨打银行真号码，确认是诈骗。",
+   "en": "A man called and said he was from the bank. Nadia hung up and called the bank's real number. The bank confirmed that it was an attempted fraud."
+  },
+  {
+   "prompt_sv": "På kursen lärde sig deltagarna att använda olika lösenord. De aktiverade också tvåstegsverifiering på sina mejlkonton. Nu känner de sig tryggare på nätet.",
+   "model_sv": "Deltagarna lärde sig olika lösenord och tvåstegsverifiering och känner sig tryggare.",
+   "zh": "学员学会不同密码和两步验证，上网更安心。",
+   "en": "During the course, the participants learned to use different passwords. They also enabled two-step verification on their email accounts. Now they feel safer online."
+  },
+  {
+   "prompt_sv": "Erik förnyade sitt recept via 1177 på söndagen. På måndagen var receptet klart på apoteket. Han behövde inte besöka vårdcentralen.",
+   "model_sv": "Erik förnyade receptet via 1177 och hämtade medicinen på apoteket nästa dag.",
+   "zh": "埃里克周日在1177续处方，周一药房就备好，无需去诊所。",
+   "en": "Erik renewed his prescription via 1177 on Sunday. On Monday, the prescription was ready at the pharmacy. He did not need to visit the health center."
+  },
+  {
+   "prompt_sv": "Kommunens webbplats har information på lätt svenska. Där kan man ansöka om förskola och anmäla fel. Många invånare använder den varje vecka.",
+   "model_sv": "Kommunens webbplats på lätt svenska används av många för ansökningar och felanmälan.",
+   "zh": "市政府网站有简单瑞典语信息，很多人每周用来申请和报修。",
+   "en": "The municipality's website has information in easy Swedish. There you can apply for preschool and report errors. Many residents use it every week."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Li Wei hade inget BankID och kunde inte boka tid på 1177. På biblioteket visade personalen hur man ringer vårdcentralen. Nästa vecka skaffade han BankID på banken.",
+   "answer_start": 34.2,
+   "answer_lang": "sv",
+   "answer_text": "Li Wei fick hjälp på biblioteket och skaffade sedan BankID på banken.",
+   "zh": "李伟没有 BankID 不能在1177预约，图书馆教他打电话，下周他在银行办了 BankID。",
+   "end": 39.84,
+   "en": "Li Wei did not have a BankID and could not make an appointment at 1177. At the library, the staff showed how to call the health center. The next week he obtained a BankID at the bank."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.34,
+   "orig_lang": "sv",
+   "orig_text": "En äldre kvinna fick ett sms om ett paket. Hon klickade inte på länken utan frågade sin dotter. Det visade sig vara ett bedrägeriförsök.",
+   "answer_start": 73.41,
+   "answer_lang": "sv",
+   "answer_text": "Kvinnan klickade inte på länken i sms:et och undvek ett bedrägeri.",
+   "zh": "一位老妇收到包裹短信，没点链接问女儿，结果是诈骗企图。",
+   "end": 78.48,
+   "en": "An elderly woman received a text about a package. She did not click the link but asked her daughter. It turned out to be an attempted fraud."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.98,
+   "orig_lang": "sv",
+   "orig_text": "Biblioteket ordnar en kurs om digitala tjänster varje tisdag. Deltagarna lär sig betala räkningar och läsa myndighetspost. Kursen är gratis och populär.",
+   "answer_start": 112.86,
+   "answer_lang": "sv",
+   "answer_text": "Biblioteket har en gratis och populär kurs om digitala tjänster på tisdagar.",
+   "zh": "图书馆每周二办数字服务课，学员学付账单、看机构邮件，免费且受欢迎。",
+   "end": 118.91,
+   "en": "The library arranges a course on digital services every Tuesday. Participants learn to pay bills and read official mail. The course is free and popular."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.41,
+   "orig_lang": "sv",
+   "orig_text": "Samir bokade om sin läkartid på 1177 på kvällen. Han slapp ringa och vänta i telefonkö. Han fick en påminnelse dagen före besöket.",
+   "answer_start": 153.1,
+   "answer_lang": "sv",
+   "answer_text": "Samir bokade om läkartiden på 1177 och fick en påminnelse före besöket.",
+   "zh": "萨米尔晚上在1177改了医生预约，不用打电话排队，就诊前收到提醒。",
+   "end": 159.72,
+   "en": "Samir rebooked his doctor's appointment at 1177 in the evening. He didn't have to call and wait in a phone queue. He received a reminder the day before the visit."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 161.22,
+   "orig_lang": "sv",
+   "orig_text": "Anna glömde sin BankID-kod på semestern. Hon spärrade BankID:t direkt via banken. När hon kom hem skaffade hon ett nytt.",
+   "answer_start": 192.55,
+   "answer_lang": "sv",
+   "answer_text": "Anna spärrade sitt BankID när hon glömde koden och skaffade ett nytt hemma.",
+   "zh": "安娜度假时忘 BankID 密码，马上冻结，回家后重新办。",
+   "end": 198.24,
+   "en": "Anna forgot her BankID code on holiday. She blocked the BankID directly via the bank. When she got home, she got a new one."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 199.74,
+   "orig_lang": "sv",
+   "orig_text": "Familjen läser all myndighetspost i sin digitala brevlåda. De slipper vänta på pappersbrev. Viktiga beslut sparar de också på papper.",
+   "answer_start": 231.42,
+   "answer_lang": "sv",
+   "answer_text": "Familjen läser myndighetspost digitalt men sparar viktiga beslut på papper.",
+   "zh": "一家人数字邮箱看机构邮件，不用等纸信，重要决定也纸质保存。",
+   "end": 237.71,
+   "en": "The family reads all official mail in their digital mailbox. They don't have to wait for paper letters. They also save important decisions on paper."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 239.21,
+   "orig_lang": "sv",
+   "orig_text": "En man ringde och sa att han var från banken. Nadia la på och ringde bankens riktiga nummer. Banken bekräftade att det var ett bedrägeriförsök.",
+   "answer_start": 270.92,
+   "answer_lang": "sv",
+   "answer_text": "Nadia la på när en bedragare ringde och kontrollerade med bankens riktiga nummer.",
+   "zh": "有人自称银行来电，纳迪娅挂断拨打银行真号码，确认是诈骗。",
+   "end": 277.2,
+   "en": "A man called and said he was from the bank. Nadia hung up and called the bank's real number. The bank confirmed that it was an attempted fraud."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 278.7,
+   "orig_lang": "sv",
+   "orig_text": "På kursen lärde sig deltagarna att använda olika lösenord. De aktiverade också tvåstegsverifiering på sina mejlkonton. Nu känner de sig tryggare på nätet.",
+   "answer_start": 311.54,
+   "answer_lang": "sv",
+   "answer_text": "Deltagarna lärde sig olika lösenord och tvåstegsverifiering och känner sig tryggare.",
+   "zh": "学员学会不同密码和两步验证，上网更安心。",
+   "end": 318.09,
+   "en": "During the course, the participants learned to use different passwords. They also enabled two-step verification on their email accounts. Now they feel safer online."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 319.59,
+   "orig_lang": "sv",
+   "orig_text": "Erik förnyade sitt recept via 1177 på söndagen. På måndagen var receptet klart på apoteket. Han behövde inte besöka vårdcentralen.",
+   "answer_start": 352.28,
+   "answer_lang": "sv",
+   "answer_text": "Erik förnyade receptet via 1177 och hämtade medicinen på apoteket nästa dag.",
+   "zh": "埃里克周日在1177续处方，周一药房就备好，无需去诊所。",
+   "end": 359.51,
+   "en": "Erik renewed his prescription via 1177 on Sunday. On Monday, the prescription was ready at the pharmacy. He did not need to visit the health center."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 361.01,
+   "orig_lang": "sv",
+   "orig_text": "Kommunens webbplats har information på lätt svenska. Där kan man ansöka om förskola och anmäla fel. Många invånare använder den varje vecka.",
+   "answer_start": 393.44,
+   "answer_lang": "sv",
+   "answer_text": "Kommunens webbplats på lätt svenska används av många för ansökningar och felanmälan.",
+   "zh": "市政府网站有简单瑞典语信息，很多人每周用来申请和报修。",
+   "end": 400.16,
+   "en": "The municipality's website has information in easy Swedish. There you can apply for preschool and report errors. Many residents use it every week."
+  }
+ ]
+}

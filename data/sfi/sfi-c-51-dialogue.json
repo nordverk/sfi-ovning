@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":17.38,"end":23.79,"orig_text":"Hej! Jag vill börja på SFI. Vad ska jag göra?","answer_text":"Hej och välkommen! Du ska fylla i den här blanketten först.","zh":"你好！我想开始上SFI，该怎么做？—欢迎！先填这张表。","speaker":"prompt","direction":"sv->sv"},{"start":25.29,"answer_start":35.09,"end":39.46,"orig_text":"Ska jag skriva mitt namn och personnummer här?","answer_text":"Ja, och din adress och ditt telefonnummer också.","zh":"我在这里写姓名和个人号码吗？—对，还有地址和电话号码。","speaker":"prompt","direction":"sv->sv"},{"start":40.96,"answer_start":48.23,"end":51.78,"orig_text":"När börjar kursen?","answer_text":"Kursen börjar på måndag klockan nio.","zh":"课程什么时候开始？—周一9点开始。","speaker":"prompt","direction":"sv->sv"},{"start":53.28,"answer_start":61.46,"end":66.38,"orig_text":"Vilka dagar har vi lektion?","answer_text":"Vi har lektion måndag till torsdag, klockan nio till tolv.","zh":"我们哪几天上课？—周一到周四，9点到12点。","speaker":"prompt","direction":"sv->sv"},{"start":67.88,"answer_start":75.29,"end":81.74,"orig_text":"Behöver jag köpa en bok?","answer_text":"Nej, du får en bok av skolan. Ta med penna och papper.","zh":"我需要买书吗？—不用，学校给你一本书，带笔和纸。","speaker":"prompt","direction":"sv->sv"},{"start":83.24,"answer_start":90.64,"end":95.76,"orig_text":"Var är klassrummet?","answer_text":"Klassrummet är på andra våningen, rum tvåhundratvå.","zh":"教室在哪里？—在二楼，202室。","speaker":"prompt","direction":"sv->sv"},{"start":97.26,"answer_start":104.79,"end":109.4,"orig_text":"Vad gör jag om jag är sjuk?","answer_text":"Då ringer du skolan eller skickar ett sms till läraren.","zh":"如果我生病怎么办？—打电话给学校或给老师发短信。","speaker":"prompt","direction":"sv->sv"},{"start":110.9,"answer_start":118.3,"end":122.33,"orig_text":"Kan jag få hjälp med läxan?","answer_text":"Ja, du kan fråga läraren efter lektionen.","zh":"我能得到作业方面的帮助吗？—可以，下课后问老师。","speaker":"prompt","direction":"sv->sv"},{"start":123.83,"answer_start":133.18,"end":139.15,"orig_text":"Hur länge ska jag studera på kurs C?","answer_text":"Det är olika. Du studerar tills du klarar provet.","zh":"我在C课程要学多久？—因人而异，学到通过考试为止。","speaker":"prompt","direction":"sv->sv"},{"start":140.65,"answer_start":152.92,"end":157.57,"orig_text":"Tack så mycket! Vi ses på måndag.","answer_text":"Varsågod! Välkommen på måndag.","zh":"非常感谢！周一见。—不客气！欢迎周一来。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-51-dialogue",
+ "episode": 51,
+ "mode": "dialogue",
+ "title_zh": "情景问答：在学校报名上课",
+ "title_sv": "I skolan",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-51-dialogue.mp3",
+ "duration": 159.53,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Jag vill börja på SFI. Vad ska jag göra?",
+   "model_sv": "Hej och välkommen! Du ska fylla i den här blanketten först.",
+   "zh": "你好！我想开始上SFI，该怎么做？—欢迎！先填这张表。",
+   "en": "Hello! I want to start at SFI. What should I do? — Hello and welcome! You must fill in this form first."
+  },
+  {
+   "prompt_sv": "Ska jag skriva mitt namn och personnummer här?",
+   "model_sv": "Ja, och din adress och ditt telefonnummer också.",
+   "zh": "我在这里写姓名和个人号码吗？—对，还有地址和电话号码。",
+   "en": "Should I write my name and social security number here? — Yes, and your address and phone number too."
+  },
+  {
+   "prompt_sv": "När börjar kursen?",
+   "model_sv": "Kursen börjar på måndag klockan nio.",
+   "zh": "课程什么时候开始？—周一9点开始。",
+   "en": "When does the course start? — The course starts on Monday at nine o'clock."
+  },
+  {
+   "prompt_sv": "Vilka dagar har vi lektion?",
+   "model_sv": "Vi har lektion måndag till torsdag, klockan nio till tolv.",
+   "zh": "我们哪几天上课？—周一到周四，9点到12点。",
+   "en": "What days do we have class? — We have lessons Monday to Thursday, from nine to twelve."
+  },
+  {
+   "prompt_sv": "Behöver jag köpa en bok?",
+   "model_sv": "Nej, du får en bok av skolan. Ta med penna och papper.",
+   "zh": "我需要买书吗？—不用，学校给你一本书，带笔和纸。",
+   "en": "Do I need to buy a book? — No, you get a book from the school. Bring pen and paper."
+  },
+  {
+   "prompt_sv": "Var är klassrummet?",
+   "model_sv": "Klassrummet är på andra våningen, rum tvåhundratvå.",
+   "zh": "教室在哪里？—在二楼，202室。",
+   "en": "Where is the classroom? — The classroom is on the second floor, room two hundred two."
+  },
+  {
+   "prompt_sv": "Vad gör jag om jag är sjuk?",
+   "model_sv": "Då ringer du skolan eller skickar ett sms till läraren.",
+   "zh": "如果我生病怎么办？—打电话给学校或给老师发短信。",
+   "en": "What do I do if I'm sick? — Then you call the school or send an SMS to the teacher."
+  },
+  {
+   "prompt_sv": "Kan jag få hjälp med läxan?",
+   "model_sv": "Ja, du kan fråga läraren efter lektionen.",
+   "zh": "我能得到作业方面的帮助吗？—可以，下课后问老师。",
+   "en": "Can I get help with the homework? — Yes, you can ask the teacher after class."
+  },
+  {
+   "prompt_sv": "Hur länge ska jag studera på kurs C?",
+   "model_sv": "Det är olika. Du studerar tills du klarar provet.",
+   "zh": "我在C课程要学多久？—因人而异，学到通过考试为止。",
+   "en": "How long will I study on course C? — It's different. You study until you pass the exam."
+  },
+  {
+   "prompt_sv": "Tack så mycket! Vi ses på måndag.",
+   "model_sv": "Varsågod! Välkommen på måndag.",
+   "zh": "非常感谢！周一见。—不客气！欢迎周一来。",
+   "en": "Thank you very much! See you on Monday. — Go ahead! Welcome to Monday."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Jag vill börja på SFI. Vad ska jag göra?",
+   "answer_start": 17.38,
+   "answer_lang": "sv",
+   "answer_text": "Hej och välkommen! Du ska fylla i den här blanketten först.",
+   "zh": "你好！我想开始上SFI，该怎么做？—欢迎！先填这张表。",
+   "end": 23.79,
+   "en": "Hello! I want to start at SFI. What should I do? — Hello and welcome! You must fill in this form first."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.29,
+   "orig_lang": "sv",
+   "orig_text": "Ska jag skriva mitt namn och personnummer här?",
+   "answer_start": 35.09,
+   "answer_lang": "sv",
+   "answer_text": "Ja, och din adress och ditt telefonnummer också.",
+   "zh": "我在这里写姓名和个人号码吗？—对，还有地址和电话号码。",
+   "end": 39.46,
+   "en": "Should I write my name and social security number here? — Yes, and your address and phone number too."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.96,
+   "orig_lang": "sv",
+   "orig_text": "När börjar kursen?",
+   "answer_start": 48.23,
+   "answer_lang": "sv",
+   "answer_text": "Kursen börjar på måndag klockan nio.",
+   "zh": "课程什么时候开始？—周一9点开始。",
+   "end": 51.78,
+   "en": "When does the course start? — The course starts on Monday at nine o'clock."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 53.28,
+   "orig_lang": "sv",
+   "orig_text": "Vilka dagar har vi lektion?",
+   "answer_start": 61.46,
+   "answer_lang": "sv",
+   "answer_text": "Vi har lektion måndag till torsdag, klockan nio till tolv.",
+   "zh": "我们哪几天上课？—周一到周四，9点到12点。",
+   "end": 66.38,
+   "en": "What days do we have class? — We have lessons Monday to Thursday, from nine to twelve."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.88,
+   "orig_lang": "sv",
+   "orig_text": "Behöver jag köpa en bok?",
+   "answer_start": 75.29,
+   "answer_lang": "sv",
+   "answer_text": "Nej, du får en bok av skolan. Ta med penna och papper.",
+   "zh": "我需要买书吗？—不用，学校给你一本书，带笔和纸。",
+   "end": 81.74,
+   "en": "Do I need to buy a book? — No, you get a book from the school. Bring pen and paper."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.24,
+   "orig_lang": "sv",
+   "orig_text": "Var är klassrummet?",
+   "answer_start": 90.64,
+   "answer_lang": "sv",
+   "answer_text": "Klassrummet är på andra våningen, rum tvåhundratvå.",
+   "zh": "教室在哪里？—在二楼，202室。",
+   "end": 95.76,
+   "en": "Where is the classroom? — The classroom is on the second floor, room two hundred two."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 97.26,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör jag om jag är sjuk?",
+   "answer_start": 104.79,
+   "answer_lang": "sv",
+   "answer_text": "Då ringer du skolan eller skickar ett sms till läraren.",
+   "zh": "如果我生病怎么办？—打电话给学校或给老师发短信。",
+   "end": 109.4,
+   "en": "What do I do if I'm sick? — Then you call the school or send an SMS to the teacher."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 110.9,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag få hjälp med läxan?",
+   "answer_start": 118.3,
+   "answer_lang": "sv",
+   "answer_text": "Ja, du kan fråga läraren efter lektionen.",
+   "zh": "我能得到作业方面的帮助吗？—可以，下课后问老师。",
+   "end": 122.33,
+   "en": "Can I get help with the homework? — Yes, you can ask the teacher after class."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 123.83,
+   "orig_lang": "sv",
+   "orig_text": "Hur länge ska jag studera på kurs C?",
+   "answer_start": 133.18,
+   "answer_lang": "sv",
+   "answer_text": "Det är olika. Du studerar tills du klarar provet.",
+   "zh": "我在C课程要学多久？—因人而异，学到通过考试为止。",
+   "end": 139.15,
+   "en": "How long will I study on course C? — It's different. You study until you pass the exam."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.65,
+   "orig_lang": "sv",
+   "orig_text": "Tack så mycket! Vi ses på måndag.",
+   "answer_start": 152.92,
+   "answer_lang": "sv",
+   "answer_text": "Varsågod! Välkommen på måndag.",
+   "zh": "非常感谢！周一见。—不客气！欢迎周一来。",
+   "end": 157.57,
+   "en": "Thank you very much! See you on Monday. — Go ahead! Welcome to Monday."
+  }
+ ]
+}

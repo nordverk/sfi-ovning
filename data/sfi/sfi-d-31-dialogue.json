@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":16.73,"end":21.22,"orig_text":"Hej, ursäkta att jag stör. Kan vi prata om ljudet i går kväll?","answer_text":"Hej! Självklart, vad hände?","zh":"你好，打扰了，能谈谈昨晚噪音吗？—当然，怎么了？","speaker":"prompt","direction":"sv->sv"},{"start":22.72,"answer_start":34.6,"end":40.98,"orig_text":"Musiken var hög efter klockan elva och barnen vaknade.","answer_text":"Förlåt, vi hade födelsedagsfest. Det ska inte hända igen.","zh":"十一点后音乐很响，孩子醒了。—抱歉生日聚会，不会再发生。","speaker":"prompt","direction":"sv->sv"},{"start":42.48,"answer_start":56.62,"end":62.6,"orig_text":"Jag förstår att man vill fira ibland, men tyst efter tio gäller här.","answer_text":"Du har rätt. Nästa gång sänker vi volymen tidigare.","zh":"理解偶尔庆祝，但这里十点后要安静。—你说得对，下次早点调小。","speaker":"prompt","direction":"sv->sv"},{"start":64.1,"answer_start":79.79,"end":85.46,"orig_text":"Tack för att du förstår. Jag vill inte bråka, bara sova.","answer_text":"Jag förstår helt. Tack för att du sa till vänligt.","zh":"谢谢理解，我不想吵，只想睡觉。—完全理解，谢谢友善提醒。","speaker":"prompt","direction":"sv->sv"},{"start":86.96,"answer_start":96.89,"end":101.14,"orig_text":"Om det låter mycket igen, får jag knacka på?","answer_text":"Ja, gör det, eller skicka ett sms till mig.","zh":"再吵我能敲门吗？—可以，或发短信给我。","speaker":"prompt","direction":"sv->sv"},{"start":102.64,"answer_start":113.6,"end":119.67,"orig_text":"Förresten, jag heter Fatima och bor under dig.","answer_text":"Trevligt att träffas, Fatima! Jag heter Jonas.","zh":"顺便说，我叫Fatima，住你楼下。—很高兴认识，我叫Jonas。","speaker":"prompt","direction":"sv->sv"},{"start":121.17,"answer_start":132.79,"end":138.57,"orig_text":"Barnen springer ibland tidigt på morgonen, stör det dig?","answer_text":"Lite grann, men barn är barn. Det är okej.","zh":"孩子有时清晨跑动，吵你吗？—有一点，但孩子嘛，没关系。","speaker":"prompt","direction":"sv->sv"},{"start":140.07,"answer_start":152.66,"end":156.96,"orig_text":"Vi ska sätta upp en lapp i trapphuset före nästa fest.","answer_text":"Bra idé, då kan grannarna förbereda sig.","zh":"下次聚会前我们会在楼道贴通知。—好主意，邻居能准备。","speaker":"prompt","direction":"sv->sv"},{"start":158.46,"answer_start":166.64,"end":172.35,"orig_text":"Vill du komma på kaffe någon dag?","answer_text":"Gärna! Det vore trevligt att lära känna varandra bättre.","zh":"哪天来喝咖啡吗？—乐意！多了解彼此很好。","speaker":"prompt","direction":"sv->sv"},{"start":173.85,"answer_start":183.65,"end":187.99,"orig_text":"Vad skönt att vi kunde lösa det så enkelt.","answer_text":"Ja, det är alltid bäst att prata direkt med varandra.","zh":"能这么简单解决真好。—是，直接沟通最好。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-31-dialogue",
+ "episode": 31,
+ "mode": "dialogue",
+ "title_zh": "情景问答：和邻居谈噪音",
+ "title_sv": "Prata med grannen om ljud",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-31-dialogue.mp3",
+ "duration": 189.95,
+ "turns": [
+  {
+   "prompt_sv": "Hej, ursäkta att jag stör. Kan vi prata om ljudet i går kväll?",
+   "model_sv": "Hej! Självklart, vad hände?",
+   "zh": "你好，打扰了，能谈谈昨晚噪音吗？—当然，怎么了？",
+   "en": "Hi, sorry to bother you. Can we talk about the sound last night? — Hello! Of course, what happened?"
+  },
+  {
+   "prompt_sv": "Musiken var hög efter klockan elva och barnen vaknade.",
+   "model_sv": "Förlåt, vi hade födelsedagsfest. Det ska inte hända igen.",
+   "zh": "十一点后音乐很响，孩子醒了。—抱歉生日聚会，不会再发生。",
+   "en": "The music was loud after eleven o'clock and the children woke up. — Sorry, we had a birthday party. It shall not happen again."
+  },
+  {
+   "prompt_sv": "Jag förstår att man vill fira ibland, men tyst efter tio gäller här.",
+   "model_sv": "Du har rätt. Nästa gång sänker vi volymen tidigare.",
+   "zh": "理解偶尔庆祝，但这里十点后要安静。—你说得对，下次早点调小。",
+   "en": "I understand that you want to celebrate sometimes, but quiet after ten applies here. — You are right. Next time we lower the volume earlier."
+  },
+  {
+   "prompt_sv": "Tack för att du förstår. Jag vill inte bråka, bara sova.",
+   "model_sv": "Jag förstår helt. Tack för att du sa till vänligt.",
+   "zh": "谢谢理解，我不想吵，只想睡觉。—完全理解，谢谢友善提醒。",
+   "en": "Thank you for understanding. I don't want to fight, just sleep. — I totally understand. Thank you for speaking kindly."
+  },
+  {
+   "prompt_sv": "Om det låter mycket igen, får jag knacka på?",
+   "model_sv": "Ja, gör det, eller skicka ett sms till mig.",
+   "zh": "再吵我能敲门吗？—可以，或发短信给我。",
+   "en": "If it sounds a lot again, may I knock? — Yes, do that, or send me a text."
+  },
+  {
+   "prompt_sv": "Förresten, jag heter Fatima och bor under dig.",
+   "model_sv": "Trevligt att träffas, Fatima! Jag heter Jonas.",
+   "zh": "顺便说，我叫Fatima，住你楼下。—很高兴认识，我叫Jonas。",
+   "en": "By the way, my name is Fatima and I live below you. — Nice to meet you, Fatima! My name is Jonas."
+  },
+  {
+   "prompt_sv": "Barnen springer ibland tidigt på morgonen, stör det dig?",
+   "model_sv": "Lite grann, men barn är barn. Det är okej.",
+   "zh": "孩子有时清晨跑动，吵你吗？—有一点，但孩子嘛，没关系。",
+   "en": "The kids sometimes run early in the morning, does that bother you? — A little close, but kids are kids. It's okay."
+  },
+  {
+   "prompt_sv": "Vi ska sätta upp en lapp i trapphuset före nästa fest.",
+   "model_sv": "Bra idé, då kan grannarna förbereda sig.",
+   "zh": "下次聚会前我们会在楼道贴通知。—好主意，邻居能准备。",
+   "en": "We will post a note in the stairwell before the next party. — Good idea, then the neighbors can prepare."
+  },
+  {
+   "prompt_sv": "Vill du komma på kaffe någon dag?",
+   "model_sv": "Gärna! Det vore trevligt att lära känna varandra bättre.",
+   "zh": "哪天来喝咖啡吗？—乐意！多了解彼此很好。",
+   "en": "Do you want to come for coffee some day? — Please! It would be nice to get to know each other better."
+  },
+  {
+   "prompt_sv": "Vad skönt att vi kunde lösa det så enkelt.",
+   "model_sv": "Ja, det är alltid bäst att prata direkt med varandra.",
+   "zh": "能这么简单解决真好。—是，直接沟通最好。",
+   "en": "How nice that we could solve it so easily. — Yes, it is always best to talk directly to each other."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, ursäkta att jag stör. Kan vi prata om ljudet i går kväll?",
+   "answer_start": 16.73,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Självklart, vad hände?",
+   "zh": "你好，打扰了，能谈谈昨晚噪音吗？—当然，怎么了？",
+   "end": 21.22,
+   "en": "Hi, sorry to bother you. Can we talk about the sound last night? — Hello! Of course, what happened?"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 22.72,
+   "orig_lang": "sv",
+   "orig_text": "Musiken var hög efter klockan elva och barnen vaknade.",
+   "answer_start": 34.6,
+   "answer_lang": "sv",
+   "answer_text": "Förlåt, vi hade födelsedagsfest. Det ska inte hända igen.",
+   "zh": "十一点后音乐很响，孩子醒了。—抱歉生日聚会，不会再发生。",
+   "end": 40.98,
+   "en": "The music was loud after eleven o'clock and the children woke up. — Sorry, we had a birthday party. It shall not happen again."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.48,
+   "orig_lang": "sv",
+   "orig_text": "Jag förstår att man vill fira ibland, men tyst efter tio gäller här.",
+   "answer_start": 56.62,
+   "answer_lang": "sv",
+   "answer_text": "Du har rätt. Nästa gång sänker vi volymen tidigare.",
+   "zh": "理解偶尔庆祝，但这里十点后要安静。—你说得对，下次早点调小。",
+   "end": 62.6,
+   "en": "I understand that you want to celebrate sometimes, but quiet after ten applies here. — You are right. Next time we lower the volume earlier."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.1,
+   "orig_lang": "sv",
+   "orig_text": "Tack för att du förstår. Jag vill inte bråka, bara sova.",
+   "answer_start": 79.79,
+   "answer_lang": "sv",
+   "answer_text": "Jag förstår helt. Tack för att du sa till vänligt.",
+   "zh": "谢谢理解，我不想吵，只想睡觉。—完全理解，谢谢友善提醒。",
+   "end": 85.46,
+   "en": "Thank you for understanding. I don't want to fight, just sleep. — I totally understand. Thank you for speaking kindly."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.96,
+   "orig_lang": "sv",
+   "orig_text": "Om det låter mycket igen, får jag knacka på?",
+   "answer_start": 96.89,
+   "answer_lang": "sv",
+   "answer_text": "Ja, gör det, eller skicka ett sms till mig.",
+   "zh": "再吵我能敲门吗？—可以，或发短信给我。",
+   "end": 101.14,
+   "en": "If it sounds a lot again, may I knock? — Yes, do that, or send me a text."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.64,
+   "orig_lang": "sv",
+   "orig_text": "Förresten, jag heter Fatima och bor under dig.",
+   "answer_start": 113.6,
+   "answer_lang": "sv",
+   "answer_text": "Trevligt att träffas, Fatima! Jag heter Jonas.",
+   "zh": "顺便说，我叫Fatima，住你楼下。—很高兴认识，我叫Jonas。",
+   "end": 119.67,
+   "en": "By the way, my name is Fatima and I live below you. — Nice to meet you, Fatima! My name is Jonas."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 121.17,
+   "orig_lang": "sv",
+   "orig_text": "Barnen springer ibland tidigt på morgonen, stör det dig?",
+   "answer_start": 132.79,
+   "answer_lang": "sv",
+   "answer_text": "Lite grann, men barn är barn. Det är okej.",
+   "zh": "孩子有时清晨跑动，吵你吗？—有一点，但孩子嘛，没关系。",
+   "end": 138.57,
+   "en": "The kids sometimes run early in the morning, does that bother you? — A little close, but kids are kids. It's okay."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.07,
+   "orig_lang": "sv",
+   "orig_text": "Vi ska sätta upp en lapp i trapphuset före nästa fest.",
+   "answer_start": 152.66,
+   "answer_lang": "sv",
+   "answer_text": "Bra idé, då kan grannarna förbereda sig.",
+   "zh": "下次聚会前我们会在楼道贴通知。—好主意，邻居能准备。",
+   "end": 156.96,
+   "en": "We will post a note in the stairwell before the next party. — Good idea, then the neighbors can prepare."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 158.46,
+   "orig_lang": "sv",
+   "orig_text": "Vill du komma på kaffe någon dag?",
+   "answer_start": 166.64,
+   "answer_lang": "sv",
+   "answer_text": "Gärna! Det vore trevligt att lära känna varandra bättre.",
+   "zh": "哪天来喝咖啡吗？—乐意！多了解彼此很好。",
+   "end": 172.35,
+   "en": "Do you want to come for coffee some day? — Please! It would be nice to get to know each other better."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 173.85,
+   "orig_lang": "sv",
+   "orig_text": "Vad skönt att vi kunde lösa det så enkelt.",
+   "answer_start": 183.65,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det är alltid bäst att prata direkt med varandra.",
+   "zh": "能这么简单解决真好。—是，直接沟通最好。",
+   "end": 187.99,
+   "en": "How nice that we could solve it so easily. — Yes, it is always best to talk directly to each other."
+  }
+ ]
+}

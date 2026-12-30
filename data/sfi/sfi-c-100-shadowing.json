@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Ursäkta, kan du säga det en gång till?",
    "model_sv": "Ursäkta, kan du säga det en gång till?",
-   "zh": "抱歉，能再说一遍吗？"
+   "zh": "抱歉，能再说一遍吗？",
+   "en": "Excuse me, can you say that one more time?"
   },
   {
    "prompt_sv": "Jag förstår inte riktigt. Kan du förklara?",
    "model_sv": "Jag förstår inte riktigt. Kan du förklara?",
-   "zh": "我不太懂，能解释吗？"
+   "zh": "我不太懂，能解释吗？",
+   "en": "I don't really understand. Can you explain?"
   },
   {
    "prompt_sv": "Jag tycker att det är viktigt för familjen.",
    "model_sv": "Jag tycker att det är viktigt för familjen.",
-   "zh": "我觉得这对家庭重要。"
+   "zh": "我觉得这对家庭重要。",
+   "en": "I think it is important for the family."
   },
   {
    "prompt_sv": "Först äter jag frukost, sedan går jag till skolan.",
    "model_sv": "Först äter jag frukost, sedan går jag till skolan.",
-   "zh": "先吃早餐，然后去学校。"
+   "zh": "先吃早餐，然后去学校。",
+   "en": "First I eat breakfast, then I go to school."
   },
   {
    "prompt_sv": "I går arbetade jag, men i dag är jag ledig.",
    "model_sv": "I går arbetade jag, men i dag är jag ledig.",
-   "zh": "昨天我工作，今天休息。"
+   "zh": "昨天我工作，今天休息。",
+   "en": "Yesterday I worked, but today I am free."
   },
   {
    "prompt_sv": "I morgon ska jag träffa en vän.",
    "model_sv": "I morgon ska jag träffa en vän.",
-   "zh": "明天我要见朋友。"
+   "zh": "明天我要见朋友。",
+   "en": "Tomorrow I'm going to meet a friend."
   },
   {
    "prompt_sv": "Det är bra, eftersom man lär sig nya saker.",
    "model_sv": "Det är bra, eftersom man lär sig nya saker.",
-   "zh": "这很好，因为能学新东西。"
+   "zh": "这很好，因为能学新东西。",
+   "en": "It's good, because you learn new things."
   },
   {
    "prompt_sv": "Jag vill ha ett jobb och prata bra svenska.",
    "model_sv": "Jag vill ha ett jobb och prata bra svenska.",
-   "zh": "我想有工作并说好瑞典语。"
+   "zh": "我想有工作并说好瑞典语。",
+   "en": "I want a job and speak good Swedish."
   },
   {
    "prompt_sv": "Tack för hjälpen. Vi ses i morgon!",
    "model_sv": "Tack för hjälpen. Vi ses i morgon!",
-   "zh": "谢谢帮助，明天见！"
+   "zh": "谢谢帮助，明天见！",
+   "en": "Thanks for the help. See you tomorrow!"
   },
   {
    "prompt_sv": "Lycka till på provet! Du klarar det.",
    "model_sv": "Lycka till på provet! Du klarar det.",
-   "zh": "考试好运！你能做到。"
+   "zh": "考试好运！你能做到。",
+   "en": "Good luck on the test! You can handle it."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Ursäkta, kan du säga det en gång till?",
    "zh": "抱歉，能再说一遍吗？",
-   "end": 11.4
+   "end": 11.4,
+   "en": "Excuse me, can you say that one more time?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag förstår inte riktigt. Kan du förklara?",
    "zh": "我不太懂，能解释吗？",
-   "end": 28.47
+   "end": 28.47,
+   "en": "I don't really understand. Can you explain?"
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker att det är viktigt för familjen.",
    "zh": "我觉得这对家庭重要。",
-   "end": 40.39
+   "end": 40.39,
+   "en": "I think it is important for the family."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Först äter jag frukost, sedan går jag till skolan.",
    "zh": "先吃早餐，然后去学校。",
-   "end": 55.35
+   "end": 55.35,
+   "en": "First I eat breakfast, then I go to school."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "I går arbetade jag, men i dag är jag ledig.",
    "zh": "昨天我工作，今天休息。",
-   "end": 70.06
+   "end": 70.06,
+   "en": "Yesterday I worked, but today I am free."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "I morgon ska jag träffa en vän.",
    "zh": "明天我要见朋友。",
-   "end": 81.02
+   "end": 81.02,
+   "en": "Tomorrow I'm going to meet a friend."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det är bra, eftersom man lär sig nya saker.",
    "zh": "这很好，因为能学新东西。",
-   "end": 94.87
+   "end": 94.87,
+   "en": "It's good, because you learn new things."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag vill ha ett jobb och prata bra svenska.",
    "zh": "我想有工作并说好瑞典语。",
-   "end": 107.82
+   "end": 107.82,
+   "en": "I want a job and speak good Swedish."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack för hjälpen. Vi ses i morgon!",
    "zh": "谢谢帮助，明天见！",
-   "end": 124.4
+   "end": 124.4,
+   "en": "Thanks for the help. See you tomorrow!"
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Lycka till på provet! Du klarar det.",
    "zh": "考试好运！你能做到。",
-   "end": 141.07
+   "end": 141.07,
+   "en": "Good luck on the test! You can handle it."
   }
  ]
 }

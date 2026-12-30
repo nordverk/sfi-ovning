@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.09,"end":16.84,"orig_text":"Hur har du mått sedan förra besöket?","answer_text":"Mycket bättre. Huvudvärken har nästan försvunnit, men jag sover fortfarande dåligt.","zh":"上次就诊后感觉如何？—好多了，头痛几乎消失，但仍睡不好。","speaker":"prompt","direction":"sv->sv"},{"start":18.34,"answer_start":30.6,"end":34.99,"orig_text":"Har medicinen hjälpt, eller har du fått biverkningar?","answer_text":"Den har hjälpt, fast jag blir lite yr på morgonen.","zh":"药有效吗，有副作用吗？—有效，只是早上有点头晕。","speaker":"prompt","direction":"sv->sv"},{"start":36.49,"answer_start":49.02,"end":54.32,"orig_text":"Då sänker vi dosen och ser hur det fungerar i två veckor.","answer_text":"Det låter bra. Ska jag fortsätta ta den på kvällen?","zh":"那降低剂量观察两周。—好，还晚上吃吗？","speaker":"prompt","direction":"sv->sv"},{"start":55.82,"answer_start":67.89,"end":73.22,"orig_text":"Ja, ta en tablett varje kväll i samband med mat.","answer_text":"Förstått. Vad gör jag om värken kommer tillbaka?","zh":"对，每晚随餐一片。—明白，疼痛复发怎么办？","speaker":"prompt","direction":"sv->sv"},{"start":74.72,"answer_start":87.95,"end":91.77,"orig_text":"Då ringer du oss eller kontaktar 1177 för råd.","answer_text":"Kan jag få ett nytt recept utskrivet i dag?","zh":"那打给我们或1177咨询。—今天能开新处方吗？","speaker":"prompt","direction":"sv->sv"},{"start":93.27,"answer_start":106.11,"end":110.77,"orig_text":"Ja, receptet skickas elektroniskt till apoteket.","answer_text":"Tack. Behöver jag lämna blodprov igen?","zh":"可以，处方电子发送到药房。—谢谢，还需验血吗？","speaker":"prompt","direction":"sv->sv"},{"start":112.27,"answer_start":124.01,"end":127.49,"orig_text":"Vi tar ett prov om en månad för att kontrollera värdena.","answer_text":"Ska jag vara fastande inför provet?","zh":"一个月后验血查指标。—验血前需空腹吗？","speaker":"prompt","direction":"sv->sv"},{"start":128.99,"answer_start":142.36,"end":147.71,"orig_text":"Ja, ät och drick ingenting efter midnatt före provet.","answer_text":"Okej. Är det okej att jag tränar som vanligt?","zh":"对，午夜后禁食禁水。—好，能照常锻炼吗？","speaker":"prompt","direction":"sv->sv"},{"start":149.21,"answer_start":162.83,"end":168.52,"orig_text":"Lätt träning går bra, men undvik tunga lyft tills vidare.","answer_text":"Tack för hjälpen. Då ses vi om en månad.","zh":"轻锻炼可以，暂避免重举。—谢谢，一个月后见。","speaker":"prompt","direction":"sv->sv"},{"start":170.02,"answer_start":190.19,"end":194.22,"orig_text":"Precis. Hör av dig tidigare om du blir sämre. Krya på dig!","answer_text":"Det ska jag göra. Hej då!","zh":"对，变差早联系。祝康复！—会的，再见！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-99-dialogue",
+ "episode": 99,
+ "mode": "dialogue",
+ "title_zh": "综合复习·健康：复诊与治疗",
+ "title_sv": "Hälsa: återbesök och behandling",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-99-dialogue.mp3",
+ "duration": 196.18,
+ "turns": [
+  {
+   "prompt_sv": "Hur har du mått sedan förra besöket?",
+   "model_sv": "Mycket bättre. Huvudvärken har nästan försvunnit, men jag sover fortfarande dåligt.",
+   "zh": "上次就诊后感觉如何？—好多了，头痛几乎消失，但仍睡不好。",
+   "en": "How have you been since your last visit? — Much better. The headache is almost gone, but I still don't sleep well."
+  },
+  {
+   "prompt_sv": "Har medicinen hjälpt, eller har du fått biverkningar?",
+   "model_sv": "Den har hjälpt, fast jag blir lite yr på morgonen.",
+   "zh": "药有效吗，有副作用吗？—有效，只是早上有点头晕。",
+   "en": "Has the medicine helped, or have you had side effects? — It has helped, although I get a little dizzy in the morning."
+  },
+  {
+   "prompt_sv": "Då sänker vi dosen och ser hur det fungerar i två veckor.",
+   "model_sv": "Det låter bra. Ska jag fortsätta ta den på kvällen?",
+   "zh": "那降低剂量观察两周。—好，还晚上吃吗？",
+   "en": "Then we lower the dose and see how it works for two weeks. — That sounds good. Should I continue to take it in the evening?"
+  },
+  {
+   "prompt_sv": "Ja, ta en tablett varje kväll i samband med mat.",
+   "model_sv": "Förstått. Vad gör jag om värken kommer tillbaka?",
+   "zh": "对，每晚随餐一片。—明白，疼痛复发怎么办？",
+   "en": "Yes, take one tablet every evening with food. — Understood. What do I do if the pain comes back?"
+  },
+  {
+   "prompt_sv": "Då ringer du oss eller kontaktar 1177 för råd.",
+   "model_sv": "Kan jag få ett nytt recept utskrivet i dag?",
+   "zh": "那打给我们或1177咨询。—今天能开新处方吗？",
+   "en": "Then call us or contact 1177 for advice. — Can I get a new prescription written today?"
+  },
+  {
+   "prompt_sv": "Ja, receptet skickas elektroniskt till apoteket.",
+   "model_sv": "Tack. Behöver jag lämna blodprov igen?",
+   "zh": "可以，处方电子发送到药房。—谢谢，还需验血吗？",
+   "en": "Yes, the prescription is sent electronically to the pharmacy. — Thank you. Do I need to submit a blood test again?"
+  },
+  {
+   "prompt_sv": "Vi tar ett prov om en månad för att kontrollera värdena.",
+   "model_sv": "Ska jag vara fastande inför provet?",
+   "zh": "一个月后验血查指标。—验血前需空腹吗？",
+   "en": "We will take a sample in a month to check the values. — Should I be fasting before the exam?"
+  },
+  {
+   "prompt_sv": "Ja, ät och drick ingenting efter midnatt före provet.",
+   "model_sv": "Okej. Är det okej att jag tränar som vanligt?",
+   "zh": "对，午夜后禁食禁水。—好，能照常锻炼吗？",
+   "en": "Yes, do not eat or drink anything after midnight before the test. — Okay. Is it okay for me to exercise as usual?"
+  },
+  {
+   "prompt_sv": "Lätt träning går bra, men undvik tunga lyft tills vidare.",
+   "model_sv": "Tack för hjälpen. Då ses vi om en månad.",
+   "zh": "轻锻炼可以，暂避免重举。—谢谢，一个月后见。",
+   "en": "Light exercise is fine, but avoid heavy lifting for the time being. — Thanks for the help. See you in a month then."
+  },
+  {
+   "prompt_sv": "Precis. Hör av dig tidigare om du blir sämre. Krya på dig!",
+   "model_sv": "Det ska jag göra. Hej då!",
+   "zh": "对，变差早联系。祝康复！—会的，再见！",
+   "en": "Precisely. Get in touch sooner if you get worse. Get well! — I will do that. Bye then!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur har du mått sedan förra besöket?",
+   "answer_start": 9.09,
+   "answer_lang": "sv",
+   "answer_text": "Mycket bättre. Huvudvärken har nästan försvunnit, men jag sover fortfarande dåligt.",
+   "zh": "上次就诊后感觉如何？—好多了，头痛几乎消失，但仍睡不好。",
+   "end": 16.84,
+   "en": "How have you been since your last visit? — Much better. The headache is almost gone, but I still don't sleep well."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.34,
+   "orig_lang": "sv",
+   "orig_text": "Har medicinen hjälpt, eller har du fått biverkningar?",
+   "answer_start": 30.6,
+   "answer_lang": "sv",
+   "answer_text": "Den har hjälpt, fast jag blir lite yr på morgonen.",
+   "zh": "药有效吗，有副作用吗？—有效，只是早上有点头晕。",
+   "end": 34.99,
+   "en": "Has the medicine helped, or have you had side effects? — It has helped, although I get a little dizzy in the morning."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 36.49,
+   "orig_lang": "sv",
+   "orig_text": "Då sänker vi dosen och ser hur det fungerar i två veckor.",
+   "answer_start": 49.02,
+   "answer_lang": "sv",
+   "answer_text": "Det låter bra. Ska jag fortsätta ta den på kvällen?",
+   "zh": "那降低剂量观察两周。—好，还晚上吃吗？",
+   "end": 54.32,
+   "en": "Then we lower the dose and see how it works for two weeks. — That sounds good. Should I continue to take it in the evening?"
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 55.82,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ta en tablett varje kväll i samband med mat.",
+   "answer_start": 67.89,
+   "answer_lang": "sv",
+   "answer_text": "Förstått. Vad gör jag om värken kommer tillbaka?",
+   "zh": "对，每晚随餐一片。—明白，疼痛复发怎么办？",
+   "end": 73.22,
+   "en": "Yes, take one tablet every evening with food. — Understood. What do I do if the pain comes back?"
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.72,
+   "orig_lang": "sv",
+   "orig_text": "Då ringer du oss eller kontaktar 1177 för råd.",
+   "answer_start": 87.95,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag få ett nytt recept utskrivet i dag?",
+   "zh": "那打给我们或1177咨询。—今天能开新处方吗？",
+   "end": 91.77,
+   "en": "Then call us or contact 1177 for advice. — Can I get a new prescription written today?"
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 93.27,
+   "orig_lang": "sv",
+   "orig_text": "Ja, receptet skickas elektroniskt till apoteket.",
+   "answer_start": 106.11,
+   "answer_lang": "sv",
+   "answer_text": "Tack. Behöver jag lämna blodprov igen?",
+   "zh": "可以，处方电子发送到药房。—谢谢，还需验血吗？",
+   "end": 110.77,
+   "en": "Yes, the prescription is sent electronically to the pharmacy. — Thank you. Do I need to submit a blood test again?"
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.27,
+   "orig_lang": "sv",
+   "orig_text": "Vi tar ett prov om en månad för att kontrollera värdena.",
+   "answer_start": 124.01,
+   "answer_lang": "sv",
+   "answer_text": "Ska jag vara fastande inför provet?",
+   "zh": "一个月后验血查指标。—验血前需空腹吗？",
+   "end": 127.49,
+   "en": "We will take a sample in a month to check the values. — Should I be fasting before the exam?"
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.99,
+   "orig_lang": "sv",
+   "orig_text": "Ja, ät och drick ingenting efter midnatt före provet.",
+   "answer_start": 142.36,
+   "answer_lang": "sv",
+   "answer_text": "Okej. Är det okej att jag tränar som vanligt?",
+   "zh": "对，午夜后禁食禁水。—好，能照常锻炼吗？",
+   "end": 147.71,
+   "en": "Yes, do not eat or drink anything after midnight before the test. — Okay. Is it okay for me to exercise as usual?"
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 149.21,
+   "orig_lang": "sv",
+   "orig_text": "Lätt träning går bra, men undvik tunga lyft tills vidare.",
+   "answer_start": 162.83,
+   "answer_lang": "sv",
+   "answer_text": "Tack för hjälpen. Då ses vi om en månad.",
+   "zh": "轻锻炼可以，暂避免重举。—谢谢，一个月后见。",
+   "end": 168.52,
+   "en": "Light exercise is fine, but avoid heavy lifting for the time being. — Thanks for the help. See you in a month then."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 170.02,
+   "orig_lang": "sv",
+   "orig_text": "Precis. Hör av dig tidigare om du blir sämre. Krya på dig!",
+   "answer_start": 190.19,
+   "answer_lang": "sv",
+   "answer_text": "Det ska jag göra. Hej då!",
+   "zh": "对，变差早联系。祝康复！—会的，再见！",
+   "end": 194.22,
+   "en": "Precisely. Get in touch sooner if you get worse. Get well! — I will do that. Bye then!"
+  }
+ ]
+}

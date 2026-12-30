@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":14.01,"end":20.23,"orig_text":"Hej! Jag är sjuk i dag och kan inte komma till skolan.","answer_text":"Hej! Tack för ditt sms. Krya på dig!","zh":"你好！我今天生病，不能来学校。—你好！谢谢你的短信，早日康复！","speaker":"prompt","direction":"sv->sv"},{"start":21.73,"answer_start":30.62,"end":34.34,"orig_text":"Vad har vi för läxa till i morgon?","answer_text":"Läxan är sidan tjugo i boken.","zh":"我们明天有什么作业？—作业是书上第20页。","speaker":"prompt","direction":"sv->sv"},{"start":35.84,"answer_start":45.06,"end":50.72,"orig_text":"Ska vi träffas efter skolan i dag?","answer_text":"Ja gärna! Vi ses vid biblioteket klockan tre.","zh":"我们今天放学后见面吗？—好啊！3点在图书馆见。","speaker":"prompt","direction":"sv->sv"},{"start":52.22,"answer_start":66.95,"end":71.43,"orig_text":"Jag är sen. Bussen kommer om tio minuter.","answer_text":"Det är okej. Jag väntar här.","zh":"我要迟到了，公交车10分钟后到。—没关系，我在这里等。","speaker":"prompt","direction":"sv->sv"},{"start":72.93,"answer_start":81.24,"end":83.45,"orig_text":"Grattis på födelsedagen!","answer_text":"Tack så mycket!","zh":"生日快乐！—非常感谢！","speaker":"prompt","direction":"sv->sv"},{"start":84.95,"answer_start":93.2,"end":97.09,"orig_text":"Kan du skicka adressen till mig?","answer_text":"Ja, adressen är Storgatan fem.","zh":"你能把地址发给我吗？—好，地址是Storgatan 5号。","speaker":"prompt","direction":"sv->sv"},{"start":98.59,"answer_start":108.84,"end":112.75,"orig_text":"Glöm inte mötet i morgon klockan tio.","answer_text":"Tack! Jag ska komma i tid.","zh":"别忘了明天10点的会议。—谢谢！我会准时到。","speaker":"prompt","direction":"sv->sv"},{"start":114.25,"answer_start":123.86,"end":129.04,"orig_text":"Vill du följa med och promenera i kväll?","answer_text":"Ja, gärna. Klockan sex passar bra.","zh":"今晚想一起散步吗？—好，6点很合适。","speaker":"prompt","direction":"sv->sv"},{"start":130.54,"answer_start":139.3,"end":141.97,"orig_text":"Jag har skickat pengarna med Swish nu.","answer_text":"Tack, jag har fått dem.","zh":"我刚用Swish把钱发过去了。—谢谢，我收到了。","speaker":"prompt","direction":"sv->sv"},{"start":143.47,"answer_start":155.92,"end":160.1,"orig_text":"God natt! Vi ses i morgon.","answer_text":"God natt! Sov gott.","zh":"晚安！明天见。—晚安！睡个好觉。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-57-dialogue",
+ "episode": 57,
+ "mode": "dialogue",
+ "title_zh": "情景问答：发短信 sms",
+ "title_sv": "Sms till läraren och en vän",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-57-dialogue.mp3",
+ "duration": 162.06,
+ "turns": [
+  {
+   "prompt_sv": "Hej! Jag är sjuk i dag och kan inte komma till skolan.",
+   "model_sv": "Hej! Tack för ditt sms. Krya på dig!",
+   "zh": "你好！我今天生病，不能来学校。—你好！谢谢你的短信，早日康复！",
+   "en": "Hello! I'm sick today and can't come to school. — Hello! Thank you for your text. Get well!"
+  },
+  {
+   "prompt_sv": "Vad har vi för läxa till i morgon?",
+   "model_sv": "Läxan är sidan tjugo i boken.",
+   "zh": "我们明天有什么作业？—作业是书上第20页。",
+   "en": "What do we have for homework tomorrow? — The homework is page twenty of the book."
+  },
+  {
+   "prompt_sv": "Ska vi träffas efter skolan i dag?",
+   "model_sv": "Ja gärna! Vi ses vid biblioteket klockan tre.",
+   "zh": "我们今天放学后见面吗？—好啊！3点在图书馆见。",
+   "en": "Shall we meet after school today? — Yes please! See you at the library at three o'clock."
+  },
+  {
+   "prompt_sv": "Jag är sen. Bussen kommer om tio minuter.",
+   "model_sv": "Det är okej. Jag väntar här.",
+   "zh": "我要迟到了，公交车10分钟后到。—没关系，我在这里等。",
+   "en": "I'm late. The bus will arrive in ten minutes. — It's okay. I'm waiting here."
+  },
+  {
+   "prompt_sv": "Grattis på födelsedagen!",
+   "model_sv": "Tack så mycket!",
+   "zh": "生日快乐！—非常感谢！",
+   "en": "Happy birthday! — Thank you very much!"
+  },
+  {
+   "prompt_sv": "Kan du skicka adressen till mig?",
+   "model_sv": "Ja, adressen är Storgatan fem.",
+   "zh": "你能把地址发给我吗？—好，地址是Storgatan 5号。",
+   "en": "Can you send me the address? — Yes, the address is Storgatan 5."
+  },
+  {
+   "prompt_sv": "Glöm inte mötet i morgon klockan tio.",
+   "model_sv": "Tack! Jag ska komma i tid.",
+   "zh": "别忘了明天10点的会议。—谢谢！我会准时到。",
+   "en": "Don't forget the meeting tomorrow at ten o'clock. — Thank you! I will be on time."
+  },
+  {
+   "prompt_sv": "Vill du följa med och promenera i kväll?",
+   "model_sv": "Ja, gärna. Klockan sex passar bra.",
+   "zh": "今晚想一起散步吗？—好，6点很合适。",
+   "en": "Do you want to go for a walk this evening? — Yes, please. Six o'clock fits well."
+  },
+  {
+   "prompt_sv": "Jag har skickat pengarna med Swish nu.",
+   "model_sv": "Tack, jag har fått dem.",
+   "zh": "我刚用Swish把钱发过去了。—谢谢，我收到了。",
+   "en": "I have sent the money with Swish now. — Thank you, I have received them."
+  },
+  {
+   "prompt_sv": "God natt! Vi ses i morgon.",
+   "model_sv": "God natt! Sov gott.",
+   "zh": "晚安！明天见。—晚安！睡个好觉。",
+   "en": "Good night! See you tomorrow. — Good night! Sleep well."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Jag är sjuk i dag och kan inte komma till skolan.",
+   "answer_start": 14.01,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Tack för ditt sms. Krya på dig!",
+   "zh": "你好！我今天生病，不能来学校。—你好！谢谢你的短信，早日康复！",
+   "end": 20.23,
+   "en": "Hello! I'm sick today and can't come to school. — Hello! Thank you for your text. Get well!"
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.73,
+   "orig_lang": "sv",
+   "orig_text": "Vad har vi för läxa till i morgon?",
+   "answer_start": 30.62,
+   "answer_lang": "sv",
+   "answer_text": "Läxan är sidan tjugo i boken.",
+   "zh": "我们明天有什么作业？—作业是书上第20页。",
+   "end": 34.34,
+   "en": "What do we have for homework tomorrow? — The homework is page twenty of the book."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 35.84,
+   "orig_lang": "sv",
+   "orig_text": "Ska vi träffas efter skolan i dag?",
+   "answer_start": 45.06,
+   "answer_lang": "sv",
+   "answer_text": "Ja gärna! Vi ses vid biblioteket klockan tre.",
+   "zh": "我们今天放学后见面吗？—好啊！3点在图书馆见。",
+   "end": 50.72,
+   "en": "Shall we meet after school today? — Yes please! See you at the library at three o'clock."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.22,
+   "orig_lang": "sv",
+   "orig_text": "Jag är sen. Bussen kommer om tio minuter.",
+   "answer_start": 66.95,
+   "answer_lang": "sv",
+   "answer_text": "Det är okej. Jag väntar här.",
+   "zh": "我要迟到了，公交车10分钟后到。—没关系，我在这里等。",
+   "end": 71.43,
+   "en": "I'm late. The bus will arrive in ten minutes. — It's okay. I'm waiting here."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 72.93,
+   "orig_lang": "sv",
+   "orig_text": "Grattis på födelsedagen!",
+   "answer_start": 81.24,
+   "answer_lang": "sv",
+   "answer_text": "Tack så mycket!",
+   "zh": "生日快乐！—非常感谢！",
+   "end": 83.45,
+   "en": "Happy birthday! — Thank you very much!"
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 84.95,
+   "orig_lang": "sv",
+   "orig_text": "Kan du skicka adressen till mig?",
+   "answer_start": 93.2,
+   "answer_lang": "sv",
+   "answer_text": "Ja, adressen är Storgatan fem.",
+   "zh": "你能把地址发给我吗？—好，地址是Storgatan 5号。",
+   "end": 97.09,
+   "en": "Can you send me the address? — Yes, the address is Storgatan 5."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.59,
+   "orig_lang": "sv",
+   "orig_text": "Glöm inte mötet i morgon klockan tio.",
+   "answer_start": 108.84,
+   "answer_lang": "sv",
+   "answer_text": "Tack! Jag ska komma i tid.",
+   "zh": "别忘了明天10点的会议。—谢谢！我会准时到。",
+   "end": 112.75,
+   "en": "Don't forget the meeting tomorrow at ten o'clock. — Thank you! I will be on time."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.25,
+   "orig_lang": "sv",
+   "orig_text": "Vill du följa med och promenera i kväll?",
+   "answer_start": 123.86,
+   "answer_lang": "sv",
+   "answer_text": "Ja, gärna. Klockan sex passar bra.",
+   "zh": "今晚想一起散步吗？—好，6点很合适。",
+   "end": 129.04,
+   "en": "Do you want to go for a walk this evening? — Yes, please. Six o'clock fits well."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 130.54,
+   "orig_lang": "sv",
+   "orig_text": "Jag har skickat pengarna med Swish nu.",
+   "answer_start": 139.3,
+   "answer_lang": "sv",
+   "answer_text": "Tack, jag har fått dem.",
+   "zh": "我刚用Swish把钱发过去了。—谢谢，我收到了。",
+   "end": 141.97,
+   "en": "I have sent the money with Swish now. — Thank you, I have received them."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 143.47,
+   "orig_lang": "sv",
+   "orig_text": "God natt! Vi ses i morgon.",
+   "answer_start": 155.92,
+   "answer_lang": "sv",
+   "answer_text": "God natt! Sov gott.",
+   "zh": "晚安！明天见。—晚安！睡个好觉。",
+   "end": 160.1,
+   "en": "Good night! See you tomorrow. — Good night! Sleep well."
+  }
+ ]
+}

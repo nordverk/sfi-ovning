@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":11.06,"end":16.05,"orig_text":"Buss trettiotvå går klockan sju och tio från torget.","answer_text":"Buss trettiotvå går klockan sju och tio från torget.","zh":"32路公交7点10分从广场出发。","speaker":"prompt","direction":"sv->sv"},{"start":17.55,"answer_start":27.58,"end":31.99,"orig_text":"Månadskortet kostar åttahundrafemtio kronor.","answer_text":"Månadskortet kostar åttahundrafemtio kronor.","zh":"月票850克朗。","speaker":"prompt","direction":"sv->sv"},{"start":33.49,"answer_start":43.63,"end":47.95,"orig_text":"Jackan kostade tolvhundra kronor före rean.","answer_text":"Jackan kostade tolvhundra kronor före rean.","zh":"夹克打折前1200克朗。","speaker":"prompt","direction":"sv->sv"},{"start":49.45,"answer_start":60.91,"end":66.12,"orig_text":"Hyran på åttatusenfemhundra ska betalas den sista maj.","answer_text":"Hyran på åttatusenfemhundra ska betalas den sista maj.","zh":"8500克朗房租5月最后一天交。","speaker":"prompt","direction":"sv->sv"},{"start":67.62,"answer_start":79.03,"end":84.11,"orig_text":"Tåget till Göteborg avgår från spår fyra klockan nio.","answer_text":"Tåget till Göteborg avgår från spår fyra klockan nio.","zh":"去哥德堡的火车9点从4站台出发。","speaker":"prompt","direction":"sv->sv"},{"start":85.61,"answer_start":96.5,"end":101.16,"orig_text":"Du har fjorton dagar på dig att ångra köpet på nätet.","answer_text":"Du har fjorton dagar på dig att ångra köpet på nätet.","zh":"网购有14天反悔期。","speaker":"prompt","direction":"sv->sv"},{"start":102.66,"answer_start":112.51,"end":116.92,"orig_text":"Sparkontot har två procents ränta just nu.","answer_text":"Sparkontot har två procents ränta just nu.","zh":"储蓄账户现在利率2%。","speaker":"prompt","direction":"sv->sv"},{"start":118.42,"answer_start":128.91,"end":133.49,"orig_text":"Fakturan ska vara betald senast den tjugofemte.","answer_text":"Fakturan ska vara betald senast den tjugofemte.","zh":"发票最迟25日付清。","speaker":"prompt","direction":"sv->sv"},{"start":134.99,"answer_start":145.19,"end":149.65,"orig_text":"Resan tar ungefär fyrtiofem minuter med buss.","answer_text":"Resan tar ungefär fyrtiofem minuter med buss.","zh":"坐公交约45分钟。","speaker":"prompt","direction":"sv->sv"},{"start":151.15,"answer_start":160.08,"end":163.97,"orig_text":"Kortet kostar trettio kronor i månaden.","answer_text":"Kortet kostar trettio kronor i månaden.","zh":"银行卡每月30克朗。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-56-dictation",
+ "episode": 56,
+ "mode": "dictation",
+ "title_zh": "听写：交通、购物与银行数字",
+ "title_sv": "Siffror i vardagen",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-56-dictation.mp3",
+ "duration": 165.93,
+ "turns": [
+  {
+   "prompt_sv": "Buss trettiotvå går klockan sju och tio från torget.",
+   "model_sv": "Buss trettiotvå går klockan sju och tio från torget.",
+   "zh": "32路公交7点10分从广场出发。",
+   "en": "Bus thirty-two leaves at seven and ten from the square."
+  },
+  {
+   "prompt_sv": "Månadskortet kostar åttahundrafemtio kronor.",
+   "model_sv": "Månadskortet kostar åttahundrafemtio kronor.",
+   "zh": "月票850克朗。",
+   "en": "The monthly card costs eight hundred and fifty kroner."
+  },
+  {
+   "prompt_sv": "Jackan kostade tolvhundra kronor före rean.",
+   "model_sv": "Jackan kostade tolvhundra kronor före rean.",
+   "zh": "夹克打折前1200克朗。",
+   "en": "The jacket cost twelve hundred kroner before the sale."
+  },
+  {
+   "prompt_sv": "Hyran på åttatusenfemhundra ska betalas den sista maj.",
+   "model_sv": "Hyran på åttatusenfemhundra ska betalas den sista maj.",
+   "zh": "8500克朗房租5月最后一天交。",
+   "en": "The rent of eight thousand five hundred must be paid on the last of May."
+  },
+  {
+   "prompt_sv": "Tåget till Göteborg avgår från spår fyra klockan nio.",
+   "model_sv": "Tåget till Göteborg avgår från spår fyra klockan nio.",
+   "zh": "去哥德堡的火车9点从4站台出发。",
+   "en": "The train to Gothenburg departs from track four at nine o'clock."
+  },
+  {
+   "prompt_sv": "Du har fjorton dagar på dig att ångra köpet på nätet.",
+   "model_sv": "Du har fjorton dagar på dig att ångra köpet på nätet.",
+   "zh": "网购有14天反悔期。",
+   "en": "You have fourteen days to cancel the online purchase."
+  },
+  {
+   "prompt_sv": "Sparkontot har två procents ränta just nu.",
+   "model_sv": "Sparkontot har två procents ränta just nu.",
+   "zh": "储蓄账户现在利率2%。",
+   "en": "The savings account currently has two percent interest."
+  },
+  {
+   "prompt_sv": "Fakturan ska vara betald senast den tjugofemte.",
+   "model_sv": "Fakturan ska vara betald senast den tjugofemte.",
+   "zh": "发票最迟25日付清。",
+   "en": "The invoice must be paid no later than the twenty-fifth."
+  },
+  {
+   "prompt_sv": "Resan tar ungefär fyrtiofem minuter med buss.",
+   "model_sv": "Resan tar ungefär fyrtiofem minuter med buss.",
+   "zh": "坐公交约45分钟。",
+   "en": "The journey takes approximately forty-five minutes by bus."
+  },
+  {
+   "prompt_sv": "Kortet kostar trettio kronor i månaden.",
+   "model_sv": "Kortet kostar trettio kronor i månaden.",
+   "zh": "银行卡每月30克朗。",
+   "en": "The card costs SEK 30 a month."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Buss trettiotvå går klockan sju och tio från torget.",
+   "answer_start": 11.06,
+   "answer_lang": "sv",
+   "answer_text": "Buss trettiotvå går klockan sju och tio från torget.",
+   "zh": "32路公交7点10分从广场出发。",
+   "end": 16.05,
+   "en": "Bus thirty-two leaves at seven and ten from the square."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 17.55,
+   "orig_lang": "sv",
+   "orig_text": "Månadskortet kostar åttahundrafemtio kronor.",
+   "answer_start": 27.58,
+   "answer_lang": "sv",
+   "answer_text": "Månadskortet kostar åttahundrafemtio kronor.",
+   "zh": "月票850克朗。",
+   "end": 31.99,
+   "en": "The monthly card costs eight hundred and fifty kroner."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.49,
+   "orig_lang": "sv",
+   "orig_text": "Jackan kostade tolvhundra kronor före rean.",
+   "answer_start": 43.63,
+   "answer_lang": "sv",
+   "answer_text": "Jackan kostade tolvhundra kronor före rean.",
+   "zh": "夹克打折前1200克朗。",
+   "end": 47.95,
+   "en": "The jacket cost twelve hundred kroner before the sale."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.45,
+   "orig_lang": "sv",
+   "orig_text": "Hyran på åttatusenfemhundra ska betalas den sista maj.",
+   "answer_start": 60.91,
+   "answer_lang": "sv",
+   "answer_text": "Hyran på åttatusenfemhundra ska betalas den sista maj.",
+   "zh": "8500克朗房租5月最后一天交。",
+   "end": 66.12,
+   "en": "The rent of eight thousand five hundred must be paid on the last of May."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.62,
+   "orig_lang": "sv",
+   "orig_text": "Tåget till Göteborg avgår från spår fyra klockan nio.",
+   "answer_start": 79.03,
+   "answer_lang": "sv",
+   "answer_text": "Tåget till Göteborg avgår från spår fyra klockan nio.",
+   "zh": "去哥德堡的火车9点从4站台出发。",
+   "end": 84.11,
+   "en": "The train to Gothenburg departs from track four at nine o'clock."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.61,
+   "orig_lang": "sv",
+   "orig_text": "Du har fjorton dagar på dig att ångra köpet på nätet.",
+   "answer_start": 96.5,
+   "answer_lang": "sv",
+   "answer_text": "Du har fjorton dagar på dig att ångra köpet på nätet.",
+   "zh": "网购有14天反悔期。",
+   "end": 101.16,
+   "en": "You have fourteen days to cancel the online purchase."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.66,
+   "orig_lang": "sv",
+   "orig_text": "Sparkontot har två procents ränta just nu.",
+   "answer_start": 112.51,
+   "answer_lang": "sv",
+   "answer_text": "Sparkontot har två procents ränta just nu.",
+   "zh": "储蓄账户现在利率2%。",
+   "end": 116.92,
+   "en": "The savings account currently has two percent interest."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 118.42,
+   "orig_lang": "sv",
+   "orig_text": "Fakturan ska vara betald senast den tjugofemte.",
+   "answer_start": 128.91,
+   "answer_lang": "sv",
+   "answer_text": "Fakturan ska vara betald senast den tjugofemte.",
+   "zh": "发票最迟25日付清。",
+   "end": 133.49,
+   "en": "The invoice must be paid no later than the twenty-fifth."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 134.99,
+   "orig_lang": "sv",
+   "orig_text": "Resan tar ungefär fyrtiofem minuter med buss.",
+   "answer_start": 145.19,
+   "answer_lang": "sv",
+   "answer_text": "Resan tar ungefär fyrtiofem minuter med buss.",
+   "zh": "坐公交约45分钟。",
+   "end": 149.65,
+   "en": "The journey takes approximately forty-five minutes by bus."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 151.15,
+   "orig_lang": "sv",
+   "orig_text": "Kortet kostar trettio kronor i månaden.",
+   "answer_start": 160.08,
+   "answer_lang": "sv",
+   "answer_text": "Kortet kostar trettio kronor i månaden.",
+   "zh": "银行卡每月30克朗。",
+   "end": 163.97,
+   "en": "The card costs SEK 30 a month."
+  }
+ ]
+}

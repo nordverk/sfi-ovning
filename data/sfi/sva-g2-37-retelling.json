@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Staden har köpt tjugo nya elbussar som från måndagen kör på de mest trafikerade linjerna. Bussarna är tystare än de gamla och släpper inte ut avgaser i centrum.",
    "model_sv": "Tjugo nya elbussar kör nu på stadens mest trafikerade linjer och är tystare utan avgaser.",
-   "zh": "二十辆新电动公交在最繁忙线路运行，更安静无尾气。"
+   "zh": "二十辆新电动公交在最繁忙线路运行，更安静无尾气。",
+   "en": "The city has bought twenty new electric buses that from Monday will run on the busiest routes. The buses are quieter than the old ones and do not emit exhaust fumes in the city centre."
   },
   {
    "prompt_sv": "Resenärer som intervjuades vid stationen var mest positiva till den lugnare miljön ombord. Några undrade ändå om bussarna klarar långa turer under kalla vinterdagar med mycket snö.",
    "model_sv": "Resenärerna gillar den tysta miljön men undrar om bussarna klarar kalla vinterdagar.",
-   "zh": "乘客喜欢安静环境，但担心公交能否应对寒冬。"
+   "zh": "乘客喜欢安静环境，但担心公交能否应对寒冬。",
+   "en": "Travelers interviewed at the station were most positive about the calmer environment on board. Some still wondered if the buses could handle long trips on cold winter days with a lot of snow."
   },
   {
    "prompt_sv": "Trafikbolaget svarar att batterierna har testats i minusgrader och att laddstationer finns vid ändhållplatserna. Om ett fordon får problem kan en reservbuss snabbt sättas in i trafiken.",
    "model_sv": "Bolaget säger att batterierna testats i kyla och att reservbussar finns om problem uppstår.",
-   "zh": "公司称电池已在低温测试，出问题有备用车。"
+   "zh": "公司称电池已在低温测试，出问题有备用车。",
+   "en": "The transport company replies that the batteries have been tested in freezing temperatures and that there are charging stations at the end stops. If a vehicle has a problem, a reserve bus can be quickly put into traffic."
   },
   {
    "prompt_sv": "Satsningen är en del av stadens mål att minska utsläppen från trafiken före år 2030. Politikerna hoppas också att fler ska välja bussen i stället för den egna bilen.",
    "model_sv": "Elbussarna ska minska trafikens utsläpp före 2030 och få fler att välja buss framför bil.",
-   "zh": "电动公交旨在 2030 年前减排，让更多人弃车乘公交。"
+   "zh": "电动公交旨在 2030 年前减排，让更多人弃车乘公交。",
+   "en": "The investment is part of the city's goal to reduce emissions from traffic before the year 2030. Politicians also hope that more people will choose the bus instead of their own car."
   },
   {
    "prompt_sv": "Kritiker påpekar att inköpet kostade mycket pengar och att biljettpriserna redan har höjts flera gånger. De kräver att kommunen redovisar tydligt hur satsningen påverkar resenärernas kostnader på sikt.",
    "model_sv": "Kritiker oroar sig för kostnaden och höjda biljettpriser och kräver tydlig redovisning från kommunen.",
-   "zh": "批评者担心成本和票价上涨，要求市镇公开说明。"
+   "zh": "批评者担心成本和票价上涨，要求市镇公开说明。",
+   "en": "Critics point out that the purchase cost a lot of money and that ticket prices have already been raised several times. They demand that the municipality clearly report how the investment affects the travelers' costs in the long term."
   },
   {
    "prompt_sv": "En chaufför berättar att körningen känns mjukare och att passagerarna lättare kan prata med varandra. Däremot måste han planera pauserna bättre eftersom laddningen tar längre tid än tankning.",
    "model_sv": "En chaufför tycker körningen är mjukare, men laddningen kräver bättre planering av pauserna.",
-   "zh": "一位司机觉得驾驶更平稳，但充电需更好安排休息。"
+   "zh": "一位司机觉得驾驶更平稳，但充电需更好安排休息。",
+   "en": "A driver says that the driving feels smoother and that the passengers can talk to each other more easily. However, he has to plan the breaks better because charging takes longer than refueling."
   },
   {
    "prompt_sv": "Vid depån har solceller installerats på taket för att producera en del av elen till bussarna. Överskottet under soliga dagar säljs till elnätet och ger bolaget extra inkomster.",
    "model_sv": "Solceller på depåns tak producerar el till bussarna, och överskottet säljs till elnätet.",
-   "zh": "车场屋顶太阳能为公交供电，多余电力卖给电网。"
+   "zh": "车场屋顶太阳能为公交供电，多余电力卖给电网。",
+   "en": "At the depot, solar cells have been installed on the roof to produce part of the electricity for the buses. The surplus on sunny days is sold to the electricity grid and gives the company extra income."
   },
   {
    "prompt_sv": "Föreningen för cyklister välkomnar beslutet men vill samtidigt se säkrare cykelvägar genom centrum. Enligt föreningen räcker det inte att byta bussar om gatorna fortfarande domineras av bilar.",
    "model_sv": "Cyklisterna välkomnar elbussarna men kräver också säkrare cykelvägar genom hela centrum i framtiden.",
-   "zh": "骑行协会欢迎电动公交，但也要求更安全的自行车道。"
+   "zh": "骑行协会欢迎电动公交，但也要求更安全的自行车道。",
+   "en": "The Association for Cyclists welcomes the decision, but at the same time wants to see safer cycle routes through the city centre. According to the association, it is not enough to change buses if the streets are still dominated by cars."
   },
   {
    "prompt_sv": "Under första månaden ska bolaget mäta energiförbrukning, förseningar och resenärernas nöjdhet på varje linje. Resultaten ska presenteras offentligt innan staden bestämmer om fler bussar ska köpas in.",
    "model_sv": "Första månaden mäts energi, förseningar och nöjdhet innan beslut om fler bussar fattas.",
-   "zh": "首月将测量能耗、延误和满意度，再决定是否增购。"
+   "zh": "首月将测量能耗、延误和满意度，再决定是否增购。",
+   "en": "During the first month, the company will measure energy consumption, delays and passenger satisfaction on each line. The results must be presented publicly before the city decides whether to purchase more buses."
   },
   {
    "prompt_sv": "Om försöket lyckas kan även mindre orter i regionen få elbussar inom några år. Det skulle förbättra luften för många invånare och minska beroendet av importerad diesel.",
    "model_sv": "Lyckas försöket kan mindre orter också få elbussar och minska beroendet av diesel.",
-   "zh": "若试验成功，小城镇也能有电动公交，减少柴油依赖。"
+   "zh": "若试验成功，小城镇也能有电动公交，减少柴油依赖。",
+   "en": "If the trial is successful, even smaller towns in the region can get electric buses within a few years. It would improve the air for many residents and reduce dependence on imported diesel."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Tjugo nya elbussar kör nu på stadens mest trafikerade linjer och är tystare utan avgaser.",
    "zh": "二十辆新电动公交在最繁忙线路运行，更安静无尾气。",
-   "end": 44.2
+   "end": 44.2,
+   "en": "The city has bought twenty new electric buses that from Monday will run on the busiest routes. The buses are quieter than the old ones and do not emit exhaust fumes in the city centre."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Resenärerna gillar den tysta miljön men undrar om bussarna klarar kalla vinterdagar.",
    "zh": "乘客喜欢安静环境，但担心公交能否应对寒冬。",
-   "end": 89.84
+   "end": 89.84,
+   "en": "Travelers interviewed at the station were most positive about the calmer environment on board. Some still wondered if the buses could handle long trips on cold winter days with a lot of snow."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Bolaget säger att batterierna testats i kyla och att reservbussar finns om problem uppstår.",
    "zh": "公司称电池已在低温测试，出问题有备用车。",
-   "end": 135.9
+   "end": 135.9,
+   "en": "The transport company replies that the batteries have been tested in freezing temperatures and that there are charging stations at the end stops. If a vehicle has a problem, a reserve bus can be quickly put into traffic."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Elbussarna ska minska trafikens utsläpp före 2030 och få fler att välja buss framför bil.",
    "zh": "电动公交旨在 2030 年前减排，让更多人弃车乘公交。",
-   "end": 182.12
+   "end": 182.12,
+   "en": "The investment is part of the city's goal to reduce emissions from traffic before the year 2030. Politicians also hope that more people will choose the bus instead of their own car."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Kritiker oroar sig för kostnaden och höjda biljettpriser och kräver tydlig redovisning från kommunen.",
    "zh": "批评者担心成本和票价上涨，要求市镇公开说明。",
-   "end": 229.6
+   "end": 229.6,
+   "en": "Critics point out that the purchase cost a lot of money and that ticket prices have already been raised several times. They demand that the municipality clearly report how the investment affects the travelers' costs in the long term."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "En chaufför tycker körningen är mjukare, men laddningen kräver bättre planering av pauserna.",
    "zh": "一位司机觉得驾驶更平稳，但充电需更好安排休息。",
-   "end": 275.22
+   "end": 275.22,
+   "en": "A driver says that the driving feels smoother and that the passengers can talk to each other more easily. However, he has to plan the breaks better because charging takes longer than refueling."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Solceller på depåns tak producerar el till bussarna, och överskottet säljs till elnätet.",
    "zh": "车场屋顶太阳能为公交供电，多余电力卖给电网。",
-   "end": 321.9
+   "end": 321.9,
+   "en": "At the depot, solar cells have been installed on the roof to produce part of the electricity for the buses. The surplus on sunny days is sold to the electricity grid and gives the company extra income."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Cyklisterna välkomnar elbussarna men kräver också säkrare cykelvägar genom hela centrum i framtiden.",
    "zh": "骑行协会欢迎电动公交，但也要求更安全的自行车道。",
-   "end": 369.25
+   "end": 369.25,
+   "en": "The Association for Cyclists welcomes the decision, but at the same time wants to see safer cycle routes through the city centre. According to the association, it is not enough to change buses if the streets are still dominated by cars."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Första månaden mäts energi, förseningar och nöjdhet innan beslut om fler bussar fattas.",
    "zh": "首月将测量能耗、延误和满意度，再决定是否增购。",
-   "end": 417.61
+   "end": 417.61,
+   "en": "During the first month, the company will measure energy consumption, delays and passenger satisfaction on each line. The results must be presented publicly before the city decides whether to purchase more buses."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Lyckas försöket kan mindre orter också få elbussar och minska beroendet av diesel.",
    "zh": "若试验成功，小城镇也能有电动公交，减少柴油依赖。",
-   "end": 462.61
+   "end": 462.61,
+   "en": "If the trial is successful, even smaller towns in the region can get electric buses within a few years. It would improve the air for many residents and reduce dependence on imported diesel."
   }
  ]
 }

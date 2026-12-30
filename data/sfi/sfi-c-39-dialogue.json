@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej, jag ska hämta medicin. Här är mitt recept.",
    "model_sv": "Hej! Kan jag se din legitimation?",
-   "zh": "你好，我来取药。这是我的处方。—你好！能看你的证件吗？"
+   "zh": "你好，我来取药。这是我的处方。—你好！能看你的证件吗？",
+   "en": "Hi, I'm going to get medicine. Here is my recipe. — Hello! Can I see your ID?"
   },
   {
    "prompt_sv": "Varsågod. Hur ska jag ta medicinen?",
    "model_sv": "Ta en tablett på morgonen och en på kvällen.",
-   "zh": "给你。药怎么吃？—早上吃一片，晚上吃一片。"
+   "zh": "给你。药怎么吃？—早上吃一片，晚上吃一片。",
+   "en": "Go ahead. How should I take the medicine? — Take one tablet in the morning and one in the evening."
   },
   {
    "prompt_sv": "Ska jag ta den med mat?",
    "model_sv": "Ja, ta den efter frukost och efter middag.",
-   "zh": "要随餐吃吗？—是的，早餐和晚餐后吃。"
+   "zh": "要随餐吃吗？—是的，早餐和晚餐后吃。",
+   "en": "Should I take it with food? — Yes, take it after breakfast and after dinner."
   },
   {
    "prompt_sv": "Hur många dagar ska jag ta den?",
    "model_sv": "Du ska ta den i sju dagar.",
-   "zh": "要吃几天？—吃七天。"
+   "zh": "要吃几天？—吃七天。",
+   "en": "How many days should I take it? — You must take it for seven days."
   },
   {
    "prompt_sv": "Jag behöver också något mot hosta.",
    "model_sv": "Den här hostmedicinen är bra. Den kostar nittio kronor.",
-   "zh": "我还要止咳的东西。—这种止咳药不错，90克朗。"
+   "zh": "我还要止咳的东西。—这种止咳药不错，90克朗。",
+   "en": "I also need something for a cough. — This cough medicine is good. It costs ninety kroner."
   },
   {
    "prompt_sv": "Har ni plåster och värktabletter?",
    "model_sv": "Ja, plåster finns där borta och värktabletter här.",
-   "zh": "你们有创可贴和止痛片吗？—有，创可贴在那边，止痛片在这里。"
+   "zh": "你们有创可贴和止痛片吗？—有，创可贴在那边，止痛片在这里。",
+   "en": "Do you have plasters and painkillers? — Yes, plasters are over there and pain pills here."
   },
   {
    "prompt_sv": "Kan barn ta den här medicinen?",
    "model_sv": "Nej, den är bara för vuxna. Fråga läkaren om barn.",
-   "zh": "孩子能吃这种药吗？—不，只给成人。孩子的事问医生。"
+   "zh": "孩子能吃这种药吗？—不，只给成人。孩子的事问医生。",
+   "en": "Can children take this medication? — No, it's for adults only. Ask the doctor about children."
   },
   {
    "prompt_sv": "Vad kostar allt tillsammans?",
    "model_sv": "Det blir två hundra fyrtio kronor.",
-   "zh": "一共多少钱？—一共240克朗。"
+   "zh": "一共多少钱？—一共240克朗。",
+   "en": "How much does everything cost together? — It will be two hundred and forty kroner."
   },
   {
    "prompt_sv": "Kan jag betala med kort?",
    "model_sv": "Ja, det går bra. Vill du ha en påse?",
-   "zh": "能刷卡吗？—可以。要袋子吗？"
+   "zh": "能刷卡吗？—可以。要袋子吗？",
+   "en": "Can I pay by card? — Yes, it's going well. Do you want a bag?"
   },
   {
    "prompt_sv": "Ja tack. Tack för hjälpen!",
    "model_sv": "Varsågod. Krya på dig!",
-   "zh": "要，谢谢。谢谢帮忙！—不客气。祝康复！"
+   "zh": "要，谢谢。谢谢帮忙！—不客气。祝康复！",
+   "en": "Yes, thank you. Thanks for the help! — Go ahead. Get well!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej! Kan jag se din legitimation?",
    "zh": "你好，我来取药。这是我的处方。—你好！能看你的证件吗？",
-   "end": 19.65
+   "end": 19.65,
+   "en": "Hi, I'm going to get medicine. Here is my recipe. — Hello! Can I see your ID?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Ta en tablett på morgonen och en på kvällen.",
    "zh": "给你。药怎么吃？—早上吃一片，晚上吃一片。",
-   "end": 37.81
+   "end": 37.81,
+   "en": "Go ahead. How should I take the medicine? — Take one tablet in the morning and one in the evening."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, ta den efter frukost och efter middag.",
    "zh": "要随餐吃吗？—是的，早餐和晚餐后吃。",
-   "end": 50.68
+   "end": 50.68,
+   "en": "Should I take it with food? — Yes, take it after breakfast and after dinner."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Du ska ta den i sju dagar.",
    "zh": "要吃几天？—吃七天。",
-   "end": 63.6
+   "end": 63.6,
+   "en": "How many days should I take it? — You must take it for seven days."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Den här hostmedicinen är bra. Den kostar nittio kronor.",
    "zh": "我还要止咳的东西。—这种止咳药不错，90克朗。",
-   "end": 80.63
+   "end": 80.63,
+   "en": "I also need something for a cough. — This cough medicine is good. It costs ninety kroner."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, plåster finns där borta och värktabletter här.",
    "zh": "你们有创可贴和止痛片吗？—有，创可贴在那边，止痛片在这里。",
-   "end": 95.44
+   "end": 95.44,
+   "en": "Do you have plasters and painkillers? — Yes, plasters are over there and pain pills here."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej, den är bara för vuxna. Fråga läkaren om barn.",
    "zh": "孩子能吃这种药吗？—不，只给成人。孩子的事问医生。",
-   "end": 112.01
+   "end": 112.01,
+   "en": "Can children take this medication? — No, it's for adults only. Ask the doctor about children."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Det blir två hundra fyrtio kronor.",
    "zh": "一共多少钱？—一共240克朗。",
-   "end": 125.1
+   "end": 125.1,
+   "en": "How much does everything cost together? — It will be two hundred and forty kroner."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, det går bra. Vill du ha en påse?",
    "zh": "能刷卡吗？—可以。要袋子吗？",
-   "end": 138.84
+   "end": 138.84,
+   "en": "Can I pay by card? — Yes, it's going well. Do you want a bag?"
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Varsågod. Krya på dig!",
    "zh": "要，谢谢。谢谢帮忙！—不客气。祝康复！",
-   "end": 155.99
+   "end": 155.99,
+   "en": "Yes, thank you. Thanks for the help! — Go ahead. Get well!"
   }
  ]
 }

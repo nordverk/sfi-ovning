@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":32.86,"end":42.68,"orig_text":"Karl fick veta att hans blodtryck var för högt. Läkaren rådde honom att promenera varje dag och äta mindre salt. Efter sex månader var värdena normala igen.","answer_text":"Karl hade högt blodtryck men promenerade dagligen och åt mindre salt. Efter sex månader var värdena normala.","zh":"卡尔血压高，遵医嘱每天散步少盐，半年后恢复正常。","speaker":"prompt","direction":"sv->sv"},{"start":44.18,"answer_start":76.15,"end":84.04,"orig_text":"Aisha började simma två gånger i veckan för att stärka ryggen. Först orkade hon bara tio minuter. Nu simmar hon en halvtimme utan problem.","answer_text":"Aisha simmar två gånger i veckan för ryggen. Från tio minuter orkar hon nu en halvtimme.","zh":"艾莎每周游泳两次强背，从10分钟到半小时无碍。","speaker":"prompt","direction":"sv->sv"},{"start":85.54,"answer_start":115.96,"end":123.32,"orig_text":"Familjen bestämde sig för att laga mer mat hemma i stället för att köpa färdigmat. De sparade pengar och barnen lärde sig laga enkla rätter.","answer_text":"Familjen lagar mer mat hemma i stället för färdigmat, sparar pengar och barnen lär sig laga mat.","zh":"全家多在家做饭代替成品，省钱孩子学做菜。","speaker":"prompt","direction":"sv->sv"},{"start":124.82,"answer_start":156.44,"end":163.49,"orig_text":"Jonas slutade röka med hjälp av en app och stöd från vårdcentralen. Det var svårt de första veckorna. Nu har han varit rökfri i ett år.","answer_text":"Jonas slutade röka med app och stöd från vårdcentralen och har varit rökfri i ett år.","zh":"约纳斯靠App和诊所支持戒烟，已一年未抽。","speaker":"prompt","direction":"sv->sv"},{"start":164.99,"answer_start":197.01,"end":206.59,"orig_text":"Maria kände sig stressad på jobbet och sov dåligt. Hon började med yoga och stängde av mobilen en timme före sänggåendet. Snart sov hon bättre.","answer_text":"Maria var stressad och sov dåligt men började med yoga och mobilfri timme före sängen. Hon sover nu bättre.","zh":"玛丽亚压力大睡不好，练瑜伽睡前一小时关手机，现睡得好。","speaker":"prompt","direction":"sv->sv"},{"start":208.09,"answer_start":237.85,"end":243.23,"orig_text":"Erik gick ner åtta kilo genom att cykla till jobbet i stället för att köra bil. Han märkte också att han fick mer energi under dagen.","answer_text":"Erik gick ner åtta kilo genom att cykla till jobbet och fick mer energi.","zh":"埃里克骑车上班减8公斤，精力更充沛。","speaker":"prompt","direction":"sv->sv"},{"start":244.73,"answer_start":276.41,"end":284.45,"orig_text":"Efter en förkylning som aldrig gick över sökte Nina vård. Det visade sig vara allergi mot pollen. Med rätt medicin mår hon bra på våren.","answer_text":"Ninas långa förkylning visade sig vara pollenallergi. Med medicin mår hon bra på våren.","zh":"妮娜久咳不愈实为花粉过敏，用药后春天安好。","speaker":"prompt","direction":"sv->sv"},{"start":285.95,"answer_start":316.05,"end":322.8,"orig_text":"Paret började äta frukost tillsammans varje morgon i stället för att stressa iväg. De märkte att morgnarna blev lugnare för hela familjen.","answer_text":"Paret äter frukost tillsammans varje morgon, vilket gjort morgnarna lugnare för familjen.","zh":"夫妻每天一起吃早餐，全家早晨更平静。","speaker":"prompt","direction":"sv->sv"},{"start":324.3,"answer_start":355.0,"end":362.24,"orig_text":"Samir skadade knät när han spelade fotboll. Han fick gå på sjukgymnastik i tre månader. Nu kan han träna lätt igen.","answer_text":"Samir skadade knät i fotboll, gick på sjukgymnastik i tre månader och kan nu träna lätt.","zh":"萨米尔踢球伤膝，理疗三月，现可轻训练。","speaker":"prompt","direction":"sv->sv"},{"start":363.74,"answer_start":395.72,"end":403.37,"orig_text":"Ingrid, åttio år, går på balansträning varje tisdag. Hon vill undvika att ramla hemma. Gruppen avslutar alltid med kaffe och samtal.","answer_text":"Ingrid, åttio, går på balansträning varje tisdag för att undvika fall och fikar med gruppen efteråt.","zh":"80岁英格丽德每周二平衡训练防跌倒，课后与组员喝咖啡。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-101-retelling",
+ "episode": 101,
+ "mode": "retelling",
+ "title_zh": "综合复习·健康：生活习惯的改变",
+ "title_sv": "Hälsa: nya vanor",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-101-retelling.mp3",
+ "duration": 405.34,
+ "turns": [
+  {
+   "prompt_sv": "Karl fick veta att hans blodtryck var för högt. Läkaren rådde honom att promenera varje dag och äta mindre salt. Efter sex månader var värdena normala igen.",
+   "model_sv": "Karl hade högt blodtryck men promenerade dagligen och åt mindre salt. Efter sex månader var värdena normala.",
+   "zh": "卡尔血压高，遵医嘱每天散步少盐，半年后恢复正常。",
+   "en": "Karl was told that his blood pressure was too high. The doctor advised him to walk every day and eat less salt. After six months the values ​​were back to normal."
+  },
+  {
+   "prompt_sv": "Aisha började simma två gånger i veckan för att stärka ryggen. Först orkade hon bara tio minuter. Nu simmar hon en halvtimme utan problem.",
+   "model_sv": "Aisha simmar två gånger i veckan för ryggen. Från tio minuter orkar hon nu en halvtimme.",
+   "zh": "艾莎每周游泳两次强背，从10分钟到半小时无碍。",
+   "en": "Aisha started swimming twice a week to strengthen her back. At first she could only last ten minutes. Now she swims for half an hour without problems."
+  },
+  {
+   "prompt_sv": "Familjen bestämde sig för att laga mer mat hemma i stället för att köpa färdigmat. De sparade pengar och barnen lärde sig laga enkla rätter.",
+   "model_sv": "Familjen lagar mer mat hemma i stället för färdigmat, sparar pengar och barnen lär sig laga mat.",
+   "zh": "全家多在家做饭代替成品，省钱孩子学做菜。",
+   "en": "The family decided to cook more food at home instead of buying ready-made food. They saved money and the children learned to cook simple dishes."
+  },
+  {
+   "prompt_sv": "Jonas slutade röka med hjälp av en app och stöd från vårdcentralen. Det var svårt de första veckorna. Nu har han varit rökfri i ett år.",
+   "model_sv": "Jonas slutade röka med app och stöd från vårdcentralen och har varit rökfri i ett år.",
+   "zh": "约纳斯靠App和诊所支持戒烟，已一年未抽。",
+   "en": "Jonas stopped smoking with the help of an app and support from the health centre. It was difficult the first few weeks. He has now been smoke-free for a year."
+  },
+  {
+   "prompt_sv": "Maria kände sig stressad på jobbet och sov dåligt. Hon började med yoga och stängde av mobilen en timme före sänggåendet. Snart sov hon bättre.",
+   "model_sv": "Maria var stressad och sov dåligt men började med yoga och mobilfri timme före sängen. Hon sover nu bättre.",
+   "zh": "玛丽亚压力大睡不好，练瑜伽睡前一小时关手机，现睡得好。",
+   "en": "Maria felt stressed at work and slept poorly. She started yoga and turned off her mobile phone an hour before bed. Soon she was sleeping better."
+  },
+  {
+   "prompt_sv": "Erik gick ner åtta kilo genom att cykla till jobbet i stället för att köra bil. Han märkte också att han fick mer energi under dagen.",
+   "model_sv": "Erik gick ner åtta kilo genom att cykla till jobbet och fick mer energi.",
+   "zh": "埃里克骑车上班减8公斤，精力更充沛。",
+   "en": "Erik lost eight kilos by cycling to work instead of driving. He also noticed that he had more energy during the day."
+  },
+  {
+   "prompt_sv": "Efter en förkylning som aldrig gick över sökte Nina vård. Det visade sig vara allergi mot pollen. Med rätt medicin mår hon bra på våren.",
+   "model_sv": "Ninas långa förkylning visade sig vara pollenallergi. Med medicin mår hon bra på våren.",
+   "zh": "妮娜久咳不愈实为花粉过敏，用药后春天安好。",
+   "en": "After a cold that never went away, Nina sought care. It turned out to be an allergy to pollen. With the right medicine, she will be fine in the spring."
+  },
+  {
+   "prompt_sv": "Paret började äta frukost tillsammans varje morgon i stället för att stressa iväg. De märkte att morgnarna blev lugnare för hela familjen.",
+   "model_sv": "Paret äter frukost tillsammans varje morgon, vilket gjort morgnarna lugnare för familjen.",
+   "zh": "夫妻每天一起吃早餐，全家早晨更平静。",
+   "en": "The couple started having breakfast together every morning instead of rushing away. They noticed that mornings became calmer for the whole family."
+  },
+  {
+   "prompt_sv": "Samir skadade knät när han spelade fotboll. Han fick gå på sjukgymnastik i tre månader. Nu kan han träna lätt igen.",
+   "model_sv": "Samir skadade knät i fotboll, gick på sjukgymnastik i tre månader och kan nu träna lätt.",
+   "zh": "萨米尔踢球伤膝，理疗三月，现可轻训练。",
+   "en": "Samir injured his knee while playing football. He had to go to physical therapy for three months. Now he can train easily again."
+  },
+  {
+   "prompt_sv": "Ingrid, åttio år, går på balansträning varje tisdag. Hon vill undvika att ramla hemma. Gruppen avslutar alltid med kaffe och samtal.",
+   "model_sv": "Ingrid, åttio, går på balansträning varje tisdag för att undvika fall och fikar med gruppen efteråt.",
+   "zh": "80岁英格丽德每周二平衡训练防跌倒，课后与组员喝咖啡。",
+   "en": "Ingrid, eighty years old, goes to balance training every Tuesday. She wants to avoid falling at home. The group always ends with coffee and conversation."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Karl fick veta att hans blodtryck var för högt. Läkaren rådde honom att promenera varje dag och äta mindre salt. Efter sex månader var värdena normala igen.",
+   "answer_start": 32.86,
+   "answer_lang": "sv",
+   "answer_text": "Karl hade högt blodtryck men promenerade dagligen och åt mindre salt. Efter sex månader var värdena normala.",
+   "zh": "卡尔血压高，遵医嘱每天散步少盐，半年后恢复正常。",
+   "end": 42.68,
+   "en": "Karl was told that his blood pressure was too high. The doctor advised him to walk every day and eat less salt. After six months the values ​​were back to normal."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.18,
+   "orig_lang": "sv",
+   "orig_text": "Aisha började simma två gånger i veckan för att stärka ryggen. Först orkade hon bara tio minuter. Nu simmar hon en halvtimme utan problem.",
+   "answer_start": 76.15,
+   "answer_lang": "sv",
+   "answer_text": "Aisha simmar två gånger i veckan för ryggen. Från tio minuter orkar hon nu en halvtimme.",
+   "zh": "艾莎每周游泳两次强背，从10分钟到半小时无碍。",
+   "end": 84.04,
+   "en": "Aisha started swimming twice a week to strengthen her back. At first she could only last ten minutes. Now she swims for half an hour without problems."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.54,
+   "orig_lang": "sv",
+   "orig_text": "Familjen bestämde sig för att laga mer mat hemma i stället för att köpa färdigmat. De sparade pengar och barnen lärde sig laga enkla rätter.",
+   "answer_start": 115.96,
+   "answer_lang": "sv",
+   "answer_text": "Familjen lagar mer mat hemma i stället för färdigmat, sparar pengar och barnen lär sig laga mat.",
+   "zh": "全家多在家做饭代替成品，省钱孩子学做菜。",
+   "end": 123.32,
+   "en": "The family decided to cook more food at home instead of buying ready-made food. They saved money and the children learned to cook simple dishes."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 124.82,
+   "orig_lang": "sv",
+   "orig_text": "Jonas slutade röka med hjälp av en app och stöd från vårdcentralen. Det var svårt de första veckorna. Nu har han varit rökfri i ett år.",
+   "answer_start": 156.44,
+   "answer_lang": "sv",
+   "answer_text": "Jonas slutade röka med app och stöd från vårdcentralen och har varit rökfri i ett år.",
+   "zh": "约纳斯靠App和诊所支持戒烟，已一年未抽。",
+   "end": 163.49,
+   "en": "Jonas stopped smoking with the help of an app and support from the health centre. It was difficult the first few weeks. He has now been smoke-free for a year."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 164.99,
+   "orig_lang": "sv",
+   "orig_text": "Maria kände sig stressad på jobbet och sov dåligt. Hon började med yoga och stängde av mobilen en timme före sänggåendet. Snart sov hon bättre.",
+   "answer_start": 197.01,
+   "answer_lang": "sv",
+   "answer_text": "Maria var stressad och sov dåligt men började med yoga och mobilfri timme före sängen. Hon sover nu bättre.",
+   "zh": "玛丽亚压力大睡不好，练瑜伽睡前一小时关手机，现睡得好。",
+   "end": 206.59,
+   "en": "Maria felt stressed at work and slept poorly. She started yoga and turned off her mobile phone an hour before bed. Soon she was sleeping better."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 208.09,
+   "orig_lang": "sv",
+   "orig_text": "Erik gick ner åtta kilo genom att cykla till jobbet i stället för att köra bil. Han märkte också att han fick mer energi under dagen.",
+   "answer_start": 237.85,
+   "answer_lang": "sv",
+   "answer_text": "Erik gick ner åtta kilo genom att cykla till jobbet och fick mer energi.",
+   "zh": "埃里克骑车上班减8公斤，精力更充沛。",
+   "end": 243.23,
+   "en": "Erik lost eight kilos by cycling to work instead of driving. He also noticed that he had more energy during the day."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 244.73,
+   "orig_lang": "sv",
+   "orig_text": "Efter en förkylning som aldrig gick över sökte Nina vård. Det visade sig vara allergi mot pollen. Med rätt medicin mår hon bra på våren.",
+   "answer_start": 276.41,
+   "answer_lang": "sv",
+   "answer_text": "Ninas långa förkylning visade sig vara pollenallergi. Med medicin mår hon bra på våren.",
+   "zh": "妮娜久咳不愈实为花粉过敏，用药后春天安好。",
+   "end": 284.45,
+   "en": "After a cold that never went away, Nina sought care. It turned out to be an allergy to pollen. With the right medicine, she will be fine in the spring."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 285.95,
+   "orig_lang": "sv",
+   "orig_text": "Paret började äta frukost tillsammans varje morgon i stället för att stressa iväg. De märkte att morgnarna blev lugnare för hela familjen.",
+   "answer_start": 316.05,
+   "answer_lang": "sv",
+   "answer_text": "Paret äter frukost tillsammans varje morgon, vilket gjort morgnarna lugnare för familjen.",
+   "zh": "夫妻每天一起吃早餐，全家早晨更平静。",
+   "end": 322.8,
+   "en": "The couple started having breakfast together every morning instead of rushing away. They noticed that mornings became calmer for the whole family."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 324.3,
+   "orig_lang": "sv",
+   "orig_text": "Samir skadade knät när han spelade fotboll. Han fick gå på sjukgymnastik i tre månader. Nu kan han träna lätt igen.",
+   "answer_start": 355.0,
+   "answer_lang": "sv",
+   "answer_text": "Samir skadade knät i fotboll, gick på sjukgymnastik i tre månader och kan nu träna lätt.",
+   "zh": "萨米尔踢球伤膝，理疗三月，现可轻训练。",
+   "end": 362.24,
+   "en": "Samir injured his knee while playing football. He had to go to physical therapy for three months. Now he can train easily again."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 363.74,
+   "orig_lang": "sv",
+   "orig_text": "Ingrid, åttio år, går på balansträning varje tisdag. Hon vill undvika att ramla hemma. Gruppen avslutar alltid med kaffe och samtal.",
+   "answer_start": 395.72,
+   "answer_lang": "sv",
+   "answer_text": "Ingrid, åttio, går på balansträning varje tisdag för att undvika fall och fikar med gruppen efteråt.",
+   "zh": "80岁英格丽德每周二平衡训练防跌倒，课后与组员喝咖啡。",
+   "end": 403.37,
+   "en": "Ingrid, eighty years old, goes to balance training every Tuesday. She wants to avoid falling at home. The group always ends with coffee and conversation."
+  }
+ ]
+}

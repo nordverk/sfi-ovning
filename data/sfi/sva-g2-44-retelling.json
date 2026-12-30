@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Kommunen bygger nya cykelvägar längs huvudgatan för att fler ska våga cykla till arbetet. Arbetet pågår under sommaren och påverkar trafiken i centrum.",
    "model_sv": "Kommunen bygger cykelvägar längs huvudgatan så att fler vågar cykla till arbetet i sommar.",
-   "zh": "市镇沿主街建自行车道，让更多人敢骑车上班。"
+   "zh": "市镇沿主街建自行车道，让更多人敢骑车上班。",
+   "en": "The municipality is building new cycle paths along the main street so that more people dare to cycle to work. The work is ongoing during the summer and affects traffic in the city centre."
   },
   {
    "prompt_sv": "Tidigare delade cyklisterna körfält med bilar, vilket många upplevde som otryggt och stressande. Nu separeras trafiken med kantstenar och tydliga markeringar.",
    "model_sv": "Tidigare delade cyklister körfält med bilar, men nu separeras trafiken med kantstenar och markeringar.",
-   "zh": "以前骑行者与汽车同道，现在用路缘和标线分隔。"
+   "zh": "以前骑行者与汽车同道，现在用路缘和标线分隔。",
+   "en": "Previously, cyclists shared lanes with cars, which many experienced as unsafe and stressful. Traffic is now separated with curbs and clear markings."
   },
   {
    "prompt_sv": "Butiksägare oroar sig för att parkeringsplatser försvinner och att kunderna därför väljer andra områden. Kommunen lovar nya platser på sidogatorna nära affärerna.",
    "model_sv": "Butiksägare oroar sig för färre parkeringar, men kommunen lovar nya platser på sidogatorna.",
-   "zh": "店主担心停车位减少，市镇承诺在侧街新增。"
+   "zh": "店主担心停车位减少，市镇承诺在侧街新增。",
+   "en": "Shop owners worry that parking spaces will disappear and that customers will therefore choose other areas. The municipality promises new places on the side streets near the shops."
   },
   {
    "prompt_sv": "En undersökning visar att hälften av invånarna skulle cykla oftare om vägarna kändes säkrare. Särskilt föräldrar efterfrågar trygga sträckor till skolorna.",
    "model_sv": "Hälften av invånarna skulle cykla oftare om vägarna var säkrare, särskilt till skolorna.",
-   "zh": "一半居民表示道路更安全就会多骑车，尤其去学校。"
+   "zh": "一半居民表示道路更安全就会多骑车，尤其去学校。",
+   "en": "A survey shows that half of the residents would cycle more often if the roads felt safer. Parents in particular demand safe routes to school."
   },
   {
    "prompt_sv": "Under byggtiden leds bussar om och vissa hållplatser flyttas tillfälligt till andra gator. Resenärer uppmanas att kontrollera tidtabellen innan de reser.",
    "model_sv": "Under byggtiden leds bussar om, så resenärer bör kontrollera tidtabellen före resan.",
-   "zh": "施工期间公交改道，乘客应提前查时刻表。"
+   "zh": "施工期间公交改道，乘客应提前查时刻表。",
+   "en": "During the construction period, buses are rerouted and some stops are temporarily moved to other streets. Travelers are advised to check the timetable before travelling."
   },
   {
    "prompt_sv": "Cyklisterna välkomnar satsningen men påpekar att snöröjningen vintertid måste fungera lika bra. Annars riskerar de nya vägarna att stå tomma halva året.",
    "model_sv": "Cyklisterna kräver bra snöröjning vintertid, annars riskerar vägarna att stå tomma halva året.",
-   "zh": "骑行者要求冬季清雪良好，否则道路半年闲置。"
+   "zh": "骑行者要求冬季清雪良好，否则道路半年闲置。",
+   "en": "The cyclists welcome the initiative but point out that the snow removal in winter must work just as well. Otherwise, the new roads risk being empty for half the year."
   },
   {
    "prompt_sv": "Staden räknar med att utsläppen minskar om fler korta bilresor ersätts av cykel. Samtidigt förbättras hälsan när invånarna rör sig mer i vardagen.",
    "model_sv": "Fler cykelresor ska minska utsläppen och förbättra invånarnas hälsa i vardagen på sikt.",
-   "zh": "更多骑行将减排并改善居民日常健康。"
+   "zh": "更多骑行将减排并改善居民日常健康。",
+   "en": "The city expects emissions to decrease if more short car journeys are replaced by bicycles. At the same time, health improves when residents move more in everyday life."
   },
   {
    "prompt_sv": "Kritiker menar att projektet är dyrt och att pengarna borde gå till kollektivtrafiken i stället. Majoriteten svarar att båda trafikslagen behöver utvecklas samtidigt.",
    "model_sv": "Kritiker vill satsa på kollektivtrafik i stället, men majoriteten vill utveckla båda trafikslagen.",
-   "zh": "批评者想投资公交，多数派想两者都发展。"
+   "zh": "批评者想投资公交，多数派想两者都发展。",
+   "en": "Critics believe that the project is expensive and that the money should go to public transport instead. The majority answers that both types of traffic need to be developed at the same time."
   },
   {
    "prompt_sv": "Vid skolorna byggs säkra cykelparkeringar med tak och låsbara ställ för elevernas cyklar. Förhoppningen är att färre föräldrar ska skjutsa barnen med bil.",
    "model_sv": "Säkra cykelparkeringar vid skolorna ska få färre föräldrar att skjutsa barnen med bil.",
-   "zh": "学校安全停车棚希望减少家长开车接送。"
+   "zh": "学校安全停车棚希望减少家长开车接送。",
+   "en": "At the schools, safe bicycle parking lots with roofs and lockable racks are built for the students' bicycles. The hope is that fewer parents will drive their children."
   },
   {
    "prompt_sv": "När arbetet är klart i höst ska kommunen mäta hur många som cyklar längs gatan. Resultatet avgör om liknande vägar byggs i andra stadsdelar.",
    "model_sv": "I höst mäts cyklandet längs gatan, och resultatet avgör om fler vägar byggs.",
-   "zh": "秋季测量骑行量，结果决定是否建更多道路。"
+   "zh": "秋季测量骑行量，结果决定是否建更多道路。",
+   "en": "When the work is finished this autumn, the municipality will measure how many people cycle along the street. The result determines whether similar roads are built in other city districts."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Kommunen bygger cykelvägar längs huvudgatan så att fler vågar cykla till arbetet i sommar.",
    "zh": "市镇沿主街建自行车道，让更多人敢骑车上班。",
-   "end": 43.07
+   "end": 43.07,
+   "en": "The municipality is building new cycle paths along the main street so that more people dare to cycle to work. The work is ongoing during the summer and affects traffic in the city centre."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Tidigare delade cyklister körfält med bilar, men nu separeras trafiken med kantstenar och markeringar.",
    "zh": "以前骑行者与汽车同道，现在用路缘和标线分隔。",
-   "end": 89.32
+   "end": 89.32,
+   "en": "Previously, cyclists shared lanes with cars, which many experienced as unsafe and stressful. Traffic is now separated with curbs and clear markings."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Butiksägare oroar sig för färre parkeringar, men kommunen lovar nya platser på sidogatorna.",
    "zh": "店主担心停车位减少，市镇承诺在侧街新增。",
-   "end": 135.01
+   "end": 135.01,
+   "en": "Shop owners worry that parking spaces will disappear and that customers will therefore choose other areas. The municipality promises new places on the side streets near the shops."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Hälften av invånarna skulle cykla oftare om vägarna var säkrare, särskilt till skolorna.",
    "zh": "一半居民表示道路更安全就会多骑车，尤其去学校。",
-   "end": 179.68
+   "end": 179.68,
+   "en": "A survey shows that half of the residents would cycle more often if the roads felt safer. Parents in particular demand safe routes to school."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Under byggtiden leds bussar om, så resenärer bör kontrollera tidtabellen före resan.",
    "zh": "施工期间公交改道，乘客应提前查时刻表。",
-   "end": 224.39
+   "end": 224.39,
+   "en": "During the construction period, buses are rerouted and some stops are temporarily moved to other streets. Travelers are advised to check the timetable before travelling."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Cyklisterna kräver bra snöröjning vintertid, annars riskerar vägarna att stå tomma halva året.",
    "zh": "骑行者要求冬季清雪良好，否则道路半年闲置。",
-   "end": 270.01
+   "end": 270.01,
+   "en": "The cyclists welcome the initiative but point out that the snow removal in winter must work just as well. Otherwise, the new roads risk being empty for half the year."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Fler cykelresor ska minska utsläppen och förbättra invånarnas hälsa i vardagen på sikt.",
    "zh": "更多骑行将减排并改善居民日常健康。",
-   "end": 314.77
+   "end": 314.77,
+   "en": "The city expects emissions to decrease if more short car journeys are replaced by bicycles. At the same time, health improves when residents move more in everyday life."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Kritiker vill satsa på kollektivtrafik i stället, men majoriteten vill utveckla båda trafikslagen.",
    "zh": "批评者想投资公交，多数派想两者都发展。",
-   "end": 361.14
+   "end": 361.14,
+   "en": "Critics believe that the project is expensive and that the money should go to public transport instead. The majority answers that both types of traffic need to be developed at the same time."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Säkra cykelparkeringar vid skolorna ska få färre föräldrar att skjutsa barnen med bil.",
    "zh": "学校安全停车棚希望减少家长开车接送。",
-   "end": 403.84
+   "end": 403.84,
+   "en": "At the schools, safe bicycle parking lots with roofs and lockable racks are built for the students' bicycles. The hope is that fewer parents will drive their children."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "I höst mäts cyklandet längs gatan, och resultatet avgör om fler vägar byggs.",
    "zh": "秋季测量骑行量，结果决定是否建更多道路。",
-   "end": 448.45
+   "end": 448.45,
+   "en": "When the work is finished this autumn, the municipality will measure how many people cycle along the street. The result determines whether similar roads are built in other city districts."
   }
  ]
 }

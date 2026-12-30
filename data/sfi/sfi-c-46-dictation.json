@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Förskolan öppnar klockan sex på morgonen.",
    "model_sv": "Förskolan öppnar klockan sex på morgonen.",
-   "zh": "幼儿园早上6点开门。"
+   "zh": "幼儿园早上6点开门。",
+   "en": "The preschool opens at six in the morning."
   },
   {
    "prompt_sv": "Skolan börjar klockan åtta varje dag.",
    "model_sv": "Skolan börjar klockan åtta varje dag.",
-   "zh": "学校每天8点开始。"
+   "zh": "学校每天8点开始。",
+   "en": "School starts at eight o'clock every day."
   },
   {
    "prompt_sv": "Adam går i klass två och är åtta år.",
    "model_sv": "Adam går i klass två och är åtta år.",
-   "zh": "亚当上二年级，八岁。"
+   "zh": "亚当上二年级，八岁。",
+   "en": "Adam is in second grade and is eight years old."
   },
   {
    "prompt_sv": "Lunch i skolan är klockan elva och trettio.",
    "model_sv": "Lunch i skolan är klockan elva och trettio.",
-   "zh": "学校午饭11点半。"
+   "zh": "学校午饭11点半。",
+   "en": "Lunch at school is at eleven thirty."
   },
   {
    "prompt_sv": "Föräldramötet är på tisdag klockan arton.",
    "model_sv": "Föräldramötet är på tisdag klockan arton.",
-   "zh": "家长会周二18点。"
+   "zh": "家长会周二18点。",
+   "en": "The parents' meeting is on Tuesday at eight o'clock."
   },
   {
    "prompt_sv": "Barnen har idrott på torsdagar.",
    "model_sv": "Barnen har idrott på torsdagar.",
-   "zh": "孩子周四上体育课。"
+   "zh": "孩子周四上体育课。",
+   "en": "The children have sports on Thursdays."
   },
   {
    "prompt_sv": "Jag hämtar min dotter klockan sexton.",
    "model_sv": "Jag hämtar min dotter klockan sexton.",
-   "zh": "我16点接女儿。"
+   "zh": "我16点接女儿。",
+   "en": "I pick up my daughter at six o'clock."
   },
   {
    "prompt_sv": "Mei är fyra år och går på förskolan.",
    "model_sv": "Mei är fyra år och går på förskolan.",
-   "zh": "梅四岁，上幼儿园。"
+   "zh": "梅四岁，上幼儿园。",
+   "en": "Mei is four years old and attends preschool."
   },
   {
    "prompt_sv": "Läxan ska vara klar på fredag.",
    "model_sv": "Läxan ska vara klar på fredag.",
-   "zh": "作业周五要完成。"
+   "zh": "作业周五要完成。",
+   "en": "The homework must be finished on Friday."
   },
   {
    "prompt_sv": "Fritids stänger klockan sjutton.",
    "model_sv": "Fritids stänger klockan sjutton.",
-   "zh": "课后托管17点关门。"
+   "zh": "课后托管17点关门。",
+   "en": "Recreation closes at 5 p.m."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Förskolan öppnar klockan sex på morgonen.",
    "zh": "幼儿园早上6点开门。",
-   "end": 13.15
+   "end": 13.15,
+   "en": "The preschool opens at six in the morning."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Skolan börjar klockan åtta varje dag.",
    "zh": "学校每天8点开始。",
-   "end": 27.02
+   "end": 27.02,
+   "en": "School starts at eight o'clock every day."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Adam går i klass två och är åtta år.",
    "zh": "亚当上二年级，八岁。",
-   "end": 40.98
+   "end": 40.98,
+   "en": "Adam is in second grade and is eight years old."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Lunch i skolan är klockan elva och trettio.",
    "zh": "学校午饭11点半。",
-   "end": 55.75
+   "end": 55.75,
+   "en": "Lunch at school is at eleven thirty."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Föräldramötet är på tisdag klockan arton.",
    "zh": "家长会周二18点。",
-   "end": 70.93
+   "end": 70.93,
+   "en": "The parents' meeting is on Tuesday at eight o'clock."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen har idrott på torsdagar.",
    "zh": "孩子周四上体育课。",
-   "end": 83.44
+   "end": 83.44,
+   "en": "The children have sports on Thursdays."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag hämtar min dotter klockan sexton.",
    "zh": "我16点接女儿。",
-   "end": 96.99
+   "end": 96.99,
+   "en": "I pick up my daughter at six o'clock."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Mei är fyra år och går på förskolan.",
    "zh": "梅四岁，上幼儿园。",
-   "end": 111.41
+   "end": 111.41,
+   "en": "Mei is four years old and attends preschool."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Läxan ska vara klar på fredag.",
    "zh": "作业周五要完成。",
-   "end": 123.81
+   "end": 123.81,
+   "en": "The homework must be finished on Friday."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Fritids stänger klockan sjutton.",
    "zh": "课后托管17点关门。",
-   "end": 137.23
+   "end": 137.23,
+   "en": "Recreation closes at 5 p.m."
   }
  ]
 }

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Öppna boken på sidan tio.",
    "model_sv": "Öppna boken på sidan tio.",
-   "zh": "打开书到第十页。"
+   "zh": "打开书到第十页。",
+   "en": "Open the book to page ten."
   },
   {
    "prompt_sv": "Läs texten högt, tack.",
    "model_sv": "Läs texten högt, tack.",
-   "zh": "请大声读课文。"
+   "zh": "请大声读课文。",
+   "en": "Please read the text out loud."
   },
   {
    "prompt_sv": "Skriv ditt namn här.",
    "model_sv": "Skriv ditt namn här.",
-   "zh": "在这里写你的名字。"
+   "zh": "在这里写你的名字。",
+   "en": "Write your name here."
   },
   {
    "prompt_sv": "Lyssna och repetera efter mig.",
    "model_sv": "Lyssna och repetera efter mig.",
-   "zh": "听，然后跟我重复。"
+   "zh": "听，然后跟我重复。",
+   "en": "Listen and repeat after me."
   },
   {
    "prompt_sv": "Stäng dörren, tack.",
    "model_sv": "Stäng dörren, tack.",
-   "zh": "请关门。"
+   "zh": "请关门。",
+   "en": "Close the door, please."
   },
   {
    "prompt_sv": "Kom i tid till lektionen.",
    "model_sv": "Kom i tid till lektionen.",
-   "zh": "准时来上课。"
+   "zh": "准时来上课。",
+   "en": "Be on time to class."
   },
   {
    "prompt_sv": "Ta med penna och papper.",
    "model_sv": "Ta med penna och papper.",
-   "zh": "带笔和纸来。"
+   "zh": "带笔和纸来。",
+   "en": "Bring pen and paper."
   },
   {
    "prompt_sv": "Ring mig i morgon kväll.",
    "model_sv": "Ring mig i morgon kväll.",
-   "zh": "明天晚上给我打电话。"
+   "zh": "明天晚上给我打电话。",
+   "en": "Call me tomorrow night."
   },
   {
    "prompt_sv": "Vänta här en liten stund.",
    "model_sv": "Vänta här en liten stund.",
-   "zh": "在这里等一会儿。"
+   "zh": "在这里等一会儿。",
+   "en": "Wait here a little while."
   },
   {
    "prompt_sv": "Gör läxan till på fredag.",
    "model_sv": "Gör läxan till på fredag.",
-   "zh": "周五前做完作业。"
+   "zh": "周五前做完作业。",
+   "en": "Do the homework on Friday."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Öppna boken på sidan tio.",
    "zh": "打开书到第十页。",
-   "end": 11.06
+   "end": 11.06,
+   "en": "Open the book to page ten."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Läs texten högt, tack.",
    "zh": "请大声读课文。",
-   "end": 24.01
+   "end": 24.01,
+   "en": "Please read the text out loud."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Skriv ditt namn här.",
    "zh": "在这里写你的名字。",
-   "end": 34.53
+   "end": 34.53,
+   "en": "Write your name here."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Lyssna och repetera efter mig.",
    "zh": "听，然后跟我重复。",
-   "end": 47.08
+   "end": 47.08,
+   "en": "Listen and repeat after me."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Stäng dörren, tack.",
    "zh": "请关门。",
-   "end": 58.05
+   "end": 58.05,
+   "en": "Close the door, please."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Kom i tid till lektionen.",
    "zh": "准时来上课。",
-   "end": 69.69
+   "end": 69.69,
+   "en": "Be on time to class."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ta med penna och papper.",
    "zh": "带笔和纸来。",
-   "end": 80.82
+   "end": 80.82,
+   "en": "Bring pen and paper."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ring mig i morgon kväll.",
    "zh": "明天晚上给我打电话。",
-   "end": 91.91
+   "end": 91.91,
+   "en": "Call me tomorrow night."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Vänta här en liten stund.",
    "zh": "在这里等一会儿。",
-   "end": 103.6
+   "end": 103.6,
+   "en": "Wait here a little while."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Gör läxan till på fredag.",
    "zh": "周五前做完作业。",
-   "end": 115.32
+   "end": 115.32,
+   "en": "Do the homework on Friday."
   }
  ]
 }

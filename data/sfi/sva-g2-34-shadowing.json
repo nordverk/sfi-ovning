@@ -11,52 +11,62 @@
   {
    "prompt_sv": "För två år sedan reste jag med tåg genom landet tillsammans med Alex, och resan blev ett minne för livet.",
    "model_sv": "För två år sedan reste jag med tåg genom landet tillsammans med Alex, och resan blev ett minne för livet.",
-   "zh": "两年前我和 Alex 坐火车穿越全国，成了终生回忆。"
+   "zh": "两年前我和 Alex 坐火车穿越全国，成了终生回忆。",
+   "en": "Two years ago, I traveled by train across the country with Alex, and the trip became a memory of a lifetime."
   },
   {
    "prompt_sv": "Vi började tidigt på morgonen med kaffe, kartor och en ryggsäck full av smörgåsar, frukt och varma kläder.",
    "model_sv": "Vi började tidigt på morgonen med kaffe, kartor och en ryggsäck full av smörgåsar, frukt och varma kläder.",
-   "zh": "我们清晨出发，带咖啡、地图和装满食物衣物的背包。"
+   "zh": "我们清晨出发，带咖啡、地图和装满食物衣物的背包。",
+   "en": "We started early in the morning with coffee, maps and a backpack full of sandwiches, fruit and warm clothes."
   },
   {
    "prompt_sv": "Genom fönstret såg vi sjöar, röda stugor och ändlösa skogar som sakta förändrades när vi kom längre norrut.",
    "model_sv": "Genom fönstret såg vi sjöar, röda stugor och ändlösa skogar som sakta förändrades när vi kom längre norrut.",
-   "zh": "透过车窗我们看到湖、红木屋和无尽森林，越往北越不同。"
+   "zh": "透过车窗我们看到湖、红木屋和无尽森林，越往北越不同。",
+   "en": "Through the window we saw lakes, red cottages and endless forests that slowly changed as we got further north."
   },
   {
    "prompt_sv": "I en liten stad stannade vi över natten och åt middag på ett enkelt värdshus nära den gamla stationen.",
    "model_sv": "I en liten stad stannade vi över natten och åt middag på ett enkelt värdshus nära den gamla stationen.",
-   "zh": "我们在小城过夜，在老车站旁的简朴旅店吃晚饭。"
+   "zh": "我们在小城过夜，在老车站旁的简朴旅店吃晚饭。",
+   "en": "In a small town we stopped overnight and had dinner at a simple inn near the old station."
   },
   {
    "prompt_sv": "Där träffade vi en äldre kvinna som berättade historier om järnvägen och om människor som hade rest förr.",
    "model_sv": "Där träffade vi en äldre kvinna som berättade historier om järnvägen och om människor som hade rest förr.",
-   "zh": "在那里一位老妇人讲了铁路和从前旅客的故事。"
+   "zh": "在那里一位老妇人讲了铁路和从前旅客的故事。",
+   "en": "There we met an elderly woman who told us stories about the railway and about people who had traveled in the past."
   },
   {
    "prompt_sv": "Nästa dag regnade det kraftigt, men vi skrattade ändå när vi sprang mellan museet, torget och det lilla caféet.",
    "model_sv": "Nästa dag regnade det kraftigt, men vi skrattade ändå när vi sprang mellan museet, torget och det lilla caféet.",
-   "zh": "第二天下大雨，我们在博物馆、广场和小咖啡馆间奔跑大笑。"
+   "zh": "第二天下大雨，我们在博物馆、广场和小咖啡馆间奔跑大笑。",
+   "en": "The next day it rained heavily, but we still laughed as we ran between the museum, the square and the little cafe."
   },
   {
    "prompt_sv": "Det finaste ögonblicket var när solen gick ner över fjällen och hela himlen blev rosa, orange och guld.",
    "model_sv": "Det finaste ögonblicket var när solen gick ner över fjällen och hela himlen blev rosa, orange och guld.",
-   "zh": "最美的时刻是夕阳落在山上，天空粉、橙、金。"
+   "zh": "最美的时刻是夕阳落在山上，天空粉、橙、金。",
+   "en": "The most beautiful moment was when the sun went down over the mountains and the whole sky turned pink, orange and gold."
   },
   {
    "prompt_sv": "Resan lärde mig att man inte behöver åka långt bort för att upptäcka nya platser och möta intressanta människor.",
    "model_sv": "Resan lärde mig att man inte behöver åka långt bort för att upptäcka nya platser och möta intressanta människor.",
-   "zh": "旅行让我明白，不必远行也能发现新地方、遇见有趣的人。"
+   "zh": "旅行让我明白，不必远行也能发现新地方、遇见有趣的人。",
+   "en": "The trip taught me that you don't have to go far to discover new places and meet interesting people."
   },
   {
    "prompt_sv": "Dessutom fick jag öva min svenska varje dag, eftersom vi pratade med personal, resenärer och nya bekanta överallt.",
    "model_sv": "Dessutom fick jag öva min svenska varje dag, eftersom vi pratade med personal, resenärer och nya bekanta överallt.",
-   "zh": "而且我每天练瑞典语，和工作人员、旅客、新朋友交谈。"
+   "zh": "而且我每天练瑞典语，和工作人员、旅客、新朋友交谈。",
+   "en": "In addition, I got to practice my Swedish every day, because we talked to staff, travelers and new acquaintances everywhere."
   },
   {
    "prompt_sv": "Om jag får chansen igen vill jag göra samma resa på vintern och se landskapet täckt av vit snö.",
    "model_sv": "Om jag får chansen igen vill jag göra samma resa på vintern och se landskapet täckt av vit snö.",
-   "zh": "如果有机会，我想冬天再走一遍，看白雪覆盖的景色。"
+   "zh": "如果有机会，我想冬天再走一遍，看白雪覆盖的景色。",
+   "en": "If I get the chance again, I want to do the same trip in winter and see the landscape covered in white snow."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "För två år sedan reste jag med tåg genom landet tillsammans med Alex, och resan blev ett minne för livet.",
    "zh": "两年前我和 Alex 坐火车穿越全国，成了终生回忆。",
-   "end": 21.76
+   "end": 21.76,
+   "en": "Two years ago, I traveled by train across the country with Alex, and the trip became a memory of a lifetime."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi började tidigt på morgonen med kaffe, kartor och en ryggsäck full av smörgåsar, frukt och varma kläder.",
    "zh": "我们清晨出发，带咖啡、地图和装满食物衣物的背包。",
-   "end": 47.47
+   "end": 47.47,
+   "en": "We started early in the morning with coffee, maps and a backpack full of sandwiches, fruit and warm clothes."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Genom fönstret såg vi sjöar, röda stugor och ändlösa skogar som sakta förändrades när vi kom längre norrut.",
    "zh": "透过车窗我们看到湖、红木屋和无尽森林，越往北越不同。",
-   "end": 73.7
+   "end": 73.7,
+   "en": "Through the window we saw lakes, red cottages and endless forests that slowly changed as we got further north."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "I en liten stad stannade vi över natten och åt middag på ett enkelt värdshus nära den gamla stationen.",
    "zh": "我们在小城过夜，在老车站旁的简朴旅店吃晚饭。",
-   "end": 96.1
+   "end": 96.1,
+   "en": "In a small town we stopped overnight and had dinner at a simple inn near the old station."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Där träffade vi en äldre kvinna som berättade historier om järnvägen och om människor som hade rest förr.",
    "zh": "在那里一位老妇人讲了铁路和从前旅客的故事。",
-   "end": 118.55
+   "end": 118.55,
+   "en": "There we met an elderly woman who told us stories about the railway and about people who had traveled in the past."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Nästa dag regnade det kraftigt, men vi skrattade ändå när vi sprang mellan museet, torget och det lilla caféet.",
    "zh": "第二天下大雨，我们在博物馆、广场和小咖啡馆间奔跑大笑。",
-   "end": 144.0
+   "end": 144.0,
+   "en": "The next day it rained heavily, but we still laughed as we ran between the museum, the square and the little cafe."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Det finaste ögonblicket var när solen gick ner över fjällen och hela himlen blev rosa, orange och guld.",
    "zh": "最美的时刻是夕阳落在山上，天空粉、橙、金。",
-   "end": 167.85
+   "end": 167.85,
+   "en": "The most beautiful moment was when the sun went down over the mountains and the whole sky turned pink, orange and gold."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Resan lärde mig att man inte behöver åka långt bort för att upptäcka nya platser och möta intressanta människor.",
    "zh": "旅行让我明白，不必远行也能发现新地方、遇见有趣的人。",
-   "end": 190.9
+   "end": 190.9,
+   "en": "The trip taught me that you don't have to go far to discover new places and meet interesting people."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Dessutom fick jag öva min svenska varje dag, eftersom vi pratade med personal, resenärer och nya bekanta överallt.",
    "zh": "而且我每天练瑞典语，和工作人员、旅客、新朋友交谈。",
-   "end": 217.52
+   "end": 217.52,
+   "en": "In addition, I got to practice my Swedish every day, because we talked to staff, travelers and new acquaintances everywhere."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Om jag får chansen igen vill jag göra samma resa på vintern och se landskapet täckt av vit snö.",
    "zh": "如果有机会，我想冬天再走一遍，看白雪覆盖的景色。",
-   "end": 239.11
+   "end": 239.11,
+   "en": "If I get the chance again, I want to do the same trip in winter and see the landscape covered in white snow."
   }
  ]
 }

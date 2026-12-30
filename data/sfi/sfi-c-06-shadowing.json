@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Jag kommer hem klockan fem.",
    "model_sv": "Jag kommer hem klockan fem.",
-   "zh": "我五点到家。"
+   "zh": "我五点到家。",
+   "en": "I'll be home at five o'clock."
   },
   {
    "prompt_sv": "Först lagar jag middag i köket.",
    "model_sv": "Först lagar jag middag i köket.",
-   "zh": "我先在厨房做晚饭。"
+   "zh": "我先在厨房做晚饭。",
+   "en": "First I cook dinner in the kitchen."
   },
   {
    "prompt_sv": "Vi äter middag klockan sex.",
    "model_sv": "Vi äter middag klockan sex.",
-   "zh": "我们六点吃晚饭。"
+   "zh": "我们六点吃晚饭。",
+   "en": "We have dinner at six o'clock."
   },
   {
    "prompt_sv": "Efter maten diskar min man.",
    "model_sv": "Efter maten diskar min man.",
-   "zh": "饭后我丈夫洗碗。"
+   "zh": "饭后我丈夫洗碗。",
+   "en": "After dinner, my husband does the dishes."
   },
   {
    "prompt_sv": "Barnen gör läxor vid bordet.",
    "model_sv": "Barnen gör läxor vid bordet.",
-   "zh": "孩子在桌边做作业。"
+   "zh": "孩子在桌边做作业。",
+   "en": "The children do homework at the table."
   },
   {
    "prompt_sv": "Jag läser svenska i en timme.",
    "model_sv": "Jag läser svenska i en timme.",
-   "zh": "我读一小时瑞典语。"
+   "zh": "我读一小时瑞典语。",
+   "en": "I read Swedish for an hour."
   },
   {
    "prompt_sv": "Ibland tittar vi på tv tillsammans.",
    "model_sv": "Ibland tittar vi på tv tillsammans.",
-   "zh": "有时我们一起看电视。"
+   "zh": "有时我们一起看电视。",
+   "en": "Sometimes we watch TV together."
   },
   {
    "prompt_sv": "I går tittade vi på en film.",
    "model_sv": "I går tittade vi på en film.",
-   "zh": "昨天我们看了一部电影。"
+   "zh": "昨天我们看了一部电影。",
+   "en": "Yesterday we watched a movie."
   },
   {
    "prompt_sv": "Filmen var rolig och barnen skrattade.",
    "model_sv": "Filmen var rolig och barnen skrattade.",
-   "zh": "电影很有趣，孩子笑了。"
+   "zh": "电影很有趣，孩子笑了。",
+   "en": "The movie was funny and the kids laughed."
   },
   {
    "prompt_sv": "Klockan tio är det dags att sova.",
    "model_sv": "Klockan tio är det dags att sova.",
-   "zh": "十点该睡觉了。"
+   "zh": "十点该睡觉了。",
+   "en": "At ten it's time to sleep."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag kommer hem klockan fem.",
    "zh": "我五点到家。",
-   "end": 8.96
+   "end": 8.96,
+   "en": "I'll be home at five o'clock."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Först lagar jag middag i köket.",
    "zh": "我先在厨房做晚饭。",
-   "end": 20.31
+   "end": 20.31,
+   "en": "First I cook dinner in the kitchen."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi äter middag klockan sex.",
    "zh": "我们六点吃晚饭。",
-   "end": 31.51
+   "end": 31.51,
+   "en": "We have dinner at six o'clock."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Efter maten diskar min man.",
    "zh": "饭后我丈夫洗碗。",
-   "end": 42.64
+   "end": 42.64,
+   "en": "After dinner, my husband does the dishes."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnen gör läxor vid bordet.",
    "zh": "孩子在桌边做作业。",
-   "end": 53.99
+   "end": 53.99,
+   "en": "The children do homework at the table."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag läser svenska i en timme.",
    "zh": "我读一小时瑞典语。",
-   "end": 65.78
+   "end": 65.78,
+   "en": "I read Swedish for an hour."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ibland tittar vi på tv tillsammans.",
    "zh": "有时我们一起看电视。",
-   "end": 78.41
+   "end": 78.41,
+   "en": "Sometimes we watch TV together."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "I går tittade vi på en film.",
    "zh": "昨天我们看了一部电影。",
-   "end": 89.03
+   "end": 89.03,
+   "en": "Yesterday we watched a movie."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Filmen var rolig och barnen skrattade.",
    "zh": "电影很有趣，孩子笑了。",
-   "end": 101.57
+   "end": 101.57,
+   "en": "The movie was funny and the kids laughed."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Klockan tio är det dags att sova.",
    "zh": "十点该睡觉了。",
-   "end": 113.15
+   "end": 113.15,
+   "en": "At ten it's time to sleep."
   }
  ]
 }

@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hej! Min son börjar skolan i augusti.",
    "model_sv": "Hej och välkommen! Vad heter din son?",
-   "zh": "你好！我儿子8月开始上学。—欢迎！你儿子叫什么？"
+   "zh": "你好！我儿子8月开始上学。—欢迎！你儿子叫什么？",
+   "en": "Hello! My son starts school in August. — Hello and welcome! What is your son's name?"
   },
   {
    "prompt_sv": "Han heter Omar och är sex år.",
    "model_sv": "Bra. Omar ska gå i förskoleklass.",
-   "zh": "他叫Omar，6岁。—好，Omar要上学前班。"
+   "zh": "他叫Omar，6岁。—好，Omar要上学前班。",
+   "en": "His name is Omar and he is six years old. — Good. Omar will go to preschool class."
   },
   {
    "prompt_sv": "När börjar skolan på morgonen?",
    "model_sv": "Skolan börjar klockan åtta.",
-   "zh": "学校早上几点开始？—学校8点开始。"
+   "zh": "学校早上几点开始？—学校8点开始。",
+   "en": "When does school start in the morning? — School starts at eight o'clock."
   },
   {
    "prompt_sv": "Får barnen lunch i skolan?",
    "model_sv": "Ja, barnen får lunch gratis i skolan.",
-   "zh": "孩子在学校有午餐吗？—有，孩子在学校免费吃午餐。"
+   "zh": "孩子在学校有午餐吗？—有，孩子在学校免费吃午餐。",
+   "en": "Do the children get lunch at school? — Yes, the children get free lunch at school."
   },
   {
    "prompt_sv": "Vad ska Omar ta med sig?",
    "model_sv": "Han ska ta med en väska och inneskor.",
-   "zh": "Omar要带什么？—他要带书包和室内鞋。"
+   "zh": "Omar要带什么？—他要带书包和室内鞋。",
+   "en": "What will Omar bring? — He must bring a bag and indoor shoes."
   },
   {
    "prompt_sv": "När är föräldramötet?",
    "model_sv": "Föräldramötet är nästa vecka på tisdag kväll.",
-   "zh": "家长会什么时候？—下周二晚上。"
+   "zh": "家长会什么时候？—下周二晚上。",
+   "en": "When is the parent meeting? — The parent meeting is next week on Tuesday evening."
   },
   {
    "prompt_sv": "Min son är sjuk i dag.",
    "model_sv": "Tack för att du ringer. Anmäl frånvaro i appen också.",
-   "zh": "我儿子今天生病。—谢谢你打电话，也在应用里请假。"
+   "zh": "我儿子今天生病。—谢谢你打电话，也在应用里请假。",
+   "en": "My son is sick today. — Thank you for calling. Report absence in the app as well."
   },
   {
    "prompt_sv": "Kan Omar få hjälp med svenska?",
    "model_sv": "Ja, skolan har lärare som hjälper honom.",
-   "zh": "Omar能得到瑞典语帮助吗？—能，学校有老师帮他。"
+   "zh": "Omar能得到瑞典语帮助吗？—能，学校有老师帮他。",
+   "en": "Can Omar get help with Swedish? — Yes, the school has teachers to help him."
   },
   {
    "prompt_sv": "Var kan jag läsa information från skolan?",
    "model_sv": "Informationen finns i skolans app och på webbplatsen.",
-   "zh": "我在哪里看学校的信息？—信息在学校应用和网站上。"
+   "zh": "我在哪里看学校的信息？—信息在学校应用和网站上。",
+   "en": "Where can I read information from the school? — The information is available in the school's app and on the website."
   },
   {
    "prompt_sv": "Tack så mycket!",
    "model_sv": "Varsågod. Vi ses på föräldramötet!",
-   "zh": "非常感谢！—不客气，家长会见！"
+   "zh": "非常感谢！—不客气，家长会见！",
+   "en": "Thank you very much! — Go ahead. See you at the parents' meeting!"
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Hej och välkommen! Vad heter din son?",
    "zh": "你好！我儿子8月开始上学。—欢迎！你儿子叫什么？",
-   "end": 18.24
+   "end": 18.24,
+   "en": "Hello! My son starts school in August. — Hello and welcome! What is your son's name?"
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Bra. Omar ska gå i förskoleklass.",
    "zh": "他叫Omar，6岁。—好，Omar要上学前班。",
-   "end": 33.17
+   "end": 33.17,
+   "en": "His name is Omar and he is six years old. — Good. Omar will go to preschool class."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Skolan börjar klockan åtta.",
    "zh": "学校早上几点开始？—学校8点开始。",
-   "end": 46.41
+   "end": 46.41,
+   "en": "When does school start in the morning? — School starts at eight o'clock."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, barnen får lunch gratis i skolan.",
    "zh": "孩子在学校有午餐吗？—有，孩子在学校免费吃午餐。",
-   "end": 60.33
+   "end": 60.33,
+   "en": "Do the children get lunch at school? — Yes, the children get free lunch at school."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Han ska ta med en väska och inneskor.",
    "zh": "Omar要带什么？—他要带书包和室内鞋。",
-   "end": 72.52
+   "end": 72.52,
+   "en": "What will Omar bring? — He must bring a bag and indoor shoes."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Föräldramötet är nästa vecka på tisdag kväll.",
    "zh": "家长会什么时候？—下周二晚上。",
-   "end": 86.69
+   "end": 86.69,
+   "en": "When is the parent meeting? — The parent meeting is next week on Tuesday evening."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Tack för att du ringer. Anmäl frånvaro i appen också.",
    "zh": "我儿子今天生病。—谢谢你打电话，也在应用里请假。",
-   "end": 101.78
+   "end": 101.78,
+   "en": "My son is sick today. — Thank you for calling. Report absence in the app as well."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, skolan har lärare som hjälper honom.",
    "zh": "Omar能得到瑞典语帮助吗？—能，学校有老师帮他。",
-   "end": 115.5
+   "end": 115.5,
+   "en": "Can Omar get help with Swedish? — Yes, the school has teachers to help him."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Informationen finns i skolans app och på webbplatsen.",
    "zh": "我在哪里看学校的信息？—信息在学校应用和网站上。",
-   "end": 131.84
+   "end": 131.84,
+   "en": "Where can I read information from the school? — The information is available in the school's app and on the website."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Varsågod. Vi ses på föräldramötet!",
    "zh": "非常感谢！—不客气，家长会见！",
-   "end": 144.87
+   "end": 144.87,
+   "en": "Thank you very much! — Go ahead. See you at the parents' meeting!"
   }
  ]
 }

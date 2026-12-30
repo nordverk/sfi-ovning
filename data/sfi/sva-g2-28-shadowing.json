@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Slutligen vill jag säga att musik från olika länder påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
    "model_sv": "Slutligen vill jag säga att musik från olika länder påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
-   "zh": "今天我将介绍各国音乐，并说明它为何对我和许多人重要。"
+   "zh": "今天我将介绍各国音乐，并说明它为何对我和许多人重要。",
+   "en": "Finally, I want to say that music from different countries reminds us that the future is built by many small actions that people do together every day."
   },
   {
    "prompt_sv": "Alex brukar säga att mattraditioner vid högtider börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
    "model_sv": "Alex brukar säga att mattraditioner vid högtider börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
-   "zh": "想到节日饮食传统时，我意识到日常小改变对未来和社区意义重大。"
+   "zh": "想到节日饮食传统时，我意识到日常小改变对未来和社区意义重大。",
+   "en": "Alex often says that holiday food traditions start with a single step, and I agree that the beginning is often the most important."
   },
   {
    "prompt_sv": "Sam och Sara diskuterade berättelser från äldre generationer under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
    "model_sv": "Sam och Sara diskuterade berättelser från äldre generationer under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
-   "zh": "首先我用简单例子描述老一辈故事，让听众能跟上演讲。"
+   "zh": "首先我用简单例子描述老一辈故事，让听众能跟上演讲。",
+   "en": "Sam and Sara discussed stories from older generations during a walk, and their conversation showed how different experiences can enrich the same topic for everyone."
   },
   {
    "prompt_sv": "När solen går ner över staden tänker jag på teater för barn och vuxna och på alla människor som arbetar för en bättre morgondag tillsammans.",
    "model_sv": "När solen går ner över staden tänker jag på teater för barn och vuxna och på alla människor som arbetar för en bättre morgondag tillsammans.",
-   "zh": "我选择儿童成人戏剧的重要原因是它影响我们的选择、习惯和关系。"
+   "zh": "我选择儿童成人戏剧的重要原因是它影响我们的选择、习惯和关系。",
+   "en": "When the sun sets over the city, I think of theater for children and adults and of all the people working for a better tomorrow together."
   },
   {
    "prompt_sv": "I skolan, på arbetet och hemma möter vi bibliotek som mötesplats i situationer som kräver både kunskap och förståelse för andra människors behov.",
    "model_sv": "I skolan, på arbetet och hemma möter vi bibliotek som mötesplats i situationer som kräver både kunskap och förståelse för andra människors behov.",
-   "zh": "仔细看图书馆相聚地，会看到需要知识、耐心与合作的机会和挑战。"
+   "zh": "仔细看图书馆相聚地，会看到需要知识、耐心与合作的机会和挑战。",
+   "en": "At school, at work and at home, we encounter libraries as a meeting place in situations that require both knowledge and understanding of other people's needs."
   },
   {
    "prompt_sv": "Det mest intressanta med dans och gemenskap är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
    "model_sv": "Det mest intressanta med dans och gemenskap är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
-   "zh": "日常生活中我多方面感受到舞蹈社区，尤其与不同背景的人相遇时。"
+   "zh": "日常生活中我多方面感受到舞蹈社区，尤其与不同背景的人相遇时。",
+   "en": "Perhaps the most interesting thing about dance and community is that the subject unites the personal with the common in a clear and human way."
   },
   {
    "prompt_sv": "Om jag fick önska en förändring kring konst på gatorna skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
    "model_sv": "Om jag fick önska en förändring kring konst på gatorna skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
-   "zh": "此外街道艺术能教会我们责任，因为决定常影响他人。"
+   "zh": "此外街道艺术能教会我们责任，因为决定常影响他人。",
+   "en": "If I had to wish for a change regarding street art, I would choose more time for conversation, learning and meetings between different generations."
   },
   {
    "prompt_sv": "Varje generation möter språk och identitet på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
    "model_sv": "Varje generation möter språk och identitet på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
-   "zh": "一个普通日子的例子说明语言身份的重要性，小选择带来大不同。"
+   "zh": "一个普通日子的例子说明语言身份的重要性，小选择带来大不同。",
+   "en": "Each generation encounters language and identity in its own way, but the need for security, respect and faith in the future remains the same throughout our lives."
   },
   {
    "prompt_sv": "Genom berättelser om festivaler i staden kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
    "model_sv": "Genom berättelser om festivaler i staden kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
-   "zh": "同时要记住城市节庆各地不同，受地点、文化和条件影响。"
+   "zh": "同时要记住城市节庆各地不同，受地点、文化和条件影响。",
+   "en": "Through stories about festivals in the city, we can understand society better and at the same time see our own role in the larger whole around us."
   },
   {
    "prompt_sv": "Därför avslutar jag med en fråga om böcker som öppnar världar som jag hoppas att ni tar med er hem och diskuterar med andra.",
    "model_sv": "Därför avslutar jag med en fråga om böcker som öppnar världar som jag hoppas att ni tar med er hem och diskuterar med andra.",
-   "zh": "因此在决定对打开世界书籍的看法前，应倾听不同声音。"
+   "zh": "因此在决定对打开世界书籍的看法前，应倾听不同声音。",
+   "en": "Therefore, I conclude with a question about books that open worlds that I hope you will take home and discuss with others."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Slutligen vill jag säga att musik från olika länder påminner oss om att framtiden byggs av många små handlingar som människor gör tillsammans varje dag.",
    "zh": "今天我将介绍各国音乐，并说明它为何对我和许多人重要。",
-   "end": 28.94
+   "end": 28.94,
+   "en": "Finally, I want to say that music from different countries reminds us that the future is built by many small actions that people do together every day."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Alex brukar säga att mattraditioner vid högtider börjar med ett enda steg, och jag håller med om att början ofta är viktigast.",
    "zh": "想到节日饮食传统时，我意识到日常小改变对未来和社区意义重大。",
-   "end": 54.83
+   "end": 54.83,
+   "en": "Alex often says that holiday food traditions start with a single step, and I agree that the beginning is often the most important."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Sam och Sara diskuterade berättelser från äldre generationer under en promenad, och deras samtal visade hur olika erfarenheter kan berika samma ämne för alla.",
    "zh": "首先我用简单例子描述老一辈故事，让听众能跟上演讲。",
-   "end": 88.35
+   "end": 88.35,
+   "en": "Sam and Sara discussed stories from older generations during a walk, and their conversation showed how different experiences can enrich the same topic for everyone."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "När solen går ner över staden tänker jag på teater för barn och vuxna och på alla människor som arbetar för en bättre morgondag tillsammans.",
    "zh": "我选择儿童成人戏剧的重要原因是它影响我们的选择、习惯和关系。",
-   "end": 116.37
+   "end": 116.37,
+   "en": "When the sun sets over the city, I think of theater for children and adults and of all the people working for a better tomorrow together."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "I skolan, på arbetet och hemma möter vi bibliotek som mötesplats i situationer som kräver både kunskap och förståelse för andra människors behov.",
    "zh": "仔细看图书馆相聚地，会看到需要知识、耐心与合作的机会和挑战。",
-   "end": 148.99
+   "end": 148.99,
+   "en": "At school, at work and at home, we encounter libraries as a meeting place in situations that require both knowledge and understanding of other people's needs."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Det mest intressanta med dans och gemenskap är kanske att ämnet förenar det personliga med det gemensamma på ett tydligt och mänskligt sätt.",
    "zh": "日常生活中我多方面感受到舞蹈社区，尤其与不同背景的人相遇时。",
-   "end": 176.81
+   "end": 176.81,
+   "en": "Perhaps the most interesting thing about dance and community is that the subject unites the personal with the common in a clear and human way."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Om jag fick önska en förändring kring konst på gatorna skulle jag välja mer tid för samtal, lärande och möten mellan olika generationer.",
    "zh": "此外街道艺术能教会我们责任，因为决定常影响他人。",
-   "end": 205.48
+   "end": 205.48,
+   "en": "If I had to wish for a change regarding street art, I would choose more time for conversation, learning and meetings between different generations."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Varje generation möter språk och identitet på sitt sätt, men behovet av trygghet, respekt och framtidstro förblir detsamma genom hela livet för oss.",
    "zh": "一个普通日子的例子说明语言身份的重要性，小选择带来大不同。",
-   "end": 238.26
+   "end": 238.26,
+   "en": "Each generation encounters language and identity in its own way, but the need for security, respect and faith in the future remains the same throughout our lives."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Genom berättelser om festivaler i staden kan vi förstå samhället bättre och samtidigt se vår egen roll i den större helheten omkring oss.",
    "zh": "同时要记住城市节庆各地不同，受地点、文化和条件影响。",
-   "end": 267.13
+   "end": 267.13,
+   "en": "Through stories about festivals in the city, we can understand society better and at the same time see our own role in the larger whole around us."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Därför avslutar jag med en fråga om böcker som öppnar världar som jag hoppas att ni tar med er hem och diskuterar med andra.",
    "zh": "因此在决定对打开世界书籍的看法前，应倾听不同声音。",
-   "end": 291.78
+   "end": 291.78,
+   "en": "Therefore, I conclude with a question about books that open worlds that I hope you will take home and discuss with others."
   }
  ]
 }

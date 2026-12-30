@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":33.6,"end":43.76,"orig_text":"Fatima kom till Sverige för fem år sedan. Först studerade hon svenska, sedan gick hon en vårdutbildning. I dag arbetar hon på ett äldreboende och drömmer om att bli sjuksköterska.","answer_text":"Fatima kom för fem år sedan, studerade svenska och vård. Nu arbetar hon på äldreboende och vill bli sjuksköterska.","zh":"法蒂玛五年前来瑞典，学瑞典语和护理，现养老院工作，想当护士。","speaker":"prompt","direction":"sv->sv"},{"start":45.26,"answer_start":78.12,"end":88.0,"orig_text":"Johan tröttnade på sitt kontorsjobb och utbildade sig till elektriker. Utbildningen tog ett och ett halvt år. Nu trivs han med att arbeta praktiskt och träffa kunder.","answer_text":"Johan lämnade kontorsjobbet och blev elektriker efter ett och ett halvt års utbildning. Han trivs med praktiskt arbete.","zh":"约翰厌倦办公室工作，学一年半成电工，喜欢动手和见客户。","speaker":"prompt","direction":"sv->sv"},{"start":89.5,"answer_start":122.36,"end":130.67,"orig_text":"Sara öppnade ett litet bageri tillsammans med sin syster. I början var det svårt att få kunder. Efter ett år blev bageriet känt för sina kanelbullar.","answer_text":"Sara och systern öppnade ett bageri. Efter ett svårt första år blev det känt för kanelbullar.","zh":"萨拉与姐姐开面包房，第一年难，后因肉桂卷出名。","speaker":"prompt","direction":"sv->sv"},{"start":132.17,"answer_start":164.43,"end":173.91,"orig_text":"Ahmed kör buss i staden sedan tre år. Han tycker om att träffa passagerare men ogillar tidiga morgonpass. På fritiden spelar han fotboll med vänner.","answer_text":"Ahmed har kört buss i tre år. Han gillar passagerarna men inte tidiga pass, och spelar fotboll på fritiden.","zh":"艾哈迈德开公交三年，喜欢乘客不喜欢早班，业余踢足球。","speaker":"prompt","direction":"sv->sv"},{"start":175.41,"answer_start":208.44,"end":216.12,"orig_text":"Lena arbetade som lärare i sitt hemland men fick börja om i Sverige. Hon kompletterade sin utbildning och fick lärarlegitimation. Nu undervisar hon i matematik.","answer_text":"Lena var lärare i hemlandet, kompletterade utbildningen i Sverige och undervisar nu i matematik.","zh":"莱娜原是教师，在瑞典补学分获教师资格，现教数学。","speaker":"prompt","direction":"sv->sv"},{"start":217.62,"answer_start":247.79,"end":257.22,"orig_text":"Per gick i pension förra året efter fyrtio år som snickare. Han saknar kollegorna men njuter av att ha tid för trädgården och barnbarnen.","answer_text":"Per gick i pension efter fyrtio år som snickare. Han saknar kollegorna men njuter av trädgården och barnbarnen.","zh":"佩尔做木匠40年退休，想念同事，享受花园和孙辈。","speaker":"prompt","direction":"sv->sv"},{"start":258.72,"answer_start":290.93,"end":298.2,"orig_text":"Maja fick praktik på ett lager genom Arbetsförmedlingen. Hon visade att hon var snabb och noggrann. Efter tre månader erbjöds hon en fast anställning.","answer_text":"Maja fick praktik på ett lager och efter tre månader fast anställning eftersom hon var snabb och noggrann.","zh":"玛雅经就业局在仓库实习，因快而细心三月后转正。","speaker":"prompt","direction":"sv->sv"},{"start":299.7,"answer_start":330.26,"end":337.1,"orig_text":"Omar studerar till undersköterska på kvällarna och arbetar i en butik på dagarna. Det är tufft men han vet att utbildningen ger fler möjligheter.","answer_text":"Omar arbetar i butik på dagen och studerar till undersköterska på kvällen för fler möjligheter.","zh":"奥马尔白天商店工作晚上学护理助理，辛苦但机会更多。","speaker":"prompt","direction":"sv->sv"},{"start":338.6,"answer_start":370.76,"end":379.86,"orig_text":"Elin bytte från heltid till deltid när hon fick barn. Hon arbetar tre dagar i veckan. Familjen har mindre pengar men mer tid tillsammans.","answer_text":"Elin arbetar deltid tre dagar i veckan sedan hon fick barn. Familjen har mindre pengar men mer tid.","zh":"艾琳有孩子后兼职每周三天，钱少些但陪伴更多。","speaker":"prompt","direction":"sv->sv"},{"start":381.36,"answer_start":413.07,"end":420.27,"orig_text":"Viktor startade eget företag som målare. Han annonserade på sociala medier och fick snart många uppdrag. Nu har han anställt en person till.","answer_text":"Viktor startade målarfirma, fick många uppdrag via sociala medier och har nu anställt en person.","zh":"维克多开油漆公司，社交媒体获多单，现雇了一人。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-98-retelling",
+ "episode": 98,
+ "mode": "retelling",
+ "title_zh": "综合复习·工作：职业故事复述",
+ "title_sv": "Arbete: berättelser om yrken",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-98-retelling.mp3",
+ "duration": 422.23,
+ "turns": [
+  {
+   "prompt_sv": "Fatima kom till Sverige för fem år sedan. Först studerade hon svenska, sedan gick hon en vårdutbildning. I dag arbetar hon på ett äldreboende och drömmer om att bli sjuksköterska.",
+   "model_sv": "Fatima kom för fem år sedan, studerade svenska och vård. Nu arbetar hon på äldreboende och vill bli sjuksköterska.",
+   "zh": "法蒂玛五年前来瑞典，学瑞典语和护理，现养老院工作，想当护士。",
+   "en": "Fatima came to Sweden five years ago. First she studied Swedish, then she went on a nursing course. Today, she works in a nursing home and dreams of becoming a nurse."
+  },
+  {
+   "prompt_sv": "Johan tröttnade på sitt kontorsjobb och utbildade sig till elektriker. Utbildningen tog ett och ett halvt år. Nu trivs han med att arbeta praktiskt och träffa kunder.",
+   "model_sv": "Johan lämnade kontorsjobbet och blev elektriker efter ett och ett halvt års utbildning. Han trivs med praktiskt arbete.",
+   "zh": "约翰厌倦办公室工作，学一年半成电工，喜欢动手和见客户。",
+   "en": "Johan got tired of his office job and trained as an electrician. The training took a year and a half. Now he enjoys working practically and meeting customers."
+  },
+  {
+   "prompt_sv": "Sara öppnade ett litet bageri tillsammans med sin syster. I början var det svårt att få kunder. Efter ett år blev bageriet känt för sina kanelbullar.",
+   "model_sv": "Sara och systern öppnade ett bageri. Efter ett svårt första år blev det känt för kanelbullar.",
+   "zh": "萨拉与姐姐开面包房，第一年难，后因肉桂卷出名。",
+   "en": "Sara opened a small bakery together with her sister. In the beginning it was difficult to get customers. After a year, the bakery became known for its cinnamon buns."
+  },
+  {
+   "prompt_sv": "Ahmed kör buss i staden sedan tre år. Han tycker om att träffa passagerare men ogillar tidiga morgonpass. På fritiden spelar han fotboll med vänner.",
+   "model_sv": "Ahmed har kört buss i tre år. Han gillar passagerarna men inte tidiga pass, och spelar fotboll på fritiden.",
+   "zh": "艾哈迈德开公交三年，喜欢乘客不喜欢早班，业余踢足球。",
+   "en": "Ahmed has been driving a bus in the city for three years. He enjoys meeting passengers but dislikes early morning shifts. In his spare time, he plays football with friends."
+  },
+  {
+   "prompt_sv": "Lena arbetade som lärare i sitt hemland men fick börja om i Sverige. Hon kompletterade sin utbildning och fick lärarlegitimation. Nu undervisar hon i matematik.",
+   "model_sv": "Lena var lärare i hemlandet, kompletterade utbildningen i Sverige och undervisar nu i matematik.",
+   "zh": "莱娜原是教师，在瑞典补学分获教师资格，现教数学。",
+   "en": "Lena worked as a teacher in her home country but had to start over in Sweden. She completed her education and received a teaching certificate. Now she teaches mathematics."
+  },
+  {
+   "prompt_sv": "Per gick i pension förra året efter fyrtio år som snickare. Han saknar kollegorna men njuter av att ha tid för trädgården och barnbarnen.",
+   "model_sv": "Per gick i pension efter fyrtio år som snickare. Han saknar kollegorna men njuter av trädgården och barnbarnen.",
+   "zh": "佩尔做木匠40年退休，想念同事，享受花园和孙辈。",
+   "en": "Per retired last year after forty years as a carpenter. He misses his colleagues but enjoys having time for the garden and grandchildren."
+  },
+  {
+   "prompt_sv": "Maja fick praktik på ett lager genom Arbetsförmedlingen. Hon visade att hon var snabb och noggrann. Efter tre månader erbjöds hon en fast anställning.",
+   "model_sv": "Maja fick praktik på ett lager och efter tre månader fast anställning eftersom hon var snabb och noggrann.",
+   "zh": "玛雅经就业局在仓库实习，因快而细心三月后转正。",
+   "en": "Maja got an internship in a warehouse through the Employment Agency. She showed that she was fast and accurate. After three months, she was offered permanent employment."
+  },
+  {
+   "prompt_sv": "Omar studerar till undersköterska på kvällarna och arbetar i en butik på dagarna. Det är tufft men han vet att utbildningen ger fler möjligheter.",
+   "model_sv": "Omar arbetar i butik på dagen och studerar till undersköterska på kvällen för fler möjligheter.",
+   "zh": "奥马尔白天商店工作晚上学护理助理，辛苦但机会更多。",
+   "en": "Omar studies to become a nurse in the evenings and works in a shop during the day. It is tough, but he knows that the education offers more opportunities."
+  },
+  {
+   "prompt_sv": "Elin bytte från heltid till deltid när hon fick barn. Hon arbetar tre dagar i veckan. Familjen har mindre pengar men mer tid tillsammans.",
+   "model_sv": "Elin arbetar deltid tre dagar i veckan sedan hon fick barn. Familjen har mindre pengar men mer tid.",
+   "zh": "艾琳有孩子后兼职每周三天，钱少些但陪伴更多。",
+   "en": "Elin switched from full-time to part-time when she had children. She works three days a week. The family has less money but more time together."
+  },
+  {
+   "prompt_sv": "Viktor startade eget företag som målare. Han annonserade på sociala medier och fick snart många uppdrag. Nu har han anställt en person till.",
+   "model_sv": "Viktor startade målarfirma, fick många uppdrag via sociala medier och har nu anställt en person.",
+   "zh": "维克多开油漆公司，社交媒体获多单，现雇了一人。",
+   "en": "Viktor started his own company as a painter. He advertised on social media and soon received many assignments. Now he has hired another person."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Fatima kom till Sverige för fem år sedan. Först studerade hon svenska, sedan gick hon en vårdutbildning. I dag arbetar hon på ett äldreboende och drömmer om att bli sjuksköterska.",
+   "answer_start": 33.6,
+   "answer_lang": "sv",
+   "answer_text": "Fatima kom för fem år sedan, studerade svenska och vård. Nu arbetar hon på äldreboende och vill bli sjuksköterska.",
+   "zh": "法蒂玛五年前来瑞典，学瑞典语和护理，现养老院工作，想当护士。",
+   "end": 43.76,
+   "en": "Fatima came to Sweden five years ago. First she studied Swedish, then she went on a nursing course. Today, she works in a nursing home and dreams of becoming a nurse."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.26,
+   "orig_lang": "sv",
+   "orig_text": "Johan tröttnade på sitt kontorsjobb och utbildade sig till elektriker. Utbildningen tog ett och ett halvt år. Nu trivs han med att arbeta praktiskt och träffa kunder.",
+   "answer_start": 78.12,
+   "answer_lang": "sv",
+   "answer_text": "Johan lämnade kontorsjobbet och blev elektriker efter ett och ett halvt års utbildning. Han trivs med praktiskt arbete.",
+   "zh": "约翰厌倦办公室工作，学一年半成电工，喜欢动手和见客户。",
+   "end": 88.0,
+   "en": "Johan got tired of his office job and trained as an electrician. The training took a year and a half. Now he enjoys working practically and meeting customers."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 89.5,
+   "orig_lang": "sv",
+   "orig_text": "Sara öppnade ett litet bageri tillsammans med sin syster. I början var det svårt att få kunder. Efter ett år blev bageriet känt för sina kanelbullar.",
+   "answer_start": 122.36,
+   "answer_lang": "sv",
+   "answer_text": "Sara och systern öppnade ett bageri. Efter ett svårt första år blev det känt för kanelbullar.",
+   "zh": "萨拉与姐姐开面包房，第一年难，后因肉桂卷出名。",
+   "end": 130.67,
+   "en": "Sara opened a small bakery together with her sister. In the beginning it was difficult to get customers. After a year, the bakery became known for its cinnamon buns."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.17,
+   "orig_lang": "sv",
+   "orig_text": "Ahmed kör buss i staden sedan tre år. Han tycker om att träffa passagerare men ogillar tidiga morgonpass. På fritiden spelar han fotboll med vänner.",
+   "answer_start": 164.43,
+   "answer_lang": "sv",
+   "answer_text": "Ahmed har kört buss i tre år. Han gillar passagerarna men inte tidiga pass, och spelar fotboll på fritiden.",
+   "zh": "艾哈迈德开公交三年，喜欢乘客不喜欢早班，业余踢足球。",
+   "end": 173.91,
+   "en": "Ahmed has been driving a bus in the city for three years. He enjoys meeting passengers but dislikes early morning shifts. In his spare time, he plays football with friends."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 175.41,
+   "orig_lang": "sv",
+   "orig_text": "Lena arbetade som lärare i sitt hemland men fick börja om i Sverige. Hon kompletterade sin utbildning och fick lärarlegitimation. Nu undervisar hon i matematik.",
+   "answer_start": 208.44,
+   "answer_lang": "sv",
+   "answer_text": "Lena var lärare i hemlandet, kompletterade utbildningen i Sverige och undervisar nu i matematik.",
+   "zh": "莱娜原是教师，在瑞典补学分获教师资格，现教数学。",
+   "end": 216.12,
+   "en": "Lena worked as a teacher in her home country but had to start over in Sweden. She completed her education and received a teaching certificate. Now she teaches mathematics."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 217.62,
+   "orig_lang": "sv",
+   "orig_text": "Per gick i pension förra året efter fyrtio år som snickare. Han saknar kollegorna men njuter av att ha tid för trädgården och barnbarnen.",
+   "answer_start": 247.79,
+   "answer_lang": "sv",
+   "answer_text": "Per gick i pension efter fyrtio år som snickare. Han saknar kollegorna men njuter av trädgården och barnbarnen.",
+   "zh": "佩尔做木匠40年退休，想念同事，享受花园和孙辈。",
+   "end": 257.22,
+   "en": "Per retired last year after forty years as a carpenter. He misses his colleagues but enjoys having time for the garden and grandchildren."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 258.72,
+   "orig_lang": "sv",
+   "orig_text": "Maja fick praktik på ett lager genom Arbetsförmedlingen. Hon visade att hon var snabb och noggrann. Efter tre månader erbjöds hon en fast anställning.",
+   "answer_start": 290.93,
+   "answer_lang": "sv",
+   "answer_text": "Maja fick praktik på ett lager och efter tre månader fast anställning eftersom hon var snabb och noggrann.",
+   "zh": "玛雅经就业局在仓库实习，因快而细心三月后转正。",
+   "end": 298.2,
+   "en": "Maja got an internship in a warehouse through the Employment Agency. She showed that she was fast and accurate. After three months, she was offered permanent employment."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 299.7,
+   "orig_lang": "sv",
+   "orig_text": "Omar studerar till undersköterska på kvällarna och arbetar i en butik på dagarna. Det är tufft men han vet att utbildningen ger fler möjligheter.",
+   "answer_start": 330.26,
+   "answer_lang": "sv",
+   "answer_text": "Omar arbetar i butik på dagen och studerar till undersköterska på kvällen för fler möjligheter.",
+   "zh": "奥马尔白天商店工作晚上学护理助理，辛苦但机会更多。",
+   "end": 337.1,
+   "en": "Omar studies to become a nurse in the evenings and works in a shop during the day. It is tough, but he knows that the education offers more opportunities."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 338.6,
+   "orig_lang": "sv",
+   "orig_text": "Elin bytte från heltid till deltid när hon fick barn. Hon arbetar tre dagar i veckan. Familjen har mindre pengar men mer tid tillsammans.",
+   "answer_start": 370.76,
+   "answer_lang": "sv",
+   "answer_text": "Elin arbetar deltid tre dagar i veckan sedan hon fick barn. Familjen har mindre pengar men mer tid.",
+   "zh": "艾琳有孩子后兼职每周三天，钱少些但陪伴更多。",
+   "end": 379.86,
+   "en": "Elin switched from full-time to part-time when she had children. She works three days a week. The family has less money but more time together."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 381.36,
+   "orig_lang": "sv",
+   "orig_text": "Viktor startade eget företag som målare. Han annonserade på sociala medier och fick snart många uppdrag. Nu har han anställt en person till.",
+   "answer_start": 413.07,
+   "answer_lang": "sv",
+   "answer_text": "Viktor startade målarfirma, fick många uppdrag via sociala medier och har nu anställt en person.",
+   "zh": "维克多开油漆公司，社交媒体获多单，现雇了一人。",
+   "end": 420.27,
+   "en": "Viktor started his own company as a painter. He advertised on social media and soon received many assignments. Now he has hired another person."
+  }
+ ]
+}

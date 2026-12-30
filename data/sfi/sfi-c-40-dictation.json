@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Din tid hos läkaren är på torsdag klockan nio.",
    "model_sv": "Din tid hos läkaren är på torsdag klockan nio.",
-   "zh": "你的医生预约是周四九点。"
+   "zh": "你的医生预约是周四九点。",
+   "en": "Your doctor's appointment is on Thursday at nine o'clock."
   },
   {
    "prompt_sv": "Ta en tablett på morgonen och en på kvällen.",
    "model_sv": "Ta en tablett på morgonen och en på kvällen.",
-   "zh": "早上吃一片，晚上吃一片。"
+   "zh": "早上吃一片，晚上吃一片。",
+   "en": "Take one tablet in the morning and one in the evening."
   },
   {
    "prompt_sv": "Jag har ont i huvudet och i ryggen.",
    "model_sv": "Jag har ont i huvudet och i ryggen.",
-   "zh": "我头疼背也疼。"
+   "zh": "我头疼背也疼。",
+   "en": "I have a headache and a pain in my back."
   },
   {
    "prompt_sv": "Barnet har trettionio graders feber.",
    "model_sv": "Barnet har trettionio graders feber.",
-   "zh": "孩子烧到39度。"
+   "zh": "孩子烧到39度。",
+   "en": "The child has a fever of thirty-nine degrees."
   },
   {
    "prompt_sv": "Apoteket har öppet till klockan tjugo i dag.",
    "model_sv": "Apoteket har öppet till klockan tjugo i dag.",
-   "zh": "药房今天开到20点。"
+   "zh": "药房今天开到20点。",
+   "en": "The pharmacy is open until midnight today."
   },
   {
    "prompt_sv": "Ring 1177 om du mår mycket dåligt.",
    "model_sv": "Ring 1177 om du mår mycket dåligt.",
-   "zh": "如果你很不舒服，打1177。"
+   "zh": "如果你很不舒服，打1177。",
+   "en": "Call 1177 if you feel very unwell."
   },
   {
    "prompt_sv": "Besöket på vårdcentralen kostade tre hundra kronor.",
    "model_sv": "Besöket på vårdcentralen kostade tre hundra kronor.",
-   "zh": "诊所看病花了300克朗。"
+   "zh": "诊所看病花了300克朗。",
+   "en": "The visit to the health center cost three hundred kroner."
   },
   {
    "prompt_sv": "Du ska vila hemma i tre dagar.",
    "model_sv": "Du ska vila hemma i tre dagar.",
-   "zh": "你要在家休息三天。"
+   "zh": "你要在家休息三天。",
+   "en": "You will rest at home for three days."
   },
   {
    "prompt_sv": "Hostmedicinen kostar nittio kronor.",
    "model_sv": "Hostmedicinen kostar nittio kronor.",
-   "zh": "止咳药90克朗。"
+   "zh": "止咳药90克朗。",
+   "en": "The cough medicine costs ninety kroner."
   },
   {
    "prompt_sv": "Vid akut sjukdom ringer man 112.",
    "model_sv": "Vid akut sjukdom ringer man 112.",
-   "zh": "急性疾病打112。"
+   "zh": "急性疾病打112。",
+   "en": "In case of acute illness, call 112."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Din tid hos läkaren är på torsdag klockan nio.",
    "zh": "你的医生预约是周四九点。",
-   "end": 14.3
+   "end": 14.3,
+   "en": "Your doctor's appointment is on Thursday at nine o'clock."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Ta en tablett på morgonen och en på kvällen.",
    "zh": "早上吃一片，晚上吃一片。",
-   "end": 28.6
+   "end": 28.6,
+   "en": "Take one tablet in the morning and one in the evening."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag har ont i huvudet och i ryggen.",
    "zh": "我头疼背也疼。",
-   "end": 41.62
+   "end": 41.62,
+   "en": "I have a headache and a pain in my back."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Barnet har trettionio graders feber.",
    "zh": "孩子烧到39度。",
-   "end": 55.62
+   "end": 55.62,
+   "en": "The child has a fever of thirty-nine degrees."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Apoteket har öppet till klockan tjugo i dag.",
    "zh": "药房今天开到20点。",
-   "end": 71.12
+   "end": 71.12,
+   "en": "The pharmacy is open until midnight today."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ring 1177 om du mår mycket dåligt.",
    "zh": "如果你很不舒服，打1177。",
-   "end": 87.23
+   "end": 87.23,
+   "en": "Call 1177 if you feel very unwell."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Besöket på vårdcentralen kostade tre hundra kronor.",
    "zh": "诊所看病花了300克朗。",
-   "end": 104.55
+   "end": 104.55,
+   "en": "The visit to the health center cost three hundred kroner."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Du ska vila hemma i tre dagar.",
    "zh": "你要在家休息三天。",
-   "end": 117.21
+   "end": 117.21,
+   "en": "You will rest at home for three days."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Hostmedicinen kostar nittio kronor.",
    "zh": "止咳药90克朗。",
-   "end": 131.37
+   "end": 131.37,
+   "en": "The cough medicine costs ninety kroner."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Vid akut sjukdom ringer man 112.",
    "zh": "急性疾病打112。",
-   "end": 146.5
+   "end": 146.5,
+   "en": "In case of acute illness, call 112."
   }
  ]
 }

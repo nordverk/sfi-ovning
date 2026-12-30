@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Vad ska du köpa i affären?",
    "model_sv": "Jag ska köpa mjölk, ägg, bröd och grönsaker.",
-   "zh": "你去商店买什么？—牛奶、鸡蛋、面包和蔬菜。"
+   "zh": "你去商店买什么？—牛奶、鸡蛋、面包和蔬菜。",
+   "en": "What are you going to buy in the store? — I will buy milk, eggs, bread and vegetables."
   },
   {
    "prompt_sv": "Hur mycket kostar osten?",
    "model_sv": "Osten kostar sextio kronor. Den är på extrapris i dag.",
-   "zh": "奶酪多少钱？—60克朗，今天特价。"
+   "zh": "奶酪多少钱？—60克朗，今天特价。",
+   "en": "How much does the cheese cost? — The cheese costs sixty kroner. It is on extra price today."
   },
   {
    "prompt_sv": "Var finns riset?",
    "model_sv": "Riset finns på hyllan bredvid pastan.",
-   "zh": "米在哪里？—意面旁边的货架上。"
+   "zh": "米在哪里？—意面旁边的货架上。",
+   "en": "Where is the rice? — The rice is on the shelf next to the pasta."
   },
   {
    "prompt_sv": "Betalar du med kort eller kontant?",
    "model_sv": "Jag betalar med kort. Det går snabbt.",
-   "zh": "你刷卡还是现金？—刷卡，很快。"
+   "zh": "你刷卡还是现金？—刷卡，很快。",
+   "en": "Do you pay by card or cash? — I pay by card. It goes fast."
   },
   {
    "prompt_sv": "Vad lagar du till middag?",
    "model_sv": "Jag lagar kyckling med ris och sallad.",
-   "zh": "你晚餐做什么？—鸡肉配米饭沙拉。"
+   "zh": "你晚餐做什么？—鸡肉配米饭沙拉。",
+   "en": "What are you cooking for dinner? — I cook chicken with rice and salad."
   },
   {
    "prompt_sv": "Äter du frukost varje dag?",
    "model_sv": "Ja, jag äter yoghurt och en smörgås på morgonen.",
-   "zh": "你每天吃早餐吗？—吃，早上酸奶和三明治。"
+   "zh": "你每天吃早餐吗？—吃，早上酸奶和三明治。",
+   "en": "Do you eat breakfast every day? — Yes, I eat yogurt and a sandwich in the morning."
   },
   {
    "prompt_sv": "Tycker du om stark mat?",
    "model_sv": "Ja, lite stark mat är gott, men inte för starkt.",
-   "zh": "你喜欢辣食吗？—喜欢微辣，不要太辣。"
+   "zh": "你喜欢辣食吗？—喜欢微辣，不要太辣。",
+   "en": "Do you like strong food? — Yes, some strong food is good, but not too strong."
   },
   {
    "prompt_sv": "Var köper du frukt?",
    "model_sv": "Jag köper frukt på marknaden på lördagar.",
-   "zh": "你在哪里买水果？—周六在集市买。"
+   "zh": "你在哪里买水果？—周六在集市买。",
+   "en": "Where do you buy fruit? — I buy fruit at the market on Saturdays."
   },
   {
    "prompt_sv": "Behöver du en påse?",
    "model_sv": "Nej tack, jag har en egen väska med mig.",
-   "zh": "你需要袋子吗？—不用，我带了包。"
+   "zh": "你需要袋子吗？—不用，我带了包。",
+   "en": "Do you need a bag? — No thanks, I have my own bag with me."
   },
   {
    "prompt_sv": "Vad dricker barnen till maten?",
    "model_sv": "De dricker vatten eller mjölk till maten.",
-   "zh": "孩子吃饭喝什么？—水或牛奶。"
+   "zh": "孩子吃饭喝什么？—水或牛奶。",
+   "en": "What do the children drink with their meals? — They drink water or milk with their food."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ska köpa mjölk, ägg, bröd och grönsaker.",
    "zh": "你去商店买什么？—牛奶、鸡蛋、面包和蔬菜。",
-   "end": 12.77
+   "end": 12.77,
+   "en": "What are you going to buy in the store? — I will buy milk, eggs, bread and vegetables."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Osten kostar sextio kronor. Den är på extrapris i dag.",
    "zh": "奶酪多少钱？—60克朗，今天特价。",
-   "end": 28.36
+   "end": 28.36,
+   "en": "How much does the cheese cost? — The cheese costs sixty kroner. It is on extra price today."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Riset finns på hyllan bredvid pastan.",
    "zh": "米在哪里？—意面旁边的货架上。",
-   "end": 40.98
+   "end": 40.98,
+   "en": "Where is the rice? — The rice is on the shelf next to the pasta."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag betalar med kort. Det går snabbt.",
    "zh": "你刷卡还是现金？—刷卡，很快。",
-   "end": 56.46
+   "end": 56.46,
+   "en": "Do you pay by card or cash? — I pay by card. It goes fast."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag lagar kyckling med ris och sallad.",
    "zh": "你晚餐做什么？—鸡肉配米饭沙拉。",
-   "end": 69.08
+   "end": 69.08,
+   "en": "What are you cooking for dinner? — I cook chicken with rice and salad."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, jag äter yoghurt och en smörgås på morgonen.",
    "zh": "你每天吃早餐吗？—吃，早上酸奶和三明治。",
-   "end": 82.94
+   "end": 82.94,
+   "en": "Do you eat breakfast every day? — Yes, I eat yogurt and a sandwich in the morning."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, lite stark mat är gott, men inte för starkt.",
    "zh": "你喜欢辣食吗？—喜欢微辣，不要太辣。",
-   "end": 97.27
+   "end": 97.27,
+   "en": "Do you like strong food? — Yes, some strong food is good, but not too strong."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag köper frukt på marknaden på lördagar.",
    "zh": "你在哪里买水果？—周六在集市买。",
-   "end": 109.68
+   "end": 109.68,
+   "en": "Where do you buy fruit? — I buy fruit at the market on Saturdays."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej tack, jag har en egen väska med mig.",
    "zh": "你需要袋子吗？—不用，我带了包。",
-   "end": 122.33
+   "end": 122.33,
+   "en": "Do you need a bag? — No thanks, I have my own bag with me."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "De dricker vatten eller mjölk till maten.",
    "zh": "孩子吃饭喝什么？—水或牛奶。",
-   "end": 135.74
+   "end": 135.74,
+   "en": "What do the children drink with their meals? — They drink water or milk with their food."
   }
  ]
 }

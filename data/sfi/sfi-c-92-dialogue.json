@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Var ansöker man om förskoleplats?",
    "model_sv": "Man ansöker på kommunens hemsida eller på medborgarkontoret.",
-   "zh": "在哪里申请幼儿园名额？—市镇网站或公民服务处。"
+   "zh": "在哪里申请幼儿园名额？—市镇网站或公民服务处。",
+   "en": "Where do you apply for a preschool place? — You apply on the municipality's website or at the citizen's office."
   },
   {
    "prompt_sv": "Vad ska du ta med till mötet?",
    "model_sv": "Jag ska ta med legitimation och brevet från myndigheten.",
-   "zh": "开会带什么？—身份证件和机关信件。"
+   "zh": "开会带什么？—身份证件和机关信件。",
+   "en": "What should you bring to the meeting? — I will bring identification and the letter from the authority."
   },
   {
    "prompt_sv": "Hur bokar man tid hos tandläkaren?",
    "model_sv": "Man ringer kliniken eller bokar på nätet.",
-   "zh": "如何预约牙医？—打电话或网上预约。"
+   "zh": "如何预约牙医？—打电话或网上预约。",
+   "en": "How do you book an appointment with the dentist? — You call the clinic or book online."
   },
   {
    "prompt_sv": "Vad gör du om du tappar ditt kort?",
    "model_sv": "Jag ringer banken direkt och spärrar kortet.",
-   "zh": "丢卡怎么办？—立即打电话给银行挂失。"
+   "zh": "丢卡怎么办？—立即打电话给银行挂失。",
+   "en": "What do you do if you lose your card? — I call the bank immediately and block the card."
   },
   {
    "prompt_sv": "Var hämtar man ett paket?",
    "model_sv": "Man hämtar paketet på postombudet med legitimation.",
-   "zh": "在哪里取包裹？—邮政代理点凭证件取。"
+   "zh": "在哪里取包裹？—邮政代理点凭证件取。",
+   "en": "Where do you pick up a package? — You pick up the package at the post office with identification."
   },
   {
    "prompt_sv": "Hur anmäler man flytt?",
    "model_sv": "Man anmäler flytt hos Skatteverket på nätet.",
-   "zh": "如何报告搬家？—在税务局网站报告。"
+   "zh": "如何报告搬家？—在税务局网站报告。",
+   "en": "How do you report a move? — You report a move to the Swedish Tax Agency online."
   },
   {
    "prompt_sv": "Vad frågar du på biblioteket?",
    "model_sv": "Jag frågar var böckerna på lätt svenska finns.",
-   "zh": "你在图书馆问什么？—简单瑞典语书在哪里。"
+   "zh": "你在图书馆问什么？—简单瑞典语书在哪里。",
+   "en": "What do you ask at the library? — I ask where the books in easy Swedish can be found."
   },
   {
    "prompt_sv": "När öppnar medborgarkontoret?",
    "model_sv": "Det öppnar klockan nio på vardagar.",
-   "zh": "公民服务处何时开门？—工作日9点。"
+   "zh": "公民服务处何时开门？—工作日9点。",
+   "en": "When does the civic office open? — It opens at nine on weekdays."
   },
   {
    "prompt_sv": "Kan du få hjälp på ditt språk?",
    "model_sv": "Ja, ibland kan man boka tolk. Man frågar i förväg.",
-   "zh": "能得到你的语言帮助吗？—有时可预约口译，提前问。"
+   "zh": "能得到你的语言帮助吗？—有时可预约口译，提前问。",
+   "en": "Can you get help in your language? — Yes, sometimes you can book an interpreter. You ask in advance."
   },
   {
    "prompt_sv": "Vad gör du om brevet är svårt att förstå?",
    "model_sv": "Jag ber om hjälp och läser brevet långsamt en gång till.",
-   "zh": "信难懂怎么办？—求助并慢慢再读一遍。"
+   "zh": "信难懂怎么办？—求助并慢慢再读一遍。",
+   "en": "What do you do if the letter is difficult to understand? — I ask for help and slowly read the letter once more."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Man ansöker på kommunens hemsida eller på medborgarkontoret.",
    "zh": "在哪里申请幼儿园名额？—市镇网站或公民服务处。",
-   "end": 15.47
+   "end": 15.47,
+   "en": "Where do you apply for a preschool place? — You apply on the municipality's website or at the citizen's office."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ska ta med legitimation och brevet från myndigheten.",
    "zh": "开会带什么？—身份证件和机关信件。",
-   "end": 29.45
+   "end": 29.45,
+   "en": "What should you bring to the meeting? — I will bring identification and the letter from the authority."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Man ringer kliniken eller bokar på nätet.",
    "zh": "如何预约牙医？—打电话或网上预约。",
-   "end": 44.62
+   "end": 44.62,
+   "en": "How do you book an appointment with the dentist? — You call the clinic or book online."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ringer banken direkt och spärrar kortet.",
    "zh": "丢卡怎么办？—立即打电话给银行挂失。",
-   "end": 58.81
+   "end": 58.81,
+   "en": "What do you do if you lose your card? — I call the bank immediately and block the card."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Man hämtar paketet på postombudet med legitimation.",
    "zh": "在哪里取包裹？—邮政代理点凭证件取。",
-   "end": 73.29
+   "end": 73.29,
+   "en": "Where do you pick up a package? — You pick up the package at the post office with identification."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Man anmäler flytt hos Skatteverket på nätet.",
    "zh": "如何报告搬家？—在税务局网站报告。",
-   "end": 87.0
+   "end": 87.0,
+   "en": "How do you report a move? — You report a move to the Swedish Tax Agency online."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag frågar var böckerna på lätt svenska finns.",
    "zh": "你在图书馆问什么？—简单瑞典语书在哪里。",
-   "end": 101.05
+   "end": 101.05,
+   "en": "What do you ask at the library? — I ask where the books in easy Swedish can be found."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Det öppnar klockan nio på vardagar.",
    "zh": "公民服务处何时开门？—工作日9点。",
-   "end": 115.67
+   "end": 115.67,
+   "en": "When does the civic office open? — It opens at nine on weekdays."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, ibland kan man boka tolk. Man frågar i förväg.",
    "zh": "能得到你的语言帮助吗？—有时可预约口译，提前问。",
-   "end": 131.77
+   "end": 131.77,
+   "en": "Can you get help in your language? — Yes, sometimes you can book an interpreter. You ask in advance."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ber om hjälp och läser brevet långsamt en gång till.",
    "zh": "信难懂怎么办？—求助并慢慢再读一遍。",
-   "end": 148.02
+   "end": 148.02,
+   "en": "What do you do if the letter is difficult to understand? — I ask for help and slowly read the letter once more."
   }
  ]
 }

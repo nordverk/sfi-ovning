@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":10.58,"end":17.35,"orig_text":"Jag skulle vilja gå en kurs i svenska på jobbet.","answer_text":"Det finns en kurs på tisdagar. Anmäl dig hos personalavdelningen.","zh":"我想参加单位的瑞典语课。—周二有课，向人事部报名。","speaker":"prompt","direction":"sv->sv"},{"start":18.85,"answer_start":27.74,"end":32.32,"orig_text":"Får jag betalt under utbildningen?","answer_text":"Ja, kursen är på arbetstid, så du får vanlig lön.","zh":"培训期间有工资吗？—有，在工作时间，按正常工资。","speaker":"prompt","direction":"sv->sv"},{"start":33.82,"answer_start":42.91,"end":47.49,"orig_text":"Behöver jag ett intyg efter kursen?","answer_text":"Du får ett intyg när du har klarat provet i slutet.","zh":"课后需要证书吗？—通过结业考试就有证书。","speaker":"prompt","direction":"sv->sv"},{"start":48.99,"answer_start":62.62,"end":67.08,"orig_text":"Kursen krockar med mitt pass. Vad ska jag göra?","answer_text":"Prata med chefen, vi kan nog ändra ditt schema de dagarna.","zh":"课程和我的班冲突怎么办？—和经理谈，可改那几天的排班。","speaker":"prompt","direction":"sv->sv"},{"start":68.58,"answer_start":83.63,"end":88.72,"orig_text":"Jag vill utbilda mig till undersköterska. Hur gör jag?","answer_text":"Du kan läsa på Komvux och ibland få tjänstledigt för studier.","zh":"我想培训成助理护士，怎么做？—可在Komvux读，有时能请学习假。","speaker":"prompt","direction":"sv->sv"},{"start":90.22,"answer_start":98.01,"end":102.43,"orig_text":"Är utbildningen gratis?","answer_text":"Ja, företaget betalar kursen och böckerna.","zh":"培训免费吗？—免费，公司付课程和书费。","speaker":"prompt","direction":"sv->sv"},{"start":103.93,"answer_start":113.08,"end":117.78,"orig_text":"Vad lär man sig på säkerhetskursen?","answer_text":"Man lär sig om brand, lyftteknik och första hjälpen.","zh":"安全课学什么？—防火、搬运技巧和急救。","speaker":"prompt","direction":"sv->sv"},{"start":119.28,"answer_start":127.2,"end":132.15,"orig_text":"Kan jag gå kursen på distans?","answer_text":"Ja, den finns online, men provet görs på plats.","zh":"能远程上课吗？—可以线上，考试现场。","speaker":"prompt","direction":"sv->sv"},{"start":133.65,"answer_start":143.64,"end":149.62,"orig_text":"Jag är osäker på om jag klarar provet.","answer_text":"Öva lite varje dag, då brukar det gå bra. Vi hjälper dig.","zh":"我怕考不过。—每天练一点，通常没问题，我们帮你。","speaker":"prompt","direction":"sv->sv"},{"start":151.12,"answer_start":161.63,"end":167.65,"orig_text":"Efter kursen vill jag ha mer ansvar på jobbet.","answer_text":"Det låter bra. Vi pratar om nya uppgifter när du är klar.","zh":"培训后我想承担更多责任。—好，结业后谈新任务。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-21-dialogue",
+ "episode": 21,
+ "mode": "dialogue",
+ "title_zh": "情景问答：参加培训",
+ "title_sv": "Utbildning på jobbet",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-21-dialogue.mp3",
+ "duration": 169.62,
+ "turns": [
+  {
+   "prompt_sv": "Jag skulle vilja gå en kurs i svenska på jobbet.",
+   "model_sv": "Det finns en kurs på tisdagar. Anmäl dig hos personalavdelningen.",
+   "zh": "我想参加单位的瑞典语课。—周二有课，向人事部报名。",
+   "en": "I would like to take a course in Swedish at work. — There is a course on Tuesdays. Register with the personnel department."
+  },
+  {
+   "prompt_sv": "Får jag betalt under utbildningen?",
+   "model_sv": "Ja, kursen är på arbetstid, så du får vanlig lön.",
+   "zh": "培训期间有工资吗？—有，在工作时间，按正常工资。",
+   "en": "Do I get paid during the training? — Yes, the course is during working hours, so you get regular pay."
+  },
+  {
+   "prompt_sv": "Behöver jag ett intyg efter kursen?",
+   "model_sv": "Du får ett intyg när du har klarat provet i slutet.",
+   "zh": "课后需要证书吗？—通过结业考试就有证书。",
+   "en": "Do I need a certificate after the course? — You will receive a certificate when you have passed the test at the end."
+  },
+  {
+   "prompt_sv": "Kursen krockar med mitt pass. Vad ska jag göra?",
+   "model_sv": "Prata med chefen, vi kan nog ändra ditt schema de dagarna.",
+   "zh": "课程和我的班冲突怎么办？—和经理谈，可改那几天的排班。",
+   "en": "The course conflicts with my passport. What should I do? — Talk to the manager, we can probably change your schedule on those days."
+  },
+  {
+   "prompt_sv": "Jag vill utbilda mig till undersköterska. Hur gör jag?",
+   "model_sv": "Du kan läsa på Komvux och ibland få tjänstledigt för studier.",
+   "zh": "我想培训成助理护士，怎么做？—可在Komvux读，有时能请学习假。",
+   "en": "I want to train as a nurse. How do I do? — You can study at Komvux and sometimes get leave for studies."
+  },
+  {
+   "prompt_sv": "Är utbildningen gratis?",
+   "model_sv": "Ja, företaget betalar kursen och böckerna.",
+   "zh": "培训免费吗？—免费，公司付课程和书费。",
+   "en": "Is the training free? — Yes, the company pays for the course and the books."
+  },
+  {
+   "prompt_sv": "Vad lär man sig på säkerhetskursen?",
+   "model_sv": "Man lär sig om brand, lyftteknik och första hjälpen.",
+   "zh": "安全课学什么？—防火、搬运技巧和急救。",
+   "en": "What do you learn on the safety course? — You learn about fire, lifting techniques and first aid."
+  },
+  {
+   "prompt_sv": "Kan jag gå kursen på distans?",
+   "model_sv": "Ja, den finns online, men provet görs på plats.",
+   "zh": "能远程上课吗？—可以线上，考试现场。",
+   "en": "Can I take the course remotely? — Yes, it is online, but the test is done on site."
+  },
+  {
+   "prompt_sv": "Jag är osäker på om jag klarar provet.",
+   "model_sv": "Öva lite varje dag, då brukar det gå bra. Vi hjälper dig.",
+   "zh": "我怕考不过。—每天练一点，通常没问题，我们帮你。",
+   "en": "I'm not sure if I can pass the exam. — Practice a little every day, then it usually goes well. We help you."
+  },
+  {
+   "prompt_sv": "Efter kursen vill jag ha mer ansvar på jobbet.",
+   "model_sv": "Det låter bra. Vi pratar om nya uppgifter när du är klar.",
+   "zh": "培训后我想承担更多责任。—好，结业后谈新任务。",
+   "en": "After the course, I want to have more responsibility at work. — That sounds good. We'll talk about new tasks when you're done."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag skulle vilja gå en kurs i svenska på jobbet.",
+   "answer_start": 10.58,
+   "answer_lang": "sv",
+   "answer_text": "Det finns en kurs på tisdagar. Anmäl dig hos personalavdelningen.",
+   "zh": "我想参加单位的瑞典语课。—周二有课，向人事部报名。",
+   "end": 17.35,
+   "en": "I would like to take a course in Swedish at work. — There is a course on Tuesdays. Register with the personnel department."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 18.85,
+   "orig_lang": "sv",
+   "orig_text": "Får jag betalt under utbildningen?",
+   "answer_start": 27.74,
+   "answer_lang": "sv",
+   "answer_text": "Ja, kursen är på arbetstid, så du får vanlig lön.",
+   "zh": "培训期间有工资吗？—有，在工作时间，按正常工资。",
+   "end": 32.32,
+   "en": "Do I get paid during the training? — Yes, the course is during working hours, so you get regular pay."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.82,
+   "orig_lang": "sv",
+   "orig_text": "Behöver jag ett intyg efter kursen?",
+   "answer_start": 42.91,
+   "answer_lang": "sv",
+   "answer_text": "Du får ett intyg när du har klarat provet i slutet.",
+   "zh": "课后需要证书吗？—通过结业考试就有证书。",
+   "end": 47.49,
+   "en": "Do I need a certificate after the course? — You will receive a certificate when you have passed the test at the end."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.99,
+   "orig_lang": "sv",
+   "orig_text": "Kursen krockar med mitt pass. Vad ska jag göra?",
+   "answer_start": 62.62,
+   "answer_lang": "sv",
+   "answer_text": "Prata med chefen, vi kan nog ändra ditt schema de dagarna.",
+   "zh": "课程和我的班冲突怎么办？—和经理谈，可改那几天的排班。",
+   "end": 67.08,
+   "en": "The course conflicts with my passport. What should I do? — Talk to the manager, we can probably change your schedule on those days."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 68.58,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill utbilda mig till undersköterska. Hur gör jag?",
+   "answer_start": 83.63,
+   "answer_lang": "sv",
+   "answer_text": "Du kan läsa på Komvux och ibland få tjänstledigt för studier.",
+   "zh": "我想培训成助理护士，怎么做？—可在Komvux读，有时能请学习假。",
+   "end": 88.72,
+   "en": "I want to train as a nurse. How do I do? — You can study at Komvux and sometimes get leave for studies."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.22,
+   "orig_lang": "sv",
+   "orig_text": "Är utbildningen gratis?",
+   "answer_start": 98.01,
+   "answer_lang": "sv",
+   "answer_text": "Ja, företaget betalar kursen och böckerna.",
+   "zh": "培训免费吗？—免费，公司付课程和书费。",
+   "end": 102.43,
+   "en": "Is the training free? — Yes, the company pays for the course and the books."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 103.93,
+   "orig_lang": "sv",
+   "orig_text": "Vad lär man sig på säkerhetskursen?",
+   "answer_start": 113.08,
+   "answer_lang": "sv",
+   "answer_text": "Man lär sig om brand, lyftteknik och första hjälpen.",
+   "zh": "安全课学什么？—防火、搬运技巧和急救。",
+   "end": 117.78,
+   "en": "What do you learn on the safety course? — You learn about fire, lifting techniques and first aid."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.28,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag gå kursen på distans?",
+   "answer_start": 127.2,
+   "answer_lang": "sv",
+   "answer_text": "Ja, den finns online, men provet görs på plats.",
+   "zh": "能远程上课吗？—可以线上，考试现场。",
+   "end": 132.15,
+   "en": "Can I take the course remotely? — Yes, it is online, but the test is done on site."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.65,
+   "orig_lang": "sv",
+   "orig_text": "Jag är osäker på om jag klarar provet.",
+   "answer_start": 143.64,
+   "answer_lang": "sv",
+   "answer_text": "Öva lite varje dag, då brukar det gå bra. Vi hjälper dig.",
+   "zh": "我怕考不过。—每天练一点，通常没问题，我们帮你。",
+   "end": 149.62,
+   "en": "I'm not sure if I can pass the exam. — Practice a little every day, then it usually goes well. We help you."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 151.12,
+   "orig_lang": "sv",
+   "orig_text": "Efter kursen vill jag ha mer ansvar på jobbet.",
+   "answer_start": 161.63,
+   "answer_lang": "sv",
+   "answer_text": "Det låter bra. Vi pratar om nya uppgifter när du är klar.",
+   "zh": "培训后我想承担更多责任。—好，结业后谈新任务。",
+   "end": 167.65,
+   "en": "After the course, I want to have more responsibility at work. — That sounds good. We'll talk about new tasks when you're done."
+  }
+ ]
+}

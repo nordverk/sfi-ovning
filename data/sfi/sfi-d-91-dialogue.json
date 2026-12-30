@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":11.16,"end":19.2,"orig_text":"Ska mobiltelefoner förbjudas i klassrummet?","answer_text":"Jag tycker att de ska läggas undan under lektionen, eftersom de stör koncentrationen, men eleverna behöver dem på rasterna.","zh":"课堂应禁用手机吗？—上课应收起免分心，但课间需要。","speaker":"prompt","direction":"sv->sv"},{"start":20.7,"answer_start":33.35,"end":41.46,"orig_text":"Är det värt att köpa ekologisk mat trots att den är dyrare?","answer_text":"För miljöns skull är det bra, men alla har inte råd. Man kan börja med några varor.","zh":"有机食品贵也值得买吗？—对环境好，但并非人人负担得起，可先买几样。","speaker":"prompt","direction":"sv->sv"},{"start":42.96,"answer_start":53.09,"end":61.82,"orig_text":"Vad kan vanliga människor göra för klimatet?","answer_text":"Man kan cykla mer, slänga mindre mat och handla begagnat. Små val tillsammans gör skillnad.","zh":"普通人能为气候做什么？—多骑车、少浪费食物、买二手，小选择汇聚成改变。","speaker":"prompt","direction":"sv->sv"},{"start":63.32,"answer_start":73.38,"end":79.96,"orig_text":"Är sociala medier bra eller dåliga för unga?","answer_text":"De hjälper unga att hålla kontakt, men de kan också skapa stress och jämförelse med andra.","zh":"社交媒体对年轻人好坏？—助联系，但也带来压力和攀比。","speaker":"prompt","direction":"sv->sv"},{"start":81.46,"answer_start":95.02,"end":102.75,"orig_text":"Ska staden satsa mer på kollektivtrafik än på vägar för bilar?","answer_text":"Ja, bussar och tåg rymmer många människor och släpper ut mindre, även om bilen behövs på landsbygden.","zh":"城市应多投公共交通而非汽车道路吗？—是，公交火车载人多排放少，乡村仍需汽车。","speaker":"prompt","direction":"sv->sv"},{"start":104.25,"answer_start":115.28,"end":124.11,"orig_text":"Hur mycket ska man träna för att må bra, tycker du?","answer_text":"Det viktigaste är regelbundenhet. En daglig promenad är bättre än ett hårt pass en gång i månaden.","zh":"你觉得练多少才健康？—规律最重要，每天散步胜过每月一次猛练。","speaker":"prompt","direction":"sv->sv"},{"start":125.61,"answer_start":138.26,"end":145.96,"orig_text":"Är det ett problem att många sitter stilla hela dagen på jobbet?","answer_text":"Ja, det påverkar ryggen och hälsan. Därför bör man ta pauser och stå upp ibland.","zh":"整天久坐是问题吗？—是，伤背伤健康，应休息偶尔站立。","speaker":"prompt","direction":"sv->sv"},{"start":147.46,"answer_start":159.6,"end":166.1,"orig_text":"Ska man äta mindre kött för hälsans och miljöns skull?","answer_text":"Jag tror det är klokt att äta kött mer sällan och välja grönsaker och baljväxter oftare.","zh":"应为健康环境少吃肉吗？—明智，少吃肉多吃蔬菜豆类。","speaker":"prompt","direction":"sv->sv"},{"start":167.6,"answer_start":177.6,"end":186.02,"orig_text":"Vad tycker du om att handla kläder på nätet?","answer_text":"Det är bekvämt, men returerna skapar mycket transporter. Jag föredrar att prova i butik.","zh":"网购衣服怎么样？—方便，但退货运输多，我更喜欢店里试穿。","speaker":"prompt","direction":"sv->sv"},{"start":187.52,"answer_start":198.62,"end":205.1,"orig_text":"Är det bra att barn har många fritidsaktiviteter?","answer_text":"Aktiviteter är utvecklande, men barn behöver också fri tid för att leka och vila.","zh":"孩子很多课外活动好吗？—有益成长，但也需自由玩耍休息时间。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-91-dialogue",
+ "episode": 91,
+ "mode": "dialogue",
+ "title_zh": "观点正反：手机、 miljö 与健康生活",
+ "title_sv": "Åsikter: mobil, miljö och hälsa",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-91-dialogue.mp3",
+ "duration": 207.06,
+ "turns": [
+  {
+   "prompt_sv": "Ska mobiltelefoner förbjudas i klassrummet?",
+   "model_sv": "Jag tycker att de ska läggas undan under lektionen, eftersom de stör koncentrationen, men eleverna behöver dem på rasterna.",
+   "zh": "课堂应禁用手机吗？—上课应收起免分心，但课间需要。",
+   "en": "Should cell phones be banned in the classroom? — I think they should be put away during class, as they interfere with concentration, but students need them during breaks."
+  },
+  {
+   "prompt_sv": "Är det värt att köpa ekologisk mat trots att den är dyrare?",
+   "model_sv": "För miljöns skull är det bra, men alla har inte råd. Man kan börja med några varor.",
+   "zh": "有机食品贵也值得买吗？—对环境好，但并非人人负担得起，可先买几样。",
+   "en": "Is it worth buying organic food even though it is more expensive? — For the sake of the environment, it's good, but not everyone can afford it. You can start with a few items."
+  },
+  {
+   "prompt_sv": "Vad kan vanliga människor göra för klimatet?",
+   "model_sv": "Man kan cykla mer, slänga mindre mat och handla begagnat. Små val tillsammans gör skillnad.",
+   "zh": "普通人能为气候做什么？—多骑车、少浪费食物、买二手，小选择汇聚成改变。",
+   "en": "What can ordinary people do for the climate? — You can cycle more, throw away less food and shop second-hand. Small choices together make a difference."
+  },
+  {
+   "prompt_sv": "Är sociala medier bra eller dåliga för unga?",
+   "model_sv": "De hjälper unga att hålla kontakt, men de kan också skapa stress och jämförelse med andra.",
+   "zh": "社交媒体对年轻人好坏？—助联系，但也带来压力和攀比。",
+   "en": "Is social media good or bad for young people? — They help young people stay in touch, but they can also create stress and comparison with others."
+  },
+  {
+   "prompt_sv": "Ska staden satsa mer på kollektivtrafik än på vägar för bilar?",
+   "model_sv": "Ja, bussar och tåg rymmer många människor och släpper ut mindre, även om bilen behövs på landsbygden.",
+   "zh": "城市应多投公共交通而非汽车道路吗？—是，公交火车载人多排放少，乡村仍需汽车。",
+   "en": "Should the city invest more in public transport than in roads for cars? — Yes, buses and trains hold a lot of people and emit less, even if the car is needed in the countryside."
+  },
+  {
+   "prompt_sv": "Hur mycket ska man träna för att må bra, tycker du?",
+   "model_sv": "Det viktigaste är regelbundenhet. En daglig promenad är bättre än ett hårt pass en gång i månaden.",
+   "zh": "你觉得练多少才健康？—规律最重要，每天散步胜过每月一次猛练。",
+   "en": "How much should you exercise to feel good, do you think? — The most important thing is regularity. A daily walk is better than a hard workout once a month."
+  },
+  {
+   "prompt_sv": "Är det ett problem att många sitter stilla hela dagen på jobbet?",
+   "model_sv": "Ja, det påverkar ryggen och hälsan. Därför bör man ta pauser och stå upp ibland.",
+   "zh": "整天久坐是问题吗？—是，伤背伤健康，应休息偶尔站立。",
+   "en": "Is it a problem that many people sit still all day at work? — Yes, it affects the back and health. Therefore, you should take breaks and stand up sometimes."
+  },
+  {
+   "prompt_sv": "Ska man äta mindre kött för hälsans och miljöns skull?",
+   "model_sv": "Jag tror det är klokt att äta kött mer sällan och välja grönsaker och baljväxter oftare.",
+   "zh": "应为健康环境少吃肉吗？—明智，少吃肉多吃蔬菜豆类。",
+   "en": "Should one eat less meat for the sake of health and the environment? — I think it is wise to eat meat less often and choose vegetables and legumes more often."
+  },
+  {
+   "prompt_sv": "Vad tycker du om att handla kläder på nätet?",
+   "model_sv": "Det är bekvämt, men returerna skapar mycket transporter. Jag föredrar att prova i butik.",
+   "zh": "网购衣服怎么样？—方便，但退货运输多，我更喜欢店里试穿。",
+   "en": "What do you think about shopping for clothes online? — It's convenient, but the returns create a lot of transport. I prefer to try in store."
+  },
+  {
+   "prompt_sv": "Är det bra att barn har många fritidsaktiviteter?",
+   "model_sv": "Aktiviteter är utvecklande, men barn behöver också fri tid för att leka och vila.",
+   "zh": "孩子很多课外活动好吗？—有益成长，但也需自由玩耍休息时间。",
+   "en": "Is it good for children to have many leisure activities? — Activities are developmental, but children also need free time to play and rest."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Ska mobiltelefoner förbjudas i klassrummet?",
+   "answer_start": 11.16,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att de ska läggas undan under lektionen, eftersom de stör koncentrationen, men eleverna behöver dem på rasterna.",
+   "zh": "课堂应禁用手机吗？—上课应收起免分心，但课间需要。",
+   "end": 19.2,
+   "en": "Should cell phones be banned in the classroom? — I think they should be put away during class, as they interfere with concentration, but students need them during breaks."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 20.7,
+   "orig_lang": "sv",
+   "orig_text": "Är det värt att köpa ekologisk mat trots att den är dyrare?",
+   "answer_start": 33.35,
+   "answer_lang": "sv",
+   "answer_text": "För miljöns skull är det bra, men alla har inte råd. Man kan börja med några varor.",
+   "zh": "有机食品贵也值得买吗？—对环境好，但并非人人负担得起，可先买几样。",
+   "end": 41.46,
+   "en": "Is it worth buying organic food even though it is more expensive? — For the sake of the environment, it's good, but not everyone can afford it. You can start with a few items."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.96,
+   "orig_lang": "sv",
+   "orig_text": "Vad kan vanliga människor göra för klimatet?",
+   "answer_start": 53.09,
+   "answer_lang": "sv",
+   "answer_text": "Man kan cykla mer, slänga mindre mat och handla begagnat. Små val tillsammans gör skillnad.",
+   "zh": "普通人能为气候做什么？—多骑车、少浪费食物、买二手，小选择汇聚成改变。",
+   "end": 61.82,
+   "en": "What can ordinary people do for the climate? — You can cycle more, throw away less food and shop second-hand. Small choices together make a difference."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.32,
+   "orig_lang": "sv",
+   "orig_text": "Är sociala medier bra eller dåliga för unga?",
+   "answer_start": 73.38,
+   "answer_lang": "sv",
+   "answer_text": "De hjälper unga att hålla kontakt, men de kan också skapa stress och jämförelse med andra.",
+   "zh": "社交媒体对年轻人好坏？—助联系，但也带来压力和攀比。",
+   "end": 79.96,
+   "en": "Is social media good or bad for young people? — They help young people stay in touch, but they can also create stress and comparison with others."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.46,
+   "orig_lang": "sv",
+   "orig_text": "Ska staden satsa mer på kollektivtrafik än på vägar för bilar?",
+   "answer_start": 95.02,
+   "answer_lang": "sv",
+   "answer_text": "Ja, bussar och tåg rymmer många människor och släpper ut mindre, även om bilen behövs på landsbygden.",
+   "zh": "城市应多投公共交通而非汽车道路吗？—是，公交火车载人多排放少，乡村仍需汽车。",
+   "end": 102.75,
+   "en": "Should the city invest more in public transport than in roads for cars? — Yes, buses and trains hold a lot of people and emit less, even if the car is needed in the countryside."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 104.25,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket ska man träna för att må bra, tycker du?",
+   "answer_start": 115.28,
+   "answer_lang": "sv",
+   "answer_text": "Det viktigaste är regelbundenhet. En daglig promenad är bättre än ett hårt pass en gång i månaden.",
+   "zh": "你觉得练多少才健康？—规律最重要，每天散步胜过每月一次猛练。",
+   "end": 124.11,
+   "en": "How much should you exercise to feel good, do you think? — The most important thing is regularity. A daily walk is better than a hard workout once a month."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 125.61,
+   "orig_lang": "sv",
+   "orig_text": "Är det ett problem att många sitter stilla hela dagen på jobbet?",
+   "answer_start": 138.26,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det påverkar ryggen och hälsan. Därför bör man ta pauser och stå upp ibland.",
+   "zh": "整天久坐是问题吗？—是，伤背伤健康，应休息偶尔站立。",
+   "end": 145.96,
+   "en": "Is it a problem that many people sit still all day at work? — Yes, it affects the back and health. Therefore, you should take breaks and stand up sometimes."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 147.46,
+   "orig_lang": "sv",
+   "orig_text": "Ska man äta mindre kött för hälsans och miljöns skull?",
+   "answer_start": 159.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag tror det är klokt att äta kött mer sällan och välja grönsaker och baljväxter oftare.",
+   "zh": "应为健康环境少吃肉吗？—明智，少吃肉多吃蔬菜豆类。",
+   "end": 166.1,
+   "en": "Should one eat less meat for the sake of health and the environment? — I think it is wise to eat meat less often and choose vegetables and legumes more often."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 167.6,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om att handla kläder på nätet?",
+   "answer_start": 177.6,
+   "answer_lang": "sv",
+   "answer_text": "Det är bekvämt, men returerna skapar mycket transporter. Jag föredrar att prova i butik.",
+   "zh": "网购衣服怎么样？—方便，但退货运输多，我更喜欢店里试穿。",
+   "end": 186.02,
+   "en": "What do you think about shopping for clothes online? — It's convenient, but the returns create a lot of transport. I prefer to try in store."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 187.52,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att barn har många fritidsaktiviteter?",
+   "answer_start": 198.62,
+   "answer_lang": "sv",
+   "answer_text": "Aktiviteter är utvecklande, men barn behöver också fri tid för att leka och vila.",
+   "zh": "孩子很多课外活动好吗？—有益成长，但也需自由玩耍休息时间。",
+   "end": 205.1,
+   "en": "Is it good for children to have many leisure activities? — Activities are developmental, but children also need free time to play and rest."
+  }
+ ]
+}

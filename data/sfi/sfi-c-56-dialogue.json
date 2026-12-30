@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":13.95,"end":19.61,"orig_text":"Hej, det är Anna. Kan jag prata med läraren?","answer_text":"Hej Anna! Ett ögonblick, jag hämtar henne.","zh":"你好，我是Anna，能和老师说话吗？—你好Anna！稍等，我去叫她。","speaker":"prompt","direction":"sv->sv"},{"start":21.11,"answer_start":34.54,"end":39.44,"orig_text":"Hej! Jag vill boka en tid hos tandläkaren.","answer_text":"Hej! Går det bra på torsdag klockan tretton?","zh":"你好！我想预约牙医。—周四13点可以吗？","speaker":"prompt","direction":"sv->sv"},{"start":40.94,"answer_start":50.09,"end":55.3,"orig_text":"Torsdag klockan tretton passar bra.","answer_text":"Bra. Då bokar jag torsdag klockan tretton åt dig.","zh":"周四13点很合适。—好，我帮你约周四13点。","speaker":"prompt","direction":"sv->sv"},{"start":56.8,"answer_start":64.52,"end":71.55,"orig_text":"Vad är ditt telefonnummer?","answer_text":"Mitt nummer är noll sju noll, ett två tre, fyrtiofem, sextiosju.","zh":"你的电话号码是多少？—我的号码是070-123 45 67。","speaker":"prompt","direction":"sv->sv"},{"start":73.05,"answer_start":82.01,"end":88.61,"orig_text":"Kan du säga det långsamt, tack?","answer_text":"Ja: noll sju noll, ett två tre, fyrtiofem, sextiosju.","zh":"你能慢慢说吗，谢谢？—好：070，123，45，67。","speaker":"prompt","direction":"sv->sv"},{"start":90.11,"answer_start":105.23,"end":110.63,"orig_text":"Jag kan inte komma i morgon. Kan vi boka en ny tid?","answer_text":"Ja, det går bra. Passar fredag klockan tio?","zh":"我明天来不了，能改约吗？—可以，周五10点合适吗？","speaker":"prompt","direction":"sv->sv"},{"start":112.13,"answer_start":126.92,"end":131.33,"orig_text":"Förlåt, jag hör inte bra. Kan du tala högre?","answer_text":"Ja, förlåt. Hör du mig nu?","zh":"对不起，我听不清，你能大声点吗？—好，对不起，现在能听见吗？","speaker":"prompt","direction":"sv->sv"},{"start":132.83,"answer_start":140.82,"end":145.11,"orig_text":"Ska jag ringa tillbaka senare?","answer_text":"Ja tack, ring gärna efter klockan fyra.","zh":"我稍后再打回来吗？—好的，请4点后打。","speaker":"prompt","direction":"sv->sv"},{"start":146.61,"answer_start":153.76,"end":158.08,"orig_text":"Tack för samtalet!","answer_text":"Tack själv! Ha en bra dag.","zh":"谢谢通话！—也谢谢你！祝今天愉快。","speaker":"prompt","direction":"sv->sv"},{"start":159.58,"answer_start":165.04,"end":167.65,"orig_text":"Hej då!","answer_text":"Hej då, vi hörs!","zh":"再见！—再见，保持联系！","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-c-56-dialogue",
+ "episode": 56,
+ "mode": "dialogue",
+ "title_zh": "情景问答：打电话预约和询问",
+ "title_sv": "Ringer och bokar tid",
+ "level": "SFI kurs C (~A2/A2+)",
+ "audio": "podcast/sfi-c/sfi-c-56-dialogue.mp3",
+ "duration": 169.61,
+ "turns": [
+  {
+   "prompt_sv": "Hej, det är Anna. Kan jag prata med läraren?",
+   "model_sv": "Hej Anna! Ett ögonblick, jag hämtar henne.",
+   "zh": "你好，我是Anna，能和老师说话吗？—你好Anna！稍等，我去叫她。",
+   "en": "Hi, it's Anna. Can I talk to the teacher? — Hi Anna! One moment, I'll get her."
+  },
+  {
+   "prompt_sv": "Hej! Jag vill boka en tid hos tandläkaren.",
+   "model_sv": "Hej! Går det bra på torsdag klockan tretton?",
+   "zh": "你好！我想预约牙医。—周四13点可以吗？",
+   "en": "Hello! I want to make an appointment with the dentist. — Hello! Is it okay on Thursday at 1pm?"
+  },
+  {
+   "prompt_sv": "Torsdag klockan tretton passar bra.",
+   "model_sv": "Bra. Då bokar jag torsdag klockan tretton åt dig.",
+   "zh": "周四13点很合适。—好，我帮你约周四13点。",
+   "en": "Thursday at three o'clock fits well. — Good. Then I'll book Thursday at noon for you."
+  },
+  {
+   "prompt_sv": "Vad är ditt telefonnummer?",
+   "model_sv": "Mitt nummer är noll sju noll, ett två tre, fyrtiofem, sextiosju.",
+   "zh": "你的电话号码是多少？—我的号码是070-123 45 67。",
+   "en": "What is your phone number? — My number is zero seven zero one two three forty five sixty seven."
+  },
+  {
+   "prompt_sv": "Kan du säga det långsamt, tack?",
+   "model_sv": "Ja: noll sju noll, ett två tre, fyrtiofem, sextiosju.",
+   "zh": "你能慢慢说吗，谢谢？—好：070，123，45，67。",
+   "en": "Can you say it slowly, please? — Yes: zero seven zero, one two three, forty five, sixty seven."
+  },
+  {
+   "prompt_sv": "Jag kan inte komma i morgon. Kan vi boka en ny tid?",
+   "model_sv": "Ja, det går bra. Passar fredag klockan tio?",
+   "zh": "我明天来不了，能改约吗？—可以，周五10点合适吗？",
+   "en": "I can't come tomorrow. Can we book a new appointment? — Yes, it's going well. Is Friday ten o'clock suitable?"
+  },
+  {
+   "prompt_sv": "Förlåt, jag hör inte bra. Kan du tala högre?",
+   "model_sv": "Ja, förlåt. Hör du mig nu?",
+   "zh": "对不起，我听不清，你能大声点吗？—好，对不起，现在能听见吗？",
+   "en": "Sorry, I can't hear well. Can you speak louder? — Yes, sorry. Can you hear me now?"
+  },
+  {
+   "prompt_sv": "Ska jag ringa tillbaka senare?",
+   "model_sv": "Ja tack, ring gärna efter klockan fyra.",
+   "zh": "我稍后再打回来吗？—好的，请4点后打。",
+   "en": "Should I call back later? — Yes, please, please call after four o'clock."
+  },
+  {
+   "prompt_sv": "Tack för samtalet!",
+   "model_sv": "Tack själv! Ha en bra dag.",
+   "zh": "谢谢通话！—也谢谢你！祝今天愉快。",
+   "en": "Thanks for the conversation! — Thanks yourself! Have a good day."
+  },
+  {
+   "prompt_sv": "Hej då!",
+   "model_sv": "Hej då, vi hörs!",
+   "zh": "再见！—再见，保持联系！",
+   "en": "Bye then! — Hello, see you soon!"
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hej, det är Anna. Kan jag prata med läraren?",
+   "answer_start": 13.95,
+   "answer_lang": "sv",
+   "answer_text": "Hej Anna! Ett ögonblick, jag hämtar henne.",
+   "zh": "你好，我是Anna，能和老师说话吗？—你好Anna！稍等，我去叫她。",
+   "end": 19.61,
+   "en": "Hi, it's Anna. Can I talk to the teacher? — Hi Anna! One moment, I'll get her."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.11,
+   "orig_lang": "sv",
+   "orig_text": "Hej! Jag vill boka en tid hos tandläkaren.",
+   "answer_start": 34.54,
+   "answer_lang": "sv",
+   "answer_text": "Hej! Går det bra på torsdag klockan tretton?",
+   "zh": "你好！我想预约牙医。—周四13点可以吗？",
+   "end": 39.44,
+   "en": "Hello! I want to make an appointment with the dentist. — Hello! Is it okay on Thursday at 1pm?"
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 40.94,
+   "orig_lang": "sv",
+   "orig_text": "Torsdag klockan tretton passar bra.",
+   "answer_start": 50.09,
+   "answer_lang": "sv",
+   "answer_text": "Bra. Då bokar jag torsdag klockan tretton åt dig.",
+   "zh": "周四13点很合适。—好，我帮你约周四13点。",
+   "end": 55.3,
+   "en": "Thursday at three o'clock fits well. — Good. Then I'll book Thursday at noon for you."
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 56.8,
+   "orig_lang": "sv",
+   "orig_text": "Vad är ditt telefonnummer?",
+   "answer_start": 64.52,
+   "answer_lang": "sv",
+   "answer_text": "Mitt nummer är noll sju noll, ett två tre, fyrtiofem, sextiosju.",
+   "zh": "你的电话号码是多少？—我的号码是070-123 45 67。",
+   "end": 71.55,
+   "en": "What is your phone number? — My number is zero seven zero one two three forty five sixty seven."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.05,
+   "orig_lang": "sv",
+   "orig_text": "Kan du säga det långsamt, tack?",
+   "answer_start": 82.01,
+   "answer_lang": "sv",
+   "answer_text": "Ja: noll sju noll, ett två tre, fyrtiofem, sextiosju.",
+   "zh": "你能慢慢说吗，谢谢？—好：070，123，45，67。",
+   "end": 88.61,
+   "en": "Can you say it slowly, please? — Yes: zero seven zero, one two three, forty five, sixty seven."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.11,
+   "orig_lang": "sv",
+   "orig_text": "Jag kan inte komma i morgon. Kan vi boka en ny tid?",
+   "answer_start": 105.23,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det går bra. Passar fredag klockan tio?",
+   "zh": "我明天来不了，能改约吗？—可以，周五10点合适吗？",
+   "end": 110.63,
+   "en": "I can't come tomorrow. Can we book a new appointment? — Yes, it's going well. Is Friday ten o'clock suitable?"
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.13,
+   "orig_lang": "sv",
+   "orig_text": "Förlåt, jag hör inte bra. Kan du tala högre?",
+   "answer_start": 126.92,
+   "answer_lang": "sv",
+   "answer_text": "Ja, förlåt. Hör du mig nu?",
+   "zh": "对不起，我听不清，你能大声点吗？—好，对不起，现在能听见吗？",
+   "end": 131.33,
+   "en": "Sorry, I can't hear well. Can you speak louder? — Yes, sorry. Can you hear me now?"
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.83,
+   "orig_lang": "sv",
+   "orig_text": "Ska jag ringa tillbaka senare?",
+   "answer_start": 140.82,
+   "answer_lang": "sv",
+   "answer_text": "Ja tack, ring gärna efter klockan fyra.",
+   "zh": "我稍后再打回来吗？—好的，请4点后打。",
+   "end": 145.11,
+   "en": "Should I call back later? — Yes, please, please call after four o'clock."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 146.61,
+   "orig_lang": "sv",
+   "orig_text": "Tack för samtalet!",
+   "answer_start": 153.76,
+   "answer_lang": "sv",
+   "answer_text": "Tack själv! Ha en bra dag.",
+   "zh": "谢谢通话！—也谢谢你！祝今天愉快。",
+   "end": 158.08,
+   "en": "Thanks for the conversation! — Thanks yourself! Have a good day."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 159.58,
+   "orig_lang": "sv",
+   "orig_text": "Hej då!",
+   "answer_start": 165.04,
+   "answer_lang": "sv",
+   "answer_text": "Hej då, vi hörs!",
+   "zh": "再见！—再见，保持联系！",
+   "end": 167.65,
+   "en": "Bye then! — Hello, see you soon!"
+  }
+ ]
+}

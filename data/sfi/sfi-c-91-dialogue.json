@@ -11,52 +11,62 @@
   {
    "prompt_sv": "Hur många är ni i familjen?",
    "model_sv": "Vi är fyra: jag, min man och två barn.",
-   "zh": "你们家几口人？—四口，我、丈夫和两个孩子。"
+   "zh": "你们家几口人？—四口，我、丈夫和两个孩子。",
+   "en": "How many are you in the family? — There are four of us: me, my husband and two children."
   },
   {
    "prompt_sv": "Vad gör barnen på fritiden?",
    "model_sv": "Dottern spelar fotboll och sonen ritar och läser.",
-   "zh": "孩子业余做什么？—女儿踢足球，儿子画画读书。"
+   "zh": "孩子业余做什么？—女儿踢足球，儿子画画读书。",
+   "en": "What do the children do in their spare time? — The daughter plays soccer and the son draws and reads."
   },
   {
    "prompt_sv": "Träffar du vänner ofta?",
    "model_sv": "Ja, vi träffas på helgen och dricker kaffe tillsammans.",
-   "zh": "你常和朋友见面吗？—周末见面一起喝咖啡。"
+   "zh": "你常和朋友见面吗？—周末见面一起喝咖啡。",
+   "en": "Do you meet friends often? — Yes, we meet at the weekend and drink coffee together."
   },
   {
    "prompt_sv": "Vad tycker du om att göra på fritiden?",
    "model_sv": "Jag tycker om att promenera, laga mat och lyssna på musik.",
-   "zh": "你业余喜欢做什么？—散步、做饭、听音乐。"
+   "zh": "你业余喜欢做什么？—散步、做饭、听音乐。",
+   "en": "What do you like to do in your spare time? — I enjoy walking, cooking and listening to music."
   },
   {
    "prompt_sv": "Var bor dina föräldrar?",
    "model_sv": "Mina föräldrar bor i mitt hemland. Vi pratar på telefon varje vecka.",
-   "zh": "你父母住哪里？—在祖国，每周通电话。"
+   "zh": "你父母住哪里？—在祖国，每周通电话。",
+   "en": "Where do your parents live? — My parents live in my home country. We talk on the phone every week."
   },
   {
    "prompt_sv": "Ska ni fira födelsedag?",
    "model_sv": "Ja, min dotter fyller tio år på lördag. Vi ska ha tårta.",
-   "zh": "你们庆祝生日吗？—女儿周六10岁，吃蛋糕。"
+   "zh": "你们庆祝生日吗？—女儿周六10岁，吃蛋糕。",
+   "en": "Are you going to celebrate a birthday? — Yes, my daughter turns ten on Saturday. We're going to have cake."
   },
   {
    "prompt_sv": "Går barnen på förskola?",
    "model_sv": "Ja, sonen går på förskola nära hemmet.",
-   "zh": "孩子上幼儿园吗？—儿子上家附近幼儿园。"
+   "zh": "孩子上幼儿园吗？—儿子上家附近幼儿园。",
+   "en": "Do the children go to preschool? — Yes, the son goes to preschool near home."
   },
   {
    "prompt_sv": "Vad gör ni tillsammans på söndagar?",
    "model_sv": "Vi äter frukost länge och går till parken.",
-   "zh": "周日一起做什么？—慢慢吃早餐去公园。"
+   "zh": "周日一起做什么？—慢慢吃早餐去公园。",
+   "en": "What do you do together on Sundays? — We have a long breakfast and go to the park."
   },
   {
    "prompt_sv": "Har du något husdjur?",
    "model_sv": "Nej, men barnen vill ha en katt.",
-   "zh": "你有宠物吗？—没有，但孩子想要猫。"
+   "zh": "你有宠物吗？—没有，但孩子想要猫。",
+   "en": "Do you have any pets? — No, but the children want a cat."
   },
   {
    "prompt_sv": "När ringer du din familj?",
    "model_sv": "Jag ringer dem på söndag kväll varje vecka.",
-   "zh": "你何时给家人打电话？—每周日晚上。"
+   "zh": "你何时给家人打电话？—每周日晚上。",
+   "en": "When do you call your family? — I call them on Sunday night every week."
   }
  ],
  "timeline": [
@@ -71,7 +81,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi är fyra: jag, min man och två barn.",
    "zh": "你们家几口人？—四口，我、丈夫和两个孩子。",
-   "end": 12.58
+   "end": 12.58,
+   "en": "How many are you in the family? — There are four of us: me, my husband and two children."
   },
   {
    "turn": 2,
@@ -84,7 +95,8 @@
    "answer_lang": "sv",
    "answer_text": "Dottern spelar fotboll och sonen ritar och läser.",
    "zh": "孩子业余做什么？—女儿踢足球，儿子画画读书。",
-   "end": 26.64
+   "end": 26.64,
+   "en": "What do the children do in their spare time? — The daughter plays soccer and the son draws and reads."
   },
   {
    "turn": 3,
@@ -97,7 +109,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, vi träffas på helgen och dricker kaffe tillsammans.",
    "zh": "你常和朋友见面吗？—周末见面一起喝咖啡。",
-   "end": 39.91
+   "end": 39.91,
+   "en": "Do you meet friends often? — Yes, we meet at the weekend and drink coffee together."
   },
   {
    "turn": 4,
@@ -110,7 +123,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag tycker om att promenera, laga mat och lyssna på musik.",
    "zh": "你业余喜欢做什么？—散步、做饭、听音乐。",
-   "end": 55.31
+   "end": 55.31,
+   "en": "What do you like to do in your spare time? — I enjoy walking, cooking and listening to music."
   },
   {
    "turn": 5,
@@ -123,7 +137,8 @@
    "answer_lang": "sv",
    "answer_text": "Mina föräldrar bor i mitt hemland. Vi pratar på telefon varje vecka.",
    "zh": "你父母住哪里？—在祖国，每周通电话。",
-   "end": 71.04
+   "end": 71.04,
+   "en": "Where do your parents live? — My parents live in my home country. We talk on the phone every week."
   },
   {
    "turn": 6,
@@ -136,7 +151,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, min dotter fyller tio år på lördag. Vi ska ha tårta.",
    "zh": "你们庆祝生日吗？—女儿周六10岁，吃蛋糕。",
-   "end": 87.08
+   "end": 87.08,
+   "en": "Are you going to celebrate a birthday? — Yes, my daughter turns ten on Saturday. We're going to have cake."
   },
   {
    "turn": 7,
@@ -149,7 +165,8 @@
    "answer_lang": "sv",
    "answer_text": "Ja, sonen går på förskola nära hemmet.",
    "zh": "孩子上幼儿园吗？—儿子上家附近幼儿园。",
-   "end": 100.19
+   "end": 100.19,
+   "en": "Do the children go to preschool? — Yes, the son goes to preschool near home."
   },
   {
    "turn": 8,
@@ -162,7 +179,8 @@
    "answer_lang": "sv",
    "answer_text": "Vi äter frukost länge och går till parken.",
    "zh": "周日一起做什么？—慢慢吃早餐去公园。",
-   "end": 114.39
+   "end": 114.39,
+   "en": "What do you do together on Sundays? — We have a long breakfast and go to the park."
   },
   {
    "turn": 9,
@@ -175,7 +193,8 @@
    "answer_lang": "sv",
    "answer_text": "Nej, men barnen vill ha en katt.",
    "zh": "你有宠物吗？—没有，但孩子想要猫。",
-   "end": 127.05
+   "end": 127.05,
+   "en": "Do you have any pets? — No, but the children want a cat."
   },
   {
    "turn": 10,
@@ -188,7 +207,8 @@
    "answer_lang": "sv",
    "answer_text": "Jag ringer dem på söndag kväll varje vecka.",
    "zh": "你何时给家人打电话？—每周日晚上。",
-   "end": 139.47
+   "end": 139.47,
+   "en": "When do you call your family? — I call them on Sunday night every week."
   }
  ]
 }

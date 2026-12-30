@@ -1,1 +1,214 @@
-{"timeline":[{"start":0.0,"answer_start":9.78,"end":14.89,"orig_text":"Jag vill boka en tid nästa vecka, helst på förmiddagen.","answer_text":"Jag vill boka en tid nästa vecka, helst på förmiddagen.","zh":"我想约下周，最好上午。","speaker":"prompt","direction":"sv->sv"},{"start":16.39,"answer_start":24.2,"end":28.02,"orig_text":"Tyvärr måste jag avboka min tid på torsdag.","answer_text":"Tyvärr måste jag avboka min tid på torsdag.","zh":"很遗憾我必须取消周四的预约。","speaker":"prompt","direction":"sv->sv"},{"start":29.52,"answer_start":37.28,"end":41.07,"orig_text":"Kan jag boka om tiden till fredag i stället?","answer_text":"Kan jag boka om tiden till fredag i stället?","zh":"能改到周五吗？","speaker":"prompt","direction":"sv->sv"},{"start":42.57,"answer_start":52.2,"end":56.81,"orig_text":"Jag fick en bekräftelse på mejlen direkt efter bokningen.","answer_text":"Jag fick en bekräftelse på mejlen direkt efter bokningen.","zh":"预约后我马上收到邮件确认。","speaker":"prompt","direction":"sv->sv"},{"start":58.31,"answer_start":67.38,"end":71.89,"orig_text":"Om jag avbokar i tid kan någon annan få min tid.","answer_text":"Om jag avbokar i tid kan någon annan få min tid.","zh":"如果我及时取消，别人能用我的时间。","speaker":"prompt","direction":"sv->sv"},{"start":73.39,"answer_start":81.36,"end":85.25,"orig_text":"Det finns lediga tider på måndag eftermiddag.","answer_text":"Det finns lediga tider på måndag eftermiddag.","zh":"周一下午有空位。","speaker":"prompt","direction":"sv->sv"},{"start":86.75,"answer_start":96.68,"end":101.43,"orig_text":"Jag sätter en påminnelse i telefonen så att jag inte glömmer tiden.","answer_text":"Jag sätter en påminnelse i telefonen så att jag inte glömmer tiden.","zh":"我在手机设提醒，以免忘时间。","speaker":"prompt","direction":"sv->sv"},{"start":102.93,"answer_start":111.4,"end":115.38,"orig_text":"Formuläret på nätet var enkelt att fylla i.","answer_text":"Formuläret på nätet var enkelt att fylla i.","zh":"网上表格很容易填。","speaker":"prompt","direction":"sv->sv"},{"start":116.88,"answer_start":127.21,"end":132.37,"orig_text":"Jag kontrollerar alltid datum och klockslag innan jag godkänner.","answer_text":"Jag kontrollerar alltid datum och klockslag innan jag godkänner.","zh":"批准前我总是核对日期和时间。","speaker":"prompt","direction":"sv->sv"},{"start":133.87,"answer_start":142.74,"end":147.21,"orig_text":"Tack, då ses vi på mottagningen klockan tio.","answer_text":"Tack, då ses vi på mottagningen klockan tio.","zh":"谢谢，那我们十点在门诊见。","speaker":"prompt","direction":"sv->sv"}]}
+{
+ "id": "sfi-d-74-shadowing",
+ "episode": 74,
+ "mode": "shadowing",
+ "title_zh": "跟读：网上预约、改期与取消",
+ "title_sv": "Boka, ändra och avboka på nätet",
+ "level": "SFI kurs D (~B1/B1+)",
+ "audio": "podcast/sfi-d/sfi-d-74-shadowing.mp3",
+ "duration": 149.17,
+ "turns": [
+  {
+   "prompt_sv": "Jag vill boka en tid nästa vecka, helst på förmiddagen.",
+   "model_sv": "Jag vill boka en tid nästa vecka, helst på förmiddagen.",
+   "zh": "我想约下周，最好上午。",
+   "en": "I want to book an appointment next week, preferably in the morning."
+  },
+  {
+   "prompt_sv": "Tyvärr måste jag avboka min tid på torsdag.",
+   "model_sv": "Tyvärr måste jag avboka min tid på torsdag.",
+   "zh": "很遗憾我必须取消周四的预约。",
+   "en": "Unfortunately, I have to cancel my appointment on Thursday."
+  },
+  {
+   "prompt_sv": "Kan jag boka om tiden till fredag i stället?",
+   "model_sv": "Kan jag boka om tiden till fredag i stället?",
+   "zh": "能改到周五吗？",
+   "en": "Can I rebook the appointment for Friday instead?"
+  },
+  {
+   "prompt_sv": "Jag fick en bekräftelse på mejlen direkt efter bokningen.",
+   "model_sv": "Jag fick en bekräftelse på mejlen direkt efter bokningen.",
+   "zh": "预约后我马上收到邮件确认。",
+   "en": "I received a confirmation email immediately after booking."
+  },
+  {
+   "prompt_sv": "Om jag avbokar i tid kan någon annan få min tid.",
+   "model_sv": "Om jag avbokar i tid kan någon annan få min tid.",
+   "zh": "如果我及时取消，别人能用我的时间。",
+   "en": "If I cancel in time, someone else can get my appointment."
+  },
+  {
+   "prompt_sv": "Det finns lediga tider på måndag eftermiddag.",
+   "model_sv": "Det finns lediga tider på måndag eftermiddag.",
+   "zh": "周一下午有空位。",
+   "en": "There are free times on Monday afternoon."
+  },
+  {
+   "prompt_sv": "Jag sätter en påminnelse i telefonen så att jag inte glömmer tiden.",
+   "model_sv": "Jag sätter en påminnelse i telefonen så att jag inte glömmer tiden.",
+   "zh": "我在手机设提醒，以免忘时间。",
+   "en": "I set a reminder on my phone so I don't forget the time."
+  },
+  {
+   "prompt_sv": "Formuläret på nätet var enkelt att fylla i.",
+   "model_sv": "Formuläret på nätet var enkelt att fylla i.",
+   "zh": "网上表格很容易填。",
+   "en": "The online form was easy to fill out."
+  },
+  {
+   "prompt_sv": "Jag kontrollerar alltid datum och klockslag innan jag godkänner.",
+   "model_sv": "Jag kontrollerar alltid datum och klockslag innan jag godkänner.",
+   "zh": "批准前我总是核对日期和时间。",
+   "en": "I always check the date and time before I approve."
+  },
+  {
+   "prompt_sv": "Tack, då ses vi på mottagningen klockan tio.",
+   "model_sv": "Tack, då ses vi på mottagningen klockan tio.",
+   "zh": "谢谢，那我们十点在门诊见。",
+   "en": "Thank you, then I'll see you at the reception at ten o'clock."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag vill boka en tid nästa vecka, helst på förmiddagen.",
+   "answer_start": 9.78,
+   "answer_lang": "sv",
+   "answer_text": "Jag vill boka en tid nästa vecka, helst på förmiddagen.",
+   "zh": "我想约下周，最好上午。",
+   "end": 14.89,
+   "en": "I want to book an appointment next week, preferably in the morning."
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 16.39,
+   "orig_lang": "sv",
+   "orig_text": "Tyvärr måste jag avboka min tid på torsdag.",
+   "answer_start": 24.2,
+   "answer_lang": "sv",
+   "answer_text": "Tyvärr måste jag avboka min tid på torsdag.",
+   "zh": "很遗憾我必须取消周四的预约。",
+   "end": 28.02,
+   "en": "Unfortunately, I have to cancel my appointment on Thursday."
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 29.52,
+   "orig_lang": "sv",
+   "orig_text": "Kan jag boka om tiden till fredag i stället?",
+   "answer_start": 37.28,
+   "answer_lang": "sv",
+   "answer_text": "Kan jag boka om tiden till fredag i stället?",
+   "zh": "能改到周五吗？",
+   "end": 41.07,
+   "en": "Can I rebook the appointment for Friday instead?"
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.57,
+   "orig_lang": "sv",
+   "orig_text": "Jag fick en bekräftelse på mejlen direkt efter bokningen.",
+   "answer_start": 52.2,
+   "answer_lang": "sv",
+   "answer_text": "Jag fick en bekräftelse på mejlen direkt efter bokningen.",
+   "zh": "预约后我马上收到邮件确认。",
+   "end": 56.81,
+   "en": "I received a confirmation email immediately after booking."
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 58.31,
+   "orig_lang": "sv",
+   "orig_text": "Om jag avbokar i tid kan någon annan få min tid.",
+   "answer_start": 67.38,
+   "answer_lang": "sv",
+   "answer_text": "Om jag avbokar i tid kan någon annan få min tid.",
+   "zh": "如果我及时取消，别人能用我的时间。",
+   "end": 71.89,
+   "en": "If I cancel in time, someone else can get my appointment."
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 73.39,
+   "orig_lang": "sv",
+   "orig_text": "Det finns lediga tider på måndag eftermiddag.",
+   "answer_start": 81.36,
+   "answer_lang": "sv",
+   "answer_text": "Det finns lediga tider på måndag eftermiddag.",
+   "zh": "周一下午有空位。",
+   "end": 85.25,
+   "en": "There are free times on Monday afternoon."
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.75,
+   "orig_lang": "sv",
+   "orig_text": "Jag sätter en påminnelse i telefonen så att jag inte glömmer tiden.",
+   "answer_start": 96.68,
+   "answer_lang": "sv",
+   "answer_text": "Jag sätter en påminnelse i telefonen så att jag inte glömmer tiden.",
+   "zh": "我在手机设提醒，以免忘时间。",
+   "end": 101.43,
+   "en": "I set a reminder on my phone so I don't forget the time."
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 102.93,
+   "orig_lang": "sv",
+   "orig_text": "Formuläret på nätet var enkelt att fylla i.",
+   "answer_start": 111.4,
+   "answer_lang": "sv",
+   "answer_text": "Formuläret på nätet var enkelt att fylla i.",
+   "zh": "网上表格很容易填。",
+   "end": 115.38,
+   "en": "The online form was easy to fill out."
+  },
+  {
+   "turn": 9,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 116.88,
+   "orig_lang": "sv",
+   "orig_text": "Jag kontrollerar alltid datum och klockslag innan jag godkänner.",
+   "answer_start": 127.21,
+   "answer_lang": "sv",
+   "answer_text": "Jag kontrollerar alltid datum och klockslag innan jag godkänner.",
+   "zh": "批准前我总是核对日期和时间。",
+   "end": 132.37,
+   "en": "I always check the date and time before I approve."
+  },
+  {
+   "turn": 10,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.87,
+   "orig_lang": "sv",
+   "orig_text": "Tack, då ses vi på mottagningen klockan tio.",
+   "answer_start": 142.74,
+   "answer_lang": "sv",
+   "answer_text": "Tack, då ses vi på mottagningen klockan tio.",
+   "zh": "谢谢，那我们十点在门诊见。",
+   "end": 147.21,
+   "en": "Thank you, then I'll see you at the reception at ten o'clock."
+  }
+ ]
+}

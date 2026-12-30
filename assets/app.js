@@ -3,6 +3,8 @@ const CFG=window.APP_CFG,$=s=>document.querySelector(s);
 const LANG=CFG.kind==='tolk'?((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('tolk:lang')||'zh'):((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('sfi:lang')||'zh');
 if(CFG.kind==='tolk'){localStorage.setItem('tolk:lang',LANG);CFG.catalog=LANG==='en'?'tolk-catalog.en.json':'tolk-catalog.json';CFG.key=LANG==='en'?'tolk:en:':'tolk:';CFG.waitText=LANG==='en'?'Interpret now':'请口译';CFG.sub1=LANG==='en'?'Original only':'只原文';CFG.sub2=LANG==='en'?'Original + translation':'原文+译文';CFG.groupLabel=LANG==='en'?'Department / topic':'科室/主题';document.documentElement.lang=LANG==='en'?'en':'zh-CN'}
 const T=(zh,en,third)=>LANG==='en'?en:(LANG==='sv'&&CFG.kind==='sfi'&&third&&!/[\u0600-\u06ff]/.test(third)?third:(LANG==='sv'?en:(LANG==='ar'?third:zh)));const U=(zh,en,sv)=>LANG==='en'?en:LANG==='sv'?sv:zh;
+/* L3: zh/en/sv for svenska-ovning, zh/en/ar for tolk (shared player code) */
+const L3=(zh,en,sv,ar)=>CFG.kind==='sfi'?U(zh,en,sv):T(zh,en,ar);
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
 let playerOpen=false,playerObserver=null,playerInView=true;
@@ -19,7 +21,7 @@ const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
 const SPEEDS=[1,1.1,1.25,1.5,0.75];let speedIdx=Math.max(0,SPEEDS.indexOf(store.get('speed',1)));const speed=()=>SPEEDS[speedIdx];
-const syncSpeed=()=>{const wide=window.innerWidth>=560;['#speed','#minispeed'].forEach(sel=>{const b=$(sel);if(b){b.textContent=(sel==='#speed'&&wide?T('播放速度 ','Playback speed ','سرعة التشغيل '):T('速度 ','Speed ','السرعة '))+speed()+'×';b.setAttribute('aria-label',T('播放速度 ','Playback speed ','سرعة التشغيل ')+speed()+'×'+T('，点击切换',', tap to change','، انقر للتبديل'));b.title=T('播放速度，点击切换','Playback speed, tap to change','سرعة التشغيل، انقر للتبديل')}})};window.addEventListener('resize',()=>syncSpeed());
+const syncSpeed=()=>{const wide=window.innerWidth>=560;['#speed','#minispeed'].forEach(sel=>{const b=$(sel);if(b){b.textContent=(sel==='#speed'&&wide?L3('播放速度 ','Playback speed ','Uppspelningshastighet ','سرعة التشغيل '):L3('速度 ','Speed ','Hastighet ','السرعة '))+speed()+'×';b.setAttribute('aria-label',L3('播放速度 ','Playback speed ','Uppspelningshastighet ','سرعة التشغيل ')+speed()+'×'+L3('，点击切换',', tap to change',', tryck för att byta','، انقر للتبديل'));b.title=L3('播放速度，点击切换','Playback speed, tap to change','Uppspelningshastighet, tryck för att byta','سرعة التشغيل، انقر للتبديل')}})};window.addEventListener('resize',()=>syncSpeed());
 const TAG_LABELS=window.TAG_LABELS||{};
 const tagLabel=t=>{if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
@@ -488,14 +490,14 @@ async function openEp(ep,resume){
     const fi=$('#filter');if(fi)fi.value='all';
     buildToolbar();ensureExpanded(ep);
   }
-  const _pt=$('#ptitle');if(_pt){_pt.textContent=shortTitle(epTitle(ep));_pt.title=epTitle(ep)}syncMediaSession();$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
+  const _pt=$('#ptitle');if(_pt){_pt.textContent=shortTitle(epTitle(ep));_pt.title=epTitle(ep)}syncMediaSession();$('#sub').innerHTML=L3('加载字幕…','Loading subtitles…','Laddar text…','جارٍ تحميل الترجمة…');
   if(ep.mode==='dictation'){if(!dictSnap)dictSnap={waitFactor,sentenceMode,autoSkip};sentenceMode=true;autoSkip=false;if(waitFactor<4)waitFactor=4}
   else restoreDictSnap();
   syncToggles();syncDone();render();
   requestAnimationFrame(()=>{const el=document.querySelector(`[data-ep="${ep.id}"]`);if(el&&(resume||el.getBoundingClientRect().bottom>innerHeight))el.scrollIntoView({behavior:'smooth',block:'start'})});
-  try{const du=new URL(dataUrl(ep),new URL(CFG.catalog,location.href));const r=await fetch(du);if(!r.ok)throw new Error(r.status);const d=await r.json();tl=(d.timeline||d.turns||[]).filter(x=>isFinite(x.start)&&isFinite(x.answer_start)&&isFinite(x.end))}catch(e){tl=[];$('#sub').textContent=T('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.')}
+  try{const du=new URL(dataUrl(ep),new URL(CFG.catalog,location.href));const r=await fetch(du);if(!r.ok)throw new Error(r.status);const d=await r.json();tl=(d.timeline||d.turns||[]).filter(x=>isFinite(x.start)&&isFinite(x.answer_start)&&isFinite(x.end))}catch(e){tl=[];$('#sub').textContent=L3('字幕加载失败，音频仍可播放。','Subtitles failed to load; audio still plays.','Texten kunde inte laddas; ljudet kan ändå spelas.','تعذّر تحميل الترجمة؛ يمكن تشغيل الصوت.')}
   fitSubHeight();syncSentenceBounds();
-  audio.onerror=()=>{$('#sub').textContent=T('音频加载失败，请检查网络后重试。','Audio failed to load. Check your connection and retry.')};
+  audio.onerror=()=>{$('#sub').textContent=L3('音频加载失败，请检查网络后重试。','Audio failed to load. Check your connection and retry.','Ljudet kunde inte laddas. Kontrollera anslutningen och försök igen.','تعذّر تحميل الصوت. تحقق من الاتصال وحاول مجددًا.')};
   audio.src=ep.audio;audio.playbackRate=speed();
   const pos=resume?store.get('pos:'+ep.id,0):0;
   audio.onloadedmetadata=()=>{if(pos>3&&pos<audio.duration-5)audio.currentTime=pos;tick()};
@@ -613,7 +615,7 @@ function syncReplayLabel(){
     if(sentencePausedAt>=0)shown=true;
     else{const i=curTurnIdx();shown=i>=0&&audio.currentTime>=tl[i].answer_start}
   }
-  const t=shown?T('重播参考','Replay reference','إعادة الترجمة'):T('播参考','Play reference','تشغيل الترجمة');
+  const t=shown?L3('重播参考','Replay reference','Spela förslaget igen','إعادة الترجمة'):L3('播参考','Play reference','Spela förslaget','تشغيل الترجمة');
   if(b.textContent!==t)b.textContent=t;
 }
 function syncSettings(){
@@ -679,7 +681,7 @@ function setWait(f){waitFactor=Math.min(4,Math.max(0.4,Math.round(f*100)/100));i
 function syncToggles(){
   $('#autoskip').classList.toggle('on',autoSkip);$('#autoskip').textContent=T('自动跳过等待','Auto-skip wait','تخطي الانتظار تلقائياً');$('#autoskip').setAttribute('aria-pressed',autoSkip);
   $('#sentence').classList.toggle('on',sentenceMode);$('#sentence').textContent=T('逐句模式','Sentence mode');$('#sentence').setAttribute('aria-pressed',sentenceMode);
-  document.querySelectorAll('[data-sub]').forEach(b=>{const m=+b.dataset.sub;b.classList.toggle('on',m===subMode);b.setAttribute('aria-pressed',m===subMode);b.textContent=m===2?T('双语','Both','كلاهما'):m===1?T('原文','Original','الأصل'):T('关','Off','إيقاف')});const _sl=document.querySelector('.subseglabel');if(_sl)_sl.textContent=T('字幕','Subtitles','الترجمة');const _sg=document.querySelector('.subseg');if(_sg)_sg.setAttribute('aria-label',T('字幕模式','Subtitle mode','وضع الترجمة'));const _sb2=$('#subbtn');if(_sb2){_sb2.classList.toggle('on',subMode>0);_sb2.textContent=subMode?[CFG.sub1,CFG.sub2][subMode-1]:T('字幕关','Subs off','الترجمة متوقفة');_sb2.title=T('字幕模式，点击切换','Subtitle mode, tap to change','وضع الترجمة، انقر للتبديل');_sb2.setAttribute('aria-pressed',subMode>0)}
+  document.querySelectorAll('[data-sub]').forEach(b=>{const m=+b.dataset.sub;b.classList.toggle('on',m===subMode);b.setAttribute('aria-pressed',m===subMode);b.textContent=m===2?L3('双语','Both','Svenska','كلاهما'):m===1?L3('原文','Original','Original','الأصل'):L3('关','Off','Av','إيقاف')});const _sl=document.querySelector('.subseglabel');if(_sl)_sl.textContent=L3('字幕','Subtitles','Text','الترجمة');const _sg=document.querySelector('.subseg');if(_sg)_sg.setAttribute('aria-label',L3('字幕模式','Subtitle mode','Textläge','وضع الترجمة'));const _sb2=$('#subbtn');if(_sb2){_sb2.classList.toggle('on',subMode>0);_sb2.textContent=subMode?(CFG.kind==='sfi'?[U('只瑞典语','Swedish only','Bara svenska'),U('瑞典语+中文','Swedish + English','Svenska')][subMode-1]:[CFG.sub1,CFG.sub2][subMode-1]):L3('字幕关','Subs off','Text av','الترجمة متوقفة');_sb2.title=L3('字幕模式，点击切换','Subtitle mode, tap to change','Textläge, tryck för att byta','وضع الترجمة، انقر للتبديل');_sb2.setAttribute('aria-pressed',subMode>0)}
   $('#waitlabel').textContent=T('等待 ×','Wait ×','الانتظار ×')+waitFactor.toFixed(1)+(cur&&cur.mode==='dictation'?T('（听写）',' (dict.)',' (إملاء)'):'' );
   ['#wminus','#wplus'].forEach(sel=>{const b=$(sel);if(b){b.disabled=autoSkip;b.style.opacity=autoSkip?'.35':'';b.style.pointerEvents=autoSkip?'none':''}});const wl=$('#waitlabel');if(wl)wl.style.opacity=autoSkip?'.35':'';
 }
@@ -758,7 +760,7 @@ function tick(force){
   $('#time').textContent=fmt(t)+' / '+fmt(d);
   if(Math.floor(t)%5===0&&t>0)store.set('pos:'+cur.id,t);
   const i=turnAt(t),sub=$('#sub');
-  if(i<0){syncSkipBtn(null);if(force||lastTickTurn!==-2){sub.innerHTML=subMode?'':T('（字幕关）','(Subtitles off)');lastTickTurn=-2}return}
+  if(i<0){syncSkipBtn(null);if(force||lastTickTurn!==-2){sub.innerHTML=subMode?'':L3('（字幕关）','(Subtitles off)','(Text av)','(الترجمة متوقفة)');lastTickTurn=-2}return}
   const x=tl[i],oe=origEnd(x),waitDur=Math.max(0.1,x.answer_start-oe);
   // auto-skip once per turn
   if(t>=oe&&t<x.answer_start&&autoSkip&&skipArmedFor!==i){skipArmedFor=i;skipWait();return}
@@ -780,7 +782,7 @@ function tick(force){
   // sentence mode: pause at end of answer
   if(sentenceMode&&tl[i+1]&&t>=x.end-0.2&&sentencePausedAt!==i&&!audio.paused){
     syncSkipBtn(null);sentencePausedAt=i;audio.pause();
-    sub.innerHTML=subtitle(x,'answer')+'<div class="wait">'+T('逐句模式：点「下一句」继续','Sentence mode: tap Next to continue')+'</div>';return;
+    sub.innerHTML=subtitle(x,'answer')+'<div class="wait">'+L3('逐句模式：点「下一句」继续','Sentence mode: tap Next to continue','Mening för mening: tryck på Nästa för att fortsätta','وضع الجملة: اضغط التالي للمتابعة')+'</div>';return;
   }
   if(sentencePausedAt===i&&audio.paused){syncSkipBtn(null);return}
   if(t<oe){syncSkipBtn(null);sub.innerHTML=subtitle(x,'orig')}
@@ -790,15 +792,19 @@ function tick(force){
   }else{syncSkipBtn(null);sub.innerHTML=subtitle(x,'answer')}
 }
 function subtitle(x,phase,left){
-  if(!subMode)return T('（字幕关）','(Subtitles off)');
+  if(!subMode)return L3('（字幕关）','(Subtitles off)','(Text av)','(الترجمة متوقفة)');
   const hideOrig=cur.mode==='retelling'||cur.mode==='dictation';
-  const orig=(hideOrig&&phase!=='answer')?'🎧 先听，不要看原文':wrapW(esc(x.orig_text));
+  const orig=(hideOrig&&phase!=='answer')?L3('🎧 先听，不要看原文','🎧 Listen first — no text yet','🎧 Lyssna först — ingen text ännu','🎧 استمع أولًا'):wrapW(esc(x.orig_text));
   const who=x.speaker?`<span class="who">${esc(x.speaker)}</span> `:'';
   let h=`<div>${who}${orig}</div>`;
-  if(phase==='wait')h+=`<div class="wait">${CFG.waitText} · ${T('还剩','left')} ${Math.ceil(left)} ${T('秒','s')}</div>`;
+  if(phase==='wait'){const wt=CFG.kind==='sfi'?U('请说 / 请写','Speak / write','Tala / skriv'):CFG.waitText;h+=`<div class="wait">${wt} · ${L3('还剩','left','kvar','متبقٍ')} ${Math.ceil(left)} ${L3('秒','s','s','ث')}</div>`}
   if(phase==='answer'){
-    if(subMode===2&&x.zh&&cur.mode)h+=`<div class="ans">${wrapW(esc(x.answer_text))}<br>${esc(x.zh)}</div>`;
-    else if(subMode===2)h+=`<div class="ans">${T('参考译文：','Reference: ')}${wrapW(esc(x.answer_text))}</div>`;
+    /* Translation line follows the UI language (Xi 2026-12-30): zh UI shows
+       x.zh, en UI shows x.en, sv UI shows Swedish only (no translation).
+       Missing x.en falls through to the reference line, never to Chinese. */
+    const tr=CFG.kind==='sfi'?(LANG==='en'?x.en:LANG==='zh'?x.zh:null):x.zh;
+    if(subMode===2&&tr&&cur.mode)h+=`<div class="ans">${wrapW(esc(x.answer_text))}<br>${esc(tr)}</div>`;
+    else if(subMode===2)h+=`<div class="ans">${L3('参考译文：','Reference: ','Förslag: ','الترجمة المرجعية: ')}${wrapW(esc(x.answer_text))}</div>`;
     else h+=`<div class="ans">${wrapW(esc(x.answer_text))}</div>`;
   }
   return h;
@@ -1255,7 +1261,7 @@ function renderDictInput(list,x){
 
 /* Vocab dialog: ✕ button, click-outside and Esc all close it. */
 function closeVocab(){const p=document.getElementById('vocabpop');if(p)p.remove()}
-function vocabCloseBtn(){return `<button class="vocabx" aria-label="${T('关闭','Close','إغلاق')}" onclick="document.getElementById('vocabpop').remove()">✕</button>`}
+function vocabCloseBtn(){return `<button class="vocabx" aria-label="${L3('关闭','Close','Stäng','إغلاق')}" onclick="document.getElementById('vocabpop').remove()">✕</button>`}
 document.addEventListener('click',e=>{
   const p=document.getElementById('vocabpop');if(!p)return;
   if(!document.contains(e.target))return; // internal action re-rendered the dialog
@@ -1364,11 +1370,13 @@ async function googleMeaning(w,tl){
  }catch(e){}
  return ''}
 async function autoMeaning(w){
- const en=document.documentElement.lang==='en';const ar=document.documentElement.lang==='ar';
+ const en=LANG==='en';const ar=LANG==='ar';
  const li=ar?2:en?1:0;const tl=ar?'ar':en?'en':'zh-CN';
  const local=dictLookup(w);
  const lemma=local?local.lemma:w.toLowerCase();
  const forms=vocabForms(lemma,(window.TOLK_DICT||{})[lemma]||(local&&local.entry));
+ /* Swedish UI: no translation gloss at all (Xi 2026-12-30), lemma/forms only */
+ if(CFG.kind==='sfi'&&LANG==='sv')return{mean:'',lemma,forms,src:'sv',prefix:''};
  if(local&&local.entry[li])return{mean:local.entry[li],lemma,forms,src:local.via==='compound'?'compound':(local.entry[4]||'term'),prefix:local.prefix||''};
  const cache=JSON.parse(localStorage.getItem('vocabCache')||'{}');
  const key=w.toLowerCase()+(ar?'|ar':en?'|en':'|zh');
@@ -1376,41 +1384,42 @@ async function autoMeaning(w){
  const t=await googleMeaning(w,tl);
  if(t){cache[key]=t;try{localStorage.setItem('vocabCache',JSON.stringify(cache))}catch(e){}
   return{mean:t,lemma,forms,src:'google',prefix:''}}
- if(local&&(local.entry[0]||local.entry[1]||local.entry[2]))
-  return{mean:local.entry[0]||local.entry[1]||local.entry[2],lemma,forms,src:local.entry[4]||'term',prefix:''};
+ if(local){const fb=en?local.entry[1]:ar?(local.entry[2]||local.entry[1]||local.entry[0]):(local.entry[0]||local.entry[1]);
+  if(fb)return{mean:fb,lemma,forms,src:local.entry[4]||'term',prefix:''}}
  return{mean:'',lemma,forms,src:'',prefix:''}}
 document.addEventListener('click',async e=>{
  const el=e.target.closest&&e.target.closest('#sub .w,.rwbox .w');if(!el)return;e.preventDefault();
  const w=el.dataset.w;
  let pop=document.getElementById('vocabpop');if(pop)pop.remove();
  pop=document.createElement('div');pop.id='vocabpop';
- const en=document.documentElement.lang==='en';const ar=document.documentElement.lang==='ar';
+ const en=LANG==='en';const ar=LANG==='ar';
  const tl=ar?'ar':en?'en':'zh-CN';
  const glink='https://translate.google.com/?sl=sv&tl='+tl+'&text='+encodeURIComponent(w)+'&op=translate';
- pop.innerHTML=vocabCloseBtn()+`<b style="font-size:19px">${esc(w)}</b><span id="vlemma" style="color:#14532d;margin-left:8px"></span><div id="vforms" style="color:#555;font-size:13px;margin-top:2px"></div><div id="vmean" style="color:#666;margin-top:4px">${T('查询中…','Looking up…','جارٍ البحث…')}</div><input id="vinput" placeholder="${T('意思（自动填写，可修改）','Meaning (auto-filled, editable)','المعنى (يُملأ تلقائيًا، قابل للتعديل)')}"><button class="add" id="vadd">${T('加入生词本','Add to word list','أضف إلى قائمة الكلمات')}</button><button id="vclose">${T('关闭','Close','إغلاق')}</button> <a href="${glink}" target="_blank" rel="noopener" style="font-size:13px">Google 翻译 ↗</a>`;
+ pop.innerHTML=vocabCloseBtn()+`<b style="font-size:19px">${esc(w)}</b><span id="vlemma" style="color:#14532d;margin-left:8px"></span><div id="vforms" style="color:#555;font-size:13px;margin-top:2px"></div><div id="vmean" style="color:#666;margin-top:4px">${L3('查询中…','Looking up…','Söker…','جارٍ البحث…')}</div><input id="vinput" placeholder="${L3('意思（自动填写，可修改）','Meaning (auto-filled, editable)','Betydelse (skriv själv)','المعنى (يُملأ تلقائيًا، قابل للتعديل)')}"><button class="add" id="vadd">${L3('加入生词本','Add to word list','Lägg till i ordlistan','أضف إلى قائمة الكلمات')}</button><button id="vclose">${L3('关闭','Close','Stäng','إغلاق')}</button>${CFG.kind==='sfi'&&LANG==='sv'?'':` <a href="${glink}" target="_blank" rel="noopener" style="font-size:13px">${L3('Google 翻译 ↗','Google Translate ↗','Google Översätt ↗','ترجمة Google ↗')}</a>`}`;
  document.body.appendChild(pop);
  pop.querySelector('#vclose').onclick=()=>pop.remove();
  await loadDict();const res=await autoMeaning(w);
  if(!document.body.contains(pop))return;
  const inp=pop.querySelector('#vinput');
- const srcNote={term:T('术语表释义，确认后加入：','Terminology gloss, confirm to add:','من المصطلحات، أكّد للإضافة:'),
-  gloss:T('教材词汇表释义，确认后加入：','Textbook glossary, confirm to add:','من الكتاب، أكّد للإضافة:'),
-  tag:T('主题词表释义，确认后加入：','Topic glossary, confirm to add:','من قائمة المواضيع، أكّد للإضافة:'),
-  mine:T('字幕对齐推测释义（可能不准），请确认后加入：','Guessed from subtitle alignment (may be off), please confirm:','مخمّن من الترجمة النصية، يرجى التأكد:'),
-  compound:T(`复合词 ${res.prefix}+${res.lemma}，释义为后半部分，请确认：`,`Compound ${res.prefix}+${res.lemma}; gloss is for the head, please confirm:`,`كلمة مركبة ${res.prefix}+${res.lemma}`),
-  google:T('Google 翻译，确认后加入：','Google Translate, confirm to add:','ترجمة Google، أكّد للإضافة:')}[res.src];
+ const srcNote={term:L3('术语表释义，确认后加入：','Terminology gloss, confirm to add:','Ordlista, bekräfta för att lägga till:','من المصطلحات، أكّد للإضافة:'),
+  gloss:L3('教材词汇表释义，确认后加入：','Textbook glossary, confirm to add:','Ordlista, bekräfta för att lägga till:','من الكتاب، أكّد للإضافة:'),
+  tag:L3('主题词表释义，确认后加入：','Topic glossary, confirm to add:','Ordlista, bekräfta för att lägga till:','من قائمة المواضيع، أكّد للإضافة:'),
+  mine:L3('字幕对齐推测释义（可能不准），请确认后加入：','Guessed from subtitle alignment (may be off), please confirm:','Gissad betydelse, bekräfta:','مخمّن من الترجمة النصية، يرجى التأكد:'),
+  compound:L3(`复合词 ${res.prefix}+${res.lemma}，释义为后半部分，请确认：`,`Compound ${res.prefix}+${res.lemma}; gloss is for the head, please confirm:`,`Sammansatt ord ${res.prefix}+${res.lemma}`,`كلمة مركبة ${res.prefix}+${res.lemma}`),
+  google:L3('Google 翻译，确认后加入：','Google Translate, confirm to add:','Google Översätt, bekräfta:','ترجمة Google، أكّد للإضافة:')}[res.src];
  if(res.lemma&&res.lemma!==w.toLowerCase())
-   pop.querySelector('#vlemma').textContent=T('原型 ','Lemma ','الأصل ')+res.lemma;
- if(res.forms)pop.querySelector('#vforms').textContent=T('变形：','Forms: ','الصيغ: ')+res.forms;
+   pop.querySelector('#vlemma').textContent=L3('原型 ','Lemma ','Grundform ','الأصل ')+res.lemma;
+ if(res.forms)pop.querySelector('#vforms').textContent=L3('变形：','Forms: ','Former: ','الصيغ: ')+res.forms;
  if(inp){inp.value=res.mean;
-  pop.querySelector('#vmean').textContent=res.mean?(srcNote||T('自动释义，确认后加入：','Auto meaning, confirm to add:','معنى تلقائي، أكّد للإضافة:'))
-   :T('未查到，请手动填写，或点 Google 翻译 ↗','Not found — type it in, or open Google Translate ↗','غير موجود، اكتبه يدويًا أو افتح Google ↗')}
+  pop.querySelector('#vmean').textContent=res.src==='sv'?'Skriv betydelsen själv, eller lämna tomt och lägg till ordet ändå.'
+   :res.mean?(srcNote||L3('自动释义，确认后加入：','Auto meaning, confirm to add:','Betydelse, bekräfta:','معنى تلقائي، أكّد للإضافة:'))
+   :L3('未查到，请手动填写，或点 Google 翻译 ↗','Not found — type it in, or open Google Translate ↗','Hittades inte — skriv själv.','غير موجود، اكتبه يدويًا أو افتح Google ↗')}
  pop.querySelector('#vadd').onclick=()=>{const v=JSON.parse(localStorage.getItem('vocab')||'[]');
   const saveW=res.lemma||w;
   if(!v.find(x=>x.w.toLowerCase()===saveW.toLowerCase()))
    v.push({w:saveW,f:saveW!==w?w:'',forms:res.forms||'',m:inp.value.trim(),t:Date.now(),stage:0,due:Date.now()});
   localStorage.setItem('vocab',JSON.stringify(v));
-  pop.innerHTML=vocabCloseBtn()+`<b>${esc(saveW)}</b> ${T('已加入生词本 ✓','Saved ✓','تم الحفظ ✓')} <button onclick="document.getElementById('vocabpop').remove()">${T('关闭','Close','إغلاق')}</button>`;updVocabBtn()};
+  pop.innerHTML=vocabCloseBtn()+`<b>${esc(saveW)}</b> ${L3('已加入生词本 ✓','Saved ✓','Sparat ✓','تم الحفظ ✓')} <button onclick="document.getElementById('vocabpop').remove()">${L3('关闭','Close','Stäng','إغلاق')}</button>`;updVocabBtn()};
 });
 function vocabEntryForms(x){return x.forms||(window.TOLK_DICT?vocabForms(x.w,(window.TOLK_DICT||{})[String(x.w).toLowerCase()]):'')}
 let vocabDictTried=false;
