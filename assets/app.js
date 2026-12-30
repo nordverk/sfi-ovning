@@ -390,19 +390,89 @@ function dataUrl(ep){
     return (m[1]==='data-en'?'data-en/':'data/tolk/')+m[2];
   return u;
 }
-/* Continue bar resumes the last speaking episode, so on svenska-ovning
-   it shows only in the speaking （口语） tab — not above listening,
-   reading, writing or vocab (Xi 2026-12-30). Tolk has no skill tabs
-   and always shows it. Called from init and every render(), which
-   every skill-tab switch goes through. */
+/* Continue bar, per skill AND per level (Xi 2026-12-30): each of
+   听力/口语/阅读/写作 at each of SFI C / SFI D / SVA grund 2 keeps its
+   own last-opened item in store 'cont' ({'kouyu:sfi-d':{kind:'ep',id},
+   'reading:sva-g2':{kind:'rw',view:'reading',id}, …}), so switching
+   level or skill never jumps back to another level's/skill's item.
+   听力 is one record remembering its sub-item （听力理解 or 听写输入）.
+   生词本 has no continue (the due queue is the resume point).
+   Tolk has no skill tabs/levels and keeps the single 'last' episode.
+   Called from init and every render(), which every skill/level
+   switch goes through. */
+const CONT_LEVELS=['sfi-c','sfi-d','sva-g2'];
+function contMap(){const m=store.get('cont',{});return m&&typeof m==='object'&&!Array.isArray(m)?m:{}}
+function setContinue(skillKey,level,rec){
+  if(CFG.kind!=='sfi'||!CONT_LEVELS.includes(level))return;
+  const m=contMap();m[skillKey+':'+level]=rec;store.set('cont',m);
+}
+function recordEpContinue(ep){
+  if(!ep)return;
+  setContinue(ep.group==='听写'?'tingli':'kouyu',ep.domain,{kind:'ep',id:ep.id});
+}
+function recordRWContinue(view,item){
+  if(!item)return;
+  const level=item.sfi_level==='C'?'sfi-c':item.sfi_level==='G2'?'sva-g2':'sfi-d';
+  setContinue((view==='hora'||view==='dict')?'tingli':view,level,{kind:'rw',view,id:item.id});
+}
+function rwCollection(view){
+  if(!RW)return[];
+  return view==='reading'?RW.reading:view==='writing'?RW.writing
+    :view==='hora'?(RW.listening||[]):RW.dictation_samples;
+}
+function rwContTitle(view,item){
+  if(view==='dict'){
+    const items=rwCollection('dict').filter(x=>x.sfi_level===item.sfi_level);
+    const n=items.indexOf(item)+1;
+    return U('听写输入 · 第 '+n+' 句','Dictation · Sentence '+n,'Diktamen · Mening '+n);
+  }
+  const sub=view==='hora'?U('听力理解','Listening comprehension','Hörförståelse')+' · ':'';
+  return sub+(LANG==='zh'&&item.title_zh?item.title_zh+' · '+item.title_sv:item.title_sv);
+}
 function syncContinue(){
   const b=$('#continue');if(!b)return;
-  const last=store.get('last',null);
-  const le=last?EPS.find(e=>e.id===last):null;
-  b.style.display=(le&&(CFG.kind!=='sfi'||skill==='kouyu'))?'block':'none';
-  if(!le)return;
-  b.innerHTML=L3('▶ 继续练习','▶ Continue','▶ Fortsätt','▶ متابعة')+'<span>'+esc(epTitle(le))+'</span>';
-  b.onclick=()=>{skill='kouyu';view='list';domain=le.domain;group='all';expandedGroup=null;syncSkillBar();buildToolbar();openEp(le,true)};
+  const hide=()=>{b.style.display='none'};
+  if(CFG.kind!=='sfi'){
+    const last=store.get('last',null);
+    const le=last?EPS.find(e=>e.id===last):null;
+    if(!le){hide();return}
+    b.style.display='block';
+    b.innerHTML=L3('▶ 继续练习','▶ Continue','▶ Fortsätt','▶ متابعة')+'<span>'+esc(epTitle(le))+'</span>';
+    b.onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)};
+    return;
+  }
+  if(skill==='vocab'||query){hide();return}
+  const m=contMap();
+  /* Migrate the pre-2026-12-30 single 'last' speaking episode into its
+     own level's 口语 record (only if that slot is still empty). */
+  const lastEp=EPS.find(e=>e.id===store.get('last',null));
+  if(lastEp&&lastEp.group!=='听写'&&CONT_LEVELS.includes(lastEp.domain)&&!m['kouyu:'+lastEp.domain]){
+    m['kouyu:'+lastEp.domain]={kind:'ep',id:lastEp.id};store.set('cont',m);
+  }
+  const rec=m[skill+':'+sfiLevel];
+  if(!rec){hide();return}
+  const skillLabel={tingli:U('听力','Listening','Höra'),kouyu:U('口语','Speaking','Tala'),
+    reading:U('阅读','Reading','Läsa'),writing:U('写作','Writing','Skriva')}[skill]||'';
+  const head=L3('▶ 继续练习','▶ Continue','▶ Fortsätt')+' · '+levelName()+' '+skillLabel;
+  if(rec.kind==='ep'){
+    const ep=EPS.find(e=>e.id===rec.id);
+    if(!ep||ep.domain!==sfiLevel){hide();return}
+    if(playerOpen&&cur&&cur.id===ep.id&&view==='list'){hide();return}
+    b.style.display='block';
+    b.innerHTML=head+'<span>'+esc(epTitle(ep))+'</span>';
+    b.onclick=()=>{skill=ep.group==='听写'?'tingli':'kouyu';view='list';domain=ep.domain;group='all';expandedGroup=null;syncSkillBar();buildToolbar();openEp(ep,true)};
+    return;
+  }
+  const item=rwCollection(rec.view).find(x=>x.id===rec.id);
+  if(!item||item.sfi_level!==levelLetter()){hide();return}
+  if(rwView===rec.view&&rwItem&&rwItem.id===item.id){hide();return}
+  b.style.display='block';
+  b.innerHTML=head+'<span>'+esc(rwContTitle(rec.view,item))+'</span>';
+  b.onclick=()=>{
+    skill=(rec.view==='hora'||rec.view==='dict')?'tingli':rec.view;
+    rwView=rec.view;rwItem=item;view='rw';
+    syncSkillBar();render();scrollRWTop();
+  };
 }
 function render(){
   syncContinue();
@@ -497,7 +567,7 @@ async function openEp(ep,resume){
   if(!ep)return;
   // dropdown behaviour: clicking the open episode again collapses it
   if(playerOpen&&cur&&cur.id===ep.id&&!resume){closePlayer();render();return}
-  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();tl=[];syncSentenceBounds();
+  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);recordEpContinue(ep);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();tl=[];syncSentenceBounds();
   if(view!=='list'||!ensureExpanded(ep)){
     query='';deptTag='';filter='all';group='all';view='list';domain=ep.domain;
     const si=$('#search');if(si)si.value='';
@@ -965,7 +1035,7 @@ function renderRW(){
     list.innerHTML=rwLevelSeg()+subrow+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel==='sva-g2'?'<p class="homehint">'+U('原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。','Original practice aligned with the GRNSVA2 syllabus, not an official exam (SVA grund has no national tests).','Originalmaterial som följer GRNSVA2, inte ett officiellt prov (SVA grund har inga nationella prov).')+'</p>':'')+body;
     bindRWLevel(list);
     list.querySelectorAll('[data-subrw]').forEach(b=>b.onclick=()=>{rwView=b.dataset.subrw;rwItem=null;render();window.scrollTo({top:0})});
-    list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);render();scrollRWTop()});
+    list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);recordRWContinue(rwView,rwItem);render();scrollRWTop()});
     list.querySelectorAll('[data-diktep]').forEach(el=>el.onclick=()=>{
       const ep=EPS.find(x=>x.id===el.dataset.diktep);if(!ep)return;
       skill='tingli';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
@@ -1230,7 +1300,7 @@ function renderDictInput(list,x){
   <button class="loadmore" id="diktshow" style="width:auto" aria-pressed="false">${U('看答案','Show answer','Visa svar')}</button></p>
   <div id="diktfb"></div>${showHint?`<p class="meta" id="dikthint" style="display:none">${U('提示','Hint','Ledtråd')}：${esc(x.hint_zh||'')}</p>`:''}</article>`;
   bindRWLevel(list);
-  const go=y=>{rwItem=y;render();scrollRWTop()};
+  const go=y=>{rwItem=y;recordRWContinue('dict',y);render();scrollRWTop()};
   list.querySelector('#diktselect').onchange=e=>go(items.find(y=>y.id===e.target.value));
   list.querySelector('#diktprev').onclick=()=>go(items[(idx-1+items.length)%items.length]);
   list.querySelector('#diktnext').onclick=()=>go(items[(idx+1)%items.length]);
