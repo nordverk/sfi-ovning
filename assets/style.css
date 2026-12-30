@@ -394,3 +394,21 @@ header .leveltoggle+.levelrow{margin-top:8px}
   .headrow{flex-wrap:wrap}
   header .installrow{flex-basis:100%;margin-top:8px}
 }
+
+/* Flag language buttons + quieter mobile install buttons (Xi 2026-12-30):
+   flag emoji with SV/中文/EN text fallback (Windows shows no flag glyphs),
+   smaller than the old text pills; install buttons shrink and soften on
+   mobile so they stop competing with the title. Desktop unchanged. */
+header .langseg{gap:4px}
+header .langseg button{display:inline-flex;align-items:center;gap:4px;padding:4px 8px;min-height:30px}
+header .langseg .flag{font-size:17px;line-height:1}
+header .langseg .langcode{font-size:11px;font-weight:700;letter-spacing:.02em;line-height:1}
+@media(max-width:720px){
+  header .langseg{gap:3px}
+  header .langseg button{padding:3px 7px;min-height:28px}
+  header .langseg .flag{font-size:16px}
+  header .langseg .langcode{font-size:10.5px}
+  header .installrow{gap:6px;margin-top:6px}
+  #pwabtn,#apkbtn{padding:5px 10px;font-size:12px;min-height:30px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55);font-weight:600}
+  .androidicon{width:14px;height:14px}
+}
