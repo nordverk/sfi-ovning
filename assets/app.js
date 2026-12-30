@@ -1833,15 +1833,15 @@ walk();
    u.searchParams.set('level',sfiLevel==='sfi-c'?'c':sfiLevel==='sva-g2'?'sva':'d');
    const lv=sfiLevel==='sva-g2'?'SVA grund 2':(sfiLevel==='sfi-c'?'SFI C':'SFI D');
    title=L3('Svenska övning · 瑞典语练习','Swedish Practice · Svenska övning','Svenska övning');
-   text=L3('我在用这个免费练瑞典语（SFI C/D + SVA grund 2）：听力、口语、阅读、写作、生词本都有，当前级别 '+lv+'。推荐给你：',
-           'Free Swedish practice (SFI C/D + SVA grund 2): listening, speaking, reading, writing and a word list. Current level: '+lv+'. Try it:',
-           'Gratis svenskaövning (SFI C/D + SVA grund 2): höra, tala, läsa, skriva och ordlista. Nuvarande nivå: '+lv+'. Prova:');
+   text=L3('我正在使用这个瑞典语练习的网站，可以练习不同级别的听说读写，非常有用，推荐给你：',
+           "I'm using this Swedish practice website to practise listening, speaking, reading and writing at different levels. It's very useful, so I recommend it to you:",
+           'Jag använder den här webbplatsen för svenskaövning, där man kan öva hörförståelse, tal, läsning och skrivning på olika nivåer. Den är mycket användbar, så jag rekommenderar den till dig:');
   }else{
    title=L3('瑞典语口译练习 · Kontakttolk','Swedish Interpreting Practice · Kontakttolk','Swedish Interpreting Practice','تدريب الترجمة الشفوية السويدية');
-   text=L3('我在用这个免费练瑞典语口译：403 集双向对话（通用/社会/医疗/移民/法律），听原句→自己口译→听参考译文，还有术语表和生词本。推荐给你：',
-           'Free Swedish interpreting practice: 403 bilingual dialogues (general, social, medical, migration, legal) — listen, interpret, then hear the reference. With terminology and a word list. Try it:',
-           'Free Swedish interpreting practice: 403 bilingual dialogues — listen, interpret, then hear the reference. Try it:',
-           'تدريب مجاني على الترجمة الشفوية السويدية: 403 حوارات ثنائية اللغة (عام/اجتماعي/طبي/هجرة/قانوني) — استمع، ترجم، ثم استمع إلى الترجمة المرجعية. جرّبه:');
+   text=L3('我正在使用这个练习中文-瑞典语口译的网站，可以练习不同类别和主题的口译对话，非常好用，推荐给你：',
+           "I'm using this website to practise English–Swedish interpreting, with interpreting dialogues in different categories and on different topics. It's very useful, so I recommend it to you:",
+           "I'm using this website to practise Swedish interpreting, with interpreting dialogues in different categories and on different topics. It's very useful, so I recommend it to you:",
+           'أستخدم هذا الموقع للتدرب على الترجمة الشفوية بين العربية والسويدية، حيث يمكن التدرب على حوارات ترجمة شفوية في فئات وموضوعات مختلفة. إنه مفيد جدًا، لذا أوصيك به:');
   }
   const url=u.toString();
   if(navigator.share){try{await navigator.share({title,text,url});return}catch(e){if(e&&e.name==='AbortError')return}}
