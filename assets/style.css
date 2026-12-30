@@ -323,3 +323,30 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 120px)}
 .langseg button.on{background:#14532d;color:#fff;font-weight:700}
 body.lang-en .qzh,body.lang-sv .qzh{display:none}
 .rwbox .w{pointer-events:auto;position:relative;z-index:1}
+
+/* Header hierarchy (Xi 2026-12-30): level buttons prominent in the
+   sticky nav; language small at top-right, still clearly tappable
+   and readable on phones (globe + 中文/EN/SV, >=32px tall). */
+.headrow{display:flex;align-items:flex-start;gap:10px}
+.headrow h1{flex:1;min-width:0}
+header .langseg{margin:1px 0 0 auto;gap:4px;align-items:center;flex:none;justify-content:flex-end}
+header .langicon{font-size:14px;line-height:1}
+header .langseg button{padding:6px 9px;min-height:32px;font-size:13px;line-height:1;border:1px solid rgba(255,255,255,.75);background:transparent;color:#fff;border-radius:999px;font-weight:600}
+header .langseg button.on{background:#fff;color:#14532d;border-color:#fff;font-weight:800}
+.levelrow{gap:8px;margin-bottom:8px}
+.levelrow button{padding:12px 6px;font-size:17px;border-width:2px;border-radius:12px;min-height:52px}
+.levelrow button.on{background:#14532d;border-color:#14532d;color:#fff;box-shadow:0 2px 8px rgba(20,83,45,.35)}
+@media(max-width:480px){
+  header{padding:12px 12px}
+  header h1{font-size:17px;line-height:1.35}
+  header .langseg{gap:3px}
+  header .langicon{display:none}
+  header .langseg button{padding:7px 8px;font-size:13px;min-height:34px}
+  .levelrow button{font-size:16px;padding:12px 2px;min-height:54px}
+  .skillrow button{font-size:15px;padding:9px 8px}
+}
+@media(prefers-color-scheme:dark){
+  header .langseg button{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+  header .langseg button.on{background:#fff;color:#14532d;border-color:#fff}
+  .levelrow button.on{background:#16a34a;border-color:#16a34a;color:#fff}
+}
