@@ -350,3 +350,13 @@ header .langseg button.on{background:#fff;color:#14532d;border-color:#fff;font-w
   header .langseg button.on{background:#fff;color:#14532d;border-color:#fff}
   .levelrow button.on{background:#16a34a;border-color:#16a34a;color:#fff}
 }
+
+/* Level buttons inside green header nav (Xi 2026-12-30) */
+#levelbar{max-width:860px;margin:12px auto 2px}
+header .levelrow{margin-bottom:0}
+header .levelrow button{background:transparent;border:2px solid rgba(255,255,255,.8);color:#fff;box-shadow:none}
+header .levelrow button.on{background:#fff;border-color:#fff;color:#14532d;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+@media(prefers-color-scheme:dark){
+  header .levelrow button{background:transparent;border-color:rgba(255,255,255,.8);color:#fff}
+  header .levelrow button.on{background:#fff;border-color:#fff;color:#14532d}
+}

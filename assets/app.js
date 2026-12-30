@@ -928,8 +928,8 @@ function subtitle(x,phase,left){
 
 
 
-/* Skill tabs with level C/D sticky above (space parity). Level row sits
-   above the skill row, both inside the sticky toolbar. */
+/* Level buttons in the green header nav; skill tabs sticky in the
+   toolbar below (Xi 2026-12-30). */
 const SKILLS=[['tingli','听力'],['kouyu','口语'],['reading','阅读'],['writing','写作'],['vocab','生词本']];
 const vocabAll=()=>JSON.parse(localStorage.getItem('vocab')||'[]');
 const vocabSave=v=>{localStorage.setItem('vocab',JSON.stringify(v));updVocabBtn();syncSkillBar()};
@@ -945,12 +945,17 @@ function syncSkillBar(){
     ['#cross','#deptbtn'].forEach(id=>{const e=$(id);if(e)e.style.display='none'});
   }
   const due=vocabDue(vocabAll()).length;
-  bar.innerHTML='<div class="levelrow" role="group" aria-label="级别">'
-    +[['sfi-c','SFI C'],['sfi-d','SFI D'],['sva-g2','SVA grund 2']].map(([d,z])=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}">${z}</button>`).join('')
-    +'</div><div class="skillrow" role="tablist" aria-label="技能">'
+  /* Level buttons live in the green header nav (#levelbar, Xi
+     2026-12-30); skill tabs stay in the sticky toolbar below. */
+  const levelHTML='<div class="levelrow" role="group" aria-label="'+U('级别','Level','Nivå')+'">'
+    +[['sfi-c','SFI C'],['sfi-d','SFI D'],['sva-g2','SVA grund 2']].map(([d,z])=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}" aria-pressed="${sfiLevel===d}">${z}</button>`).join('')
+    +'</div>';
+  const lb=$('#levelbar');
+  if(lb)lb.innerHTML=levelHTML;
+  bar.innerHTML=(lb?'':levelHTML)+'<div class="skillrow" role="tablist" aria-label="'+U('技能','Skills','Färdigheter')+'">'
     +SKILLS.map(([k,z])=>`<button role="tab" data-skill="${k}" class="${skill===k?'on':''}">${z}${k==='vocab'&&due?' ('+due+' 待复习)':''}</button>`).join('')
     +'</div>';
-  bar.querySelectorAll('[data-skilllevel]').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('[data-skilllevel]').forEach(b=>b.onclick=()=>{
     sfiLevel=b.dataset.skilllevel;store.set('level',sfiLevel);
     if(rwItem&&rwItem.sfi_level!==levelLetter())rwItem=null;
     if(['sfi-c','sfi-d','sva-g2'].includes(domain))domain=sfiLevel;
