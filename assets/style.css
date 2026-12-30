@@ -318,7 +318,8 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 120px)}
 
 .subrow{max-width:420px;margin:0 auto 10px}
 .langseg{display:flex;gap:6px;justify-content:center;margin:8px 0}
-.langseg button{border:1px solid #ccc;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;color:inherit}
+.langseg button{border:1px solid #14532d;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;color:#14532d;font-weight:600}
+@media(prefers-color-scheme:dark){.langseg button{background:#1f2937;color:#86efac;border-color:#86efac}.langseg button.on{background:#14532d;color:#fff}}
 .langseg button.on{background:#14532d;color:#fff;font-weight:700}
 body.lang-en .qzh,body.lang-sv .qzh{display:none}
 .rwbox .w{pointer-events:auto;position:relative;z-index:1}
