@@ -792,7 +792,7 @@ function bindPlayer(){
   $('#skip').onclick=skipWait;
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
   const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
-  bindHiss();const roBtn=$('#replayorig');if(roBtn)roBtn.onclick=()=>{const x=tl[curTurnIdx()];if(x){cancelAutoNext();audio.currentTime=x.start;audio.play().catch(()=>{})}};
+  try{bindHiss()}catch(e){console.error(e)}const roBtn=$('#replayorig');if(roBtn)roBtn.onclick=()=>{const x=tl[curTurnIdx()];if(x){cancelAutoNext();audio.currentTime=x.start;audio.play().catch(()=>{})}};
   document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;bgMode=e.target.value==='autostop'?'autostop':'background';bgAutoPaused=false;store.set('bgmode',bgMode);syncMediaSession()});
