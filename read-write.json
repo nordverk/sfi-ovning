@@ -12185,10 +12185,10 @@
   }
  ],
  "writing_rubric_zh": {
-  "内容 innehåll": "是否回答全部要点，信息是否具体（时间、地点、原因），而不是空话。",
-  "结构 struktur": "称呼—正文分段（每要点一段）—结尾，正式/非正式语体一致。",
-  "语言 språk": "时态一致、V2 语序、从句语序、en/ett 与定指、介词搭配；错误不妨碍理解。",
-  "词汇 ordförråd": "用词贴合主题，能用连接词和同义替换，避免逐词翻译中文。",
+  "内容": "是否回答全部要点，信息是否具体（时间、地点、原因），而不是空话。",
+  "结构": "称呼—正文分段（每要点一段）—结尾，正式/非正式语体一致。",
+  "语言": "时态一致、V2 语序、从句语序、en/ett 与定指、介词搭配；错误不妨碍理解。",
+  "词汇": "用词贴合主题，能用连接词和同义替换，避免逐词翻译中文。",
   "sjalvbedomning": "每项给自己 1–3 分（1=还要练，2=基本做到，3=做得好），总分 4–12；低于 8 分建议对照范文重写一段。"
  },
  "listening": [
@@ -17769,5 +17769,17 @@
     }
    ]
   }
- ]
+ ],
+ "writing_rubric_en": {
+  "Content": "Answers all points with concrete details (time, place, reason), not empty phrases.",
+  "Structure": "Greeting, one paragraph per point, closing; consistent formal/informal register.",
+  "Language": "Consistent tense, V2 word order, subordinate-clause order, en/ett and definite forms, prepositions; errors do not block understanding.",
+  "Vocabulary": "Topic vocabulary, linking words and synonyms; avoid word-for-word translation."
+ },
+ "writing_rubric_sv": {
+  "Innehåll": "Svarar på alla punkter med konkreta detaljer (tid, plats, orsak), inte tomma fraser.",
+  "Struktur": "Hälsning, ett stycke per punkt, avslutning; konsekvent formell/informell stil.",
+  "Språk": "Konsekvent tempus, V2-ordföljd, bisatsordföljd, en/ett och bestämd form, prepositioner; fel hindrar inte förståelsen.",
+  "Ordförråd": "Ord som passar ämnet, sambandsord och synonymer; undvik ord-för-ord-översättning."
+ }
 }

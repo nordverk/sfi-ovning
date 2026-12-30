@@ -1132,7 +1132,7 @@ function renderHora(list,x){
 
 function renderWriting(list,x){
   const draft=store.get('rwdraft:'+x.id,'');
-  const rubricDims=RW.writing_rubric_zh?Object.entries(RW.writing_rubric_zh).filter(([k])=>k!=='sjalvbedomning').slice(0,4):[];
+  const rubricSrc=(LANG==='en'?RW.writing_rubric_en:LANG==='sv'?RW.writing_rubric_sv:RW.writing_rubric_zh)||RW.writing_rubric_zh;const rubricDims=rubricSrc?Object.entries(rubricSrc).filter(([k])=>k!=='sjalvbedomning').slice(0,4):[];
   list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${LANG==='zh'?esc(x.title_zh)+' · ':''}${levelName()} · ${KIND_LABEL[x.kind]||x.kind} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟</p>
   <p>${LANG==='zh'?esc(x.instruction_zh):LANG==='sv'?'Skriv enligt uppgiften nedan.':'Write according to the task below.'}</p><div class="rwtext">${wrapW(esc(x.prompt_sv))}</div>
   <ol>${x.bullet_points_sv.map((b,i)=>`<li>${wrapW(esc(b))}${LANG==='zh'?'<br><small>'+esc(x.bullet_points_zh[i]||'')+'</small>':''}</li>`).join('')}</ol>
@@ -1143,7 +1143,7 @@ function renderWriting(list,x){
   <div id="rwmodel" style="display:none"><div class="rwtext">${wrapW(esc(x.model_answer_sv).replace(/\n/g,'<br>'))}</div>${LANG==='zh'?'<p>'+esc(Array.isArray(x.model_answer_notes_zh)?x.model_answer_notes_zh.join(' '):x.model_answer_notes_zh)+'</p>':''}</div>
   <h3>自查清单 <span class="meta" id="rwcheckn"></span></h3>${(LANG==='zh'?x.self_check_zh:LANG==='sv'?['Har jag svarat på alla punkter?','Passar hälsning och avslutning texttypen?','Är tempus konsekvent?','Är ordföljden rätt (V2, bisats)?','Har jag kontrollerat en/ett och bestämd form?','Har jag använt sambandsord?','Har jag läst igenom texten?']:['Did I answer every bullet point?','Do greeting and closing fit the text type?','Is the tense consistent?','Is word order correct (V2, subordinate clauses)?','Did I check en/ett and definite forms?','Did I use linking words?','Did I proofread the text?']).map((c,i)=>`<label class="rwopt"><input type="checkbox" data-check="${i}"> ${esc(c)}</label>`).join('')}
   <h3>评分标准自评（4 项，每项 1–3 分）</h3>
-  ${rubricDims.map(([k,v],di)=>`<div class="rubricrow"><div><b>${esc({'innehall_内容':'内容 innehåll','struktur_结构':'结构 struktur','sprak_语言':'语言 språk','ordforrad_词汇':'词汇 ordförråd'}[k]||k)}</b>：${esc(LANG==='zh'?v:(LANG==='sv'?['Svarar på alla punkter med konkreta detaljer.','Hälsning, stycken och avslutning; konsekvent stil.','Tempus, V2-ordföljd, bisatsordföljd, en/ett och prepositioner.','Ord som passar ämnet, sambandsord och synonymer.']:['Answers all points with concrete details.','Greeting, paragraphs and closing; consistent register.','Tense, V2 word order, subordinate clauses, en/ett and prepositions.','Topic vocabulary, linking words and synonyms.'])[di]||v)}</div>
+  ${rubricDims.map(([k,v],di)=>`<div class="rubricrow"><div><b>${esc(k)}</b>：${esc(v)}</div>
     <div class="btnrow">${[1,2,3].map(n=>`<button data-rubric="${di}:${n}" aria-pressed="false">${n} 分</button>`).join('')}</div></div>`).join('')}
   <p class="skillhead" id="rwrubrictotal"></p>
   </article>`;
