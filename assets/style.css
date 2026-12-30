@@ -360,3 +360,10 @@ header .levelrow button.on{background:#fff;border-color:#fff;color:#14532d;box-s
   header .levelrow button{background:transparent;border-color:rgba(255,255,255,.8);color:#fff}
   header .levelrow button.on{background:#fff;border-color:#fff;color:#14532d}
 }
+
+/* Next-item buttons (听/读/写 item foot): mark-done filled, direct outline */
+.rwnextrow{margin-top:16px}
+.rwnextrow .loadmore{width:auto;flex:1 1 180px}
+.rwnextrow .rwnextmark{background:#14532d;color:#fff}
+.rwnextrow .rwnextdirect{background:#fff}
+@media(prefers-color-scheme:dark){.rwnextrow .rwnextdirect{background:#1f2937;color:#e5e7eb}}

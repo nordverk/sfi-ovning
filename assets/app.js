@@ -1052,6 +1052,44 @@ function rwIsDone(view,x){
 }
 const rwMarkDone=id=>store.set('rwdone:'+id,true);
 const rwDoneIn=(view,items)=>items.filter(x=>rwIsDone(view,x)).length;
+
+/* Next-item buttons at the foot of every listening/reading/writing
+   item (Xi 2026-12-30): 「标记完成，下一题」 ticks the item done and
+   moves on; 「直接下一题」 moves on WITHOUT the tick — it stores an
+   explicit not-done, so even an auto-tick from grading / a finished
+   writing draft is undone for an item the user wants to practise
+   again later. "Next" follows the list's visual order (grouped by
+   genre/kind as rendered); on the last item both buttons return to
+   the list instead. */
+function rwOrderedItems(view){
+  const items=rwItems();
+  if(view==='writing')
+    return [...new Set(items.map(x=>x.kind))].flatMap(k=>items.filter(x=>x.kind===k));
+  if(view==='reading'||view==='hora')
+    return [...new Set(items.map(x=>x.genre_sv))].flatMap(g=>items.filter(x=>x.genre_sv===g));
+  return items;
+}
+function rwNextHTML(view,x){
+  const items=rwOrderedItems(view),idx=items.findIndex(y=>y.id===x.id);
+  const last=idx<0||idx>=items.length-1;
+  const mark=last?U('标记完成，返回列表','Mark done, back to list','Markera klar, tillbaka till listan')
+                 :U('标记完成，下一题','Mark done, next','Markera klar, nästa');
+  const direct=last?U('直接返回列表','Back to list without marking','Tillbaka utan att markera')
+                   :U('直接下一题','Next without marking','Nästa utan att markera');
+  return `<p class="btnrow rwnextrow"><button class="loadmore rwnextmark" data-rwnext="mark">${mark} ▶</button>`
+       + `<button class="loadmore rwnextdirect" data-rwnext="direct">${direct} ▶</button></p>`;
+}
+function bindRWNext(list,view,x,cleanup){
+  list.querySelectorAll('[data-rwnext]').forEach(b=>b.onclick=()=>{
+    store.set('rwdone:'+x.id,b.dataset.rwnext==='mark');
+    if(cleanup)cleanup();
+    list.querySelectorAll('audio').forEach(a=>{try{a.pause()}catch(e){}});
+    const items=rwOrderedItems(view),idx=items.findIndex(y=>y.id===x.id);
+    const next=idx>=0?items[idx+1]:null;
+    if(next){rwItem=next;recordRWContinue(view,next);render();scrollRWTop()}
+    else{rwItem=null;render();window.scrollTo({top:0})}
+  });
+}
 function renderRW(){
   const home=$('#home');if(home)home.style.display='none';
   const bb2=$('#backbtn');
@@ -1124,8 +1162,8 @@ function renderReading(list,x){
       :`<input class="rwinput" id="q${i}" placeholder="用瑞典语短语回答">`}
     <div class="rwfb" id="fb${i}"></div></fieldset>`).join('')}
   <p id="rwunans" class="rwfb bad"></p>
-  <button class="loadmore" id="rwgrade">交卷判分</button><p id="rwscore" class="skillhead"></p></article>`;
-  bindRWLevel(list);
+  <button class="loadmore" id="rwgrade">交卷判分</button><p id="rwscore" class="skillhead"></p>${rwNextHTML('reading',x)}</article>`;
+  bindRWLevel(list);bindRWNext(list,'reading',x,()=>{if(examTimer){clearInterval(examTimer);examTimer=null}});
   const timerEl=list.querySelector('#rwtimer');
   const showTimer=()=>{timerEl.textContent='⏱ 剩余 '+fmt(Math.max(0,left))};
   list.querySelector('#rwexam').onclick=e=>{
@@ -1210,8 +1248,8 @@ function renderHora(list,x){
   <p id="horaunans" class="rwfb bad"></p>
   <button class="loadmore" id="horagrade">交卷判分</button><p id="horascore" class="skillhead"></p>
   <div id="horatranscript" style="display:none"><h3>原文稿</h3><div class="rwtext" id="horatext"></div>
-  <p id="horagloss">${(x.glossary||[]).map(g=>`<button class="tag" data-hgloss data-sv="${esc(g.sv)}" data-zh="${esc(g.zh)}" title="点加入/取消生词本" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(g.sv)}${LANG==='zh'?' = '+esc(g.zh):''} ＋</button>`).join(' ')}</p></div></article>`;
-  bindRWLevel(list);
+  <p id="horagloss">${(x.glossary||[]).map(g=>`<button class="tag" data-hgloss data-sv="${esc(g.sv)}" data-zh="${esc(g.zh)}" title="点加入/取消生词本" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(g.sv)}${LANG==='zh'?' = '+esc(g.zh):''} ＋</button>`).join(' ')}</p></div>${rwNextHTML('hora',x)}</article>`;
+  bindRWLevel(list);bindRWNext(list,'hora',x);
   const au=list.querySelector('#horaudio'),playBtn=list.querySelector('#horaplay'),
         seek=list.querySelector('#horaseek'),timeEl=list.querySelector('#horatime'),
         playsEl=list.querySelector('#horaplays');
@@ -1300,8 +1338,9 @@ function renderWriting(list,x){
   ${rubricDims.map(([k,v],di)=>`<div class="rubricrow"><div><b>${esc(k)}</b>：${esc(v)}</div>
     <div class="btnrow">${[1,2,3].map(n=>`<button data-rubric="${di}:${n}" aria-pressed="false">${n} 分</button>`).join('')}</div></div>`).join('')}
   <p class="skillhead" id="rwrubrictotal"></p>
+  ${rwNextHTML('writing',x)}
   </article>`;
-  bindRWLevel(list);
+  bindRWLevel(list);bindRWNext(list,'writing',x);
   const ta=list.querySelector('#rwdraft'),wc=list.querySelector('#rwwords'),mb=list.querySelector('#rwmodelbtn');
   const words=()=>(ta.value.trim().match(/\S+/g)||[]).length;
   const upd=()=>{const n=words();
@@ -1357,13 +1396,13 @@ function renderDictInput(list,x){
   <p class="btnrow"><button class="loadmore" id="diktcheck" style="width:auto">${U('检查','Check','Kontrollera')}</button>
   ${showHint?`<button class="loadmore" id="dikthintbtn" style="width:auto" aria-pressed="false">${U('提示','Hint','Ledtråd')}</button>`:''}
   <button class="loadmore" id="diktshow" style="width:auto" aria-pressed="false">${U('看答案','Show answer','Visa svar')}</button></p>
-  <div id="diktfb"></div>${showHint?`<p class="meta" id="dikthint" style="display:none">${U('提示','Hint','Ledtråd')}：${esc(x.hint_zh||'')}</p>`:''}</article>`;
+  <div id="diktfb"></div>${showHint?`<p class="meta" id="dikthint" style="display:none">${U('提示','Hint','Ledtråd')}：${esc(x.hint_zh||'')}</p>`:''}${rwNextHTML('dict',x)}</article>`;
   bindRWLevel(list);
   const go=y=>{rwItem=y;recordRWContinue('dict',y);render();scrollRWTop()};
   list.querySelector('#diktselect').onchange=e=>go(items.find(y=>y.id===e.target.value));
   list.querySelector('#diktprev').onclick=()=>go(items[(idx-1+items.length)%items.length]);
   list.querySelector('#diktnext').onclick=()=>go(items[(idx+1)%items.length]);
-  const au=new Audio();au.preload='auto';
+  const au=new Audio();au.preload='auto';bindRWNext(list,'dict',x,()=>{try{au.pause()}catch(e){}});
   const playDikt=rate=>{
     const local=(CFG.dikt||'dictation/')+x.id+'.mp3';
     au.onerror=()=>{if(au.src.includes('r2.dev')){au.src=local;au.playbackRate=rate;au.play().catch(()=>{list.querySelector('#diktfb').textContent=U('音频播放失败，请检查网络。','Audio playback failed. Please check your connection.','Ljudet kunde inte spelas. Kontrollera uppkopplingen.')})}};
