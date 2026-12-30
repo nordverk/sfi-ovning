@@ -472,3 +472,8 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-b
 .hissadmin .controls.hissrow{margin-top:0}
 .hissadmin #hissqueuebox{margin-bottom:0}
 @media(prefers-color-scheme:dark){.hissadmin{border-color:#92400e}.hissadminlabel{color:#fbbf24}}
+
+/* Share icon button left of add-to-home (Xi 2026-12-30) */
+#sharebtn{display:inline-flex;align-items:center;justify-content:center;flex:none;background:#fff;color:#14532d;border:0;border-radius:999px;padding:7px 10px;cursor:pointer}
+#sharebtn svg{width:16px;height:16px;display:block}
+@media(max-width:720px){#sharebtn{padding:5px 8px;min-height:30px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55)}#sharebtn svg{width:15px;height:15px}}
