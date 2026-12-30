@@ -1,8 +1,8 @@
 'use strict';
 const CFG=window.APP_CFG,$=s=>document.querySelector(s);
-const LANG=CFG.kind==='tolk'?((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('tolk:lang')||'zh'):'zh';
+const LANG=CFG.kind==='tolk'?((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('tolk:lang')||'zh'):((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('sfi:lang')||'zh');
 if(CFG.kind==='tolk'){localStorage.setItem('tolk:lang',LANG);CFG.catalog=LANG==='en'?'tolk-catalog.en.json':'tolk-catalog.json';CFG.key=LANG==='en'?'tolk:en:':'tolk:';CFG.waitText=LANG==='en'?'Interpret now':'请口译';CFG.sub1=LANG==='en'?'Original only':'只原文';CFG.sub2=LANG==='en'?'Original + translation':'原文+译文';CFG.groupLabel=LANG==='en'?'Department / topic':'科室/主题';document.documentElement.lang=LANG==='en'?'en':'zh-CN'}
-const T=(zh,en)=>LANG==='en'?en:zh;
+const T=(zh,en,third)=>LANG==='en'?en:(LANG==='sv'&&CFG.kind==='sfi'&&third&&!/[\u0600-\u06ff]/.test(third)?third:(LANG==='sv'?en:(LANG==='ar'?third:zh)));const U=(zh,en,sv)=>LANG==='en'?en:LANG==='sv'?sv:zh;
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
 let playerOpen=false,playerObserver=null,playerInView=true;
@@ -14,7 +14,7 @@ let practiced=new Set(store.get('practiced',[]));
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
 let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';let bgAutoPaused=false;
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
-let RW=null,rwView=null,rwItem=null,skill='listen',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':sfiLevel==='sva-g2'?'G2':'D';const levelName=()=>sfiLevel==='sva-g2'?'SVA grund delkurs 2':'SFI '+levelLetter();const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning'};
+let RW=null,rwView=null,rwItem=null,skill='tingli',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':sfiLevel==='sva-g2'?'G2':'D';const levelName=()=>sfiLevel==='sva-g2'?'SVA grund delkurs 2':'SFI '+levelLetter();const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning'};
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
@@ -60,11 +60,11 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   buildToolbar();syncSkillBar();renderAll();
   const last=store.get('last',null);
   if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
-  $('#search').addEventListener('focus',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display='none'});$('#search').addEventListener('blur',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display=''});/*searchFocus*/$('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';skill='listen';rwView=null;rwItem=null;syncSkillBar();expandedGroup=null;shownByGroup={}}render()});
+  $('#search').addEventListener('focus',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display='none'});$('#search').addEventListener('blur',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display=''});/*searchFocus*/$('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';skill='kouyu';rwView=null;rwItem=null;syncSkillBar();expandedGroup=null;shownByGroup={}}render()});
   $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query&&!document.getElementById('vocabpop'))$('#clear').click()});
   $('#filter').onchange=e=>{filter=e.target.value;if(filter!=='all')view='list';render()};
-  const bb=$('#backbtn');if(bb)bb.onclick=()=>{if(rwItem){rwItem=null;render();window.scrollTo({top:0});return}rwView=null;skill='listen';syncSkillBar();view='home';query='';deptTag='';$('#search').value='';$('#clear').style.display='none';render();window.scrollTo({top:0})};
+  const bb=$('#backbtn');if(bb)bb.onclick=()=>{if(rwItem){rwItem=null;render();window.scrollTo({top:0});return}skill=(rwView==='hora'||rwView==='dict')?'tingli':'kouyu';rwView=null;syncSkillBar();view='home';query='';deptTag='';$('#search').value='';$('#clear').style.display='none';render();window.scrollTo({top:0})};
   $('#cross').onclick=()=>{cross=!cross;store.set('cross',cross);syncCross();render()};
   $('#deptbtn').onclick=()=>{const p=$('#deptpanel');p.style.display=p.style.display==='none'?'block':'none'};
   $('#topbtn').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
@@ -256,14 +256,24 @@ function renderHome(){
   let h='';
   if(CFG.kind==='sfi'){
     h+='';
-    const modes=[['情景问答','听问题，自己回答，再听参考说法'],['跟读','听一句，跟读一句，练发音语调'],['复述','听一段，用自己的话复述']];
-    h+='<h2 class="skillhead">听力口语</h2><div class="catgrid">'+modes.map(([m,desc])=>cardHTML(m,desc,EPS.filter(e=>e.domain===sfiLevel&&e.group===m),`data-mode="${m}"`)).join('')+'</div>';
+    if(skill==='tingli'){
+      const horaN=RW?(RW.listening||[]).filter(x=>x.sfi_level===levelLetter()).length:0;
+      const dictN=RW?RW.dictation_samples.filter(x=>x.sfi_level===levelLetter()).length:0;
+      const diktEps=EPS.filter(e=>e.domain===sfiLevel&&e.group==='听写').length;
+      h+='<h2 class="skillhead">听力</h2><div class="catgrid">'
+        +`<button class="catcard" data-rwgo="hora"><span class="catname">听力理解</span><span class="catdesc">整段听录音，再答题（考试型 Höra）</span><span class="catmeta">${horaN} 篇 · 每篇 ${levelLetter()==='C'?4:levelLetter()==='D'?5:6} 题</span><span class="catgo">开始练 →</span></button>`
+        +`<button class="catcard" data-rwgo="dict"><span class="catname">听写输入</span><span class="catdesc">听句子，把听到的打出来</span><span class="catmeta">${dictN} 句</span><span class="catgo">开始练 →</span></button>`
+        +'</div>';
+    }else{
+      const modes=[['情景问答','听问题，自己回答，再听参考说法'],['跟读','听一句，跟读一句，练发音语调'],['复述','听一段，用自己的话复述']];
+      h+='<h2 class="skillhead">口语</h2><div class="catgrid">'+modes.map(([m,desc])=>cardHTML(m,desc,EPS.filter(e=>e.domain===sfiLevel&&e.group===m),`data-mode="${m}"`)).join('')+'</div>';
+    }
     /* Reading/writing/dictation live only under their own skill tabs
        above (Xi 2026-12-25/29) — dictation episodes merged into the
        听写输入 tab, so no 听写 card here (it showed 即将推出 for
        SVA grund, which has no dictation episodes). */
     const L=levelLetter();
-    h+=`<p class="homehint">先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听说读写。当前级别：${levelName()}，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。也可以直接在上方搜索主题。</p>`;
+    h+=`<p class="homehint">先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听力、口语、阅读、写作。当前级别：${levelName()}，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。也可以直接在上方搜索主题。</p>`;
   }else{
     const cards=LANG==='en'?[['universal','General','Greetings, confidentiality, first person — openings and closings for every assignment'],
       ['social','Social services','Financial assistance, children and family, elderly care, LSS, work and insurance'],
@@ -281,7 +291,8 @@ function renderHome(){
   home.innerHTML=h;home.style.display='block';
   home.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.level;store.set('level',sfiLevel);render()});
   home.querySelectorAll('[data-domain]').forEach(b=>b.onclick=()=>{domain=b.dataset.domain;group='all';deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
-  home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{skill='listen';syncSkillBar();domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
+  home.querySelectorAll('[data-rwgo]').forEach(b=>b.onclick=()=>{skill='tingli';rwView=b.dataset.rwgo;rwItem=null;view='rw';syncSkillBar();render();window.scrollTo({top:0})});
+  home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{skill='kouyu';syncSkillBar();domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
   return true;
 }
 
@@ -374,7 +385,7 @@ function dataUrl(ep){
   return u;
 }
 function render(){
-  if(skill!=='reading'&&examTimer){clearInterval(examTimer);examTimer=null}
+  if(rwView!=='reading'&&examTimer){clearInterval(examTimer);examTimer=null}
   detachPlayer();
   if(skill==='vocab'){renderVocab();return}
   if(rwView){renderRW();return}
@@ -588,8 +599,8 @@ function syncMediaSession(){
   }catch(e){}
 }
 /* Replay button label (Xi 2026-12-28): before the current turn's answer
-   has been shown it plays the answer (播译文); once shown it replays it
-   (重播译文). Sentence-mode pause sits after the answer: replay. */
+   has been shown it plays the answer (播参考); once shown it replays it
+   (重播参考). Sentence-mode pause sits after the answer: replay. */
 function syncReplayLabel(){
   const b=$('#replay');if(!b)return;
   let shown=false;
@@ -597,7 +608,7 @@ function syncReplayLabel(){
     if(sentencePausedAt>=0)shown=true;
     else{const i=curTurnIdx();shown=i>=0&&audio.currentTime>=tl[i].answer_start}
   }
-  const t=shown?T('重播译文','Replay translation','إعادة الترجمة'):T('播译文','Play translation','تشغيل الترجمة');
+  const t=shown?T('重播参考','Replay reference','إعادة الترجمة'):T('播参考','Play reference','تشغيل الترجمة');
   if(b.textContent!==t)b.textContent=t;
 }
 function syncSettings(){
@@ -632,7 +643,7 @@ function bindPlayer(){
   $('#next').onclick=nextSentence;
   $('#skip').onclick=skipWait;
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
-  const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
+  const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;const roBtn=$('#replayorig');if(roBtn)roBtn.onclick=()=>{const x=tl[curTurnIdx()];if(x){cancelAutoNext();audio.currentTime=x.start;audio.play().catch(()=>{})}};
   document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;bgMode=e.target.value==='autostop'?'autostop':'background';bgAutoPaused=false;store.set('bgmode',bgMode);syncMediaSession()});
@@ -792,7 +803,7 @@ function subtitle(x,phase,left){
 
 /* Skill tabs with level C/D sticky above (space parity). Level row sits
    above the skill row, both inside the sticky toolbar. */
-const SKILLS=[['listen','听力口语'],['reading','阅读'],['writing','写作'],['dict','听写输入'],['vocab','生词本']];
+const SKILLS=[['tingli','听力'],['kouyu','口语'],['reading','阅读'],['writing','写作'],['vocab','生词本']];
 const vocabAll=()=>JSON.parse(localStorage.getItem('vocab')||'[]');
 const vocabSave=v=>{localStorage.setItem('vocab',JSON.stringify(v));updVocabBtn();syncSkillBar()};
 const SRS_DAYS=[1,3,7,14,30,60];
@@ -820,7 +831,7 @@ function syncSkillBar(){
   bar.querySelectorAll('[data-skill]').forEach(b=>b.onclick=()=>{
     skill=b.dataset.skill;query='';deptTag='';const si=$('#search');if(si)si.value='';
     const cl=$('#clear');if(cl)cl.style.display='none';
-    if(skill==='listen'){rwView=null;rwItem=null;view='home'}
+    if(skill==='tingli'||skill==='kouyu'){rwView=null;rwItem=null;view='home'}
     else if(skill==='vocab'){rwView=null;rwItem=null}
     else{rwView=skill;rwItem=null;view='rw'}
     syncSkillBar();render();window.scrollTo({top:0})});
@@ -888,32 +899,34 @@ function scrollRWTop(){requestAnimationFrame(()=>requestAnimationFrame(()=>{
 function rwItems(){if(!RW)return[];const L=levelLetter();
   return rwView==='reading'?RW.reading.filter(x=>x.sfi_level===L)
     :rwView==='writing'?RW.writing.filter(x=>x.sfi_level===L)
+    :rwView==='hora'?(RW.listening||[]).filter(x=>x.sfi_level===L)
     :RW.dictation_samples.filter(x=>x.sfi_level===L)}
 function renderRW(){
   const home=$('#home');if(home)home.style.display='none';
   $('#backbtn').style.display='';$('#backbtn').textContent=rwItem?'← 返回列表':'← 返回分类';
-  const names={reading:'阅读',writing:'写作',dict:'听写输入'};
+  const names={reading:'阅读',writing:'写作',dict:'听写输入',hora:'听力理解 Höra'};
   const items=rwItems(),L=levelLetter();
-  const diktN=rwView==='dict'?EPS.filter(e=>e.domain===sfiLevel&&e.group==='听写').length:0;
-  $('#count').textContent=`${levelName()} · ${names[rwView]} · 共 ${items.length} ${rwView==='reading'?'篇':rwView==='writing'?'题':'句'}${diktN?' + '+diktN+' 集听写':''}`;
+  const diktN=0;
+  $('#count').textContent=`${levelName()} · ${names[rwView]} · 共 ${items.length} ${rwView==='reading'||rwView==='hora'?'篇':rwView==='writing'?'题':'句'}${diktN?' + '+diktN+' 集听写':''}`;
   const list=$('#list');
   if(!RW){list.innerHTML='<p>阅读/写作数据加载失败，请刷新。</p>';return}
   if(!rwItem){
     const row=x=>{
       const title=rwView==='dict'?('听写句 '+(items.indexOf(x)+1)):esc(x.title_zh)+' · '+esc(x.title_sv);
-      const meta=rwView==='reading'?`${esc(x.genre_sv)} · 约 ${x.estimated_minutes} 分钟 · ${x.questions.length} 题`
+      const meta=rwView==='hora'?`${esc(x.genre_sv)} · 听力 ${fmt(x.duration)} · ${x.questions.length} 题`
+        :rwView==='reading'?`${esc(x.genre_sv)} · 约 ${x.estimated_minutes} 分钟 · ${x.questions.length} 题`
         :rwView==='writing'?`${KIND_LABEL[x.kind]||x.kind} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟`
         :'听音频，把句子打出来';
       const best=store.get('rwbest:'+x.id,null);
       const bestTxt=best!=null?(rwView==='dict'?' · 最佳 '+best+'%':' · 最佳 '+best+' 分'):'';
-      return `<div class="ep"><div class="t" data-rwopen="${x.id}" role="button" tabindex="0"><div class="title">${title}</div><div class="meta">SFI ${L} · ${meta}${bestTxt}</div></div></div>`};
+      return `<div class="ep"><div class="t" data-rwopen="${x.id}" role="button" tabindex="0"><div class="title">${title}</div><div class="meta">${levelName()} · ${meta}${bestTxt}</div></div></div>`};
     let body='';
     if(rwView==='writing'){
       for(const kind of [...new Set(items.map(x=>x.kind))]){const label=KIND_LABEL[kind]||kind;
         const g=items.filter(x=>x.kind===kind);
         if(g.length)body+=`<h3 class="rwgroup">${label} (${g.length})</h3>`+g.map(row).join('');
       }
-    }else if(rwView==='reading'){
+    }else if(rwView==='reading'||rwView==='hora'){
       const genres=[...new Set(items.map(x=>x.genre_sv))];
       for(const gn of genres){const g=items.filter(x=>x.genre_sv===gn);
         body+=`<h3 class="rwgroup">${esc(gn)} (${g.length})</h3>`+g.map(row).join('')}
@@ -921,24 +934,24 @@ function renderRW(){
       /* Dictation merged into one entry (Xi 2026-12-29): input
          sentences first, then the dictation episodes for this level
          (C 11 / D 14; SVA grund has none). All kept. */
-      const diktEps=EPS.filter(e=>e.domain===sfiLevel&&e.group==='听写');
       body=`<h3 class="rwgroup">听写输入 · 打句子 (${items.length} 句)</h3>`+items.map(row).join('');
-      if(diktEps.length)body+=`<h3 class="rwgroup">听写集 · 听句子写下来，等待更长 (${diktEps.length} 集)</h3>`
-        +diktEps.map(e=>`<div class="ep ${cur&&cur.id===e.id&&playerOpen?'playing':''}"><div class="t" role="button" tabindex="0" data-diktep="${e.id}"><div class="title">${esc(e.title)}</div><div class="meta">${esc(e.domain_zh)} · 听写 · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}${practiced.has(e.id)?' · 已练 ✓':''}</div></div><button class="epplay" data-diktplay="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen?'收起':'播放'} ${esc(e.title)}" title="${cur&&cur.id===e.id&&playerOpen?'收起':'播放'}">${cur&&cur.id===e.id&&playerOpen?'✕':'▶'}</button></div>`).join('');
     }
-    list.innerHTML=rwLevelSeg()+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel==='sva-g2'?'<p class="homehint">原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。</p>':'')+body;
+    const subrow=(rwView==='hora'||rwView==='dict')?`<div class="skillrow subrow" role="tablist" aria-label="听力子项">${[['hora','听力理解'],['dict','听写输入']].map(([k,z])=>`<button role="tab" data-subrw="${k}" class="${rwView===k?'on':''}">${z}</button>`).join('')}</div>`:'';
+    list.innerHTML=rwLevelSeg()+subrow+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel==='sva-g2'?'<p class="homehint">原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。</p>':'')+body;
     bindRWLevel(list);
+    list.querySelectorAll('[data-subrw]').forEach(b=>b.onclick=()=>{rwView=b.dataset.subrw;rwItem=null;render();window.scrollTo({top:0})});
     list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);render();scrollRWTop()});
     list.querySelectorAll('[data-diktep]').forEach(el=>el.onclick=()=>{
       const ep=EPS.find(x=>x.id===el.dataset.diktep);if(!ep)return;
-      skill='listen';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
+      skill='tingli';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
     list.querySelectorAll('[data-diktplay]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();
       const ep=EPS.find(x=>x.id===el.dataset.diktplay);if(!ep)return;
       if(playerOpen&&cur&&cur.id===ep.id){closePlayer();render();return}
-      skill='listen';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
+      skill='tingli';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
     return;
   }
-  if(rwView==='reading')renderReading(list,rwItem);
+  if(rwView==='hora')renderHora(list,rwItem);
+  else if(rwView==='reading')renderReading(list,rwItem);
   else if(rwView==='writing')renderWriting(list,rwItem);
   else renderDictInput(list,rwItem);
 }
@@ -1023,6 +1036,99 @@ function renderReading(list,x){
     grade();
   };
 }
+/* Listening comprehension (Höra): clean audio, questions like reading.
+   Practice: unlimited plays + seek. Exam: max 2 plays, no seek, Chinese
+   question hints hidden. Transcript + glossary revealed after grading. */
+function renderHora(list,x){
+  let exam=false,plays=0,confirmGrade=false,graded=false;
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${esc(x.title_zh)} · ${levelName()} · ${esc(x.genre_sv)} · 听力 ${fmt(x.duration)} · ${x.questions.length} 题</p>
+  <p class="btnrow"><button class="loadmore" id="horaexam" style="width:auto">考试模式（限听 2 遍，不能拖进度，隐藏中文题意）</button></p>
+  <p id="horainstr">先看题目，再听音频，然后答题。练习模式可不限遍重听；交卷后显示原文稿和生词。原创练习，非官方考试题。</p>
+  <div class="horaplayer"><button class="loadmore" id="horaplay" style="width:auto;min-width:120px">▶ 播放</button>
+  <input type="range" id="horaseek" min="0" max="1000" value="0" aria-label="听力进度" style="flex:1">
+  <span id="horatime" class="meta">0:00 / ${fmt(x.duration)}</span><span id="horaplays" class="meta"></span></div>
+  <audio id="horaudio" preload="metadata" src="${esc(x.audio)}"></audio>
+  ${x.questions.map((q,i)=>`<fieldset class="rwq"><legend>${i+1}. ${wrapW(esc(q.question_sv))}<br><small class="qzh">${esc(q.question_zh)}</small></legend>
+    ${q.options_sv?q.options_sv.map((o,j)=>`<label class="rwopt"><input type="radio" name="hq${i}" value="${j}"> ${wrapW(esc(o))}</label>`).join('')
+      :`<input class="rwinput" id="hq${i}" placeholder="用瑞典语短语回答">`}
+    <div class="rwfb" id="hfb${i}"></div></fieldset>`).join('')}
+  <p id="horaunans" class="rwfb bad"></p>
+  <button class="loadmore" id="horagrade">交卷判分</button><p id="horascore" class="skillhead"></p>
+  <div id="horatranscript" style="display:none"><h3>原文稿</h3><div class="rwtext" id="horatext"></div>
+  <p id="horagloss">${(x.glossary||[]).map(g=>`<button class="tag" data-hgloss data-sv="${esc(g.sv)}" data-zh="${esc(g.zh)}" title="点加入/取消生词本" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(g.sv)} = ${esc(g.zh)} ＋</button>`).join(' ')}</p></div></article>`;
+  bindRWLevel(list);
+  const au=list.querySelector('#horaudio'),playBtn=list.querySelector('#horaplay'),
+        seek=list.querySelector('#horaseek'),timeEl=list.querySelector('#horatime'),
+        playsEl=list.querySelector('#horaplays');
+  const updPlays=()=>{playsEl.textContent=exam?('已听 '+plays+' / 2 遍'):''};
+  const updTime=()=>{timeEl.textContent=fmt(au.currentTime||0)+' / '+fmt(au.duration||x.duration);
+    if(au.duration)seek.value=Math.round(au.currentTime/au.duration*1000)};
+  au.addEventListener('timeupdate',updTime);
+  au.addEventListener('loadedmetadata',updTime);
+  au.addEventListener('ended',()=>{playBtn.textContent=exam&&plays>=2?'已听满 2 遍':'▶ 再听一遍';updTime()});
+  playBtn.onclick=()=>{
+    if(!au.paused){au.pause();playBtn.textContent='▶ 继续播放';return}
+    const fresh=au.ended||au.currentTime<0.5;
+    if(fresh){
+      if(exam&&plays>=2){playsEl.textContent='考试模式已听满 2 遍';return}
+      plays++;updPlays();
+      if(au.ended)au.currentTime=0;
+    }
+    au.play();playBtn.textContent='❚❚ 暂停';
+  };
+  seek.oninput=()=>{if(exam){updTime();return}if(au.duration)au.currentTime=seek.value/1000*au.duration};
+  list.querySelector('#horaexam').onclick=e=>{
+    exam=!exam;plays=0;confirmGrade=false;
+    seek.disabled=exam;
+    list.querySelectorAll('.qzh').forEach(el=>el.style.display=exam?'none':'');
+    e.target.textContent=exam?'退出考试模式':'考试模式（限听 2 遍，不能拖进度，隐藏中文题意）';
+    if(exam){au.pause();au.currentTime=0;playBtn.textContent='▶ 播放'}
+    updPlays();updTime();
+  };
+  list.querySelectorAll('[data-hgloss]').forEach(b=>b.onclick=()=>{
+    const g={sv:b.dataset.sv,zh:b.dataset.zh};
+    const v=vocabAll();const ix=v.findIndex(y=>y.w.toLowerCase()===g.sv.toLowerCase());
+    if(ix>=0){v.splice(ix,1);b.textContent=g.sv+' = '+g.zh+' ＋'}else{v.push({w:g.sv,m:g.zh,t:Date.now(),stage:0,due:Date.now()});b.textContent=g.sv+' = '+g.zh+' ✓ 已加入（点取消）'}
+    vocabSave(v);
+  });
+  const answered=i=>{const q=x.questions[i];
+    return q.options_sv?!!list.querySelector(`input[name=hq${i}]:checked`)
+      :list.querySelector('#hq'+i).value.trim().length>0};
+  const grade=()=>{
+    graded=true;au.pause();playBtn.textContent='▶ 再听一遍';
+    const results=x.questions.map((q,i)=>{
+      if(q.options_sv){const sel=list.querySelector(`input[name=hq${i}]:checked`);return !!sel&&+sel.value===q.answer_index}
+      const v=norm(list.querySelector('#hq'+i).value).replace(/[.!?]+$/,'');
+      return (q.accepted_answers_sv||[]).some(a=>norm(a).replace(/[.!?]+$/,'')===v);
+    });
+    const show=()=>{const score=results.filter(Boolean).length;
+      list.querySelector('#horascore').textContent=`得分 ${score}/${x.questions.length}`;
+      const prev=store.get('rwbest:'+x.id,0);if(score>prev)store.set('rwbest:'+x.id,score)};
+    x.questions.forEach((q,i)=>{
+      const fb=list.querySelector('#hfb'+i),ok=results[i];
+      fb.innerHTML=(ok?'✓ 对':'✗ 不对')+' · '+esc(q.explanation_zh)+'<br>原文依据（已在原文稿中高亮）：<i>'+esc(q.evidence_quote_sv)+'</i>'
+        +(!q.options_sv?'<br>可接受答案：'+esc((q.accepted_answers_sv||[]).join(' / ')):'')
+        +(!q.options_sv&&!ok?' <button data-hoverride="'+i+'" style="min-height:36px;border:1px solid #14532d;background:#f0fdf4;color:#14532d;border-radius:8px;cursor:pointer;font-weight:600">我答对了（自评改判）</button>':'');
+      fb.className='rwfb '+(ok?'ok':'bad');
+      const ob=fb.querySelector('[data-hoverride]');
+      if(ob)ob.onclick=()=>{results[i]=true;fb.className='rwfb ok';fb.innerHTML='✓ 对（自评） · '+esc(q.explanation_zh)+'<br>原文依据：<i>'+esc(q.evidence_quote_sv)+'</i>';show()};
+    });
+    let h=esc(x.transcript_sv);
+    for(const q of x.questions){const ev=esc(q.evidence_quote_sv||'');
+      if(ev&&h.includes(ev))h=h.replace(ev,'<mark>'+ev+'</mark>')}
+    list.querySelector('#horatext').innerHTML=wrapW(h.replace(/\n/g,'<br>'));
+    list.querySelector('#horatranscript').style.display='block';
+    show();
+  };
+  list.querySelector('#horagrade').onclick=()=>{
+    const un=x.questions.map((q,i)=>i).filter(i=>!answered(i));
+    if(un.length&&!confirmGrade){confirmGrade=true;
+      list.querySelector('#horaunans').textContent='⚠ 还有 '+un.length+' 题没答：第 '+un.map(i=>i+1).join('、')+' 题。补答后交卷，或再点一次确认交卷。';
+      list.querySelector('#horagrade').textContent='确认交卷（有未答题）';return}
+    list.querySelector('#horaunans').textContent='';grade();
+  };
+}
+
 function renderWriting(list,x){
   const draft=store.get('rwdraft:'+x.id,'');
   const rubricDims=RW.writing_rubric_zh?Object.entries(RW.writing_rubric_zh).filter(([k])=>k!=='sjalvbedomning').slice(0,4):[];
@@ -1266,7 +1372,7 @@ async function autoMeaning(w){
   return{mean:local.entry[0]||local.entry[1]||local.entry[2],lemma,forms,src:local.entry[4]||'term',prefix:''};
  return{mean:'',lemma,forms,src:'',prefix:''}}
 document.addEventListener('click',async e=>{
- const el=e.target.closest&&e.target.closest('#sub .w,.rwbox .w');if(!el)return;e.preventDefault();e.stopPropagation();
+ const el=e.target.closest&&e.target.closest('#sub .w,.rwbox .w');if(!el)return;e.preventDefault();
  const w=el.dataset.w;
  let pop=document.getElementById('vocabpop');if(pop)pop.remove();
  pop=document.createElement('div');pop.id='vocabpop';
@@ -1347,3 +1453,24 @@ init();
  m.onclick=e=>{if(e.target===m)close()};
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 })();
+// SFI English/Swedish UI: translate UI text nodes (content stays Swedish)
+(function(){if(CFG.kind!=='sfi'||LANG==='zh')return;
+document.documentElement.lang=LANG==='sv'?'sv':'en';document.body.classList.add('lang-'+LANG);
+const EN={'瑞典语练习':'Swedish Practice','先选级别 C / D / SVA grund 2，再选听说读写':'Choose level C / D / SVA grund 2, then listening, speaking, reading or writing','添加到主屏':'Add to home screen','安卓APP下载':'Android app','关闭':'Close','下载安装包':'Download app','搜索主题/模式，如 超市、看病、跟读、听写':'Search topic/mode','清除搜索':'Clear search','✕ 清除':'✕ Clear','全部':'All','未练':'Not done','已练':'Done','跨类别':'Cross-category','类别':'Category','继续练习':'Continue','返回分类':'Back','返回列表':'Back to list','加载中…':'Loading…','练习材料为原创模拟内容，仅供学习；SVA grund 按 GRNSVA2 大纲对齐、非官方考试。':'Original practice material for learning only; SVA grund follows the GRNSVA2 syllabus, not an official exam.','字幕':'Subtitles','双语':'Both','原文':'Original','关':'Off','播放速度':'Playback speed','速度':'Speed','上一句':'Previous','下一句':'Next','播放':'Play','暂停':'Pause','跳过等待':'Skip wait','自动跳过等待':'Auto-skip wait','等待':'Wait','逐句模式':'Sentence mode','重播原文':'Replay original','播参考':'Play reference','重播参考':'Replay reference','标记完成':'Mark done','已完成':'Done','下一集':'Next episode','上一集':'Prev episode','设置':'Settings','收起设置':'Collapse settings','播完自动标记完成':'Mark done when finished','每集播完后':'When each episode ends','不自动跳转':'Do not advance','自动跳转下一集未完成':'Go to next unfinished','自动跳转下一集':'Go to next episode','切到后台时自动暂停（回来自动继续）':'Pause in background (resume on return)','后台和锁屏时继续播放':'Keep playing in background','切到后台时':'When switching away','听力理解':'Listening comprehension','听写输入':'Dictation','听力':'Listening','口语':'Speaking','阅读':'Reading','写作':'Writing','生词本':'Word list','情景问答':'Dialogue Q&A','跟读':'Shadowing','复述':'Retelling','听写集':'Dictation set','听写':'Dictation','开始练':'Start','继续练':'Continue','已练完':'Finished','再练':'Again','集':'episodes','篇':'texts','题':'questions','句':'sentences','共':'Total','总进度':'Progress','筛选结果':'Results','本范围已练':'done here','总已练':'total done','加载更多（已显示':'Load more (showing','先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听力、口语、阅读、写作。当前级别：':'Choose level first, then a skill tab. Current level: ','，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。也可以直接在上方搜索主题。':'. All exercises show this level only. SVA grund delkurs 2 is the Komvux level after SFI D, before SVA 1. You can also search above.','整段听录音，再答题（考试型 Höra）':'Listen to the whole recording, then answer (exam-style Höra)','听句子，把听到的打出来':'Listen and type what you hear','听问题，自己回答，再听参考说法':'Hear a question, answer, then hear a model','听一句，跟读一句，练发音语调':'Listen and repeat each sentence','听一段，用自己的话复述':'Listen and retell in your own words','每篇':'per text','最佳':'Best','分':'pts','考试模式':'Exam mode','退出考试模式':'Exit exam mode','交卷判分':'Submit & grade','确认交卷（有未答题）':'Submit anyway (unanswered)','得分':'Score','原文稿':'Transcript','原文依据':'Evidence','可接受答案':'Accepted answers','我答对了（自评改判）':'I was right (self-mark)','对':'Correct','不对':'Wrong','先看题目，再听音频，然后答题。练习模式可不限遍重听；交卷后显示原文稿和生词。原创练习，非官方考试题。':'Read the questions, listen, then answer. Practice mode: unlimited plays. Transcript and words appear after grading. Original practice, not an official exam.','限听 2 遍，不能拖进度，隐藏中文题意':'max 2 plays, no seeking','已听':'Played','遍':'times','再听一遍':'Play again','继续播放':'Resume','用瑞典语短语回答':'Answer in Swedish','看范文对照':'Show model answer','自查清单':'Self-check list','手动添加':'Add manually','瑞典语词':'Swedish word','意思':'Meaning','添加':'Add','全部生词':'All words','待复习':'due','闪卡复习':'Flashcards','点卡片看释义':'Tap card for meaning','忘记了':'Forgot','记住了':'Remembered','保存':'Save','删除':'Delete','加入生词本':'Add to word list','已加入生词本':'Saved','查询中…':'Looking up…','点加入/取消生词本':'Add/remove word','听音频，把句子打出来':'Listen and type the sentence','打句子':'type sentences','听句子写下来，等待更长':'longer waits','原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。':'Original practice aligned with GRNSVA2, not an official exam.','约':'about','分钟':'min','词':'words','目标':'target','还差':'need','范文锁定：写满':'Model locked: write','词解锁':'words to unlock','非正式信':'Informal letter','正式信':'Formal letter','读者来信':'Letter to editor','议论文':'Argumentative','说明文':'Expository','摘要':'Summary','回原位':'Back','请说 / 请写':'Speak / write','还剩':'left','秒':'s','参考说法':'Model','参考':'Reference','加载字幕…':'Loading subtitles…','目录加载失败，请刷新。':'Failed to load catalogue. Please refresh.','阅读/写作数据加载失败，请刷新。':'Failed to load data. Please refresh.','即将推出':'Coming soon','听力口语':'Listening & speaking'};
+const SV={'瑞典语练习':'Svenska övning','先选级别 C / D / SVA grund 2，再选听说读写':'Välj nivå C / D / SVA grund 2, sedan hör, tala, läs eller skriv','添加到主屏':'Lägg till på hemskärmen','安卓APP下载':'Android-app','关闭':'Stäng','下载安装包':'Ladda ner appen','搜索主题/模式，如 超市、看病、跟读、听写':'Sök ämne/läge','清除搜索':'Rensa sök','✕ 清除':'✕ Rensa','全部':'Alla','未练':'Inte gjorda','已练':'Gjorda','跨类别':'Alla kategorier','类别':'Kategori','继续练习':'Fortsätt','返回分类':'Tillbaka','返回列表':'Tillbaka till listan','加载中…':'Laddar…','练习材料为原创模拟内容，仅供学习；SVA grund 按 GRNSVA2 大纲对齐、非官方考试。':'Originalmaterial för övning; SVA grund följer GRNSVA2, inte ett officiellt prov.','字幕':'Text','双语':'Båda','原文':'Original','关':'Av','播放速度':'Uppspelningshastighet','速度':'Hastighet','上一句':'Föregående','下一句':'Nästa','播放':'Spela','暂停':'Paus','跳过等待':'Hoppa över väntan','自动跳过等待':'Hoppa automatiskt','等待':'Väntan','逐句模式':'Mening för mening','重播原文':'Spela originalet igen','播参考':'Spela förslaget','重播参考':'Spela förslaget igen','标记完成':'Markera klar','已完成':'Klar','下一集':'Nästa avsnitt','上一集':'Föregående avsnitt','设置':'Inställningar','收起设置':'Dölj inställningar','播完自动标记完成':'Markera klar när den slutar','每集播完后':'Efter varje avsnitt','不自动跳转':'Gå inte vidare automatiskt','自动跳转下一集未完成':'Gå till nästa ogjorda','自动跳转下一集':'Gå till nästa avsnitt','切到后台时自动暂停（回来自动继续）':'Pausa i bakgrunden (fortsätt när du kommer tillbaka)','后台和锁屏时继续播放':'Fortsätt spela i bakgrunden','切到后台时':'När du byter app','听力理解':'Hörförståelse','听写输入':'Diktamen','听力':'Höra','口语':'Tala','阅读':'Läsa','写作':'Skriva','生词本':'Ordlista','情景问答':'Dialogfrågor','跟读':'Eftersägning','复述':'Återberätta','听写集':'Diktamensavsnitt','听写':'Diktamen','开始练':'Börja','继续练':'Fortsätt','已练完':'Klart','再练':'Igen','集':'avsnitt','篇':'texter','题':'frågor','句':'meningar','共':'Totalt','总进度':'Framsteg','筛选结果':'Resultat','本范围已练':'gjorda här','总已练':'totalt gjorda','加载更多（已显示':'Visa fler (visar','整段听录音，再答题（考试型 Höra）':'Lyssna på hela inspelningen och svara (Höra)','听句子，把听到的打出来':'Lyssna och skriv det du hör','听问题，自己回答，再听参考说法':'Hör frågan, svara, hör ett förslag','听一句，跟读一句，练发音语调':'Lyssna och säg efter varje mening','听一段，用自己的话复述':'Lyssna och återberätta med egna ord','每篇':'per text','最佳':'Bäst','分':'p','考试模式':'Provläge','退出考试模式':'Avsluta provläge','交卷判分':'Lämna in och rätta','确认交卷（有未答题）':'Lämna in ändå','得分':'Poäng','原文稿':'Utskrift','原文依据':'Belägg','可接受答案':'Godkända svar','我答对了（自评改判）':'Jag hade rätt','对':'Rätt','不对':'Fel','限听 2 遍，不能拖进度，隐藏中文题意':'max 2 gånger, ingen spolning','已听':'Lyssnat','遍':'gånger','再听一遍':'Lyssna igen','继续播放':'Fortsätt spela','用瑞典语短语回答':'Svara på svenska','看范文对照':'Visa exempelsvar','自查清单':'Checklista','手动添加':'Lägg till manuellt','瑞典语词':'Svenskt ord','意思':'Betydelse','添加':'Lägg till','全部生词':'Alla ord','待复习':'att repetera','闪卡复习':'Flashcards','点卡片看释义':'Tryck för betydelse','忘记了':'Glömde','记住了':'Kom ihåg','保存':'Spara','删除':'Ta bort','加入生词本':'Lägg till i ordlistan','已加入生词本':'Sparat','查询中…':'Söker…','点加入/取消生词本':'Lägg till/ta bort ord','听音频，把句子打出来':'Lyssna och skriv meningen','打句子':'skriv meningar','听句子写下来，等待更长':'längre väntan','约':'ca','分钟':'min','词':'ord','目标':'mål','还差':'behöver','非正式信':'Informellt brev','正式信':'Formellt brev','读者来信':'Insändare','议论文':'Argumenterande','说明文':'Utredande','摘要':'Sammanfattning','回原位':'Tillbaka','请说 / 请写':'Tala / skriv','还剩':'kvar','秒':'s','参考说法':'Förslag','参考':'Förslag','加载字幕…':'Laddar text…','即将推出':'Kommer snart'};
+const MAP=LANG==='sv'?SV:EN,keys=Object.keys(MAP).sort((a,b)=>b.length-a.length);
+const tr=t=>{let o=t;for(const k of keys)if(o.includes(k))o=o.split(k).join(MAP[k]);return o};
+let busy=false;const walk=()=>{if(busy)return;busy=true;
+ const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;const nodes=[];
+ while(n=w.nextNode())if(/[\u4e00-\u9fff]/.test(n.nodeValue))nodes.push(n);
+ nodes.forEach(n=>{const v=tr(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v});
+ document.querySelectorAll('[placeholder],[title],[aria-label]').forEach(e=>{['placeholder','title','aria-label'].forEach(a=>{const v=e.getAttribute(a);if(v&&/[\u4e00-\u9fff]/.test(v))e.setAttribute(a,tr(v))})});
+ document.title=LANG==='sv'?'Svenska övning (SFI C/D + SVA grund)':'Swedish Practice · Svenska övning (SFI C/D + SVA grund)';
+ busy=false};
+new MutationObserver(()=>requestAnimationFrame(walk)).observe(document.body,{childList:true,subtree:true,characterData:true});
+walk();
+})();
+(function(){if(CFG.kind!=='sfi')return;const seg=document.getElementById('langseg');
+ if(seg)seg.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.lang===LANG);b.onclick=()=>{if(b.dataset.lang!==LANG){localStorage.setItem('sfi:lang',b.dataset.lang);location.search='?lang='+b.dataset.lang}}});
+ const mf=document.querySelector('link[rel="manifest"]');if(mf&&LANG!=='zh')mf.href='manifest-'+LANG+'.webmanifest';
+ if(LANG!=='zh'){const h=document.querySelector('header h1');if(h)h.textContent=LANG==='sv'?'Svenska övning':'Swedish Practice · Svenska övning'}})();

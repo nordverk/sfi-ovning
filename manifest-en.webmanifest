@@ -1,0 +1,32 @@
+{
+ "name": "Swedish Practice · Svenska övning",
+ "short_name": "Swedish Practice",
+ "description": "SFI C/D and SVA grund listening, speaking, reading and writing practice",
+ "lang": "en",
+ "id": "./?lang=en",
+ "start_url": ".?lang=en",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#14532d",
+ "theme_color": "#14532d",
+ "icons": [
+  {
+   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-sfi-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-sfi-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/app/icon-sfi-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
