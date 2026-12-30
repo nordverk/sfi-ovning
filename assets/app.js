@@ -1196,18 +1196,19 @@ function renderWriting(list,x){
 function renderDictInput(list,x){
   const items=rwItems(),idx=items.findIndex(y=>y.id===x.id);
   const best=store.get('rwbest:'+x.id,null);
-  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${levelName()} 听写输入 · 第 ${idx+1}/${items.length} 句</h2>
-  <p>点播放听句子，把听到的瑞典语打出来，再检查。${best!=null?' 本句最佳 <b>'+best+'%</b>':''}</p>
-  <p class="btnrow"><label>选句 <select id="diktselect" aria-label="选择听写句">${items.map((y,i)=>`<option value="${y.id}" ${y.id===x.id?'selected':''}>第 ${i+1} 句</option>`).join('')}</select></label></p>
-  <p class="btnrow"><button class="loadmore" id="diktprev" style="width:auto">◀ 上一句</button>
-  <button class="loadmore" id="diktplay" style="width:auto">▶ 播放</button>
-  <button class="loadmore" id="diktslow" style="width:auto">慢速重播</button>
-  <button class="loadmore" id="diktnext" style="width:auto">下一句 ▶</button></p>
-  <input class="rwinput" id="diktin" placeholder="在这里输入听到的句子" autocomplete="off" autocapitalize="off" spellcheck="false">
-  <p class="btnrow"><button class="loadmore" id="diktcheck" style="width:auto">检查</button>
-  <button class="loadmore" id="dikthintbtn" style="width:auto" aria-pressed="false">提示</button>
-  <button class="loadmore" id="diktshow" style="width:auto" aria-pressed="false">看答案</button></p>
-  <div id="diktfb"></div><p class="meta" id="dikthint" style="display:none">提示：${esc(x.hint_zh||'')}</p></article>`;
+  const showHint=LANG==='zh'&&x.hint_zh;
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${levelName()} ${U('听写输入','Dictation','Diktamen')} · ${U('第 ','Sentence ','Mening ')}${idx+1}/${items.length}${U(' 句','','')}</h2>
+  <p>${U('点播放听句子，把听到的瑞典语打出来，再检查。','Press play, listen to the sentence, type the Swedish you hear, then check.','Tryck på spela, lyssna på meningen, skriv svenskan du hör och kontrollera sedan.')}${best!=null?' '+U('本句最佳','Best for this sentence','Bästa för meningen')+' <b>'+best+'%</b>':''}</p>
+  <p class="btnrow"><label>${U('选句','Choose sentence','Välj mening')} <select id="diktselect" aria-label="${U('选择听写句','Choose dictation sentence','Välj diktamensmening')}">${items.map((y,i)=>`<option value="${y.id}" ${y.id===x.id?'selected':''}>${U('第 ','Sentence ','Mening ')}${i+1}${U(' 句','','')}</option>`).join('')}</select></label></p>
+  <p class="btnrow"><button class="loadmore" id="diktprev" style="width:auto">◀ ${U('上一句','Previous','Föregående')}</button>
+  <button class="loadmore" id="diktplay" style="width:auto">▶ ${U('播放','Play','Spela')}</button>
+  <button class="loadmore" id="diktslow" style="width:auto">${U('慢速重播','Replay slowly','Spela långsamt')}</button>
+  <button class="loadmore" id="diktnext" style="width:auto">${U('下一句','Next','Nästa')} ▶</button></p>
+  <input class="rwinput" id="diktin" placeholder="${U('在这里输入听到的句子','Type the sentence you hear here','Skriv meningen du hör här')}" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <p class="btnrow"><button class="loadmore" id="diktcheck" style="width:auto">${U('检查','Check','Kontrollera')}</button>
+  ${showHint?`<button class="loadmore" id="dikthintbtn" style="width:auto" aria-pressed="false">${U('提示','Hint','Ledtråd')}</button>`:''}
+  <button class="loadmore" id="diktshow" style="width:auto" aria-pressed="false">${U('看答案','Show answer','Visa svar')}</button></p>
+  <div id="diktfb"></div>${showHint?`<p class="meta" id="dikthint" style="display:none">${U('提示','Hint','Ledtråd')}：${esc(x.hint_zh||'')}</p>`:''}</article>`;
   bindRWLevel(list);
   const go=y=>{rwItem=y;render();scrollRWTop()};
   list.querySelector('#diktselect').onchange=e=>go(items.find(y=>y.id===e.target.value));
@@ -1216,24 +1217,24 @@ function renderDictInput(list,x){
   const au=new Audio();au.preload='auto';
   const playDikt=rate=>{
     const local=(CFG.dikt||'dictation/')+x.id+'.mp3';
-    au.onerror=()=>{if(au.src.includes('r2.dev')){au.src=local;au.playbackRate=rate;au.play().catch(()=>{list.querySelector('#diktfb').textContent='音频播放失败，请检查网络。'})}};
+    au.onerror=()=>{if(au.src.includes('r2.dev')){au.src=local;au.playbackRate=rate;au.play().catch(()=>{list.querySelector('#diktfb').textContent=U('音频播放失败，请检查网络。','Audio playback failed. Please check your connection.','Ljudet kunde inte spelas. Kontrollera uppkopplingen.')})}};
     au.src='https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/dictation/'+x.id+'.mp3';
     au.playbackRate=rate;au.currentTime=0;
-    au.play().catch(()=>{list.querySelector('#diktfb').textContent='音频播放失败，请再点一次。'});
+    au.play().catch(()=>{list.querySelector('#diktfb').textContent=U('音频播放失败，请再点一次。','Audio playback failed. Please tap again.','Ljudet kunde inte spelas. Tryck igen.')});
   };
   list.querySelector('#diktplay').onclick=()=>playDikt(1);
   list.querySelector('#diktslow').onclick=()=>playDikt(0.75);
   let hintOn=false,ansOn=false;
-  list.querySelector('#dikthintbtn').onclick=e=>{hintOn=!hintOn;
+  const hintBtn=list.querySelector('#dikthintbtn');
+  if(hintBtn)hintBtn.onclick=e=>{hintOn=!hintOn;
     list.querySelector('#dikthint').style.display=hintOn?'':'none';
-    e.target.textContent=hintOn?'隐藏提示':'提示';e.target.setAttribute('aria-pressed',hintOn)};
+    e.target.textContent=hintOn?U('隐藏提示','Hide hint','Dölj ledtråd'):U('提示','Hint','Ledtråd');e.target.setAttribute('aria-pressed',hintOn)};
   list.querySelector('#diktshow').onclick=e=>{ansOn=!ansOn;
-    e.target.textContent=ansOn?'隐藏答案':'看答案';e.target.setAttribute('aria-pressed',ansOn);
+    e.target.textContent=ansOn?U('隐藏答案','Hide answer','Dölj svar'):U('看答案','Show answer','Visa svar');e.target.setAttribute('aria-pressed',ansOn);
     list.querySelector('#diktfb').innerHTML=ansOn?'<p><b>'+wrapW(esc(x.text_sv))+'</b></p>':''};
   list.querySelector('#diktcheck').onclick=()=>{
-    const clean=t=>t.toLowerCase().replace(/[.,!?;:"]/g,'').trim().split(/\s+/).filter(Boolean);
+    const clean=t=>t.toLowerCase().replace(/[.,!?;:\"]/g,'').trim().split(/\s+/).filter(Boolean);
     const target=clean(x.text_sv),got=clean(list.querySelector('#diktin').value);
-    /* LCS alignment: a missing/extra word doesn't shift everything after it */
     const m=target.length,n=got.length,dp=Array.from({length:m+1},()=>new Array(n+1).fill(0));
     for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)
       dp[i][j]=target[i]===got[j]?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
@@ -1247,7 +1248,8 @@ function renderDictInput(list,x){
     while(j<n){parts.push(`<span class="dbad" style="text-decoration:line-through">${esc(got[j])}</span>`);j++}
     const pctv=m?Math.round(ok/m*100):0;
     const prev=store.get('rwbest:'+x.id,0);if(pctv>prev)store.set('rwbest:'+x.id,pctv);
-    list.querySelector('#diktfb').innerHTML=`<p>${parts.join(' ')}</p><p>正确 ${ok}/${m} 词 · ${pctv}% · 最佳 ${Math.max(prev,pctv)}%</p>`;
+    const fb=pctv===100?U('全对！','Perfect!','Allt rätt!'):pctv>=80?U('很好，接近了。','Very good, almost there.','Mycket bra, nästan där.'):pctv>=50?U('不错，再听一遍改改红色的词。','Good effort. Listen again and fix the red words.','Bra försök. Lyssna igen och rätta de röda orden.'):U('再听几遍，慢慢来。','Listen a few more times, take it slowly.','Lyssna några gånger till, ta det lugnt.');
+    list.querySelector('#diktfb').innerHTML=`<p>${parts.join(' ')}</p><p>${U('正确','Correct','Rätt')} ${ok}/${m} ${U('词','words','ord')} · ${pctv}% · ${U('最佳','Best','Bästa')} ${Math.max(prev,pctv)}%</p><p>${fb}</p>`;
   };
 }
 
