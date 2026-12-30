@@ -23,6 +23,11 @@ const syncSpeed=()=>{const wide=window.innerWidth>=560;['#speed','#minispeed'].f
 const TAG_LABELS=window.TAG_LABELS||{};
 const tagLabel=t=>{if(LANG==='en')return /[\u4e00-\u9fff]/.test(t)?null:t;const l=TAG_LABELS[t];if(l)return l.split(' (')[0];return /[\u4e00-\u9fff]/.test(t)?t:null};
 const displayTags=e=>{const seen=new Set(),out=[];for(const t of e.tags||[]){const l=tagLabel(t);if(l&&!seen.has(l)){seen.add(l);out.push([t,l])}}return out};
+/* svenska-ovning en/sv: episode titles/groups come from catalog
+   title_en / title_sv_full, never the Chinese title (Xi 2026-12-30) */
+const GROUP_LOC={en:{'情景问答':'Dialogue Q&A','跟读':'Shadowing','复述':'Retelling','听写':'Dictation'},sv:{'情景问答':'Dialogfrågor','跟读':'Eftersägning','复述':'Återberätta','听写':'Diktamen'}};
+const groupLoc=g=>(CFG.kind==='sfi'&&GROUP_LOC[LANG]&&GROUP_LOC[LANG][g])||tagLabel(g)||g;
+const epTitle=e=>{if(CFG.kind!=='sfi'||LANG==='zh')return e.title;if(LANG==='en')return e.title_en||e.title_sv||e.title;if(LANG==='sv')return e.title_sv_full||e.title_sv||e.title;return e.title};
 
 function termIn(hay,term){if(!term)return false;if(term.length<=3&&/^[a-z0-9]+$/.test(term))return new RegExp('(^|[^a-z0-9])'+term+'([^a-z0-9]|$)').test(hay);return hay.includes(term)}
 function stemIn(hay,term){const st=term.replace(/(en|et|na|n)$/,'');return st.length>=6&&st!==term&&hay.includes(st)}
@@ -47,7 +52,7 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   const MODE_ALIAS={dialogue:'情景问答 情景 对话 问答 dialogue',shadowing:'跟读 shadowing',retelling:'复述 retelling',dictation:'听写 dictation'};
   const synEntries=(SYN||[]).map(x=>({all:[x.tag,x.zh,...(x.zh||'').split(/[/、]/),...(x.aliases||[])].map(norm).filter(Boolean),zhParts:(x.zh||'').split(/[/、]/).map(norm).filter(Boolean)}));
   EPS.forEach((e,i)=>{e._idx=i;
-    const base=norm([e.id,e.title,e.title_sv,e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '));
+    const base=norm([e.id,e.title,e.title_en||'',e.title_sv,e.title_sv_full||'',e.group,e.domain,e.domain_zh,e.mode,MODE_ALIAS[e.mode]||'',(e.tags||[]).join(' ')+' '+(e.tags||[]).map(t=>TAG_LABELS[t]||'').join(' ')].join(' '));
     const zhTokens=[e.group,e.domain_zh,...(e.tags||[])].filter(t=>t&&/[\u4e00-\u9fff]/.test(t)&&t.length>=2);
     const extra=[];
     for(const en of synEntries){
@@ -59,7 +64,7 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   if(CFG.kind==='sfi'&&CFG.rw){try{RW=await(await fetch(CFG.rw,{cache:'no-cache'})).json()}catch(e){RW=null}}
   buildToolbar();syncSkillBar();renderAll();
   const last=store.get('last',null);
-  if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(le.title)+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
+  if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(epTitle(le))+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
   $('#search').addEventListener('focus',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display='none'});$('#search').addEventListener('blur',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display=''});/*searchFocus*/$('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';skill='kouyu';rwView=null;rwItem=null;syncSkillBar();expandedGroup=null;shownByGroup={}}render()});
   $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query&&!document.getElementById('vocabpop'))$('#clear').click()});
@@ -169,7 +174,7 @@ function buildToolbar(){
   const gs=[...new Map(EPS.filter(inDomain).map(e=>[e.group,EPS.filter(x=>inDomain(x)&&x.group===e.group).length])).entries()].sort((a,b)=>(GROUP_NAME_RANK.get(a[0])??9999)-(GROUP_NAME_RANK.get(b[0])??9999));
   $('#deptbtn').textContent=(CFG.groupLabel||'类别')+' '+gs.length+' ▾';
   $('#deptpanel').innerHTML=`<button class="chip ${group==='all'?'on':''}" data-g="all">${T('全部','All')}</button>`+
-    gs.map(([g,n])=>`<button class="chip ${group===g?'on':''}" data-g="${esc(g)}">${esc(tagLabel(g)||g)} ${n}</button>`).join('');
+    gs.map(([g,n])=>`<button class="chip ${group===g?'on':''}" data-g="${esc(g)}">${esc(groupLoc(g))} ${n}</button>`).join('');
   document.querySelectorAll('#deptpanel .chip').forEach(b=>b.onclick=()=>{group=b.dataset.g;view='list';expandedGroup=null;shownByGroup={};$('#deptpanel').style.display='none';buildToolbar();render();window.scrollTo({top:0})});
 }
 function queryTerms(){
@@ -229,16 +234,16 @@ function syncEpPlay(){
     const ep=EPS.find(e=>e.id===b.dataset.play);
     const label=open?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل');
     b.textContent=open?'✕':'▶';b.title=label;
-    b.setAttribute('aria-label',label+(ep?' '+ep.title:''));
+    b.setAttribute('aria-label',label+(ep?' '+epTitle(ep):''));
   });
 }
 function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id&&playerOpen?'playing':''}" data-ep="${e.id}">
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('标记完成','Mark done')}" aria-label="${T('标记完成','Mark done')}">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
-    <div class="title">${esc(e.title)} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
-    <div class="meta">${esc(e.domain_zh)} · ${esc(tagLabel(e.group)||e.group)} · ${fmt(e.duration)}${e.title_sv?' · '+esc(e.title_sv):''}</div>
-    <div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div></div>
-    <button class="epplay" data-play="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')} ${esc(e.title)}" title="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen?'✕':'▶'}</button>
+    <div class="title">${esc(epTitle(e))} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
+    <div class="meta">${esc(e.domain_zh)} · ${esc(groupLoc(e.group))} · ${fmt(e.duration)}${CFG.kind==='sfi'&&LANG!=='zh'?'':(e.title_sv?' · '+esc(e.title_sv):'')}</div>
+    ${CFG.kind==='sfi'&&LANG!=='zh'?'':`<div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div>`}</div>
+    <button class="epplay" data-play="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')} ${esc(epTitle(e))}" title="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen?'✕':'▶'}</button>
     ${cur&&cur.id===e.id&&playerOpen?'<div class="inlineplayer" id="inlineplayer"></div>':''}</div>`}
 function cardHTML(title,desc,eps,attrs){
   const d=doneIn(eps);
@@ -318,7 +323,7 @@ function updateMini(){
   mini.style.display=show?'flex':'none';
   document.documentElement.style.setProperty('--minih',(show?mini.offsetHeight:0)+'px');document.body.classList.toggle('mini-on',show);
   if(cur){syncEpisodeBounds();syncSentenceBounds()}
-  if(show){$('#minititle').textContent=cur.title;syncSpeed()}
+  if(show){$('#minititle').textContent=epTitle(cur);syncSpeed()}
 }
 function detachPlayer(){
   ensurePlayerChrome();
@@ -344,7 +349,7 @@ function attachPlayer(){
   updateMini();
 }
 function groupLabelFor(e){
-  return (domain==='all'||cross||query)?`${e.domain_zh} · ${tagLabel(e.group)||e.group}`:(tagLabel(e.group)||e.group);
+  return (domain==='all'||cross||query)?`${e.domain_zh} · ${groupLoc(e.group)}`:groupLoc(e.group);
 }
 function ensureExpanded(ep){
   const list=visible();
@@ -483,7 +488,7 @@ async function openEp(ep,resume){
     const fi=$('#filter');if(fi)fi.value='all';
     buildToolbar();ensureExpanded(ep);
   }
-  const _pt=$('#ptitle');if(_pt){_pt.textContent=shortTitle(ep.title);_pt.title=ep.title}syncMediaSession();$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
+  const _pt=$('#ptitle');if(_pt){_pt.textContent=shortTitle(epTitle(ep));_pt.title=epTitle(ep)}syncMediaSession();$('#sub').innerHTML=T('加载字幕…','Loading subtitles…');
   if(ep.mode==='dictation'){if(!dictSnap)dictSnap={waitFactor,sentenceMode,autoSkip};sentenceMode=true;autoSkip=false;if(waitFactor<4)waitFactor=4}
   else restoreDictSnap();
   syncToggles();syncDone();render();
@@ -586,7 +591,7 @@ function syncMediaSession(){
       ['play','pause','previoustrack','nexttrack','seekbackward','seekforward','stop'].forEach(a=>{try{navigator.mediaSession.setActionHandler(a,null)}catch(e){}});
       return;
     }
-    navigator.mediaSession.metadata=new MediaMetadata({title:cur.title,artist:CFG.kind==='sfi'?'Svenska övning · 瑞典语练习':'瑞典语口译练习 · Kontakttolk',album:[cur.domain_zh,cur.group].filter(Boolean).join(' · ')});
+    navigator.mediaSession.metadata=new MediaMetadata({title:epTitle(cur),artist:CFG.kind==='sfi'?(LANG==='zh'?'Svenska övning · 瑞典语练习':'Svenska övning'):'瑞典语口译练习 · Kontakttolk',album:[cur.domain_zh,groupLoc(cur.group)].filter(Boolean).join(' · ')});
     const set=(a,fn)=>{try{navigator.mediaSession.setActionHandler(a,fn)}catch(e){}};
     set('play',()=>{cancelAutoNext();audio.play().catch(()=>{})});
     set('pause',()=>audio.pause());
@@ -661,7 +666,7 @@ function bindPlayer(){
   audio.addEventListener('seeked',()=>tick(true));
   audio.onended=onEpisodeEnded;
 }
-function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice(m.index).trim();const i=String(t).indexOf('：');return i>=0?String(t).slice(i+1).trim():t}
+function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice(m.index).trim();let i=String(t).indexOf('：');if(i<0)i=String(t).indexOf(': ');return i>=0?String(t).slice(i+1).trim():t}
 function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已完成 ✓','Done ✓ (tap to undo)','تم الإنجاز ✓'):T('标记完成','Mark done','وضع علامة إنجاز')}
 let _wl=null;async function wlOn(){try{if('wakeLock' in navigator&&!_wl){_wl=await navigator.wakeLock.request('screen');_wl.addEventListener('release',()=>{_wl=null})}}catch(e){}}
 function wlOff(){try{if(_wl)_wl.release()}catch(e){}_wl=null}
