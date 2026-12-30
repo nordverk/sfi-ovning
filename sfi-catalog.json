@@ -15,7 +15,7 @@
    ],
    "duration": 122,
    "priority": 1,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-01-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-01-dialogue.mp3",
    "data": "data/sfi/sfi-c-01-dialogue.json",
    "title_en": "Dialogue: Introducing yourself",
    "title_sv_full": "Dialog: Presentation"
@@ -35,7 +35,7 @@
    ],
    "duration": 120,
    "priority": 2,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-02-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-02-shadowing.mp3",
    "data": "data/sfi/sfi-c-02-shadowing.json",
    "title_en": "Shadowing: Introducing myself",
    "title_sv_full": "Eftersägning: Jag heter Li Na"
@@ -55,7 +55,7 @@
    ],
    "duration": 127,
    "priority": 3,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-03-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-03-dialogue.mp3",
    "data": "data/sfi/sfi-c-03-dialogue.json",
    "title_en": "Dialogue: My family",
    "title_sv_full": "Dialog: Min familj"
@@ -75,7 +75,7 @@
    ],
    "duration": 124,
    "priority": 4,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-04-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-04-shadowing.mp3",
    "data": "data/sfi/sfi-c-04-shadowing.json",
    "title_en": "Shadowing: My family",
    "title_sv_full": "Eftersägning: Familjen"
@@ -95,7 +95,7 @@
    ],
    "duration": 125,
    "priority": 5,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-05-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-05-dialogue.mp3",
    "data": "data/sfi/sfi-c-05-dialogue.json",
    "title_en": "Dialogue: My daily routine",
    "title_sv_full": "Dialog: Min dag"
@@ -115,7 +115,7 @@
    ],
    "duration": 115,
    "priority": 6,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-06-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-06-shadowing.mp3",
    "data": "data/sfi/sfi-c-06-shadowing.json",
    "title_en": "Shadowing: At home in the evening",
    "title_sv_full": "Eftersägning: Hemma på kvällen"
@@ -135,7 +135,7 @@
    ],
    "duration": 122,
    "priority": 7,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-07-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-07-dialogue.mp3",
    "data": "data/sfi/sfi-c-07-dialogue.json",
    "title_en": "Dialogue: Telling the time",
    "title_sv_full": "Dialog: Klockan"
@@ -155,7 +155,7 @@
    ],
    "duration": 119,
    "priority": 8,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-08-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-08-dictation.mp3",
    "data": "data/sfi/sfi-c-08-dictation.json",
    "title_en": "Dictation: Dates and days of the week",
    "title_sv_full": "Diktamen: Datum och veckodagar"
@@ -175,7 +175,7 @@
    ],
    "duration": 125,
    "priority": 9,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-09-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-09-dialogue.mp3",
    "data": "data/sfi/sfi-c-09-dialogue.json",
    "title_en": "Dialogue: Today's weather",
    "title_sv_full": "Dialog: Vädret i dag"
@@ -195,7 +195,7 @@
    ],
    "duration": 115,
    "priority": 10,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-10-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-10-shadowing.mp3",
    "data": "data/sfi/sfi-c-10-shadowing.json",
    "title_en": "Shadowing: The four seasons",
    "title_sv_full": "Eftersägning: Fyra årstider"
@@ -215,7 +215,7 @@
    ],
    "duration": 123,
    "priority": 11,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-11-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-11-dialogue.mp3",
    "data": "data/sfi/sfi-c-11-dialogue.json",
    "title_en": "Dialogue: Food and drink",
    "title_sv_full": "Dialog: Mat och dryck"
@@ -235,7 +235,7 @@
    ],
    "duration": 126,
    "priority": 12,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-12-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-12-dialogue.mp3",
    "data": "data/sfi/sfi-c-12-dialogue.json",
    "title_en": "Dialogue: Shopping at the supermarket",
    "title_sv_full": "Dialog: I mataffären"
@@ -255,7 +255,7 @@
    ],
    "duration": 126,
    "priority": 13,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-13-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-13-shadowing.mp3",
    "data": "data/sfi/sfi-c-13-shadowing.json",
    "title_en": "Shadowing: Food I like to eat",
    "title_sv_full": "Eftersägning: Jag tycker om mat"
@@ -275,7 +275,7 @@
    ],
    "duration": 123,
    "priority": 14,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-14-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-14-dictation.mp3",
    "data": "data/sfi/sfi-c-14-dictation.json",
    "title_en": "Dictation: Shopping list",
    "title_sv_full": "Diktamen: Handla mat"
@@ -295,7 +295,7 @@
    ],
    "duration": 127,
    "priority": 15,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-15-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-15-dialogue.mp3",
    "data": "data/sfi/sfi-c-15-dialogue.json",
    "title_en": "Dialogue: At the clothing store",
    "title_sv_full": "Dialog: I klädaffären"
@@ -315,7 +315,7 @@
    ],
    "duration": 118,
    "priority": 16,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-16-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-16-shadowing.mp3",
    "data": "data/sfi/sfi-c-16-shadowing.json",
    "title_en": "Shadowing: My clothes",
    "title_sv_full": "Eftersägning: Mina kläder"
@@ -335,7 +335,7 @@
    ],
    "duration": 128,
    "priority": 17,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-17-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-17-dialogue.mp3",
    "data": "data/sfi/sfi-c-17-dialogue.json",
    "title_en": "Dialogue: Asking for directions",
    "title_sv_full": "Dialog: Fråga om vägen"
@@ -355,7 +355,7 @@
    ],
    "duration": 136,
    "priority": 18,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-18-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-18-dialogue.mp3",
    "data": "data/sfi/sfi-c-18-dialogue.json",
    "title_en": "Dialogue: Buses and trains",
    "title_sv_full": "Dialog: Buss och tåg"
@@ -375,7 +375,7 @@
    ],
    "duration": 346,
    "priority": 19,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-19-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-19-retelling.mp3",
    "data": "data/sfi/sfi-c-19-retelling.json",
    "title_en": "Retelling: Lina's day",
    "title_sv_full": "Återberätta: Linas dag"
@@ -395,7 +395,7 @@
    ],
    "duration": 122,
    "priority": 20,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-20-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-20-shadowing.mp3",
    "data": "data/sfi/sfi-c-20-shadowing.json",
    "title_en": "Shadowing: The weekend",
    "title_sv_full": "Eftersägning: På helgen"
@@ -415,7 +415,7 @@
    ],
    "duration": 127,
    "priority": 21,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-21-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-21-dialogue.mp3",
    "data": "data/sfi/sfi-c-21-dialogue.json",
    "title_en": "Dialogue: What did you do yesterday?",
    "title_sv_full": "Dialog: I går"
@@ -435,7 +435,7 @@
    ],
    "duration": 117,
    "priority": 22,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-22-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-22-dictation.mp3",
    "data": "data/sfi/sfi-c-22-dictation.json",
    "title_en": "Dictation: Simple instructions",
    "title_sv_full": "Diktamen: Enkla instruktioner"
@@ -455,7 +455,7 @@
    ],
    "duration": 149,
    "priority": 23,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-23-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-23-dialogue.mp3",
    "data": "data/sfi/sfi-c-23-dialogue.json",
    "title_en": "Dialogue: Short messages and invitations",
    "title_sv_full": "Dialog: Kort meddelande"
@@ -475,7 +475,7 @@
    ],
    "duration": 341,
    "priority": 24,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-24-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-24-retelling.mp3",
    "data": "data/sfi/sfi-c-24-retelling.json",
    "title_en": "Retelling: Going shopping at a store",
    "title_sv_full": "Återberätta: Handla i affären"
@@ -495,7 +495,7 @@
    ],
    "duration": 120,
    "priority": 25,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-25-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-25-shadowing.mp3",
    "data": "data/sfi/sfi-c-25-shadowing.json",
    "title_en": "Shadowing: The city where I live",
    "title_sv_full": "Eftersägning: Min stad"
@@ -515,7 +515,7 @@
    ],
    "duration": 155,
    "priority": 26,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-26-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-26-dialogue.mp3",
    "data": "data/sfi/sfi-c-26-dialogue.json",
    "title_en": "Dialogue: Looking at an apartment",
    "title_sv_full": "Dialog: Titta på en lägenhet"
@@ -535,7 +535,7 @@
    ],
    "duration": 142,
    "priority": 27,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-27-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-27-shadowing.mp3",
    "data": "data/sfi/sfi-c-27-shadowing.json",
    "title_en": "Shadowing: My home – rooms and furniture",
    "title_sv_full": "Eftersägning: Mitt hem – rum och möbler"
@@ -555,7 +555,7 @@
    ],
    "duration": 166,
    "priority": 28,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-28-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-28-dialogue.mp3",
    "data": "data/sfi/sfi-c-28-dialogue.json",
    "title_en": "Dialogue: Buying furniture",
    "title_sv_full": "Dialog: Köpa möbler"
@@ -575,7 +575,7 @@
    ],
    "duration": 141,
    "priority": 29,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-29-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-29-shadowing.mp3",
    "data": "data/sfi/sfi-c-29-shadowing.json",
    "title_en": "Shadowing: Kitchen and bathroom",
    "title_sv_full": "Eftersägning: Kök och badrum"
@@ -595,7 +595,7 @@
    ],
    "duration": 177,
    "priority": 30,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-30-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-30-dialogue.mp3",
    "data": "data/sfi/sfi-c-30-dialogue.json",
    "title_en": "Dialogue: Talking to a neighbour",
    "title_sv_full": "Dialog: Prata med grannen"
@@ -615,7 +615,7 @@
    ],
    "duration": 138,
    "priority": 31,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-31-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-31-shadowing.mp3",
    "data": "data/sfi/sfi-c-31-shadowing.json",
    "title_en": "Shadowing: Neighbours and the laundry room",
    "title_sv_full": "Eftersägning: Grannar och tvättstugan"
@@ -635,7 +635,7 @@
    ],
    "duration": 147,
    "priority": 32,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-32-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-32-dictation.mp3",
    "data": "data/sfi/sfi-c-32-dictation.json",
    "title_en": "Dictation: Housing information",
    "title_sv_full": "Diktamen: Bostad – adress och hyra"
@@ -655,7 +655,7 @@
    ],
    "duration": 126,
    "priority": 33,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-33-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-33-shadowing.mp3",
    "data": "data/sfi/sfi-c-33-shadowing.json",
    "title_en": "Shadowing: Parts of the body",
    "title_sv_full": "Eftersägning: Kroppen"
@@ -675,7 +675,7 @@
    ],
    "duration": 140,
    "priority": 34,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-34-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-34-dialogue.mp3",
    "data": "data/sfi/sfi-c-34-dialogue.json",
    "title_en": "Dialogue: I don't feel well",
    "title_sv_full": "Dialog: Jag mår inte bra"
@@ -695,7 +695,7 @@
    ],
    "duration": 137,
    "priority": 35,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-35-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-35-shadowing.mp3",
    "data": "data/sfi/sfi-c-35-shadowing.json",
    "title_en": "Shadowing: Staying healthy every day",
    "title_sv_full": "Eftersägning: Må bra varje dag"
@@ -715,7 +715,7 @@
    ],
    "duration": 169,
    "priority": 36,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-36-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-36-dialogue.mp3",
    "data": "data/sfi/sfi-c-36-dialogue.json",
    "title_en": "Dialogue: Booking an appointment at the health centre",
    "title_sv_full": "Dialog: Boka tid på vårdcentralen"
@@ -735,7 +735,7 @@
    ],
    "duration": 170,
    "priority": 37,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-37-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-37-dialogue.mp3",
    "data": "data/sfi/sfi-c-37-dialogue.json",
    "title_en": "Dialogue: At the doctor's",
    "title_sv_full": "Dialog: Hos läkaren"
@@ -755,7 +755,7 @@
    ],
    "duration": 318,
    "priority": 38,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-38-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-38-retelling.mp3",
    "data": "data/sfi/sfi-c-38-retelling.json",
    "title_en": "Retelling: Sick, then well again",
    "title_sv_full": "Återberätta: Sjuk och frisk igen"
@@ -775,7 +775,7 @@
    ],
    "duration": 158,
    "priority": 39,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-39-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-39-dialogue.mp3",
    "data": "data/sfi/sfi-c-39-dialogue.json",
    "title_en": "Dialogue: At the pharmacy",
    "title_sv_full": "Dialog: På apoteket"
@@ -795,7 +795,7 @@
    ],
    "duration": 148,
    "priority": 40,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-40-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-40-dictation.mp3",
    "data": "data/sfi/sfi-c-40-dictation.json",
    "title_en": "Dictation: Health, times and medicine",
    "title_sv_full": "Diktamen: Hälsa – tider och medicin"
@@ -815,7 +815,7 @@
    ],
    "duration": 177,
    "priority": 41,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-41-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-41-dialogue.mp3",
    "data": "data/sfi/sfi-c-41-dialogue.json",
    "title_en": "Dialogue: At preschool",
    "title_sv_full": "Dialog: På förskolan"
@@ -835,7 +835,7 @@
    ],
    "duration": 134,
    "priority": 42,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-42-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-42-shadowing.mp3",
    "data": "data/sfi/sfi-c-42-shadowing.json",
    "title_en": "Shadowing: A day at preschool",
    "title_sv_full": "Eftersägning: En dag på förskolan"
@@ -855,7 +855,7 @@
    ],
    "duration": 152,
    "priority": 43,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-43-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-43-dialogue.mp3",
    "data": "data/sfi/sfi-c-43-dialogue.json",
    "title_en": "Dialogue: Talking to the school teacher",
    "title_sv_full": "Dialog: Prata med läraren i skolan"
@@ -875,7 +875,7 @@
    ],
    "duration": 135,
    "priority": 44,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-44-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-44-shadowing.mp3",
    "data": "data/sfi/sfi-c-44-shadowing.json",
    "title_en": "Shadowing: A day at school",
    "title_sv_full": "Eftersägning: En dag i skolan"
@@ -895,7 +895,7 @@
    ],
    "duration": 167,
    "priority": 45,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-45-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-45-dialogue.mp3",
    "data": "data/sfi/sfi-c-45-dialogue.json",
    "title_en": "Dialogue: My child is sick – calling in to school",
    "title_sv_full": "Dialog: Barnet är sjukt – ringa skolan"
@@ -915,7 +915,7 @@
    ],
    "duration": 139,
    "priority": 46,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-46-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-46-dictation.mp3",
    "data": "data/sfi/sfi-c-46-dictation.json",
    "title_en": "Dictation: School and preschool times",
    "title_sv_full": "Diktamen: Skola och förskola – tider"
@@ -935,7 +935,7 @@
    ],
    "duration": 179,
    "priority": 47,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-47-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-47-dialogue.mp3",
    "data": "data/sfi/sfi-c-47-dialogue.json",
    "title_en": "Dialogue: First day at work",
    "title_sv_full": "Dialog: Första dagen på jobbet"
@@ -955,7 +955,7 @@
    ],
    "duration": 133,
    "priority": 48,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-48-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-48-shadowing.mp3",
    "data": "data/sfi/sfi-c-48-shadowing.json",
    "title_en": "Shadowing: My workday",
    "title_sv_full": "Eftersägning: Min arbetsdag"
@@ -975,7 +975,7 @@
    ],
    "duration": 162,
    "priority": 49,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-49-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-49-dialogue.mp3",
    "data": "data/sfi/sfi-c-49-dialogue.json",
    "title_en": "Dialogue: Talking to the boss",
    "title_sv_full": "Dialog: Prata med chefen"
@@ -995,7 +995,7 @@
    ],
    "duration": 319,
    "priority": 50,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-50-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-50-retelling.mp3",
    "data": "data/sfi/sfi-c-50-retelling.json",
    "title_en": "Retelling: Home, health, school and work",
    "title_sv_full": "Återberätta: Hem, hälsa, skola och jobb"
@@ -1015,7 +1015,7 @@
    ],
    "duration": 160,
    "priority": 51,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-51-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-51-dialogue.mp3",
    "data": "data/sfi/sfi-c-51-dialogue.json",
    "title_en": "Dialogue: Enrolling in a course at school",
    "title_sv_full": "Dialog: I skolan"
@@ -1035,7 +1035,7 @@
    ],
    "duration": 175,
    "priority": 52,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-52-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-52-dialogue.mp3",
    "data": "data/sfi/sfi-c-52-dialogue.json",
    "title_en": "Dialogue: At the municipality (kommun)",
    "title_sv_full": "Dialog: Hos kommunen"
@@ -1055,7 +1055,7 @@
    ],
    "duration": 171,
    "priority": 53,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-53-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-53-dialogue.mp3",
    "data": "data/sfi/sfi-c-53-dialogue.json",
    "title_en": "Dialogue: At Arbetsförmedlingen – an introduction",
    "title_sv_full": "Dialog: Hos Arbetsförmedlingen"
@@ -1075,7 +1075,7 @@
    ],
    "duration": 182,
    "priority": 54,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-54-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-54-dialogue.mp3",
    "data": "data/sfi/sfi-c-54-dialogue.json",
    "title_en": "Dialogue: At Försäkringskassan – an introduction",
    "title_sv_full": "Dialog: Hos Försäkringskassan"
@@ -1095,7 +1095,7 @@
    ],
    "duration": 124,
    "priority": 55,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-55-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-55-shadowing.mp3",
    "data": "data/sfi/sfi-c-55-shadowing.json",
    "title_en": "Shadowing: Useful sentences for public services",
    "title_sv_full": "Eftersägning: Meningar om samhällsservice"
@@ -1115,7 +1115,7 @@
    ],
    "duration": 170,
    "priority": 56,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-56-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-56-dialogue.mp3",
    "data": "data/sfi/sfi-c-56-dialogue.json",
    "title_en": "Dialogue: Calling to book an appointment and ask questions",
    "title_sv_full": "Dialog: Ringer och bokar tid"
@@ -1135,7 +1135,7 @@
    ],
    "duration": 162,
    "priority": 57,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-57-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-57-dialogue.mp3",
    "data": "data/sfi/sfi-c-57-dialogue.json",
    "title_en": "Dialogue: Sending text messages (SMS)",
    "title_sv_full": "Dialog: Sms till läraren och en vän"
@@ -1155,7 +1155,7 @@
    ],
    "duration": 111,
    "priority": 58,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-58-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-58-shadowing.mp3",
    "data": "data/sfi/sfi-c-58-shadowing.json",
    "title_en": "Shadowing: Useful sentences for phone calls, texts and emails",
    "title_sv_full": "Eftersägning: Telefon, sms och mejl"
@@ -1175,7 +1175,7 @@
    ],
    "duration": 154,
    "priority": 59,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-59-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-59-dialogue.mp3",
    "data": "data/sfi/sfi-c-59-dialogue.json",
    "title_en": "Dialogue: Asking prices and buying things",
    "title_sv_full": "Dialog: Vad kostar det?"
@@ -1195,7 +1195,7 @@
    ],
    "duration": 153,
    "priority": 60,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-60-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-60-dialogue.mp3",
    "data": "data/sfi/sfi-c-60-dialogue.json",
    "title_en": "Dialogue: Introduction to money and banking",
    "title_sv_full": "Dialog: Pengar och banken"
@@ -1215,7 +1215,7 @@
    ],
    "duration": 129,
    "priority": 61,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-61-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-61-shadowing.mp3",
    "data": "data/sfi/sfi-c-61-shadowing.json",
    "title_en": "Shadowing: Numbers and prices",
    "title_sv_full": "Eftersägning: Siffror och priser"
@@ -1235,7 +1235,7 @@
    ],
    "duration": 143,
    "priority": 62,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-62-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-62-dialogue.mp3",
    "data": "data/sfi/sfi-c-62-dialogue.json",
    "title_en": "Dialogue: Talking about interests and hobbies",
    "title_sv_full": "Dialog: Mina intressen"
@@ -1255,7 +1255,7 @@
    ],
    "duration": 138,
    "priority": 63,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-63-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-63-dialogue.mp3",
    "data": "data/sfi/sfi-c-63-dialogue.json",
    "title_en": "Dialogue: Sports and exercise",
    "title_sv_full": "Dialog: Sport och träning"
@@ -1275,7 +1275,7 @@
    ],
    "duration": 121,
    "priority": 64,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-64-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-64-shadowing.mp3",
    "data": "data/sfi/sfi-c-64-shadowing.json",
    "title_en": "Shadowing: Interests, hobbies and sports",
    "title_sv_full": "Eftersägning: Intressen och sport"
@@ -1295,7 +1295,7 @@
    ],
    "duration": 147,
    "priority": 65,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-65-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-65-dialogue.mp3",
    "data": "data/sfi/sfi-c-65-dialogue.json",
    "title_en": "Dialogue: My child's school",
    "title_sv_full": "Dialog: Barnets skola"
@@ -1315,7 +1315,7 @@
    ],
    "duration": 128,
    "priority": 66,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-66-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-66-shadowing.mp3",
    "data": "data/sfi/sfi-c-66-shadowing.json",
    "title_en": "Shadowing: The library and municipal services",
    "title_sv_full": "Eftersägning: På biblioteket och hos kommunen"
@@ -1335,7 +1335,7 @@
    ],
    "duration": 119,
    "priority": 67,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-67-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-67-shadowing.mp3",
    "data": "data/sfi/sfi-c-67-shadowing.json",
    "title_en": "Shadowing: Useful sentences at school",
    "title_sv_full": "Eftersägning: Meningar i skolan"
@@ -1355,7 +1355,7 @@
    ],
    "duration": 109,
    "priority": 68,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-68-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-68-shadowing.mp3",
    "data": "data/sfi/sfi-c-68-shadowing.json",
    "title_en": "Shadowing: Writing a simple email",
    "title_sv_full": "Eftersägning: Skriva ett enkelt mejl"
@@ -1375,7 +1375,7 @@
    ],
    "duration": 117,
    "priority": 69,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-69-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-69-shadowing.mp3",
    "data": "data/sfi/sfi-c-69-shadowing.json",
    "title_en": "Shadowing: Expensive or cheap?",
    "title_sv_full": "Eftersägning: Dyrt eller billigt?"
@@ -1395,7 +1395,7 @@
    ],
    "duration": 149,
    "priority": 70,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-70-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-70-dialogue.mp3",
    "data": "data/sfi/sfi-c-70-dialogue.json",
    "title_en": "Dialogue: Signing up for a sports course and at the swimming pool",
    "title_sv_full": "Dialog: Anmäla sig till en kurs"
@@ -1415,7 +1415,7 @@
    ],
    "duration": 263,
    "priority": 71,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-71-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-71-retelling.mp3",
    "data": "data/sfi/sfi-c-71-retelling.json",
    "title_en": "Retelling: A day running errands",
    "title_sv_full": "Återberätta: En dag med ärenden"
@@ -1435,7 +1435,7 @@
    ],
    "duration": 220,
    "priority": 72,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-72-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-72-retelling.mp3",
    "data": "data/sfi/sfi-c-72-retelling.json",
    "title_en": "Retelling: My week of hobbies and sports",
    "title_sv_full": "Återberätta: Min vecka med intressen"
@@ -1455,7 +1455,7 @@
    ],
    "duration": 143,
    "priority": 73,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-73-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-73-dictation.mp3",
    "data": "data/sfi/sfi-c-73-dictation.json",
    "title_en": "Dictation: Numbers, prices and money",
    "title_sv_full": "Diktamen: Siffror, priser och pengar"
@@ -1475,7 +1475,7 @@
    ],
    "duration": 142,
    "priority": 74,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-74-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-74-dictation.mp3",
    "data": "data/sfi/sfi-c-74-dictation.json",
    "title_en": "Dictation: Phone calls, texts and emails",
    "title_sv_full": "Diktamen: Telefon, sms och mejl"
@@ -1495,7 +1495,7 @@
    ],
    "duration": 141,
    "priority": 75,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-75-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-75-dictation.mp3",
    "data": "data/sfi/sfi-c-75-dictation.json",
    "title_en": "Dictation: Public services, hobbies and sports",
    "title_sv_full": "Diktamen: Samhällsservice, intressen och sport"
@@ -1515,7 +1515,7 @@
    ],
    "duration": 157,
    "priority": 76,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-76-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-76-dictation.mp3",
    "data": "data/sfi/sfi-c-76-dictation.json",
    "title_en": "Exam dictation (Höra): Numbers and times",
    "title_sv_full": "Höra: siffror och tider"
@@ -1535,7 +1535,7 @@
    ],
    "duration": 162,
    "priority": 77,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-77-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-77-dictation.mp3",
    "data": "data/sfi/sfi-c-77-dictation.json",
    "title_en": "Exam dictation (Höra): Prices, dates and phone numbers",
    "title_sv_full": "Höra: priser, datum och telefon"
@@ -1555,7 +1555,7 @@
    ],
    "duration": 398,
    "priority": 78,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-78-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-78-retelling.mp3",
    "data": "data/sfi/sfi-c-78-retelling.json",
    "title_en": "Exam retelling: Simple news – school and municipality",
    "title_sv_full": "Nyheter: skola och kommun"
@@ -1575,7 +1575,7 @@
    ],
    "duration": 384,
    "priority": 79,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-79-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-79-retelling.mp3",
    "data": "data/sfi/sfi-c-79-retelling.json",
    "title_en": "Exam retelling: Simple news – weather and transport",
    "title_sv_full": "Nyheter: väder och trafik"
@@ -1595,7 +1595,7 @@
    ],
    "duration": 394,
    "priority": 80,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-80-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-80-retelling.mp3",
    "data": "data/sfi/sfi-c-80-retelling.json",
    "title_en": "Exam retelling: Simple news – work and everyday life",
    "title_sv_full": "Nyheter: arbete och vardag"
@@ -1615,7 +1615,7 @@
    ],
    "duration": 166,
    "priority": 81,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-81-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-81-dialogue.mp3",
    "data": "data/sfi/sfi-c-81-dialogue.json",
    "title_en": "Opinions: I think – work and studies",
    "title_sv_full": "Jag tycker: arbete och studier"
@@ -1635,7 +1635,7 @@
    ],
    "duration": 156,
    "priority": 82,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-82-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-82-dialogue.mp3",
    "data": "data/sfi/sfi-c-82-dialogue.json",
    "title_en": "Opinions: I think – phones, health and the environment",
    "title_sv_full": "Jag tycker: mobil, hälsa och miljö"
@@ -1655,7 +1655,7 @@
    ],
    "duration": 154,
    "priority": 83,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-83-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-83-dialogue.mp3",
    "data": "data/sfi/sfi-c-83-dialogue.json",
    "title_en": "Opinions: I think – housing and city life",
    "title_sv_full": "Jag tycker: bostad och stad"
@@ -1675,7 +1675,7 @@
    ],
    "duration": 143,
    "priority": 84,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-84-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-84-dialogue.mp3",
    "data": "data/sfi/sfi-c-84-dialogue.json",
    "title_en": "Review: Everyday life",
    "title_sv_full": "Repetition: vardag"
@@ -1695,7 +1695,7 @@
    ],
    "duration": 142,
    "priority": 85,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-85-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-85-dialogue.mp3",
    "data": "data/sfi/sfi-c-85-dialogue.json",
    "title_en": "Review: Work",
    "title_sv_full": "Repetition: arbete"
@@ -1715,7 +1715,7 @@
    ],
    "duration": 142,
    "priority": 86,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-86-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-86-dialogue.mp3",
    "data": "data/sfi/sfi-c-86-dialogue.json",
    "title_en": "Review: Health",
    "title_sv_full": "Repetition: hälsa"
@@ -1735,7 +1735,7 @@
    ],
    "duration": 149,
    "priority": 87,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-87-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-87-dialogue.mp3",
    "data": "data/sfi/sfi-c-87-dialogue.json",
    "title_en": "Review: Housing",
    "title_sv_full": "Repetition: bostad"
@@ -1755,7 +1755,7 @@
    ],
    "duration": 154,
    "priority": 88,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-88-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-88-dialogue.mp3",
    "data": "data/sfi/sfi-c-88-dialogue.json",
    "title_en": "Review: School",
    "title_sv_full": "Repetition: skola"
@@ -1775,7 +1775,7 @@
    ],
    "duration": 138,
    "priority": 89,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-89-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-89-dialogue.mp3",
    "data": "data/sfi/sfi-c-89-dialogue.json",
    "title_en": "Review: Shopping and food",
    "title_sv_full": "Repetition: handla och mat"
@@ -1795,7 +1795,7 @@
    ],
    "duration": 138,
    "priority": 90,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-90-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-90-dialogue.mp3",
    "data": "data/sfi/sfi-c-90-dialogue.json",
    "title_en": "Review: Transport and travel",
    "title_sv_full": "Repetition: trafik och resa"
@@ -1815,7 +1815,7 @@
    ],
    "duration": 141,
    "priority": 91,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-91-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-91-dialogue.mp3",
    "data": "data/sfi/sfi-c-91-dialogue.json",
    "title_en": "Review: Family and leisure time",
    "title_sv_full": "Repetition: familj och fritid"
@@ -1835,7 +1835,7 @@
    ],
    "duration": 150,
    "priority": 92,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-92-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-92-dialogue.mp3",
    "data": "data/sfi/sfi-c-92-dialogue.json",
    "title_en": "Review: Authorities and important errands",
    "title_sv_full": "Repetition: myndigheter"
@@ -1855,7 +1855,7 @@
    ],
    "duration": 130,
    "priority": 93,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-93-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-93-shadowing.mp3",
    "data": "data/sfi/sfi-c-93-shadowing.json",
    "title_en": "Shadowing: Numbers, times and dates",
    "title_sv_full": "Eftersägning: Siffror, tider och datum"
@@ -1875,7 +1875,7 @@
    ],
    "duration": 122,
    "priority": 94,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-94-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-94-shadowing.mp3",
    "data": "data/sfi/sfi-c-94-shadowing.json",
    "title_en": "Shadowing: \"I think\" opinion sentences",
    "title_sv_full": "Eftersägning: Jag tycker..."
@@ -1895,7 +1895,7 @@
    ],
    "duration": 126,
    "priority": 95,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-95-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-95-shadowing.mp3",
    "data": "data/sfi/sfi-c-95-shadowing.json",
    "title_en": "Shadowing: Everyday life",
    "title_sv_full": "Eftersägning: Vardagen"
@@ -1915,7 +1915,7 @@
    ],
    "duration": 126,
    "priority": 96,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-96-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-96-shadowing.mp3",
    "data": "data/sfi/sfi-c-96-shadowing.json",
    "title_en": "Shadowing: Work",
    "title_sv_full": "Eftersägning: Arbete"
@@ -1935,7 +1935,7 @@
    ],
    "duration": 123,
    "priority": 97,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-97-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-97-shadowing.mp3",
    "data": "data/sfi/sfi-c-97-shadowing.json",
    "title_en": "Shadowing: Health",
    "title_sv_full": "Eftersägning: Hälsa"
@@ -1955,7 +1955,7 @@
    ],
    "duration": 126,
    "priority": 98,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-98-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-98-shadowing.mp3",
    "data": "data/sfi/sfi-c-98-shadowing.json",
    "title_en": "Shadowing: Housing",
    "title_sv_full": "Eftersägning: Bostad"
@@ -1975,7 +1975,7 @@
    ],
    "duration": 129,
    "priority": 99,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-99-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-99-shadowing.mp3",
    "data": "data/sfi/sfi-c-99-shadowing.json",
    "title_en": "Shadowing: School",
    "title_sv_full": "Eftersägning: Skola"
@@ -1995,7 +1995,7 @@
    ],
    "duration": 143,
    "priority": 100,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/c/sfi-c-100-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/c/sfi-c-100-shadowing.mp3",
    "data": "data/sfi/sfi-c-100-shadowing.json",
    "title_en": "Shadowing: Useful sentences for the exam",
    "title_sv_full": "Eftersägning: Bra meningar till provet"
@@ -2015,7 +2015,7 @@
    ],
    "duration": 190,
    "priority": 1,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-01-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-01-shadowing.mp3",
    "data": "data/sfi/sfi-d-01-shadowing.json",
    "title_en": "Shadowing: Everyday life and work",
    "title_sv_full": "Eftersägning: Vardag och arbete"
@@ -2035,7 +2035,7 @@
    ],
    "duration": 180,
    "priority": 2,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-02-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-02-shadowing.mp3",
    "data": "data/sfi/sfi-d-02-shadowing.json",
    "title_en": "Shadowing: Health and seeing a doctor",
    "title_sv_full": "Eftersägning: Hälsa och vård"
@@ -2055,7 +2055,7 @@
    ],
    "duration": 176,
    "priority": 3,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-03-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-03-dialogue.mp3",
    "data": "data/sfi/sfi-d-03-dialogue.json",
    "title_en": "Dialogue: At the supermarket and shopping",
    "title_sv_full": "Dialog: I mataffären"
@@ -2075,7 +2075,7 @@
    ],
    "duration": 194,
    "priority": 4,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-04-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-04-dialogue.mp3",
    "data": "data/sfi/sfi-d-04-dialogue.json",
    "title_en": "Dialogue: Calling in sick and making appointments",
    "title_sv_full": "Dialog: Telefonsamtal"
@@ -2095,7 +2095,7 @@
    ],
    "duration": 446,
    "priority": 5,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-05-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-05-retelling.mp3",
    "data": "data/sfi/sfi-d-05-retelling.json",
    "title_en": "Retelling: Anna's day",
    "title_sv_full": "Återberätta: Annas dag"
@@ -2115,7 +2115,7 @@
    ],
    "duration": 443,
    "priority": 6,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-06-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-06-retelling.mp3",
    "data": "data/sfi/sfi-d-06-retelling.json",
    "title_en": "Retelling: News and society",
    "title_sv_full": "Återberätta: Nyheter och samhälle"
@@ -2135,7 +2135,7 @@
    ],
    "duration": 192,
    "priority": 7,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-07-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-07-dialogue.mp3",
    "data": "data/sfi/sfi-d-07-dialogue.json",
    "title_en": "Dialogue: Housing and neighbours",
    "title_sv_full": "Dialog: Boende"
@@ -2155,7 +2155,7 @@
    ],
    "duration": 199,
    "priority": 8,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-08-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-08-dialogue.mp3",
    "data": "data/sfi/sfi-d-08-dialogue.json",
    "title_en": "Dialogue: Children, school and parent meetings",
    "title_sv_full": "Dialog: Barn och skola"
@@ -2175,7 +2175,7 @@
    ],
    "duration": 196,
    "priority": 9,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-09-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-09-dictation.mp3",
    "data": "data/sfi/sfi-d-09-dictation.json",
    "title_en": "Dictation: Numbers, times and important information",
    "title_sv_full": "Diktamen: Siffror och tider"
@@ -2195,7 +2195,7 @@
    ],
    "duration": 186,
    "priority": 10,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-10-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-10-dialogue.mp3",
    "data": "data/sfi/sfi-d-10-dialogue.json",
    "title_en": "Dialogue: Expressing opinions (exam discussion)",
    "title_sv_full": "Dialog: Åsikter och diskussion"
@@ -2215,7 +2215,7 @@
    ],
    "duration": 155,
    "priority": 11,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-11-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-11-dialogue.mp3",
    "data": "data/sfi/sfi-d-11-dialogue.json",
    "title_en": "Dialogue: Job interview",
    "title_sv_full": "Dialog: Jobbintervju"
@@ -2235,7 +2235,7 @@
    ],
    "duration": 180,
    "priority": 12,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-12-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-12-dialogue.mp3",
    "data": "data/sfi/sfi-d-12-dialogue.json",
    "title_en": "Dialogue: Calling about a job",
    "title_sv_full": "Dialog: Söka jobb per telefon"
@@ -2255,7 +2255,7 @@
    ],
    "duration": 153,
    "priority": 13,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-13-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-13-shadowing.mp3",
    "data": "data/sfi/sfi-d-13-shadowing.json",
    "title_en": "Shadowing: My work experience",
    "title_sv_full": "Eftersägning: Min arbetserfarenhet"
@@ -2275,7 +2275,7 @@
    ],
    "duration": 167,
    "priority": 14,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-14-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-14-dialogue.mp3",
    "data": "data/sfi/sfi-d-14-dialogue.json",
    "title_en": "Dialogue: Schedules and swapping shifts",
    "title_sv_full": "Dialog: Schema och byta pass"
@@ -2295,7 +2295,7 @@
    ],
    "duration": 178,
    "priority": 15,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-15-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-15-dialogue.mp3",
    "data": "data/sfi/sfi-d-15-dialogue.json",
    "title_en": "Dialogue: Applying for leave",
    "title_sv_full": "Dialog: Ansöka om ledighet"
@@ -2315,7 +2315,7 @@
    ],
    "duration": 156,
    "priority": 16,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-16-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-16-shadowing.mp3",
    "data": "data/sfi/sfi-d-16-shadowing.json",
    "title_en": "Shadowing: The payslip",
    "title_sv_full": "Eftersägning: Lönebeskedet"
@@ -2335,7 +2335,7 @@
    ],
    "duration": 178,
    "priority": 17,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-17-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-17-dialogue.mp3",
    "data": "data/sfi/sfi-d-17-dialogue.json",
    "title_en": "Dialogue: Questions about your payslip",
    "title_sv_full": "Dialog: Frågor om lönen"
@@ -2355,7 +2355,7 @@
    ],
    "duration": 154,
    "priority": 18,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-18-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-18-shadowing.mp3",
    "data": "data/sfi/sfi-d-18-shadowing.json",
    "title_en": "Shadowing: Workplace safety",
    "title_sv_full": "Eftersägning: Säkerhet på arbetsplatsen"
@@ -2375,7 +2375,7 @@
    ],
    "duration": 185,
    "priority": 19,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-19-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-19-dialogue.mp3",
    "data": "data/sfi/sfi-d-19-dialogue.json",
    "title_en": "Dialogue: Conflict with a colleague",
    "title_sv_full": "Dialog: Konflikt med en kollega"
@@ -2395,7 +2395,7 @@
    ],
    "duration": 369,
    "priority": 20,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-20-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-20-retelling.mp3",
    "data": "data/sfi/sfi-d-20-retelling.json",
    "title_en": "Retelling: First day of training",
    "title_sv_full": "Återberätta: Första dagen på utbildningen"
@@ -2415,7 +2415,7 @@
    ],
    "duration": 170,
    "priority": 21,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-21-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-21-dialogue.mp3",
    "data": "data/sfi/sfi-d-21-dialogue.json",
    "title_en": "Dialogue: Training at work",
    "title_sv_full": "Dialog: Utbildning på jobbet"
@@ -2435,7 +2435,7 @@
    ],
    "duration": 151,
    "priority": 22,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-22-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-22-dictation.mp3",
    "data": "data/sfi/sfi-d-22-dictation.json",
    "title_en": "Dictation: Resignation email",
    "title_sv_full": "Diktamen: Mejl om uppsägning"
@@ -2455,7 +2455,7 @@
    ],
    "duration": 367,
    "priority": 23,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-23-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-23-retelling.mp3",
    "data": "data/sfi/sfi-d-23-retelling.json",
    "title_en": "Retelling: The story of resigning",
    "title_sv_full": "Återberätta: Att säga upp sig"
@@ -2475,7 +2475,7 @@
    ],
    "duration": 161,
    "priority": 24,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-24-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-24-dialogue.mp3",
    "data": "data/sfi/sfi-d-24-dialogue.json",
    "title_en": "Dialogue: Looking for extra work",
    "title_sv_full": "Dialog: Söka extrajobb"
@@ -2495,7 +2495,7 @@
    ],
    "duration": 147,
    "priority": 25,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-25-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-25-shadowing.mp3",
    "data": "data/sfi/sfi-d-25-shadowing.json",
    "title_en": "Shadowing: Extra jobs and part-time life",
    "title_sv_full": "Eftersägning: Att arbeta deltid"
@@ -2515,7 +2515,7 @@
    ],
    "duration": 166,
    "priority": 26,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-26-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-26-dialogue.mp3",
    "data": "data/sfi/sfi-d-26-dialogue.json",
    "title_en": "Dialogue: Viewing a rental flat",
    "title_sv_full": "Dialog: Titta på en lägenhet"
@@ -2535,7 +2535,7 @@
    ],
    "duration": 152,
    "priority": 27,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-27-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-27-shadowing.mp3",
    "data": "data/sfi/sfi-d-27-shadowing.json",
    "title_en": "Shadowing: The rental contract",
    "title_sv_full": "Eftersägning: Hyreskontraktet"
@@ -2555,7 +2555,7 @@
    ],
    "duration": 155,
    "priority": 28,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-28-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-28-dialogue.mp3",
    "data": "data/sfi/sfi-d-28-dialogue.json",
    "title_en": "Dialogue: Questions for the landlord before signing",
    "title_sv_full": "Dialog: Frågor till hyresvärden"
@@ -2575,7 +2575,7 @@
    ],
    "duration": 146,
    "priority": 29,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-29-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-29-dictation.mp3",
    "data": "data/sfi/sfi-d-29-dictation.json",
    "title_en": "Dictation: Fault-report email",
    "title_sv_full": "Diktamen: Felanmälan"
@@ -2595,7 +2595,7 @@
    ],
    "duration": 167,
    "priority": 30,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-30-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-30-dialogue.mp3",
    "data": "data/sfi/sfi-d-30-dialogue.json",
    "title_en": "Dialogue: Reporting a fault by phone",
    "title_sv_full": "Dialog: Felanmälan per telefon"
@@ -2615,7 +2615,7 @@
    ],
    "duration": 190,
    "priority": 31,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-31-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-31-dialogue.mp3",
    "data": "data/sfi/sfi-d-31-dialogue.json",
    "title_en": "Dialogue: Talking to a neighbour about noise",
    "title_sv_full": "Dialog: Prata med grannen om ljud"
@@ -2635,7 +2635,7 @@
    ],
    "duration": 366,
    "priority": 32,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-32-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-32-retelling.mp3",
    "data": "data/sfi/sfi-d-32-retelling.json",
    "title_en": "Retelling: Moving home",
    "title_sv_full": "Återberätta: Flytta till en ny lägenhet"
@@ -2655,7 +2655,7 @@
    ],
    "duration": 159,
    "priority": 33,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-33-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-33-shadowing.mp3",
    "data": "data/sfi/sfi-d-33-shadowing.json",
    "title_en": "Shadowing: Home insurance",
    "title_sv_full": "Eftersägning: Hemförsäkring"
@@ -2675,7 +2675,7 @@
    ],
    "duration": 367,
    "priority": 34,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-34-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-34-retelling.mp3",
    "data": "data/sfi/sfi-d-34-retelling.json",
    "title_en": "Retelling: The laundry room",
    "title_sv_full": "Återberätta: Tvättstugan"
@@ -2695,7 +2695,7 @@
    ],
    "duration": 170,
    "priority": 35,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-35-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-35-dictation.mp3",
    "data": "data/sfi/sfi-d-35-dictation.json",
    "title_en": "Dictation: Waste-sorting instructions",
    "title_sv_full": "Diktamen: Sortera sopor"
@@ -2715,7 +2715,7 @@
    ],
    "duration": 194,
    "priority": 36,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-36-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-36-dialogue.mp3",
    "data": "data/sfi/sfi-d-36-dialogue.json",
    "title_en": "Dialogue: Booking a doctor's appointment",
    "title_sv_full": "Dialog: Boka tid på vårdcentralen"
@@ -2735,7 +2735,7 @@
    ],
    "duration": 184,
    "priority": 37,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-37-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-37-dialogue.mp3",
    "data": "data/sfi/sfi-d-37-dialogue.json",
    "title_en": "Dialogue: Describing symptoms to the doctor",
    "title_sv_full": "Dialog: Beskriva symtom hos läkaren"
@@ -2755,7 +2755,7 @@
    ],
    "duration": 193,
    "priority": 38,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-38-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-38-dialogue.mp3",
    "data": "data/sfi/sfi-d-38-dialogue.json",
    "title_en": "Dialogue: Collecting medicine at the pharmacy",
    "title_sv_full": "Dialog: På apoteket"
@@ -2775,7 +2775,7 @@
    ],
    "duration": 168,
    "priority": 39,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-39-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-39-shadowing.mp3",
    "data": "data/sfi/sfi-d-39-shadowing.json",
    "title_en": "Shadowing: At the dentist",
    "title_sv_full": "Eftersägning: Hos tandläkaren"
@@ -2795,7 +2795,7 @@
    ],
    "duration": 203,
    "priority": 40,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-40-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-40-dialogue.mp3",
    "data": "data/sfi/sfi-d-40-dialogue.json",
    "title_en": "Dialogue: When your child is ill",
    "title_sv_full": "Dialog: När barnet är sjukt"
@@ -2815,7 +2815,7 @@
    ],
    "duration": 171,
    "priority": 41,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-41-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-41-shadowing.mp3",
    "data": "data/sfi/sfi-d-41-shadowing.json",
    "title_en": "Shadowing: Mental health and stress",
    "title_sv_full": "Eftersägning: Psykisk hälsa och stress"
@@ -2835,7 +2835,7 @@
    ],
    "duration": 167,
    "priority": 42,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-42-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-42-shadowing.mp3",
    "data": "data/sfi/sfi-d-42-shadowing.json",
    "title_en": "Shadowing: Exercise and diet",
    "title_sv_full": "Eftersägning: Motion och mat"
@@ -2855,7 +2855,7 @@
    ],
    "duration": 203,
    "priority": 43,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-43-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-43-dialogue.mp3",
    "data": "data/sfi/sfi-d-43-dialogue.json",
    "title_en": "Dialogue: Emergency care and 112",
    "title_sv_full": "Dialog: På akuten"
@@ -2875,7 +2875,7 @@
    ],
    "duration": 170,
    "priority": 44,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-44-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-44-dictation.mp3",
    "data": "data/sfi/sfi-d-44-dictation.json",
    "title_en": "Dictation: Health information",
    "title_sv_full": "Diktamen: Hälsoinformation"
@@ -2895,7 +2895,7 @@
    ],
    "duration": 202,
    "priority": 45,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-45-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-45-dialogue.mp3",
    "data": "data/sfi/sfi-d-45-dialogue.json",
    "title_en": "Dialogue: Parent meeting at school",
    "title_sv_full": "Dialog: Föräldramöte i skolan"
@@ -2915,7 +2915,7 @@
    ],
    "duration": 206,
    "priority": 46,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-46-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-46-dialogue.mp3",
    "data": "data/sfi/sfi-d-46-dialogue.json",
    "title_en": "Dialogue: Reporting your child's absence",
    "title_sv_full": "Dialog: Sjukanmälan och ledighet"
@@ -2935,7 +2935,7 @@
    ],
    "duration": 172,
    "priority": 47,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-47-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-47-shadowing.mp3",
    "data": "data/sfi/sfi-d-47-shadowing.json",
    "title_en": "Shadowing: Homework and reading",
    "title_sv_full": "Eftersägning: Läxor och läsning hemma"
@@ -2955,7 +2955,7 @@
    ],
    "duration": 207,
    "priority": 48,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-48-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-48-dialogue.mp3",
    "data": "data/sfi/sfi-d-48-dialogue.json",
    "title_en": "Dialogue: When a child is bullied",
    "title_sv_full": "Dialog: Prata om mobbning"
@@ -2975,7 +2975,7 @@
    ],
    "duration": 365,
    "priority": 49,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-49-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-49-retelling.mp3",
    "data": "data/sfi/sfi-d-49-retelling.json",
    "title_en": "Retelling: The school excursion day",
    "title_sv_full": "Återberätta: Skolans utflykt"
@@ -2995,7 +2995,7 @@
    ],
    "duration": 210,
    "priority": 50,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-50-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-50-dialogue.mp3",
    "data": "data/sfi/sfi-d-50-dialogue.json",
    "title_en": "Dialogue: Grades and development talks",
    "title_sv_full": "Dialog: Utvecklingssamtal och betyg"
@@ -3015,7 +3015,7 @@
    ],
    "duration": 168,
    "priority": 51,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-51-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-51-dictation.mp3",
    "data": "data/sfi/sfi-d-51-dictation.json",
    "title_en": "Dictation: School information",
    "title_sv_full": "Diktamen: Skolinformation"
@@ -3035,7 +3035,7 @@
    ],
    "duration": 208,
    "priority": 52,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-52-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-52-dialogue.mp3",
    "data": "data/sfi/sfi-d-52-dialogue.json",
    "title_en": "Dialogue: Bus delays",
    "title_sv_full": "Dialog: Bussen är försenad"
@@ -3055,7 +3055,7 @@
    ],
    "duration": 208,
    "priority": 53,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-53-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-53-dialogue.mp3",
    "data": "data/sfi/sfi-d-53-dialogue.json",
    "title_en": "Dialogue: Returns and complaints",
    "title_sv_full": "Dialog: Reklamation i butiken"
@@ -3075,7 +3075,7 @@
    ],
    "duration": 191,
    "priority": 54,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-54-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-54-dialogue.mp3",
    "data": "data/sfi/sfi-d-54-dialogue.json",
    "title_en": "Dialogue: Opening a bank account",
    "title_sv_full": "Dialog: Öppna bankkonto"
@@ -3095,7 +3095,7 @@
    ],
    "duration": 180,
    "priority": 55,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-55-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-55-shadowing.mp3",
    "data": "data/sfi/sfi-d-55-shadowing.json",
    "title_en": "Shadowing: Invoices and payments",
    "title_sv_full": "Eftersägning: Fakturor och betalningar"
@@ -3115,7 +3115,7 @@
    ],
    "duration": 166,
    "priority": 56,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-56-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-56-dictation.mp3",
    "data": "data/sfi/sfi-d-56-dictation.json",
    "title_en": "Dictation: Numbers in transport, shopping and banking",
    "title_sv_full": "Diktamen: Siffror i vardagen"
@@ -3135,7 +3135,7 @@
    ],
    "duration": 175,
    "priority": 57,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-57-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-57-shadowing.mp3",
    "data": "data/sfi/sfi-d-57-shadowing.json",
    "title_en": "Shadowing: Everyday travel and shopping",
    "title_sv_full": "Eftersägning: Resa och handla i vardagen"
@@ -3155,7 +3155,7 @@
    ],
    "duration": 351,
    "priority": 58,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-58-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-58-retelling.mp3",
    "data": "data/sfi/sfi-d-58-retelling.json",
    "title_en": "Retelling: Illness and recovery",
    "title_sv_full": "Återberätta: Sjuk och frisk igen"
@@ -3175,7 +3175,7 @@
    ],
    "duration": 354,
    "priority": 59,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-59-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-59-retelling.mp3",
    "data": "data/sfi/sfi-d-59-retelling.json",
    "title_en": "Retelling: A new school and new friends",
    "title_sv_full": "Återberätta: Ny skola, nya vänner"
@@ -3195,7 +3195,7 @@
    ],
    "duration": 350,
    "priority": 60,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-60-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-60-retelling.mp3",
    "data": "data/sfi/sfi-d-60-retelling.json",
    "title_en": "Retelling: A busy week",
    "title_sv_full": "Återberätta: En stressig vecka"
@@ -3215,7 +3215,7 @@
    ],
    "duration": 204,
    "priority": 61,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-61-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-61-dialogue.mp3",
    "data": "data/sfi/sfi-d-61-dialogue.json",
    "title_en": "Dialogue: At Arbetsförmedlingen",
    "title_sv_full": "Dialog: Hos Arbetsförmedlingen"
@@ -3235,7 +3235,7 @@
    ],
    "duration": 202,
    "priority": 62,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-62-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-62-dialogue.mp3",
    "data": "data/sfi/sfi-d-62-dialogue.json",
    "title_en": "Dialogue: At Försäkringskassan",
    "title_sv_full": "Dialog: Hos Försäkringskassan"
@@ -3255,7 +3255,7 @@
    ],
    "duration": 218,
    "priority": 63,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-63-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-63-dialogue.mp3",
    "data": "data/sfi/sfi-d-63-dialogue.json",
    "title_en": "Dialogue: At Skatteverket",
    "title_sv_full": "Dialog: Hos Skatteverket"
@@ -3275,7 +3275,7 @@
    ],
    "duration": 204,
    "priority": 64,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-64-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-64-dialogue.mp3",
    "data": "data/sfi/sfi-d-64-dialogue.json",
    "title_en": "Dialogue: At Migrationsverket",
    "title_sv_full": "Dialog: Hos Migrationsverket"
@@ -3295,7 +3295,7 @@
    ],
    "duration": 231,
    "priority": 65,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-65-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-65-dialogue.mp3",
    "data": "data/sfi/sfi-d-65-dialogue.json",
    "title_en": "Dialogue: Municipal services (kommunen)",
    "title_sv_full": "Dialog: Kommunens tjänster"
@@ -3315,7 +3315,7 @@
    ],
    "duration": 152,
    "priority": 66,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-66-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-66-shadowing.mp3",
    "data": "data/sfi/sfi-d-66-shadowing.json",
    "title_en": "Shadowing: Useful phrases for dealing with authorities",
    "title_sv_full": "Eftersägning: Meningar hos myndigheter"
@@ -3335,7 +3335,7 @@
    ],
    "duration": 194,
    "priority": 67,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-67-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-67-dialogue.mp3",
    "data": "data/sfi/sfi-d-67-dialogue.json",
    "title_en": "Dialogue: BankID and the bank",
    "title_sv_full": "Dialog: BankID och banken"
@@ -3355,7 +3355,7 @@
    ],
    "duration": 215,
    "priority": 68,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-68-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-68-dialogue.mp3",
    "data": "data/sfi/sfi-d-68-dialogue.json",
    "title_en": "Dialogue: Booking and checking results on 1177",
    "title_sv_full": "Dialog: 1177 på nätet"
@@ -3375,7 +3375,7 @@
    ],
    "duration": 158,
    "priority": 69,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-69-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-69-shadowing.mp3",
    "data": "data/sfi/sfi-d-69-shadowing.json",
    "title_en": "Shadowing: Useful phrases for digital services",
    "title_sv_full": "Eftersägning: Digitala tjänster"
@@ -3395,7 +3395,7 @@
    ],
    "duration": 220,
    "priority": 70,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-70-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-70-dialogue.mp3",
    "data": "data/sfi/sfi-d-70-dialogue.json",
    "title_en": "Dialogue: Protecting yourself from fraud",
    "title_sv_full": "Dialog: Skydda dig mot bedrägeri"
@@ -3415,7 +3415,7 @@
    ],
    "duration": 154,
    "priority": 71,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-71-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-71-dictation.mp3",
    "data": "data/sfi/sfi-d-71-dictation.json",
    "title_en": "Dictation: Safety, numbers and important reminders",
    "title_sv_full": "Diktamen: Säkerhet och viktiga nummer"
@@ -3435,7 +3435,7 @@
    ],
    "duration": 403,
    "priority": 72,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-72-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-72-retelling.mp3",
    "data": "data/sfi/sfi-d-72-retelling.json",
    "title_en": "Retelling: A week of dealing with authorities",
    "title_sv_full": "Återberätta: En vecka med myndigheter"
@@ -3455,7 +3455,7 @@
    ],
    "duration": 402,
    "priority": 73,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-73-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-73-retelling.mp3",
    "data": "data/sfi/sfi-d-73-retelling.json",
    "title_en": "Retelling: Digital help at the library",
    "title_sv_full": "Återberätta: Digital hjälp på biblioteket"
@@ -3475,7 +3475,7 @@
    ],
    "duration": 149,
    "priority": 74,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-74-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-74-shadowing.mp3",
    "data": "data/sfi/sfi-d-74-shadowing.json",
    "title_en": "Shadowing: Booking, rescheduling and cancelling online",
    "title_sv_full": "Eftersägning: Boka, ändra och avboka på nätet"
@@ -3495,7 +3495,7 @@
    ],
    "duration": 173,
    "priority": 75,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-75-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-75-shadowing.mp3",
    "data": "data/sfi/sfi-d-75-shadowing.json",
    "title_en": "Shadowing: Introducing yourself",
    "title_sv_full": "Eftersägning: Presentera dig själv"
@@ -3515,7 +3515,7 @@
    ],
    "duration": 193,
    "priority": 76,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-76-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-76-dialogue.mp3",
    "data": "data/sfi/sfi-d-76-dialogue.json",
    "title_en": "Dialogue: Small talk (småprat)",
    "title_sv_full": "Dialog: Småprata med grannar och kollegor"
@@ -3535,7 +3535,7 @@
    ],
    "duration": 197,
    "priority": 77,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-77-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-77-dialogue.mp3",
    "data": "data/sfi/sfi-d-77-dialogue.json",
    "title_en": "Dialogue: Invitations and replies",
    "title_sv_full": "Dialog: Bjuda in och svara"
@@ -3555,7 +3555,7 @@
    ],
    "duration": 208,
    "priority": 78,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-78-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-78-dialogue.mp3",
    "data": "data/sfi/sfi-d-78-dialogue.json",
    "title_en": "Dialogue: Apologising and explaining",
    "title_sv_full": "Dialog: Be om ursäkt och förklara"
@@ -3575,7 +3575,7 @@
    ],
    "duration": 146,
    "priority": 79,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-79-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-79-shadowing.mp3",
    "data": "data/sfi/sfi-d-79-shadowing.json",
    "title_en": "Shadowing: Everyday polite phrases",
    "title_sv_full": "Eftersägning: Artiga fraser i vardagen"
@@ -3595,7 +3595,7 @@
    ],
    "duration": 183,
    "priority": 80,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-80-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-80-dialogue.mp3",
    "data": "data/sfi/sfi-d-80-dialogue.json",
    "title_en": "Dialogue: Discussing work and family (exam)",
    "title_sv_full": "Dialog: Diskutera arbete och familj"
@@ -3615,7 +3615,7 @@
    ],
    "duration": 404,
    "priority": 81,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-81-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-81-retelling.mp3",
    "data": "data/sfi/sfi-d-81-retelling.json",
    "title_en": "Retelling: Discussing phones and social media",
    "title_sv_full": "Återberätta: Två vänner diskuterar mobilen"
@@ -3635,7 +3635,7 @@
    ],
    "duration": 167,
    "priority": 82,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-82-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-82-shadowing.mp3",
    "data": "data/sfi/sfi-d-82-shadowing.json",
    "title_en": "Shadowing: Linking words for expressing opinions (exam)",
    "title_sv_full": "Eftersägning: Uttrycka åsikter"
@@ -3655,7 +3655,7 @@
    ],
    "duration": 385,
    "priority": 83,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-83-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-83-retelling.mp3",
    "data": "data/sfi/sfi-d-83-retelling.json",
    "title_en": "Retelling: The new neighbour and the party",
    "title_sv_full": "Återberätta: Den nya grannen"
@@ -3675,7 +3675,7 @@
    ],
    "duration": 159,
    "priority": 84,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-84-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-84-dictation.mp3",
    "data": "data/sfi/sfi-d-84-dictation.json",
    "title_en": "Dictation: Dates and times in letters from authorities",
    "title_sv_full": "Diktamen: Brev från myndigheter"
@@ -3695,7 +3695,7 @@
    ],
    "duration": 153,
    "priority": 85,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-85-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-85-dictation.mp3",
    "data": "data/sfi/sfi-d-85-dictation.json",
    "title_en": "Dictation: Invitations and everyday information",
    "title_sv_full": "Diktamen: Inbjudan och meddelanden"
@@ -3715,7 +3715,7 @@
    ],
    "duration": 194,
    "priority": 86,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-86-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-86-dictation.mp3",
    "data": "data/sfi/sfi-d-86-dictation.json",
    "title_en": "Exam dictation (Höra): Numbers, times and places · travel notices",
    "title_sv_full": "Höra: tider och platser"
@@ -3735,7 +3735,7 @@
    ],
    "duration": 199,
    "priority": 87,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-87-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-87-dictation.mp3",
    "data": "data/sfi/sfi-d-87-dictation.json",
    "title_en": "Exam dictation (Höra): Prices, dates and phone numbers · important information",
    "title_sv_full": "Höra: priser och datum"
@@ -3755,7 +3755,7 @@
    ],
    "duration": 435,
    "priority": 88,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-88-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-88-retelling.mp3",
    "data": "data/sfi/sfi-d-88-retelling.json",
    "title_en": "News retelling: Municipality, school and public services",
    "title_sv_full": "Nyheter: kommun och skola"
@@ -3775,7 +3775,7 @@
    ],
    "duration": 433,
    "priority": 89,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-89-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-89-retelling.mp3",
    "data": "data/sfi/sfi-d-89-retelling.json",
    "title_en": "News retelling: Weather, transport and leisure activities",
    "title_sv_full": "Nyheter: väder och trafik"
@@ -3795,7 +3795,7 @@
    ],
    "duration": 212,
    "priority": 90,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-90-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-90-dialogue.mp3",
    "data": "data/sfi/sfi-d-90-dialogue.json",
    "title_en": "Opinions for and against: Ways of working and studying",
    "title_sv_full": "Åsikter: arbete och studier"
@@ -3815,7 +3815,7 @@
    ],
    "duration": 207,
    "priority": 91,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-91-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-91-dialogue.mp3",
    "data": "data/sfi/sfi-d-91-dialogue.json",
    "title_en": "Opinions for and against: Phones, the environment and healthy living",
    "title_sv_full": "Åsikter: mobil, miljö och hälsa"
@@ -3835,7 +3835,7 @@
    ],
    "duration": 235,
    "priority": 92,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-92-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-92-dialogue.mp3",
    "data": "data/sfi/sfi-d-92-dialogue.json",
    "title_en": "Formal situations: Requests to authorities and your manager",
    "title_sv_full": "Formellt: myndighet och chef"
@@ -3855,7 +3855,7 @@
    ],
    "duration": 192,
    "priority": 93,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-93-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-93-dialogue.mp3",
    "data": "data/sfi/sfi-d-93-dialogue.json",
    "title_en": "Informal situations: Everyday life with friends and neighbours",
    "title_sv_full": "Informellt: vänner och grannar"
@@ -3875,7 +3875,7 @@
    ],
    "duration": 153,
    "priority": 94,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-94-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-94-shadowing.mp3",
    "data": "data/sfi/sfi-d-94-shadowing.json",
    "title_en": "Shadowing: Formal polite expressions",
    "title_sv_full": "Eftersägning: Formella uttryck"
@@ -3895,7 +3895,7 @@
    ],
    "duration": 141,
    "priority": 95,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-95-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-95-shadowing.mp3",
    "data": "data/sfi/sfi-d-95-shadowing.json",
    "title_en": "Shadowing: Informal everyday speech",
    "title_sv_full": "Eftersägning: Vardagliga uttryck"
@@ -3915,7 +3915,7 @@
    ],
    "duration": 173,
    "priority": 96,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-96-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-96-dialogue.mp3",
    "data": "data/sfi/sfi-d-96-dialogue.json",
    "title_en": "Review · Work: Interviews and a new job",
    "title_sv_full": "Arbete: intervju och nytt jobb"
@@ -3935,7 +3935,7 @@
    ],
    "duration": 162,
    "priority": 97,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-97-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-97-shadowing.mp3",
    "data": "data/sfi/sfi-d-97-shadowing.json",
    "title_en": "Review · Work: Schedules, rights and duties",
    "title_sv_full": "Arbete: schema och rättigheter"
@@ -3955,7 +3955,7 @@
    ],
    "duration": 422,
    "priority": 98,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-98-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-98-retelling.mp3",
    "data": "data/sfi/sfi-d-98-retelling.json",
    "title_en": "Review · Work: Retelling career stories",
    "title_sv_full": "Arbete: berättelser om yrken"
@@ -3975,7 +3975,7 @@
    ],
    "duration": 196,
    "priority": 99,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-99-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-99-dialogue.mp3",
    "data": "data/sfi/sfi-d-99-dialogue.json",
    "title_en": "Review · Health: Follow-up visits and treatment",
    "title_sv_full": "Hälsa: återbesök och behandling"
@@ -3995,7 +3995,7 @@
    ],
    "duration": 184,
    "priority": 100,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-100-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-100-dictation.mp3",
    "data": "data/sfi/sfi-d-100-dictation.json",
    "title_en": "Review · Health: Dictation on doses, times and appointments",
    "title_sv_full": "Hälsa: doser och tider"
@@ -4015,7 +4015,7 @@
    ],
    "duration": 405,
    "priority": 101,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-101-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-101-retelling.mp3",
    "data": "data/sfi/sfi-d-101-retelling.json",
    "title_en": "Review · Health: Changing lifestyle habits",
    "title_sv_full": "Hälsa: nya vanor"
@@ -4035,7 +4035,7 @@
    ],
    "duration": 210,
    "priority": 102,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-102-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-102-dialogue.mp3",
    "data": "data/sfi/sfi-d-102-dialogue.json",
    "title_en": "Review · Housing: Fault reports and neighbours",
    "title_sv_full": "Bostad: felanmälan och grannar"
@@ -4055,7 +4055,7 @@
    ],
    "duration": 167,
    "priority": 103,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-103-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-103-shadowing.mp3",
    "data": "data/sfi/sfi-d-103-shadowing.json",
    "title_en": "Review · Housing: Rental contracts and moving",
    "title_sv_full": "Bostad: hyreskontrakt och flytt"
@@ -4075,7 +4075,7 @@
    ],
    "duration": 418,
    "priority": 104,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-104-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-104-retelling.mp3",
    "data": "data/sfi/sfi-d-104-retelling.json",
    "title_en": "Review · Housing: Finding a home and moving stories",
    "title_sv_full": "Bostad: att hitta och flytta"
@@ -4095,7 +4095,7 @@
    ],
    "duration": 199,
    "priority": 105,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-105-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-105-dialogue.mp3",
    "data": "data/sfi/sfi-d-105-dialogue.json",
    "title_en": "Review · School: Parent meetings and children's learning",
    "title_sv_full": "Skola: föräldramöte och lärande"
@@ -4115,7 +4115,7 @@
    ],
    "duration": 163,
    "priority": 106,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-106-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-106-shadowing.mp3",
    "data": "data/sfi/sfi-d-106-shadowing.json",
    "title_en": "Review · School: Study plans and exams",
    "title_sv_full": "Skola: studier och prov"
@@ -4135,7 +4135,7 @@
    ],
    "duration": 408,
    "priority": 107,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-107-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-107-retelling.mp3",
    "data": "data/sfi/sfi-d-107-retelling.json",
    "title_en": "Review · School: Adult learners' stories",
    "title_sv_full": "Skola: vuxna som studerar"
@@ -4155,7 +4155,7 @@
    ],
    "duration": 186,
    "priority": 108,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-108-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-108-dialogue.mp3",
    "data": "data/sfi/sfi-d-108-dialogue.json",
    "title_en": "Review · Society: The library and municipal services",
    "title_sv_full": "Samhälle: bibliotek och kommun"
@@ -4175,7 +4175,7 @@
    ],
    "duration": 183,
    "priority": 109,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-109-dictation.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-109-dictation.mp3",
    "data": "data/sfi/sfi-d-109-dictation.json",
    "title_en": "Review · Society: Dictation on public information",
    "title_sv_full": "Samhälle: offentlig information"
@@ -4195,7 +4195,7 @@
    ],
    "duration": 189,
    "priority": 110,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/d/sfi-d-110-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/d/sfi-d-110-dialogue.mp3",
    "data": "data/sfi/sfi-d-110-dialogue.json",
    "title_en": "Review · Society: Volunteering and community involvement",
    "title_sv_full": "Samhälle: volontärarbete"
@@ -4216,7 +4216,7 @@
    ],
    "duration": 366,
    "priority": 1001,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-01-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-01-dialogue.mp3",
    "data": "data/sfi/sva-g2-01-dialogue.json",
    "title_en": "Discussion: Education and school",
    "title_sv_full": "Diskussion: Utbildning och skola"
@@ -4237,7 +4237,7 @@
    ],
    "duration": 375,
    "priority": 1002,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-02-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-02-dialogue.mp3",
    "data": "data/sfi/sva-g2-02-dialogue.json",
    "title_en": "Discussion: Working life",
    "title_sv_full": "Diskussion: Arbetsliv"
@@ -4258,7 +4258,7 @@
    ],
    "duration": 369,
    "priority": 1003,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-03-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-03-dialogue.mp3",
    "data": "data/sfi/sva-g2-03-dialogue.json",
    "title_en": "Discussion: Environment and climate",
    "title_sv_full": "Diskussion: Miljö och klimat"
@@ -4279,7 +4279,7 @@
    ],
    "duration": 373,
    "priority": 1004,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-04-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-04-dialogue.mp3",
    "data": "data/sfi/sva-g2-04-dialogue.json",
    "title_en": "Discussion: Media and source criticism",
    "title_sv_full": "Diskussion: Medier och källkritik"
@@ -4300,7 +4300,7 @@
    ],
    "duration": 372,
    "priority": 1005,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-05-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-05-dialogue.mp3",
    "data": "data/sfi/sva-g2-05-dialogue.json",
    "title_en": "Discussion: Housing and cities",
    "title_sv_full": "Diskussion: Bostäder och städer"
@@ -4321,7 +4321,7 @@
    ],
    "duration": 365,
    "priority": 1006,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-06-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-06-dialogue.mp3",
    "data": "data/sfi/sva-g2-06-dialogue.json",
    "title_en": "Discussion: Health and lifestyle",
    "title_sv_full": "Diskussion: Hälsa och livsstil"
@@ -4342,7 +4342,7 @@
    ],
    "duration": 378,
    "priority": 1007,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-07-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-07-dialogue.mp3",
    "data": "data/sfi/sva-g2-07-dialogue.json",
    "title_en": "Discussion: Democracy and society",
    "title_sv_full": "Diskussion: Demokrati och samhälle"
@@ -4363,7 +4363,7 @@
    ],
    "duration": 372,
    "priority": 1008,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-08-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-08-dialogue.mp3",
    "data": "data/sfi/sva-g2-08-dialogue.json",
    "title_en": "Discussion: Technology and the future",
    "title_sv_full": "Diskussion: Teknik och framtid"
@@ -4384,7 +4384,7 @@
    ],
    "duration": 369,
    "priority": 1009,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-09-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-09-dialogue.mp3",
    "data": "data/sfi/sva-g2-09-dialogue.json",
    "title_en": "Discussion: Family and relationships",
    "title_sv_full": "Diskussion: Familj och relationer"
@@ -4405,7 +4405,7 @@
    ],
    "duration": 360,
    "priority": 1010,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-10-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-10-dialogue.mp3",
    "data": "data/sfi/sva-g2-10-dialogue.json",
    "title_en": "Discussion: Economy and consumption",
    "title_sv_full": "Diskussion: Ekonomi och konsumtion"
@@ -4426,7 +4426,7 @@
    ],
    "duration": 378,
    "priority": 1011,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-11-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-11-dialogue.mp3",
    "data": "data/sfi/sva-g2-11-dialogue.json",
    "title_en": "Discussion: Integration and language",
    "title_sv_full": "Diskussion: Integration och språk"
@@ -4447,7 +4447,7 @@
    ],
    "duration": 371,
    "priority": 1012,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-12-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-12-dialogue.mp3",
    "data": "data/sfi/sva-g2-12-dialogue.json",
    "title_en": "Discussion: Culture and leisure",
    "title_sv_full": "Diskussion: Kultur och fritid"
@@ -4468,7 +4468,7 @@
    ],
    "duration": 376,
    "priority": 1013,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-13-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-13-dialogue.mp3",
    "data": "data/sfi/sva-g2-13-dialogue.json",
    "title_en": "Discussion: Crime and safety",
    "title_sv_full": "Diskussion: Brott och trygghet"
@@ -4489,7 +4489,7 @@
    ],
    "duration": 377,
    "priority": 1014,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-14-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-14-dialogue.mp3",
    "data": "data/sfi/sva-g2-14-dialogue.json",
    "title_en": "Discussion: Food and agriculture",
    "title_sv_full": "Diskussion: Mat och jordbruk"
@@ -4510,7 +4510,7 @@
    ],
    "duration": 370,
    "priority": 1015,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-15-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-15-dialogue.mp3",
    "data": "data/sfi/sva-g2-15-dialogue.json",
    "title_en": "Discussion: Transport and travel",
    "title_sv_full": "Diskussion: Transport och resor"
@@ -4531,7 +4531,7 @@
    ],
    "duration": 368,
    "priority": 1016,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-16-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-16-dialogue.mp3",
    "data": "data/sfi/sva-g2-16-dialogue.json",
    "title_en": "Discussion: Gender equality and justice",
    "title_sv_full": "Diskussion: Jämställdhet och rättvisa"
@@ -4552,7 +4552,7 @@
    ],
    "duration": 376,
    "priority": 1017,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-17-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-17-dialogue.mp3",
    "data": "data/sfi/sva-g2-17-dialogue.json",
    "title_en": "Discussion: Aging and care",
    "title_sv_full": "Diskussion: Åldrande och omsorg"
@@ -4573,7 +4573,7 @@
    ],
    "duration": 371,
    "priority": 1018,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-18-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-18-dialogue.mp3",
    "data": "data/sfi/sva-g2-18-dialogue.json",
    "title_en": "Discussion: Globalization",
    "title_sv_full": "Diskussion: Globalisering"
@@ -4594,7 +4594,7 @@
    ],
    "duration": 380,
    "priority": 1019,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-19-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-19-dialogue.mp3",
    "data": "data/sfi/sva-g2-19-dialogue.json",
    "title_en": "Discussion: Welfare and the public sector",
    "title_sv_full": "Diskussion: Välfärd och offentlig sektor"
@@ -4615,7 +4615,7 @@
    ],
    "duration": 377,
    "priority": 1020,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-20-dialogue.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-20-dialogue.mp3",
    "data": "data/sfi/sva-g2-20-dialogue.json",
    "title_en": "Discussion: The future and values",
    "title_sv_full": "Diskussion: Framtid och värderingar"
@@ -4636,7 +4636,7 @@
    ],
    "duration": 282,
    "priority": 1021,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-21-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-21-shadowing.mp3",
    "data": "data/sfi/sva-g2-21-shadowing.json",
    "title_en": "Speech shadowing: My path to a new language",
    "title_sv_full": "Tal – eftersägning: Min väg till ett nytt språk"
@@ -4657,7 +4657,7 @@
    ],
    "duration": 294,
    "priority": 1022,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-22-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-22-shadowing.mp3",
    "data": "data/sfi/sva-g2-22-shadowing.json",
    "title_en": "Speech shadowing: A sustainable city",
    "title_sv_full": "Tal – eftersägning: En hållbar stad"
@@ -4678,7 +4678,7 @@
    ],
    "duration": 291,
    "priority": 1023,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-23-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-23-shadowing.mp3",
    "data": "data/sfi/sva-g2-23-shadowing.json",
    "title_en": "Speech shadowing: Choosing a profession",
    "title_sv_full": "Tal – eftersägning: Att välja yrke"
@@ -4699,7 +4699,7 @@
    ],
    "duration": 285,
    "priority": 1024,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-24-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-24-shadowing.mp3",
    "data": "data/sfi/sva-g2-24-shadowing.json",
    "title_en": "Speech shadowing: Nature in Sweden",
    "title_sv_full": "Tal – eftersägning: Sveriges natur"
@@ -4720,7 +4720,7 @@
    ],
    "duration": 282,
    "priority": 1025,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-25-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-25-shadowing.mp3",
    "data": "data/sfi/sva-g2-25-shadowing.json",
    "title_en": "Speech shadowing: Health in everyday life",
    "title_sv_full": "Tal – eftersägning: Hälsa i vardagen"
@@ -4741,7 +4741,7 @@
    ],
    "duration": 301,
    "priority": 1026,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-26-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-26-shadowing.mp3",
    "data": "data/sfi/sva-g2-26-shadowing.json",
    "title_en": "Speech shadowing: Democracy in practice",
    "title_sv_full": "Tal – eftersägning: Demokrati i praktiken"
@@ -4762,7 +4762,7 @@
    ],
    "duration": 293,
    "priority": 1027,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-27-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-27-shadowing.mp3",
    "data": "data/sfi/sva-g2-27-shadowing.json",
    "title_en": "Speech shadowing: Technology that helps people",
    "title_sv_full": "Tal – eftersägning: Teknik som hjälper människor"
@@ -4783,7 +4783,7 @@
    ],
    "duration": 294,
    "priority": 1028,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-28-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-28-shadowing.mp3",
    "data": "data/sfi/sva-g2-28-shadowing.json",
    "title_en": "Speech shadowing: Culture that brings people together",
    "title_sv_full": "Tal – eftersägning: Kultur som förenar"
@@ -4804,7 +4804,7 @@
    ],
    "duration": 291,
    "priority": 1029,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-29-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-29-shadowing.mp3",
    "data": "data/sfi/sva-g2-29-shadowing.json",
    "title_en": "Speech shadowing: Economy for the future",
    "title_sv_full": "Tal – eftersägning: Ekonomi för framtiden"
@@ -4825,7 +4825,7 @@
    ],
    "duration": 299,
    "priority": 1030,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-30-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-30-shadowing.mp3",
    "data": "data/sfi/sva-g2-30-shadowing.json",
    "title_en": "Speech shadowing: My dream society",
    "title_sv_full": "Tal – eftersägning: Mitt drömsamhälle"
@@ -4846,7 +4846,7 @@
    ],
    "duration": 236,
    "priority": 1031,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-31-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-31-shadowing.mp3",
    "data": "data/sfi/sva-g2-31-shadowing.json",
    "title_en": "Speech shadowing: A place I like",
    "title_sv_full": "Tal – eftersägning: En plats jag tycker om"
@@ -4867,7 +4867,7 @@
    ],
    "duration": 228,
    "priority": 1032,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-32-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-32-shadowing.mp3",
    "data": "data/sfi/sva-g2-32-shadowing.json",
    "title_en": "Speech shadowing: A person I admire",
    "title_sv_full": "Tal – eftersägning: En person jag beundrar"
@@ -4888,7 +4888,7 @@
    ],
    "duration": 241,
    "priority": 1033,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-33-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-33-shadowing.mp3",
    "data": "data/sfi/sva-g2-33-shadowing.json",
    "title_en": "Speech shadowing: My future profession",
    "title_sv_full": "Tal – eftersägning: Mitt framtida yrke"
@@ -4909,7 +4909,7 @@
    ],
    "duration": 241,
    "priority": 1034,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-34-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-34-shadowing.mp3",
    "data": "data/sfi/sva-g2-34-shadowing.json",
    "title_en": "Speech shadowing: A trip I remember",
    "title_sv_full": "Tal – eftersägning: En resa jag minns"
@@ -4930,7 +4930,7 @@
    ],
    "duration": 253,
    "priority": 1035,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-35-shadowing.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-35-shadowing.mp3",
    "data": "data/sfi/sva-g2-35-shadowing.json",
    "title_en": "Speech shadowing: The environment in everyday life",
    "title_sv_full": "Tal – eftersägning: Miljön i vardagen"
@@ -4951,7 +4951,7 @@
    ],
    "duration": 465,
    "priority": 1036,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-36-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-36-retelling.mp3",
    "data": "data/sfi/sva-g2-36-retelling.json",
    "title_en": "News retelling: New library opens",
    "title_sv_full": "Återberätta nyheter: Nytt bibliotek öppnar"
@@ -4972,7 +4972,7 @@
    ],
    "duration": 465,
    "priority": 1037,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-37-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-37-retelling.mp3",
    "data": "data/sfi/sva-g2-37-retelling.json",
    "title_en": "News retelling: Electric buses in the city",
    "title_sv_full": "Återberätta nyheter: Eldrivna bussar i staden"
@@ -4993,7 +4993,7 @@
    ],
    "duration": 457,
    "priority": 1038,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-38-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-38-retelling.mp3",
    "data": "data/sfi/sva-g2-38-retelling.json",
    "title_en": "News retelling: Young people read together",
    "title_sv_full": "Återberätta nyheter: Unga läser tillsammans"
@@ -5014,7 +5014,7 @@
    ],
    "duration": 462,
    "priority": 1039,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-39-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-39-retelling.mp3",
    "data": "data/sfi/sva-g2-39-retelling.json",
    "title_en": "News retelling: Market with local food",
    "title_sv_full": "Återberätta nyheter: Marknad med lokal mat"
@@ -5035,7 +5035,7 @@
    ],
    "duration": 461,
    "priority": 1040,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-40-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-40-retelling.mp3",
    "data": "data/sfi/sva-g2-40-retelling.json",
    "title_en": "News retelling: New swimming hall opens",
    "title_sv_full": "Återberätta nyheter: Ny simhall invigd"
@@ -5056,7 +5056,7 @@
    ],
    "duration": 462,
    "priority": 1041,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-41-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-41-retelling.mp3",
    "data": "data/sfi/sva-g2-41-retelling.json",
    "title_en": "News retelling: Heat and water shortage",
    "title_sv_full": "Återberätta nyheter: Värme och vattenbrist"
@@ -5077,7 +5077,7 @@
    ],
    "duration": 468,
    "priority": 1042,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-42-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-42-retelling.mp3",
    "data": "data/sfi/sva-g2-42-retelling.json",
    "title_en": "News retelling: Mobile phones in school",
    "title_sv_full": "Återberätta nyheter: Mobiltelefoner i skolan"
@@ -5098,7 +5098,7 @@
    ],
    "duration": 466,
    "priority": 1043,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-43-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-43-retelling.mp3",
    "data": "data/sfi/sva-g2-43-retelling.json",
    "title_en": "News retelling: Older volunteers help out",
    "title_sv_full": "Återberätta nyheter: Äldre volontärer hjälper till"
@@ -5119,7 +5119,7 @@
    ],
    "duration": 450,
    "priority": 1044,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-44-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-44-retelling.mp3",
    "data": "data/sfi/sva-g2-44-retelling.json",
    "title_en": "News retelling: Safer cycle paths being built",
    "title_sv_full": "Återberätta nyheter: Säkrare cykelvägar byggs"
@@ -5140,7 +5140,7 @@
    ],
    "duration": 441,
    "priority": 1045,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-45-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-45-retelling.mp3",
    "data": "data/sfi/sva-g2-45-retelling.json",
    "title_en": "News retelling: Housing for young people being built",
    "title_sv_full": "Återberätta nyheter: Bostäder för unga byggs"
@@ -5161,7 +5161,7 @@
    ],
    "duration": 442,
    "priority": 1046,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-46-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-46-retelling.mp3",
    "data": "data/sfi/sva-g2-46-retelling.json",
    "title_en": "News retelling: Beach clean-up along the coast",
    "title_sv_full": "Återberätta nyheter: Strandstädning längs kusten"
@@ -5182,7 +5182,7 @@
    ],
    "duration": 444,
    "priority": 1047,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-47-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-47-retelling.mp3",
    "data": "data/sfi/sva-g2-47-retelling.json",
    "title_en": "News retelling: Research on sleep and health",
    "title_sv_full": "Återberätta nyheter: Forskning om sömn och hälsa"
@@ -5203,7 +5203,7 @@
    ],
    "duration": 457,
    "priority": 1048,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-48-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-48-retelling.mp3",
    "data": "data/sfi/sva-g2-48-retelling.json",
    "title_en": "News retelling: Local theater festival attracts audiences",
    "title_sv_full": "Återberätta nyheter: Lokal teaterfestival lockar publik"
@@ -5224,7 +5224,7 @@
    ],
    "duration": 435,
    "priority": 1049,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-49-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-49-retelling.mp3",
    "data": "data/sfi/sva-g2-49-retelling.json",
    "title_en": "News retelling: The animal shelter needs help",
    "title_sv_full": "Återberätta nyheter: Djurhemmet behöver hjälp"
@@ -5245,7 +5245,7 @@
    ],
    "duration": 445,
    "priority": 1050,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-50-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-50-retelling.mp3",
    "data": "data/sfi/sva-g2-50-retelling.json",
    "title_en": "News retelling: Digital help for older people",
    "title_sv_full": "Återberätta nyheter: Digital hjälp för äldre"
@@ -5266,7 +5266,7 @@
    ],
    "duration": 422,
    "priority": 1051,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-51-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-51-retelling.mp3",
    "data": "data/sfi/sva-g2-51-retelling.json",
    "title_en": "Literature retelling: Sara and the lighthouse",
    "title_sv_full": "Litteratur – återberätta: Sara och fyren"
@@ -5287,7 +5287,7 @@
    ],
    "duration": 418,
    "priority": 1052,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-52-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-52-retelling.mp3",
    "data": "data/sfi/sva-g2-52-retelling.json",
    "title_en": "Literature retelling: Alex and the old letter",
    "title_sv_full": "Litteratur – återberätta: Alex och det gamla brevet"
@@ -5308,7 +5308,7 @@
    ],
    "duration": 411,
    "priority": 1053,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-53-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-53-retelling.mp3",
    "data": "data/sfi/sva-g2-53-retelling.json",
    "title_en": "Literature retelling: Sam and the train that stopped",
    "title_sv_full": "Litteratur – återberätta: Sam och tåget som stannade"
@@ -5329,7 +5329,7 @@
    ],
    "duration": 421,
    "priority": 1054,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-54-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-54-retelling.mp3",
    "data": "data/sfi/sva-g2-54-retelling.json",
    "title_en": "Literature retelling: Sara and the garden behind the wall",
    "title_sv_full": "Litteratur – återberätta: Sara och trädgården bakom muren"
@@ -5350,7 +5350,7 @@
    ],
    "duration": 430,
    "priority": 1055,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-55-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-55-retelling.mp3",
    "data": "data/sfi/sva-g2-55-retelling.json",
    "title_en": "Literature retelling: Alex and the watchmaker",
    "title_sv_full": "Litteratur – återberätta: Alex och klockmakaren"
@@ -5371,7 +5371,7 @@
    ],
    "duration": 425,
    "priority": 1056,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-56-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-56-retelling.mp3",
    "data": "data/sfi/sva-g2-56-retelling.json",
    "title_en": "Literature retelling: Sam and the boat to the island",
    "title_sv_full": "Litteratur – återberätta: Sam och båten till ön"
@@ -5392,7 +5392,7 @@
    ],
    "duration": 410,
    "priority": 1057,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-57-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-57-retelling.mp3",
    "data": "data/sfi/sva-g2-57-retelling.json",
    "title_en": "Literature retelling: Sara and the library at night",
    "title_sv_full": "Litteratur – återberätta: Sara och biblioteket på natten"
@@ -5413,7 +5413,7 @@
    ],
    "duration": 422,
    "priority": 1058,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-58-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-58-retelling.mp3",
    "data": "data/sfi/sva-g2-58-retelling.json",
    "title_en": "Literature retelling: Alex and the snowstorm",
    "title_sv_full": "Litteratur – återberätta: Alex och snöstormen"
@@ -5434,7 +5434,7 @@
    ],
    "duration": 418,
    "priority": 1059,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-59-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-59-retelling.mp3",
    "data": "data/sfi/sva-g2-59-retelling.json",
    "title_en": "Literature retelling: Sam and the bicycle",
    "title_sv_full": "Litteratur – återberätta: Sam och cykeln"
@@ -5455,7 +5455,7 @@
    ],
    "duration": 427,
    "priority": 1060,
-   "audio": "https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/sva-g2/sva-g2-60-retelling.mp3",
+   "audio": "https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/sva-g2/sva-g2-60-retelling.mp3",
    "data": "data/sfi/sva-g2-60-retelling.json",
    "title_en": "Literature retelling: Sara and the stars",
    "title_sv_full": "Litteratur – återberätta: Sara och stjärnorna"

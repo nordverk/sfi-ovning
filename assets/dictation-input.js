@@ -12,7 +12,7 @@ const ITEMS=[
 {id:'dikt-08',text:'Glöm inte att ta med legitimation till vårdcentralen.',hint:'Glöm inte att … 祈使句。'},
 {id:'dikt-09',text:'Vi flyttade till en större lägenhet förra månaden.',hint:'större 比较级。'},
 {id:'dikt-10',text:'Han frågade om jag ville följa med på bio.',hint:'间接疑问句 om …'}];
-const R2='https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/dictation/';
+const R2='https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/dictation/';
 let idx=0;const audio=new Audio();audio.preload='auto';
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function mount(){

@@ -1444,7 +1444,7 @@ function renderDictInput(list,x){
   const playDikt=rate=>{
     const local=(CFG.dikt||'dictation/')+x.id+'.mp3';
     au.onerror=()=>{if(au.src.includes('r2.dev')){au.src=local;au.playbackRate=rate;au.play().catch(()=>{list.querySelector('#diktfb').textContent=U('音频播放失败，请检查网络。','Audio playback failed. Please check your connection.','Ljudet kunde inte spelas. Kontrollera uppkopplingen.')})}};
-    au.src='https://pub-0a9f2d33334743d6bc37ddaaabc6cefd.r2.dev/sfi/dictation/'+x.id+'.mp3';
+    au.src='https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/dictation/'+x.id+'.mp3';
     au.playbackRate=rate;au.currentTime=0;
     au.play().catch(()=>{list.querySelector('#diktfb').textContent=U('音频播放失败，请再点一次。','Audio playback failed. Please tap again.','Ljudet kunde inte spelas. Tryck igen.')});
   };
