@@ -955,6 +955,7 @@ function renderRW(){
   else if(rwView==='writing')renderWriting(list,rwItem);
   else renderDictInput(list,rwItem);
 }
+const TRIVIAL_GLOSS=new Set(['och','det','en','ett','är','i','på','av','till','för','med','som','har','inte','man','ska','kan','vill','jag','du','han','hon','vi','de','den','om','men','eller','när','så','också','mycket','bara','då','nu','här','där','var','hur','vad','vem','sig','sin','min','din','vår','era','deras','hand']);
 function renderReading(list,x){
   if(examTimer){clearInterval(examTimer);examTimer=null}
   let exam=false,left=x.estimated_minutes*60,confirmGrade=false;
@@ -1142,7 +1143,7 @@ function renderWriting(list,x){
   <div id="rwmodel" style="display:none"><div class="rwtext">${wrapW(esc(x.model_answer_sv).replace(/\n/g,'<br>'))}</div><p>${esc(Array.isArray(x.model_answer_notes_zh)?x.model_answer_notes_zh.join(' '):x.model_answer_notes_zh)}</p></div>
   <h3>自查清单 <span class="meta" id="rwcheckn"></span></h3>${x.self_check_zh.map((c,i)=>`<label class="rwopt"><input type="checkbox" data-check="${i}"> ${esc(c)}</label>`).join('')}
   <h3>评分标准自评（4 项，每项 1–3 分）</h3>
-  ${rubricDims.map(([k,v],di)=>`<div class="rubricrow"><div><b>${esc(k)}</b>：${esc(v)}</div>
+  ${rubricDims.map(([k,v],di)=>`<div class="rubricrow"><div><b>${esc({'innehall_内容':'内容 innehåll','struktur_结构':'结构 struktur','sprak_语言':'语言 språk','ordforrad_词汇':'词汇 ordförråd'}[k]||k)}</b>：${esc(v)}</div>
     <div class="btnrow">${[1,2,3].map(n=>`<button data-rubric="${di}:${n}" aria-pressed="false">${n} 分</button>`).join('')}</div></div>`).join('')}
   <p class="skillhead" id="rwrubrictotal"></p>
   </article>`;
