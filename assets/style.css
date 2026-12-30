@@ -453,7 +453,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-bottom))}
 
 /* Hiss marking row (2026-12-30, both apps) */
-.controls.hissrow{grid-template-columns:1.25fr .75fr 1.3fr .6fr}
+.controls.hissrow{grid-template-columns:1.4fr .8fr .7fr}
 .controls.hissrow button{height:38px;font-size:13px}
 #hissmark{border-color:#d97706;color:#92400e}
 @media(prefers-color-scheme:dark){#hissmark{color:#fbbf24;border-color:#92400e}}
@@ -487,3 +487,11 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-b
   .headcontrols{order:3}
 }
 @media(min-width:721px){.headrow #sharebtn{margin-left:0}}
+
+/* Anonymous sound-report send row (Xi 2026-12-30) */
+.controls.hissrow2{grid-template-columns:1fr auto;margin-top:6px}
+.controls.hissrow2 input{min-width:0;height:38px;border:1px solid #d1d5db;border-radius:10px;padding:0 10px;font-size:13px;background:transparent;color:inherit}
+.controls.hissrow2 button{height:38px;font-size:13px;white-space:nowrap}
+.hissstatus{font-size:12.5px;text-align:center;margin-top:6px;color:#92400e}
+.hissstatus:empty{margin-top:0}
+@media(prefers-color-scheme:dark){.controls.hissrow2 input{border-color:#374151}.hissstatus{color:#fbbf24}}

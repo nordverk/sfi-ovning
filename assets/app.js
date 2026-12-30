@@ -817,6 +817,51 @@ function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice
    language-independent (each entry carries its lang) so marks made in
    zh/en/ar accumulate in one list. Only tolk index has the buttons;
    shared copies without them no-op via null guards. */
+
+/* Anonymous sound-report submission (Xi 2026-12-30): shares the future
+   Tolkprov report backend (free Cloudflare Worker Xi will deploy).
+   Fill REPORT_ENDPOINT with the public workers.dev URL once deployed;
+   until then the send button honestly says submission is not enabled yet. Payload carries report data
+   only -- no personal identifiers, no user agent. */
+const REPORT_ENDPOINT='';
+let hissSending=false;
+function hissPayload(note){
+  return {app:CFG.kind==='sfi'?'svenska-ovning':'tolk-ovning',type:'audio-hiss',
+    reports:hissQueue().map(x=>({itemId:x.id||'',title:x.title||'',language:x.lang||'',
+      level:x.level||x.domain||'',category:x.category||x.group||'',
+      timepoint:(typeof x.time==='number'?x.time:null),
+      note:note||'',timestamp:x.at||''})),
+    submittedAt:new Date().toISOString(),uiLang:LANG};
+}
+function hissStatus(msg){const s=$('#hissstatus');if(s)s.textContent=msg||''}
+async function sendHissReports(){
+  const q=hissQueue();if(!q.length||hissSending)return;
+  if(!REPORT_ENDPOINT){
+    hissStatus(L3('匿名发送尚未启用：报告只保存在本机，尚未发送。启用后点此即可匿名提交。',
+      'Anonymous sending is not enabled yet: reports are only saved on this device and have NOT been sent.',
+      'Anonym inskickning är inte aktiverad ännu: rapporterna sparas bara på den här enheten och har INTE skickats.',
+      'الإرسال المجهول غير مفعّل بعد: التقارير محفوظة على هذا الجهاز فقط ولم تُرسل.'));
+    return;
+  }
+  hissSending=true;syncHiss();
+  hissStatus(L3('正在匿名发送…','Sending anonymously…','Skickar anonymt…','جارٍ الإرسال المجهول…'));
+  const noteEl=$('#hissnote');const note=noteEl?noteEl.value.trim().slice(0,200):'';
+  const sentAts=new Set(q.map(x=>x.at));
+  try{
+    const r=await fetch(REPORT_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(hissPayload(note))});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    /* Clear only the items actually sent; marks added meanwhile stay. */
+    hissSave(hissQueue().filter(x=>!sentAts.has(x.at)));
+    if(noteEl)noteEl.value='';
+    hissStatus(L3('已匿名发送 ✓ 谢谢反馈！','Sent anonymously ✓ Thank you!','Skickat anonymt ✓ Tack!','تم الإرسال المجهول ✓ شكرًا!'));
+  }catch(e){
+    hissStatus(L3('发送失败，报告仍保存在本机队列中，可稍后重试。',
+      'Sending failed. Reports are still saved in the local queue; please retry later.',
+      'Inskickningen misslyckades. Rapporterna finns kvar i den lokala kön; försök igen senare.',
+      'فشل الإرسال. التقارير ما زالت محفوظة في القائمة المحلية؛ حاول لاحقًا.'));
+  }finally{hissSending=false;syncHiss()}
+}
 const hissKey=()=>CFG.kind==='sfi'?'sfi:hissqueue':'tolk:hissqueue';
 const hissQueue=()=>{try{const q=JSON.parse(localStorage.getItem(hissKey())||'[]');return Array.isArray(q)?q:[]}catch(e){return[]}};
 const hissSave=q=>{try{localStorage.setItem(hissKey(),JSON.stringify(q))}catch(e){}syncHiss()};
@@ -838,14 +883,19 @@ function renderHissList(){
   });
 }
 function syncHiss(){
-  const mark=$('#hissmark'),copy=$('#hisscopy'),clear=$('#hissclear'),list=$('#hisslist');if(!mark)return;
-  const adm=$('#hissadminlabel');if(adm)adm.textContent=L3('管理员测试调试专用按钮','Admin testing / debug only','Endast för administratörstest och felsökning','أزرار اختبار وتصحيح للمسؤول فقط');
+  const mark=$('#hissmark'),clear=$('#hissclear'),list=$('#hisslist');if(!mark)return;
+  const adm=$('#hissadminlabel');if(adm)adm.textContent=L3('声音问题报告 · 管理员测试调试','Sound problem report · admin testing','Rapportera ljudproblem · administratörstest','الإبلاغ عن مشكلة في الصوت · اختبار المسؤول');
   const n=hissQueue().length;
   if(!mark.dataset.flash)mark.textContent=L3('⚠ 标记杂音','⚠ Mark hiss','⚠ Markera brus','⚠ وضع علامة على الضوضاء');
   mark.title=L3('听到杂音时点一下，记下本集和时间点','Tap when you hear hiss to record this episode and time','Tryck när du hör brus för att spara avsnitt och tid','انقر عند سماع ضوضاء لتسجيل الحلقة والوقت');
   if(list){const box=$('#hissqueuebox');list.textContent=L3('队列','Queue','Kö','القائمة')+(n?' ('+n+')':'');list.disabled=!n;list.style.opacity=n?'':'.45';list.setAttribute('aria-expanded',String(!!box&&!box.hidden))}
-  if(copy){copy.textContent=L3('复制待修队列','Copy repair queue','Kopiera kön','نسخ قائمة الإصلاح')+(n?' ('+n+')':'');copy.disabled=!n;copy.style.opacity=n?'':'.45'}
   if(clear){clear.textContent=L3('清空','Clear','Rensa','مسح');clear.disabled=!n;clear.style.opacity=n?'':'.45'}
+  const send=$('#hissend');
+  if(send){send.textContent=hissSending?L3('发送中…','Sending…','Skickar…','جارٍ الإرسال…'):L3('匿名发送报告','Send report anonymously','Skicka rapport anonymt','إرسال التقرير مجهولًا')+(n?' ('+n+')':'');
+    send.disabled=!n||hissSending;send.style.opacity=(!n||hissSending)?'.45':''}
+  const note=$('#hissnote');
+  if(note){note.placeholder=L3('可选备注（如：杂音很明显）','Optional note (e.g. loud hiss)','Valfri anteckning (t.ex. tydligt brus)','ملاحظة اختيارية (مثلًا: ضوضاء واضحة)');
+    note.setAttribute('aria-label',note.placeholder)}
   renderHissList();
 }
 function markHiss(){
@@ -862,31 +912,18 @@ function markHiss(){
   const t=Math.max(0,audio.currentTime||0),q=hissQueue();
   const dup=q.find(x=>x.id===cur.id&&x.lang===LANG&&Math.abs((x.time||0)-t)<10);
   let entry=dup;
-  if(!dup){entry={id:cur.id,title:epTitle(cur),lang:LANG,time:Math.round(t*10)/10,at:new Date().toISOString(),audio:cur.audio||''};q.push(entry);hissSave(q)}
+  if(!dup){entry={id:cur.id,title:epTitle(cur),lang:LANG,time:Math.round(t*10)/10,at:new Date().toISOString(),audio:cur.audio||'',level:CFG.kind==='sfi'?(cur.domain||sfiLevel||''):'',category:cur.group||cur.domain||''};q.push(entry);hissSave(q)}
   hissUndoAt=entry.at;
   if(mark){mark.dataset.flash='1';
     mark.textContent=(dup?L3('已标记过 ','Already marked ','Redan markerad ','تم وضع علامة '):L3('已标记 ✓ ','Marked ✓ ','Markerad ✓ ','تم ✓ '))+fmt(t)+L3(' · 点此取消',' · tap to undo',' · tryck för att ångra',' · انقر للتراجع');
     if(hissFlashTimer)clearTimeout(hissFlashTimer);
     hissFlashTimer=setTimeout(()=>{hissUndoAt=null;delete mark.dataset.flash;syncHiss()},5000)}
 }
-async function copyHissQueue(){
-  const q=hissQueue();if(!q.length)return;
-  const lines=[CFG.kind==='sfi'?L3('瑞典语练习杂音待修队列（请逐集 q3 重新编码）','Swedish practice hiss repair queue (re-encode each at q3)','Bruskö för Svenska övning (koda om varje avsnitt med q3)',''):T('口译练习杂音待修队列（请逐集 q3 重新编码）','Interpreting practice hiss repair queue (re-encode each at q3)','قائمة إصلاح ضوضاء تدريب الترجمة (إعادة ترميز q3)')];
-  q.forEach((x,i)=>{lines.push((i+1)+'. ['+x.lang+'] '+x.title+' ('+x.id+') @ '+fmt(x.time))});
-  const text=lines.join('\n');
-  let ok=false;
-  try{await navigator.clipboard.writeText(text);ok=true}catch(e){
-    try{const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();ok=document.execCommand('copy');ta.remove()}catch(e2){}}
-  const copy=$('#hisscopy');
-  if(copy){const old=copy.textContent;copy.textContent=ok?L3('已复制 ✓','Copied ✓','Kopierad ✓','تم النسخ ✓'):L3('复制失败','Copy failed','Kopiering misslyckades','فشل النسخ');
-    setTimeout(syncHiss,1600)}
-  if(!ok)prompt(L3('复制下面的待修队列：','Copy the repair queue below:','Kopiera kön nedan:','انسخ القائمة أدناه:'),text);
-}
 function bindHiss(){
   const mark=$('#hissmark');if(!mark||mark.dataset.bound)return;mark.dataset.bound='1';
   mark.onclick=markHiss;
   const list=$('#hisslist');if(list)list.onclick=()=>{const box=$('#hissqueuebox');if(box){box.hidden=!box.hidden;syncHiss()}};
-  const copy=$('#hisscopy');if(copy)copy.onclick=copyHissQueue;
+  const send=$('#hissend');if(send)send.onclick=sendHissReports;
   const clear=$('#hissclear');if(clear)clear.onclick=()=>{
     if(confirm(L3('清空杂音待修队列？','Clear the hiss repair queue?','Rensa bruskön?','مسح قائمة الإصلاح؟')))hissSave([])};
   syncHiss();
