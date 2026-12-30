@@ -1266,8 +1266,8 @@ async function autoMeaning(w){
   return{mean:local.entry[0]||local.entry[1]||local.entry[2],lemma,forms,src:local.entry[4]||'term',prefix:''};
  return{mean:'',lemma,forms,src:'',prefix:''}}
 document.addEventListener('click',async e=>{
- const el=e.target.closest&&e.target.closest('#sub .w,.rwbox .w');if(!el)return;
- const w=el.dataset.w;await loadDict();
+ const el=e.target.closest&&e.target.closest('#sub .w,.rwbox .w');if(!el)return;e.preventDefault();e.stopPropagation();
+ const w=el.dataset.w;
  let pop=document.getElementById('vocabpop');if(pop)pop.remove();
  pop=document.createElement('div');pop.id='vocabpop';
  const en=document.documentElement.lang==='en';const ar=document.documentElement.lang==='ar';
@@ -1276,7 +1276,7 @@ document.addEventListener('click',async e=>{
  pop.innerHTML=vocabCloseBtn()+`<b style="font-size:19px">${esc(w)}</b><span id="vlemma" style="color:#14532d;margin-left:8px"></span><div id="vforms" style="color:#555;font-size:13px;margin-top:2px"></div><div id="vmean" style="color:#666;margin-top:4px">${T('查询中…','Looking up…','جارٍ البحث…')}</div><input id="vinput" placeholder="${T('意思（自动填写，可修改）','Meaning (auto-filled, editable)','المعنى (يُملأ تلقائيًا، قابل للتعديل)')}"><button class="add" id="vadd">${T('加入生词本','Add to word list','أضف إلى قائمة الكلمات')}</button><button id="vclose">${T('关闭','Close','إغلاق')}</button> <a href="${glink}" target="_blank" rel="noopener" style="font-size:13px">Google 翻译 ↗</a>`;
  document.body.appendChild(pop);
  pop.querySelector('#vclose').onclick=()=>pop.remove();
- const res=await autoMeaning(w);
+ await loadDict();const res=await autoMeaning(w);
  if(!document.body.contains(pop))return;
  const inp=pop.querySelector('#vinput');
  const srcNote={term:T('术语表释义，确认后加入：','Terminology gloss, confirm to add:','من المصطلحات، أكّد للإضافة:'),
