@@ -824,7 +824,7 @@ function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice
    The server stores only a hash of the token. Until the endpoint is
    filled, reports stay local as 待发送 and are never claimed sent.
    Payload carries report data only -- no personal identifiers. */
-const REPORT_ENDPOINT='';
+const REPORT_ENDPOINT='https://nordverk-reports.nordverk-app.workers.dev/reports';
 const hissKey=()=>CFG.kind==='sfi'?'sfi:hissreports':'tolk:hissreports';
 const hissOldKey=()=>CFG.kind==='sfi'?'sfi:hissqueue':'tolk:hissqueue';
 function hissAll(){
