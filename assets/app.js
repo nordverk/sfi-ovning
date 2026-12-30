@@ -1401,7 +1401,8 @@ function renderReading(list,x){
     };
     x.questions.forEach((q,i)=>{
       const fb=list.querySelector('#fb'+i),ok=results[i];
-      fb.innerHTML=(ok?'✓ 对':'✗ 不对')+(LANG==='zh'?' · '+esc(q.explanation_zh):'')+'<br>原文依据（已在原文中高亮）：<i>'+esc(q.evidence_quote_sv)+'</i>'
+      const expl=q['explanation_'+LANG]||'';
+      fb.innerHTML=(ok?'✓ 对':'✗ 不对')+(expl?' · '+esc(expl):'')+'<br>原文依据（已在原文中高亮）：<i>'+esc(q.evidence_quote_sv)+'</i>'
         +(!q.options_sv?'<br>可接受答案：'+esc((q.accepted_answers_sv||[]).join(' / ')):'')
         +(!q.options_sv&&!ok?' <button data-override="'+i+'" style="min-height:36px;border:1px solid #14532d;background:#f0fdf4;color:#14532d;border-radius:8px;cursor:pointer;font-weight:600">我答对了（自评改判）</button>':'');
       fb.className='rwfb '+(ok?'ok':'bad');

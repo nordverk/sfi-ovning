@@ -8682,6 +8682,1356 @@
    "sfi_level": "G2",
    "cefr": "B1+",
    "word_count": 250
+  },
+  {
+   "id": "las-d-long-01",
+   "title_sv": "Att byta jobb mitt i livet",
+   "title_zh": "中年换工作",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "arbete",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "Många vuxna stannar länge på samma arbetsplats, inte alltid därför att de trivs, utan därför att en förändring känns osäker. Man känner rutinerna, kollegorna och chefen, och lönen kommer regelbundet varje månad. Trots det börjar en del efter några år fundera på om arbetet verkligen passar deras liv. Kanske har hälsan förändrats, eller så har familjen fått andra behov. För andra handlar det om att utvecklas och lära sig nya saker.\nPå den svenska arbetsmarknaden efterfrågas både erfarenhet och utbildning, men kraven ser olika ut i olika branscher. Inom vården och skolan behövs ofta formell behörighet, medan arbetsgivare inom handel och service ibland värderar personliga egenskaper högre. Därför räcker det inte alltid att skicka samma ansökan till alla jobb. Den som söker bör läsa annonsen noggrant och visa hur den egna erfarenheten motsvarar just den tjänsten. Ett personligt brev som är konkret väcker större intresse än allmänna formuleringar.\nAtt byta jobb innebär också ekonomiska risker. En ny anställning kan börja med provanställning, och under den perioden är skyddet svagare än vid en tillsvidareanställning. Däremot kan ett byte ge högre lön, bättre arbetstider eller kortare restid. Därför jämför många inte bara lönen, utan också pension, semester, möjlighet till distansarbete och hur chefen arbetar med arbetsmiljön. En något lägre lön kan ibland vara värd det om vardagen blir lugnare och mer förutsägbar.\nFör den som saknar utbildning för ett nytt yrke kan studier vara en väg vidare, men det kräver planering. Vuxenutbildning kan kombineras med deltidsarbete, även om tempot då blir långsammare. Arbetsförmedlingen och fackförbund kan ge råd, men ansvaret för beslutet ligger hos individen. Det är klokt att prata med människor som redan arbetar i yrket, eftersom deras vardag ofta skiljer sig från bilden i reklam och annonser.\nSlutsatsen är att ett jobbyte varken bör göras av rädsla eller av impuls. Den som först undersöker alternativen, räknar på ekonomin och funderar över sina värderingar har större chans att välja rätt. Trygghet är viktigt, men trygghet kan också betyda att man vågar förändra sin situation innan missnöjet blir för stort.",
+   "glossary": [
+    {
+     "sv": "arbetsmarknad",
+     "zh": "劳动力市场"
+    },
+    {
+     "sv": "behörighet",
+     "zh": "资格；从业资格"
+    },
+    {
+     "sv": "provanställning",
+     "zh": "试用期聘用"
+    },
+    {
+     "sv": "tillsvidareanställning",
+     "zh": "长期（无固定期限）聘用"
+    },
+    {
+     "sv": "arbetsmiljö",
+     "zh": "工作环境"
+    },
+    {
+     "sv": "fackförbund",
+     "zh": "工会"
+    },
+    {
+     "sv": "värderingar",
+     "zh": "价值观"
+    },
+    {
+     "sv": "missnöje",
+     "zh": "不满"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-01-q1",
+     "type": "multiple_choice",
+     "question_sv": "Varför stannar många länge på samma arbetsplats enligt texten?",
+     "question_zh": "根据文章，为什么许多人长期留在同一工作岗位？",
+     "options_sv": [
+      "De trivs alltid mycket bra där.",
+      "En förändring känns osäker.",
+      "Lönen är alltid högst där.",
+      "Chefen förbjuder dem att sluta."
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "inte alltid därför att de trivs, utan därför att en förändring känns osäker",
+     "explanation_zh": "文中说不总是因为喜欢，而是因为改变让人感到不确定。",
+     "explanation_en": "The text says it is not always because they are happy, but because change feels uncertain.",
+     "explanation_sv": "Texten säger att det inte alltid beror på trivsel, utan på osäkerhet inför förändring."
+    },
+    {
+     "id": "las-d-long-01-q2",
+     "type": "multiple_choice",
+     "question_sv": "Vad kan man dra för slutsats om provanställning?",
+     "question_zh": "关于试用期聘用可以得出什么结论？",
+     "options_sv": [
+      "Den ger starkare skydd än tillsvidareanställning.",
+      "Den är förbjuden i Sverige.",
+      "Skyddet är svagare under den perioden.",
+      "Den ger alltid högre lön."
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "under den perioden är skyddet svagare än vid en tillsvidareanställning",
+     "explanation_zh": "文中明确说试用期保护较弱。",
+     "explanation_en": "The text states that protection is weaker during that period.",
+     "explanation_sv": "Texten säger att skyddet är svagare under perioden."
+    },
+    {
+     "id": "las-d-long-01-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”behörighet” i texten?",
+     "question_zh": "文中“behörighet”是什么意思？",
+     "options_sv": [
+      "En personlig egenskap.",
+      "Ett personligt brev.",
+      "En allmän formulering.",
+      "Formell utbildning eller kompetens som krävs."
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "Inom vården och skolan behövs ofta formell behörighet",
+     "explanation_zh": "在医疗和学校领域，它指正式资格。",
+     "explanation_en": "In care and schools it means formal qualification.",
+     "explanation_sv": "Inom vård och skola betyder det formell kompetens som krävs."
+    },
+    {
+     "id": "las-d-long-01-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilken är textens huvudtanke?",
+     "question_zh": "文章的主旨是什么？",
+     "options_sv": [
+      "Ett jobbyte bör förberedas och tänkas igenom.",
+      "Man ska aldrig byta jobb.",
+      "Lönen är det enda viktiga vid ett byte.",
+      "Studier är onödiga för ett nytt yrke."
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "ett jobbyte varken bör göras av rädsla eller av impuls",
+     "explanation_zh": "主旨是换工作不应出于恐惧或冲动，而应深思熟虑。",
+     "explanation_en": "The main idea is that changing jobs should be considered carefully, not done from fear or impulse.",
+     "explanation_sv": "Huvudtanken är att ett jobbyte ska tänkas igenom, inte göras av rädsla eller impuls."
+    },
+    {
+     "id": "las-d-long-01-q5",
+     "type": "multiple_choice",
+     "question_sv": "Vad vill författaren främst uppmuntra läsaren att göra?",
+     "question_zh": "作者主要想鼓励读者做什么？",
+     "options_sv": [
+      "Skicka samma ansökan till alla jobb.",
+      "Undersöka alternativ och räkna på ekonomin före beslutet.",
+      "Välja jobbet med högst lön direkt.",
+      "Undvika att prata med människor i yrket."
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "Den som först undersöker alternativen, räknar på ekonomin och funderar över sina värderingar har större chans att välja rätt",
+     "explanation_zh": "作者鼓励先调查选项、计算经济并思考价值观。",
+     "explanation_en": "The author encourages examining options, finances and values first.",
+     "explanation_sv": "Författaren uppmuntrar läsaren att undersöka alternativ, ekonomi och värderingar först."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 338
+  },
+  {
+   "id": "las-d-long-02",
+   "title_sv": "Bostadskö, hyra och val av hem",
+   "title_zh": "住房排队、租金与安家选择",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "bostad",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "I många svenska städer är det svårt att hitta en hyresrätt, särskilt om man vill bo centralt eller nära bra kommunikationer. Den som anmäler sig till bostadskön måste ofta vänta i flera år, och kötiden kan vara avgörande när en lägenhet blir ledig. Trots det lönar det sig att ställa sig i kö tidigt, även om man för tillfället har någonstans att bo. Livet förändras, och ett alternativ kan plötsligt bli nödvändigt.\nHyran bestäms inte fritt av hyresvärden på samma sätt som priset på en bostadsrätt. I stället förhandlas hyror ofta mellan fastighetsägare och Hyresgästföreningen, och lägenhetens standard, storlek och läge påverkar nivån. Däremot kan kostnader för el, bredband och hemförsäkring tillkomma, vilket gör att den totala boendekostnaden blir högre än själva hyran. Därför bör man alltid fråga vad som ingår innan man skriver under kontraktet.\nAndrahandskontrakt kan vara en tillfällig lösning, men de kräver försiktighet. Den som hyr i andra hand bör kontrollera att förstahandshyresgästen har tillstånd från hyresvärden, annars riskerar man att förlora bostaden. Hyran ska dessutom vara skälig i förhållande till förstahandshyran. Ett skriftligt avtal, kvitton på betalningar och tydliga regler för uppsägning minskar risken för konflikter, även om parterna känner varandra väl.\nAtt köpa bostad ger större frihet att renovera och påverka sitt hem, men det innebär också ansvar för lån, räntor och underhåll. Banken prövar om hushållet klarar högre räntor än dagens, eftersom ekonomin måste hålla även under sämre tider. För vissa är hyresrätten därför ett tryggt val, medan andra ser köpet som en långsiktig investering. Det finns inget svar som passar alla.\nOavsett boendeform är det viktigt att tänka längre än den första månaden. Närhet till arbete, skola, vård och natur påverkar vardagen varje dag. Ett billigt boende långt bort kan bli dyrt i tid och resor, medan en högre hyra nära centrum kan ge mer fritid. Valet handlar till slut om både pengar och livskvalitet.",
+   "glossary": [
+    {
+     "sv": "hyresrätt",
+     "zh": "租赁住房"
+    },
+    {
+     "sv": "bostadskö",
+     "zh": "住房排队"
+    },
+    {
+     "sv": "avgörande",
+     "zh": "决定性的"
+    },
+    {
+     "sv": "hyresvärd",
+     "zh": "房东"
+    },
+    {
+     "sv": "andrahandskontrakt",
+     "zh": "转租合同"
+    },
+    {
+     "sv": "skälig",
+     "zh": "合理的"
+    },
+    {
+     "sv": "uppsägning",
+     "zh": "终止合同；解约"
+    },
+    {
+     "sv": "underhåll",
+     "zh": "维护；保养"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-02-q1",
+     "type": "multiple_choice",
+     "question_sv": "Varför lönar det sig att ställa sig i bostadskö tidigt?",
+     "question_zh": "为什么值得早点加入住房排队？",
+     "options_sv": [
+      "Man får alltid en lägenhet direkt.",
+      "Hyran blir alltid lägre då.",
+      "Livet kan förändras och ett alternativ kan bli nödvändigt.",
+      "Man slipper skriva kontrakt."
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "Livet förändras, och ett alternativ kan plötsligt bli nödvändigt",
+     "explanation_zh": "因为生活会变化，备选住房可能突然变得必要。",
+     "explanation_en": "Because life changes and an alternative may suddenly become necessary.",
+     "explanation_sv": "Eftersom livet förändras och ett alternativ kan bli nödvändigt."
+    },
+    {
+     "id": "las-d-long-02-q2",
+     "type": "multiple_choice",
+     "question_sv": "Vad bör man kontrollera vid andrahandsuthyrning?",
+     "question_zh": "转租时应检查什么？",
+     "options_sv": [
+      "Att förstahandshyresgästen har tillstånd från hyresvärden.",
+      "Att lägenheten ligger i centrum.",
+      "Att hyran är högre än förstahandshyran.",
+      "Att avtalet bara är muntligt."
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "bör kontrollera att förstahandshyresgästen har tillstånd från hyresvärden",
+     "explanation_zh": "必须确认一手租客得到房东许可。",
+     "explanation_en": "You must check that the first-hand tenant has the landlord's permission.",
+     "explanation_sv": "Man ska kontrollera att förstahandshyresgästen har hyresvärdens tillstånd."
+    },
+    {
+     "id": "las-d-long-02-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”skälig” om hyran i texten?",
+     "question_zh": "文中关于租金的“skälig”是什么意思？",
+     "options_sv": [
+      "Mycket hög.",
+      "Rimlig i förhållande till förstahandshyran.",
+      "Gratis den första månaden.",
+      "Bestämd av banken."
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "Hyran ska dessutom vara skälig i förhållande till förstahandshyran",
+     "explanation_zh": "它表示相对于一手租金而言合理。",
+     "explanation_en": "It means reasonable in relation to the first-hand rent.",
+     "explanation_sv": "Det betyder rimlig i förhållande till förstahandshyran."
+    },
+    {
+     "id": "las-d-long-02-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilken är textens huvudtanke?",
+     "question_zh": "文章的主旨是什么？",
+     "options_sv": [
+      "Alla bör köpa bostad.",
+      "Hyresrätt är alltid bäst.",
+      "Bostadskö är onödig.",
+      "Valet av bostad handlar om ekonomi, trygghet och vardag."
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "Valet handlar till slut om både pengar och livskvalitet",
+     "explanation_zh": "主旨是住房选择涉及金钱与生活质量等多方面。",
+     "explanation_en": "The main idea is that housing choice involves money and quality of life.",
+     "explanation_sv": "Huvudtanken är att bostadsvalet handlar om både pengar och livskvalitet."
+    },
+    {
+     "id": "las-d-long-02-q5",
+     "type": "multiple_choice",
+     "question_sv": "Hur förhåller sig författaren till att köpa respektive hyra?",
+     "question_zh": "作者对买房与租房持什么态度？",
+     "options_sv": [
+      "Författaren är neutral och ser för- och nackdelar med båda.",
+      "Författaren anser att köp alltid är fel.",
+      "Författaren anser att hyra alltid är fel.",
+      "Författaren tycker att frågan är oviktig."
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "Det finns inget svar som passar alla",
+     "explanation_zh": "作者保持中立，认为没有适合所有人的答案。",
+     "explanation_en": "The author is neutral: there is no answer that suits everyone.",
+     "explanation_sv": "Författaren är neutral; det finns inget svar som passar alla."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 312
+  },
+  {
+   "id": "las-d-long-03",
+   "title_sv": "Vårdcentralen och den digitala vården",
+   "title_zh": "社区医疗中心与数字医疗",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "vård",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "När man blir sjuk i Sverige är vårdcentralen oftast den första kontakten, om det inte handlar om ett akut och livshotande tillstånd. Där arbetar läkare, sjuksköterskor och annan personal som bedömer symtom och avgör om patienten behöver undersökning, behandling eller remiss till specialist. Trots att många önskar träffa en läkare direkt, kan en sjuksköterskas bedömning vara tillräcklig och ibland snabbare.\nDigital vård har blivit vanligare under de senaste åren. Genom en app kan patienten beskriva sina besvär, svara på frågor och ibland träffa en läkare via video. Det sparar restid och passar särskilt för enklare problem, till exempel hudutslag, förnyelse av recept eller rådgivning. Däremot kan läkaren inte undersöka kroppen på samma sätt som vid ett fysiskt besök, och vissa symtom kräver provtagning eller direkt undersökning.\nEn viktig fråga är kontinuitet, det vill säga att man får träffa samma personal över tid. För personer med kroniska sjukdomar kan det skapa trygghet, eftersom vårdpersonalen känner till historiken och tidigare behandlingar. Digitala tjänster är däremot ofta organiserade för snabba möten med olika läkare. Därför kan digital vård vara praktisk i enstaka fall, men mindre lämplig när problemet är komplicerat eller återkommer.\nPatienten har också ett eget ansvar. Det är viktigt att beskriva symtomen tydligt, berätta om mediciner och inte dölja information av rädsla eller skam. Om man inte förstår behandlingen bör man fråga igen, eftersom missförstånd kan leda till fel dos eller onödig oro. Tolk kan beställas när språket inte räcker till, och det är en del av en säker och jämlik vård.\nFramtidens vård kommer troligen att kombinera digitala och fysiska möten. Tekniken kan göra vården mer tillgänglig, särskilt för dem som bor långt från en vårdcentral. Samtidigt måste systemet skydda patienternas integritet och se till att äldre eller personer med låg digital vana inte lämnas utanför. Målet är inte teknik för teknikens skull, utan bättre hälsa för alla.",
+   "glossary": [
+    {
+     "sv": "vårdcentral",
+     "zh": "社区医疗中心"
+    },
+    {
+     "sv": "akut",
+     "zh": "急性的；紧急的"
+    },
+    {
+     "sv": "remiss",
+     "zh": "转诊单"
+    },
+    {
+     "sv": "besvär",
+     "zh": "不适；症状"
+    },
+    {
+     "sv": "provtagning",
+     "zh": "采样化验"
+    },
+    {
+     "sv": "kontinuitet",
+     "zh": "连续性"
+    },
+    {
+     "sv": "kronisk",
+     "zh": "慢性的"
+    },
+    {
+     "sv": "integritet",
+     "zh": "隐私；完整性"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-03-q1",
+     "type": "multiple_choice",
+     "question_sv": "När är vårdcentralen oftast den första kontakten?",
+     "question_zh": "什么时候社区医疗中心通常是第一联系点？",
+     "options_sv": [
+      "När tillståndet är livshotande.",
+      "När man blir sjuk och det inte är akut och livshotande.",
+      "Bara när man behöver recept.",
+      "Bara för äldre personer."
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "är vårdcentralen oftast den första kontakten, om det inte handlar om ett akut och livshotande tillstånd",
+     "explanation_zh": "生病且非危及生命的紧急情况时先联系社区医疗中心。",
+     "explanation_en": "When you are ill and it is not an acute, life-threatening condition.",
+     "explanation_sv": "När man blir sjuk och det inte är akut och livshotande."
+    },
+    {
+     "id": "las-d-long-03-q2",
+     "type": "multiple_choice",
+     "question_sv": "Varför kan digital vård vara mindre lämplig vid komplicerade problem?",
+     "question_zh": "为什么复杂问题可能不太适合数字医疗？",
+     "options_sv": [
+      "Appar är förbjudna då.",
+      "Patienten får aldrig recept digitalt.",
+      "Digital vård sparar ingen restid.",
+      "Läkaren kan inte undersöka kroppen på samma sätt."
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "kan läkaren inte undersöka kroppen på samma sätt som vid ett fysiskt besök",
+     "explanation_zh": "医生无法像面对面那样检查身体。",
+     "explanation_en": "The doctor cannot examine the body in the same way as in person.",
+     "explanation_sv": "Läkaren kan inte undersöka kroppen på samma sätt som fysiskt."
+    },
+    {
+     "id": "las-d-long-03-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”kontinuitet” i texten?",
+     "question_zh": "文中“kontinuitet”是什么意思？",
+     "options_sv": [
+      "Att träffa samma personal över tid.",
+      "Snabba möten med olika läkare.",
+      "Att använda en app.",
+      "Att dölja information."
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "kontinuitet, det vill säga att man får träffa samma personal över tid",
+     "explanation_zh": "文中解释为长期见到同一医护人员。",
+     "explanation_en": "It means seeing the same staff over time.",
+     "explanation_sv": "Det betyder att träffa samma personal över tid."
+    },
+    {
+     "id": "las-d-long-03-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilken är textens huvudtanke?",
+     "question_zh": "文章的主旨是什么？",
+     "options_sv": [
+      "Digital vård ska ersätta all fysisk vård.",
+      "Vårdcentraler behövs inte längre.",
+      "Digital och fysisk vård har olika styrkor och bör kombineras.",
+      "Patienten har inget eget ansvar."
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "Framtidens vård kommer troligen att kombinera digitala och fysiska möten",
+     "explanation_zh": "主旨是未来医疗将结合线上与线下。",
+     "explanation_en": "The main idea is that future care will combine digital and physical meetings.",
+     "explanation_sv": "Huvudtanken är att framtidens vård kombinerar digitala och fysiska möten."
+    },
+    {
+     "id": "las-d-long-03-q5",
+     "type": "multiple_choice",
+     "question_sv": "Vad är författarens syfte med sista stycket?",
+     "question_zh": "作者写最后一段的目的是什么？",
+     "options_sv": [
+      "Att varna för all teknik.",
+      "Att sälja en vårdapp.",
+      "Att visa att målet är bättre hälsa, inte teknik i sig.",
+      "Att säga att äldre inte behöver vård."
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "Målet är inte teknik för teknikens skull, utan bättre hälsa för alla",
+     "explanation_zh": "作者强调目标是健康，而非技术本身。",
+     "explanation_en": "The author stresses that the goal is better health, not technology itself.",
+     "explanation_sv": "Författaren betonar att målet är bättre hälsa, inte teknik i sig."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 308
+  },
+  {
+   "id": "las-d-long-04",
+   "title_sv": "Komvux – en ny chans som vuxen",
+   "title_zh": "成人教育：成年后的新机会",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "skola",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "Vuxenutbildning ger människor en ny chans att komplettera sin utbildning, oavsett om de saknar gymnasieexamen eller vill byta yrke. På komvux kan man läsa enstaka kurser, yrkesutbildningar eller svenska för invandrare, och studierna kan ofta anpassas efter arbete och familjeliv. Trots flexibiliteten kräver studierna självdisciplin, eftersom ingen annan kan göra läxorna eller ta ansvar för närvaron.\nMånga börjar studera för att få behörighet till högskola eller yrkeshögskola. Andra vill snabbt komma in på arbetsmarknaden genom en praktisk yrkesutbildning, till exempel inom vård, bygg eller transport. Därför är det viktigt att tänka igenom målet innan man väljer kurser. En studie- och yrkesvägledare kan hjälpa till att jämföra alternativ, men beslutet bör bygga på både intresse och realistiska möjligheter till arbete.\nEkonomin är en annan avgörande fråga. Den som studerar på heltid kan ansöka om studiemedel från CSN, men lånet ska betalas tillbaka och tiden med stöd är begränsad. Däremot kan studier på deltid kombineras med arbete, även om vägen till examen då blir längre. Därför räknar många på inkomst, hyra och familjens behov innan de bestämmer studietakt.\nAtt återvända till skolbänken som vuxen kan kännas ovant, särskilt om tidigare erfarenheter av skolan var negativa. Samtidigt har vuxna ofta en tydligare motivation än ungdomar, eftersom de vet varför de studerar. Klasskamrater med olika bakgrund kan också bli ett stöd, och lärarna är vana vid elever som kombinerar studier med ansvar hemma. Framgång handlar sällan om talang ensam, utan om uthållighet och rutiner.\nKomvux är därför mer än en skola; det är en del av samhällets idé om livslångt lärande. Arbetsmarknaden förändras, och kunskaper som räckte för tio år sedan kan behöva uppdateras. Den som vågar börja, även med en enda kurs, öppnar ofta dörrar som tidigare verkade stängda. Det svåraste steget är sällan provet, utan att anmäla sig första gången.",
+   "glossary": [
+    {
+     "sv": "vuxenutbildning",
+     "zh": "成人教育"
+    },
+    {
+     "sv": "komplettera",
+     "zh": "补全；补充"
+    },
+    {
+     "sv": "behörighet",
+     "zh": "入学/从业资格"
+    },
+    {
+     "sv": "vägledare",
+     "zh": "指导员；顾问"
+    },
+    {
+     "sv": "studiemedel",
+     "zh": "助学金/助学贷款"
+    },
+    {
+     "sv": "studietakt",
+     "zh": "学习进度"
+    },
+    {
+     "sv": "uthållighet",
+     "zh": "毅力；持久力"
+    },
+    {
+     "sv": "livslångt lärande",
+     "zh": "终身学习"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-04-q1",
+     "type": "multiple_choice",
+     "question_sv": "Vad kan man läsa på komvux enligt texten?",
+     "question_zh": "根据文章，在成人教育学校可以读什么？",
+     "options_sv": [
+      "Bara svenska för invandrare.",
+      "Bara högskolekurser.",
+      "Inga kurser på deltid.",
+      "Enstaka kurser, yrkesutbildningar eller svenska för invandrare."
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "På komvux kan man läsa enstaka kurser, yrkesutbildningar eller svenska för invandrare",
+     "explanation_zh": "文中列出了单科课程、职业教育和移民瑞典语。",
+     "explanation_en": "Single courses, vocational training or Swedish for immigrants.",
+     "explanation_sv": "Enstaka kurser, yrkesutbildningar eller svenska för invandrare."
+    },
+    {
+     "id": "las-d-long-04-q2",
+     "type": "multiple_choice",
+     "question_sv": "Varför väljer en del att studera på deltid?",
+     "question_zh": "为什么有些人选择非全日制学习？",
+     "options_sv": [
+      "Det ger alltid examen snabbare.",
+      "CSN kräver det.",
+      "Det kan kombineras med arbete.",
+      "Lärare föredrar det."
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "kan studier på deltid kombineras med arbete",
+     "explanation_zh": "非全日制可以与工作结合。",
+     "explanation_en": "Part-time study can be combined with work.",
+     "explanation_sv": "Deltidsstudier kan kombineras med arbete."
+    },
+    {
+     "id": "las-d-long-04-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”uthållighet” i texten?",
+     "question_zh": "文中“uthållighet”是什么意思？",
+     "options_sv": [
+      "Talang.",
+      "Att fortsätta och inte ge upp.",
+      "Snabbhet.",
+      "Närvaro en enda dag."
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "Framgång handlar sällan om talang ensam, utan om uthållighet och rutiner",
+     "explanation_zh": "它与天赋相对，指坚持不放弃。",
+     "explanation_en": "It means persisting and not giving up, unlike talent alone.",
+     "explanation_sv": "Det betyder att fortsätta och inte ge upp."
+    },
+    {
+     "id": "las-d-long-04-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilken är textens huvudtanke?",
+     "question_zh": "文章的主旨是什么？",
+     "options_sv": [
+      "Komvux ger vuxna en ny chans men kräver planering och uthållighet.",
+      "Vuxna bör inte studera.",
+      "Ekonomin spelar ingen roll vid studier.",
+      "Bara ungdomar har motivation."
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "Vuxenutbildning ger människor en ny chans att komplettera sin utbildning",
+     "explanation_zh": "主旨是成人教育提供新机会，但需要规划与毅力。",
+     "explanation_en": "Adult education offers a new chance but requires planning and persistence.",
+     "explanation_sv": "Vuxenutbildning ger en ny chans men kräver planering och uthållighet."
+    },
+    {
+     "id": "las-d-long-04-q5",
+     "type": "multiple_choice",
+     "question_sv": "Hur vill författaren påverka läsaren i slutet?",
+     "question_zh": "作者在结尾想如何影响读者？",
+     "options_sv": [
+      "Få läsaren att avstå från studier.",
+      "Få läsaren att bara tänka på prov.",
+      "Uppmuntra läsaren att våga börja, även med en kurs.",
+      "Varna för klasskamrater."
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "Den som vågar börja, även med en enda kurs, öppnar ofta dörrar",
+     "explanation_zh": "作者鼓励读者勇敢开始，哪怕只上一门课。",
+     "explanation_en": "The author encourages readers to dare to start, even with one course.",
+     "explanation_sv": "Författaren uppmuntrar läsaren att våga börja, även med en kurs."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 298
+  },
+  {
+   "id": "las-d-long-05",
+   "title_sv": "Återvinning och klimat i vardagen",
+   "title_zh": "日常生活中的回收与气候",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "miljö",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "Återvinning är en självklar del av vardagen för många i Sverige, men systemet fungerar bara om hushållen sorterar rätt. Glas, metall, plast, papper och matavfall ska lämnas på olika platser, eftersom materialen behandlas på olika sätt. Trots tydliga skyltar hamnar fel saker ibland i kärlen, vilket kan förstöra en hel omgång och öka kostnaderna för kommunen.\nMatavfall är ett exempel på hur avfall kan bli en resurs. När det samlas in separat kan det omvandlas till biogas och biogödsel, medan det i vanliga sopor mest blir en belastning. Däremot är det ännu bättre att minska matsvinnet från början genom att planera inköp, förvara mat rätt och använda rester. Därför börjar miljöarbetet redan i affären, inte vid sopkärlet.\nKlimatfrågan handlar dock om mer än sortering. Transporter, bostäder, mat och konsumtion påverkar utsläppen i olika grad. Att cykla eller åka kollektivt när det är möjligt, sänka inomhustemperaturen något och köpa färre men mer hållbara saker kan göra skillnad. Samtidigt är det orimligt att lägga hela ansvaret på individen, eftersom företag och politiska beslut formar de alternativ som finns.\nSecond hand har blivit populärt av både ekonomiska och miljömässiga skäl. Kläder, möbler och elektronik kan få ett längre liv i stället för att kastas, och köparen sparar ofta pengar. Däremot behöver man vara uppmärksam på kvalitet och säkerhet, särskilt när det gäller elprodukter och barnartiklar. Ett lågt pris är inte alltid en vinst om varan snabbt går sönder.\nDen viktigaste förändringen är kanske att se vardagen som en helhet. Ingen kan göra allt perfekt, men många små beslut blir tillsammans betydande. Om sortering, sparsam konsumtion och smartare resor blir vanor snarare än tillfälliga projekt, kan både hushållet och klimatet vinna. Miljöarbete kräver kunskap, men framför allt uthållighet.",
+   "glossary": [
+    {
+     "sv": "återvinning",
+     "zh": "回收利用"
+    },
+    {
+     "sv": "matavfall",
+     "zh": "厨余垃圾"
+    },
+    {
+     "sv": "resurs",
+     "zh": "资源"
+    },
+    {
+     "sv": "biogödsel",
+     "zh": "生物肥料"
+    },
+    {
+     "sv": "matsvinn",
+     "zh": "食物浪费"
+    },
+    {
+     "sv": "utsläpp",
+     "zh": "排放"
+    },
+    {
+     "sv": "hållbar",
+     "zh": "可持续的；耐用的"
+    },
+    {
+     "sv": "sparsam",
+     "zh": "节俭的"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-05-q1",
+     "type": "multiple_choice",
+     "question_sv": "Varför ska material sorteras på olika platser?",
+     "question_zh": "为什么材料要分类投放到不同地点？",
+     "options_sv": [
+      "Skyltarna kräver det utan skäl.",
+      "Kommunen vill öka kostnaderna.",
+      "Materialen behandlas på olika sätt.",
+      "Allt blir biogas annars."
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "eftersom materialen behandlas på olika sätt",
+     "explanation_zh": "因为不同材料的处理方式不同。",
+     "explanation_en": "Because the materials are treated in different ways.",
+     "explanation_sv": "Eftersom materialen behandlas på olika sätt."
+    },
+    {
+     "id": "las-d-long-05-q2",
+     "type": "multiple_choice",
+     "question_sv": "Vad kan man dra för slutsats om matsvinn?",
+     "question_zh": "关于食物浪费可以得出什么结论？",
+     "options_sv": [
+      "Det är bättre att minska det än att bara sortera matavfall.",
+      "Det spelar ingen roll.",
+      "Rester ska alltid kastas.",
+      "Inköp bör aldrig planeras."
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "är det ännu bättre att minska matsvinnet från början",
+     "explanation_zh": "从源头减少浪费比仅分类更好。",
+     "explanation_en": "Reducing food waste from the start is even better than sorting.",
+     "explanation_sv": "Att minska matsvinnet från början är ännu bättre."
+    },
+    {
+     "id": "las-d-long-05-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”belastning” om matavfall i vanliga sopor?",
+     "question_zh": "厨余混入普通垃圾时“belastning”是什么意思？",
+     "options_sv": [
+      "En resurs.",
+      "Något som tynger och skapar problem.",
+      "En vinst.",
+      "En vana."
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "medan det i vanliga sopor mest blir en belastning",
+     "explanation_zh": "它表示成为负担、造成问题。",
+     "explanation_en": "It becomes a burden that creates problems.",
+     "explanation_sv": "Det blir en börda som skapar problem."
+    },
+    {
+     "id": "las-d-long-05-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilken är textens huvudtanke?",
+     "question_zh": "文章的主旨是什么？",
+     "options_sv": [
+      "Bara sortering löser klimatfrågan.",
+      "Individen har hela ansvaret.",
+      "Second hand är alltid säkert.",
+      "Många små vardagsvanor tillsammans gör skillnad för klimatet."
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "många små beslut blir tillsammans betydande",
+     "explanation_zh": "主旨是许多日常小决定加起来意义重大。",
+     "explanation_en": "Many small everyday decisions together become significant.",
+     "explanation_sv": "Många små beslut blir tillsammans betydande."
+    },
+    {
+     "id": "las-d-long-05-q5",
+     "type": "multiple_choice",
+     "question_sv": "Vilken inställning har författaren till individens ansvar?",
+     "question_zh": "作者对个人责任持什么态度？",
+     "options_sv": [
+      "Hela ansvaret bör inte läggas på individen.",
+      "Individen ska göra allt perfekt.",
+      "Individen behöver göra ingenting.",
+      "Företag saknar ansvar."
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "är det orimligt att lägga hela ansvaret på individen",
+     "explanation_zh": "作者认为把全部责任推给个人不合理。",
+     "explanation_en": "The author thinks placing all responsibility on the individual is unreasonable.",
+     "explanation_sv": "Författaren tycker att det är orimligt att lägga hela ansvaret på individen."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 284
+  },
+  {
+   "id": "las-d-long-06",
+   "title_sv": "Att spara lite varje månad",
+   "title_zh": "每月存一点钱",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "ekonomi",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "För många hushåll är ekonomin en källa till oro, särskilt när priserna på mat, el och boende stiger samtidigt. Trots att lönen kanske är densamma som förra året räcker pengarna kortare, och därför måste man planera mer noggrant än tidigare. En budget är ett enkelt verktyg som visar vart pengarna tar vägen. Om man skriver ner alla utgifter under en månad upptäcker man ofta små kostnader som tillsammans blir stora, till exempel abonnemang som man sällan använder eller luncher ute flera gånger i veckan.\nAtt spara behöver inte betyda att man lever tråkigt eller avstår från allt som är roligt. Däremot handlar det om att välja medvetet och prioritera det som verkligen ger värde i vardagen. Många experter rekommenderar att man sparar en liten summa direkt när lönen kommer, i stället för att vänta och se vad som blir kvar i slutet av månaden. Även tvåhundra kronor kan bli en viktig buffert om man sparar regelbundet under lång tid.\nEn buffert ger trygghet när något oväntat händer, som att tvättmaskinen går sönder eller att bilen behöver repareras. Utan sparade pengar kan en sådan händelse leda till dyra lån, och räntan gör då problemet ännu större. Därför är det klokt att först bygga upp en buffert på ett vanligt sparkonto innan man börjar investera i fonder eller aktier, där värdet kan sjunka under korta perioder.\nSamtidigt är det viktigt att vara realistisk. Den som sätter ett alltför högt mål riskerar att ge upp efter några veckor, medan små och tydliga steg ofta håller längre. Man kan till exempel bestämma att laga mat hemma oftare, jämföra priser innan man handlar och undvika att köpa saker på avbetalning. På så sätt blir sparandet en vana i stället för ett tillfälligt projekt, och hushållet får större frihet att klara både vardagen och framtidens förändringar.",
+   "glossary": [
+    {
+     "sv": "hushåll",
+     "zh": "家庭；住户"
+    },
+    {
+     "sv": "utgift",
+     "zh": "支出"
+    },
+    {
+     "sv": "abonnemang",
+     "zh": "订阅"
+    },
+    {
+     "sv": "avstå från",
+     "zh": "放弃"
+    },
+    {
+     "sv": "prioritera",
+     "zh": "优先考虑"
+    },
+    {
+     "sv": "buffert",
+     "zh": "应急储备金"
+    },
+    {
+     "sv": "ränta",
+     "zh": "利息"
+    },
+    {
+     "sv": "avbetalning",
+     "zh": "分期付款"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-06-q1",
+     "type": "multiple_choice",
+     "question_sv": "Vad kan man upptäcka om man skriver ner alla utgifter under en månad?",
+     "question_zh": "如果记下一个月的所有支出，会发现什么？",
+     "options_sv": [
+      "Att abonnemang alltid är billigast",
+      "Att lönen alltid räcker längre än man tror",
+      "Att små kostnader tillsammans kan bli stora",
+      "Att mat alltid är den största kostnaden"
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "upptäcker man ofta små kostnader som tillsammans blir stora",
+     "explanation_zh": "文中说小额花费加起来会变得很大。",
+     "explanation_en": "The text says small costs together become large.",
+     "explanation_sv": "Texten säger att små kostnader tillsammans blir stora."
+    },
+    {
+     "id": "las-d-long-06-q2",
+     "type": "multiple_choice",
+     "question_sv": "Varför bör man bygga upp en buffert innan man investerar i fonder eller aktier?",
+     "question_zh": "为什么投资基金或股票前应先建立应急储备？",
+     "options_sv": [
+      "För att värdet på investeringar kan sjunka under korta perioder",
+      "För att sparkonton ger högst ränta",
+      "För att fonder alltid ger förlust",
+      "För att banken kräver det av alla"
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "innan man börjar investera i fonder eller aktier, där värdet kan sjunka under korta perioder",
+     "explanation_zh": "投资价值短期可能下跌，所以先要有缓冲。",
+     "explanation_en": "Investment values can fall in the short term, so a buffer comes first.",
+     "explanation_sv": "Investeringars värde kan sjunka kortsiktigt, så bufferten kommer först."
+    },
+    {
+     "id": "las-d-long-06-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ordet ”buffert” i texten?",
+     "question_zh": "文中 buffert 是什么意思？",
+     "options_sv": [
+      "En extra lön varje månad",
+      "En lista över utgifter",
+      "Ett lån från banken",
+      "Pengar som sparas för oväntade händelser"
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "En buffert ger trygghet när något oväntat händer",
+     "explanation_zh": "buffert 指应对意外情况的储备金。",
+     "explanation_en": "A buffert is money saved for unexpected events.",
+     "explanation_sv": "En buffert är pengar sparade för oväntade händelser."
+    },
+    {
+     "id": "las-d-long-06-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilken är textens huvudidé?",
+     "question_zh": "本文主旨是什么？",
+     "options_sv": [
+      "Man ska aldrig köpa något roligt",
+      "Regelbundet små­sparande och medvetna val ger trygghet",
+      "Alla bör investera i aktier direkt",
+      "Budget är bara viktig för företag"
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "På så sätt blir sparandet en vana i stället för ett tillfälligt projekt",
+     "explanation_zh": "主旨是把小额定期储蓄变成习惯以获得安全感。",
+     "explanation_en": "The main idea is making small regular saving a habit for security.",
+     "explanation_sv": "Huvudidén är att göra litet regelbundet sparande till en vana för trygghet."
+    },
+    {
+     "id": "las-d-long-06-q5",
+     "type": "multiple_choice",
+     "question_sv": "Vad vill författaren främst göra med texten?",
+     "question_zh": "作者主要目的是什么？",
+     "options_sv": [
+      "Varnar för att alla priser kommer att sjunka",
+      "Sälja en särskild fond till läsaren",
+      "Ge praktiska råd om hushållsekonomi",
+      "Berätta om sin egen tvättmaskin"
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "Många experter rekommenderar att man sparar en liten summa direkt när lönen kommer",
+     "explanation_zh": "作者给出家庭经济的实用建议。",
+     "explanation_en": "The author gives practical advice on household finances.",
+     "explanation_sv": "Författaren ger praktiska råd om hushållsekonomi."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 300
+  },
+  {
+   "id": "las-d-long-07",
+   "title_sv": "Bank-id och ett tryggare digitalt liv",
+   "title_zh": "Bank-id 与更安全的数字生活",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "digitalt samhälle",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "Det digitala samhället har förändrat hur vi sköter våra ärenden i Sverige. I dag kan man betala räkningar, boka läkartid, anmäla barn till skolan och deklarera utan att besöka ett kontor. För många tjänster behövs bank-id, som fungerar som en digital legitimation i mobilen eller datorn. Med bank-id kan man bevisa vem man är och skriva under avtal på distans, vilket sparar både tid och resor, särskilt för den som bor långt från en stad.\nSamtidigt skapar tekniken nya risker. Bedragare försöker ofta lura människor att lämna ut koder eller godkänna inloggningar som de själva har startat. De kan ringa och påstå att de arbetar på banken, eller skicka meddelanden som ser äkta ut men leder till falska sidor. Trots att meddelandet verkar brådskande bör man aldrig stressa, eftersom bedragaren just vill att man ska handla utan att tänka efter.\nEn viktig regel är att banken aldrig ber dig att använda bank-id på uppmaning av en okänd person. Om någon ringer och säger att ditt konto är i fara ska du lägga på och själv ringa bankens officiella nummer. Därför är det bra att kontrollera avsändaren, läsa texten noggrant och fråga en anhörig om man känner sig osäker. Däremot ska man inte skämmas om man har blivit lurad, eftersom metoderna blir alltmer avancerade och även vana användare kan drabbas.\nFör den som tycker att digitala tjänster är svåra finns hjälp att få, till exempel på bibliotek, hos kommunen eller genom bankens kundtjänst. Att lära sig grunderna steg för steg gör vardagen enklare och ökar självständigheten. Med kunskap, försiktighet och lite tålamod kan man använda tekniken på ett säkert sätt och samtidigt undvika de vanligaste fällorna i det digitala samhället och känna sig tryggare i vardagen.",
+   "glossary": [
+    {
+     "sv": "ärende",
+     "zh": "事务；事项"
+    },
+    {
+     "sv": "deklarera",
+     "zh": "报税"
+    },
+    {
+     "sv": "legitimation",
+     "zh": "身份证件"
+    },
+    {
+     "sv": "bedragare",
+     "zh": "骗子"
+    },
+    {
+     "sv": "brådskande",
+     "zh": "紧急的"
+    },
+    {
+     "sv": "uppmaning",
+     "zh": "要求；催促"
+    },
+    {
+     "sv": "anhörig",
+     "zh": "亲属"
+    },
+    {
+     "sv": "fälla",
+     "zh": "陷阱"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-07-q1",
+     "type": "multiple_choice",
+     "question_sv": "Vad kan man göra med bank-id enligt texten?",
+     "question_zh": "根据文中，bank-id 可以做什么？",
+     "options_sv": [
+      "Bevisa vem man är och skriva under avtal på distans",
+      "Ta ut kontanter utan kort i alla länder",
+      "Slippa betala räkningar",
+      "Byta mobilnummer automatiskt"
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "Med bank-id kan man bevisa vem man är och skriva under avtal på distans",
+     "explanation_zh": "文中明确说可证明身份并远程签署协议。",
+     "explanation_en": "It proves identity and lets you sign agreements remotely.",
+     "explanation_sv": "Det bevisar identitet och låter dig skriva under avtal på distans."
+    },
+    {
+     "id": "las-d-long-07-q2",
+     "type": "multiple_choice",
+     "question_sv": "Varför vill bedragaren att meddelandet ska verka brådskande?",
+     "question_zh": "为什么骗子想让信息显得紧急？",
+     "options_sv": [
+      "För att mobilen ska stängas av",
+      "För att avsändaren ska se äkta ut",
+      "För att banken arbetar snabbare då",
+      "För att man ska handla utan att tänka efter"
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "eftersom bedragaren just vill att man ska handla utan att tänka efter",
+     "explanation_zh": "骗子希望受害者来不及思考就行动。",
+     "explanation_en": "The fraudster wants you to act without thinking.",
+     "explanation_sv": "Bedragaren vill att man handlar utan att tänka efter."
+    },
+    {
+     "id": "las-d-long-07-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”på uppmaning av” i texten?",
+     "question_zh": "文中 på uppmaning av 是什么意思？",
+     "options_sv": [
+      "Med hjälp av en anhörig",
+      "Efter att någon har bett eller sagt åt en att göra något",
+      "Utan att någon vet om det",
+      "Mot bankens regler i alla situationer"
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "banken aldrig ber dig att använda bank-id på uppmaning av en okänd person",
+     "explanation_zh": "指按照某人的要求去做。",
+     "explanation_en": "It means because someone told you to do it.",
+     "explanation_sv": "Det betyder att någon har sagt åt en att göra det."
+    },
+    {
+     "id": "las-d-long-07-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vad ska man göra om någon ringer och säger att kontot är i fara?",
+     "question_zh": "如果有人打电话说账户有危险，应怎么做？",
+     "options_sv": [
+      "Godkänna inloggningen direkt",
+      "Lämna ut sina koder för säkerhets skull",
+      "Lägga på och själv ringa bankens officiella nummer",
+      "Skicka ett meddelande till avsändaren"
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "ska du lägga på och själv ringa bankens officiella nummer",
+     "explanation_zh": "应挂断并自己拨打银行官方号码。",
+     "explanation_en": "Hang up and call the bank's official number yourself.",
+     "explanation_sv": "Lägg på och ring själv bankens officiella nummer."
+    },
+    {
+     "id": "las-d-long-07-q5",
+     "type": "multiple_choice",
+     "question_sv": "Vilken inställning har författaren till digitala tjänster?",
+     "question_zh": "作者对数字服务的态度是什么？",
+     "options_sv": [
+      "De är användbara, men man behöver kunskap och försiktighet",
+      "De är enkla för alla utan hjälp",
+      "De kommer snart att försvinna",
+      "De är bara farliga och bör undvikas helt"
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "Med kunskap, försiktighet och lite tålamod kan man använda tekniken på ett säkert sätt",
+     "explanation_zh": "作者认为有用，但需要知识和谨慎。",
+     "explanation_en": "Useful, but knowledge and caution are needed.",
+     "explanation_sv": "Användbara, men kunskap och försiktighet behövs."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 285
+  },
+  {
+   "id": "las-d-long-08",
+   "title_sv": "Biblioteket och föreningslivet",
+   "title_zh": "图书馆与社团生活",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "kultur",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "För många nyinflyttade är biblioteket en av de första platserna där man känner sig välkommen i en ny stad. Där kan man låna böcker på flera språk, läsa tidningar, använda datorer och få hjälp att hitta information om samhället. Trots att mycket i dag finns på internet erbjuder biblioteket något annat: en lugn plats där man kan studera, träffa andra och delta i aktiviteter utan att behöva köpa något.\nPå många bibliotek ordnas språkcaféer, läxhjälp, sagostunder för barn och föreläsningar om allt från hälsa till lokal historia. Sådana träffar gör det lättare att öva svenska i verkliga samtal, eftersom man möter människor med olika bakgrund och erfarenheter. Däremot behöver man inte vara duktig på svenska för att komma dit; nyfikenhet och vilja att lyssna räcker långt i början.\nFöreningslivet är en annan viktig del av kulturen i Sverige. Det finns idrottsföreningar, musikgrupper, föräldraföreningar och föreningar för personer som delar ett intresse för natur, mat eller hantverk. Genom att engagera sig ideellt lär man känna grannar och förstår hur beslut fattas i ett demokratiskt samhälle. Många föreningar drivs av frivilliga, och därför är varje ny medlem värdefull, även om man bara kan hjälpa till ibland.\nAtt delta i kultur- och föreningsliv handlar inte bara om fritid. Det kan också ge kontakter som hjälper när man söker arbete, och det stärker känslan av att höra hemma på platsen där man bor. Därför uppmuntrar kommuner ofta invånare att besöka biblioteket och prova en förening. Ett första besök kan kännas ovant, men efter några gånger blir platsen bekant och människorna där blir en del av vardagen. På så sätt blir kulturen en bro mellan människor som annars kanske aldrig skulle ha träffats i sin nya hemstad.",
+   "glossary": [
+    {
+     "sv": "nyinflyttad",
+     "zh": "新搬来的"
+    },
+    {
+     "sv": "delta i",
+     "zh": "参加"
+    },
+    {
+     "sv": "föreläsning",
+     "zh": "讲座"
+    },
+    {
+     "sv": "nyfikenhet",
+     "zh": "好奇心"
+    },
+    {
+     "sv": "ideellt",
+     "zh": "志愿地；无偿地"
+    },
+    {
+     "sv": "frivillig",
+     "zh": "志愿者"
+    },
+    {
+     "sv": "höra hemma",
+     "zh": "有归属感"
+    },
+    {
+     "sv": "ovant",
+     "zh": "不习惯的"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-08-q1",
+     "type": "multiple_choice",
+     "question_sv": "Vad erbjuder biblioteket enligt texten, trots internet?",
+     "question_zh": "尽管有互联网，图书馆还提供什么？",
+     "options_sv": [
+      "Hjälp att söka arbete varje dag",
+      "En plats där man måste köpa böcker",
+      "En lugn plats att studera och träffa andra",
+      "Endast tidningar på svenska"
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "en lugn plats där man kan studera, träffa andra och delta i aktiviteter",
+     "explanation_zh": "图书馆提供安静学习和见面的场所。",
+     "explanation_en": "A calm place to study and meet others.",
+     "explanation_sv": "En lugn plats att studera och träffa andra."
+    },
+    {
+     "id": "las-d-long-08-q2",
+     "type": "multiple_choice",
+     "question_sv": "Vad kan man dra för slutsats om språkcaféer?",
+     "question_zh": "关于语言咖啡活动可以得出什么结论？",
+     "options_sv": [
+      "De hjälper till att öva svenska i verkliga samtal",
+      "De är bara för barn",
+      "De ersätter alla svensk­kurser",
+      "Man måste tala perfekt svenska för att delta"
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "Sådana träffar gör det lättare att öva svenska i verkliga samtal",
+     "explanation_zh": "这类活动有助于在真实对话中练习瑞典语。",
+     "explanation_en": "They help practise Swedish in real conversations.",
+     "explanation_sv": "De hjälper till att öva svenska i verkliga samtal."
+    },
+    {
+     "id": "las-d-long-08-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”engagera sig ideellt”?",
+     "question_zh": "engagera sig ideellt 是什么意思？",
+     "options_sv": [
+      "Betala en hög medlemsavgift",
+      "Fatta beslut ensam",
+      "Byta förening ofta",
+      "Arbeta frivilligt utan lön"
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "Genom att engagera sig ideellt lär man känna grannar",
+     "explanation_zh": "指无偿志愿参与。",
+     "explanation_en": "It means volunteering without pay.",
+     "explanation_sv": "Det betyder att arbeta frivilligt utan lön."
+    },
+    {
+     "id": "las-d-long-08-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilken är textens huvudidé?",
+     "question_zh": "本文主旨是什么？",
+     "options_sv": [
+      "Bibliotek behövs inte längre på grund av internet",
+      "Kultur och föreningar hjälper människor att höra hemma i samhället",
+      "Föreningar är bara till för idrott",
+      "Man bör undvika nya platser"
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "det stärker känslan av att höra hemma på platsen där man bor",
+     "explanation_zh": "主旨是文化和社团增强归属感。",
+     "explanation_en": "Culture and associations strengthen belonging.",
+     "explanation_sv": "Kultur och föreningar stärker känslan av att höra hemma."
+    },
+    {
+     "id": "las-d-long-08-q5",
+     "type": "multiple_choice",
+     "question_sv": "Varför uppmuntrar kommuner invånare att prova en förening, enligt texten?",
+     "question_zh": "根据文中，市镇为何鼓励居民尝试社团？",
+     "options_sv": [
+      "För att biblioteket då kan stänga",
+      "För att föreningar betalar skatt till kommunen",
+      "För att det kan ge kontakter och en känsla av att höra hemma",
+      "För att alla måste vara medlemmar enligt lag"
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "Därför uppmuntrar kommuner ofta invånare att besöka biblioteket och prova en förening",
+     "explanation_zh": "因为能带来人脉和归属感。",
+     "explanation_en": "Because it can give contacts and belonging.",
+     "explanation_sv": "För att det kan ge kontakter och tillhörighet."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 282
+  },
+  {
+   "id": "las-d-long-09",
+   "title_sv": "Cykeln och bussen i staden",
+   "title_zh": "城市里的自行车与公交车",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "transport",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "I många svenska städer förändras trafiken snabbt. Fler människor väljer att cykla, åka buss eller ta tåget i stället för att köra bil varje dag. Orsakerna är flera: bränslet är dyrt, parkering kan vara svår att hitta och städerna vill minska buller och utsläpp. Trots att bilen fortfarande är viktig på landsbygden fungerar kollektivtrafik och cykel ofta bättre i tätbebyggda områden där avstånden är korta.\nEn välfungerande kollektivtrafik gör det möjligt för barn, äldre och personer utan körkort att resa självständigt. Bussar och tåg som går ofta minskar väntetiden, och därför blir resan mer förutsägbar. Däremot kan förseningar skapa problem, särskilt på vintern när snö och halka påverkar både vägar och spår. För att fler ska välja bussen behöver biljetterna vara enkla att köpa och informationen tydlig när något går fel.\nCykeln har andra fördelar. Den är billig, tyst och bra för hälsan, och man slipper leta efter parkering nära centrum. Samtidigt kräver cykling säkra cykelbanor, bra belysning och respekt mellan trafikanter. Om cykelbanan plötsligt tar slut eller om bilar parkerar i vägen blir resan farlig, särskilt för barn och nya cyklister. Därför satsar många kommuner på att bygga sammanhängande nät av cykelvägar och på att underhålla dem även under vintern.\nValet av transport påverkar både miljön och vardagens rytm. Den som cyklar eller går en del av vägen får motion utan att planera ett särskilt träningspass. Samtidigt måste staden fungera för dem som verkligen behöver bil, till exempel vid tunga transporter eller långa avstånd. En klok trafikpolitik handlar därför inte om att förbjuda allt, utan om att göra de hållbara alternativen så enkla och trygga att fler väljer dem frivilligt i sin vardag. Då vinner både invånarna, miljön och staden som helhet på lång sikt.",
+   "glossary": [
+    {
+     "sv": "bränsle",
+     "zh": "燃料"
+    },
+    {
+     "sv": "buller",
+     "zh": "噪音"
+    },
+    {
+     "sv": "utsläpp",
+     "zh": "排放"
+    },
+    {
+     "sv": "tätbebyggd",
+     "zh": "人口密集的"
+    },
+    {
+     "sv": "förutsägbar",
+     "zh": "可预测的"
+    },
+    {
+     "sv": "halka",
+     "zh": "路面结冰打滑"
+    },
+    {
+     "sv": "sammanhängande",
+     "zh": "连贯的"
+    },
+    {
+     "sv": "hållbar",
+     "zh": "可持续的"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-09-q1",
+     "type": "multiple_choice",
+     "question_sv": "Varför väljer fler att cykla eller åka kollektivt, enligt texten?",
+     "question_zh": "为什么更多人选择骑车或公共交通？",
+     "options_sv": [
+      "Bussar är alltid gratis",
+      "Cyklar är snabbare än tåg",
+      "Bilar är förbjudna i alla städer",
+      "Bränslet är dyrt och städer vill minska buller och utsläpp"
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "bränslet är dyrt, parkering kan vara svår att hitta och städerna vill minska buller och utsläpp",
+     "explanation_zh": "燃料贵、停车难，且城市想减少噪音排放。",
+     "explanation_en": "Fuel is expensive and cities want less noise and emissions.",
+     "explanation_sv": "Bränslet är dyrt och städer vill minska buller och utsläpp."
+    },
+    {
+     "id": "las-d-long-09-q2",
+     "type": "multiple_choice",
+     "question_sv": "Vad kan man förstå om kollektivtrafikens betydelse?",
+     "question_zh": "关于公共交通的意义可以理解什么？",
+     "options_sv": [
+      "Den är bara viktig för turister",
+      "Den gör det möjligt för fler att resa självständigt",
+      "Den fungerar bäst utan tidtabell",
+      "Den ersätter alla bilar på landsbygden"
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "gör det möjligt för barn, äldre och personer utan körkort att resa självständigt",
+     "explanation_zh": "它让儿童、老人和无驾照者能独立出行。",
+     "explanation_en": "It lets more people travel independently.",
+     "explanation_sv": "Den låter fler resa självständigt."
+    },
+    {
+     "id": "las-d-long-09-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”tätbebyggda områden” i texten?",
+     "question_zh": "tätbebyggda områden 是什么意思？",
+     "options_sv": [
+      "Områden med många hus och korta avstånd",
+      "Områden långt från staden",
+      "Områden utan vägar",
+      "Områden med bara cykelbanor"
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "i tätbebyggda områden där avstånden är korta",
+     "explanation_zh": "指建筑密集、距离短的区域。",
+     "explanation_en": "Areas with many buildings and short distances.",
+     "explanation_sv": "Områden med många hus och korta avstånd."
+    },
+    {
+     "id": "las-d-long-09-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilket problem nämns för cyklister?",
+     "question_zh": "文中提到骑行者的什么问题？",
+     "options_sv": [
+      "Belysning är förbjuden på vintern",
+      "Cyklar är för dyra för alla",
+      "Cykelbanan kan ta slut eller blockeras av parkerade bilar",
+      "Det finns för många cykelbanor"
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "Om cykelbanan plötsligt tar slut eller om bilar parkerar i vägen blir resan farlig",
+     "explanation_zh": "自行车道中断或被停车阻挡会危险。",
+     "explanation_en": "Cycle paths may end or be blocked by parked cars.",
+     "explanation_sv": "Cykelbanan kan ta slut eller blockeras av bilar."
+    },
+    {
+     "id": "las-d-long-09-q5",
+     "type": "multiple_choice",
+     "question_sv": "Vilken trafikpolitik förespråkar författaren?",
+     "question_zh": "作者主张什么样的交通政策？",
+     "options_sv": [
+      "Göra hållbara alternativ enkla och trygga så att fler väljer dem frivilligt",
+      "Bygga fler parkeringar i centrum",
+      "Sluta underhålla cykelvägar på vintern",
+      "Förbjuda alla bilar överallt"
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "utan om att göra de hållbara alternativen så enkla och trygga att fler väljer dem frivilligt",
+     "explanation_zh": "作者主张让可持续选择简单安全，而非全面禁止。",
+     "explanation_en": "Make sustainable options easy and safe rather than banning everything.",
+     "explanation_sv": "Gör hållbara alternativ enkla och trygga i stället för att förbjuda allt."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 286
+  },
+  {
+   "id": "las-d-long-10",
+   "title_sv": "Motion, sömn och stress i balans",
+   "title_zh": "运动、睡眠与压力的平衡",
+   "genre_sv": "långtext · fördjupning",
+   "topic_sv": "hälsa",
+   "level": "SFI D / B1+",
+   "estimated_minutes": 12,
+   "instruction_zh": "长篇阅读（进阶）：先通读全文，再回答 5 道题。",
+   "text_sv": "Hälsa handlar om mer än att inte vara sjuk. Hur vi rör oss, sover och hanterar stress påverkar både kroppen och humöret, och därför hänger dessa vanor nära samman. Många vet att motion är nyttig, men trots det kan det vara svårt att få tid i en vardag fylld av arbete, familj och måsten. Däremot behöver träning inte vara lång eller intensiv för att göra nytta; en rask promenad, cykling till jobbet eller lek med barnen räknas också.\nRegelbunden rörelse stärker hjärtat, förbättrar konditionen och kan minska risken för flera sjukdomar. Dessutom sover många bättre när de har varit aktiva under dagen. Sömnen är i sin tur nödvändig för att hjärnan ska kunna bearbeta intryck och för att kroppen ska återhämta sig. Den som sover för lite under lång tid kan få svårare att koncentrera sig, bli mer irriterad och känna större sug efter söt eller fet mat.\nStress är inte alltid farlig. Kortvarig stress kan hjälpa oss att prestera när en uppgift är viktig, men långvarig stress utan vila sliter på hälsan. Tecken kan vara huvudvärk, spända muskler, oro eller att man vaknar tidigt utan att kunna somna om. Därför är det viktigt att lägga in pauser, säga nej ibland och söka hjälp om besvären fortsätter. Att prata med en vän, en chef eller vårdcentralen kan vara ett första steg.\nSmå förändringar är ofta lättare att behålla än stora löften. Man kan bestämma en fast tid för promenad, lägga mobilen åt sidan före läggdags och planera en lugn stund varje dag. På så sätt bygger man vanor som stödjer varandra: mer rörelse ger bättre sömn, och bättre sömn gör det lättare att hantera stress. Hälsa blir då inte ett krav, utan en del av ett hållbart vardagsliv.",
+   "glossary": [
+    {
+     "sv": "hantera",
+     "zh": "处理；应对"
+    },
+    {
+     "sv": "humör",
+     "zh": "情绪"
+    },
+    {
+     "sv": "rask",
+     "zh": "轻快的"
+    },
+    {
+     "sv": "kondition",
+     "zh": "体能"
+    },
+    {
+     "sv": "bearbeta",
+     "zh": "处理；加工"
+    },
+    {
+     "sv": "återhämta sig",
+     "zh": "恢复"
+    },
+    {
+     "sv": "sug",
+     "zh": "渴望；想吃"
+    },
+    {
+     "sv": "besvär",
+     "zh": "不适；困扰"
+    }
+   ],
+   "questions": [
+    {
+     "id": "las-d-long-10-q1",
+     "type": "multiple_choice",
+     "question_sv": "Vad räknas som motion enligt texten?",
+     "question_zh": "根据文中，什么算运动？",
+     "options_sv": [
+      "En rask promenad eller cykling till jobbet",
+      "Att sova länge på helgen",
+      "Att arbeta mycket",
+      "Endast lång och intensiv träning"
+     ],
+     "answer_index": 0,
+     "evidence_quote_sv": "en rask promenad, cykling till jobbet eller lek med barnen räknas också",
+     "explanation_zh": "快走、骑车上班或陪孩子玩也算。",
+     "explanation_en": "A brisk walk or cycling to work also counts.",
+     "explanation_sv": "En rask promenad eller cykling till jobbet räknas också."
+    },
+    {
+     "id": "las-d-long-10-q2",
+     "type": "multiple_choice",
+     "question_sv": "Vad kan hända om man sover för lite under lång tid?",
+     "question_zh": "长期睡眠不足会怎样？",
+     "options_sv": [
+      "Man slutar känna sug efter mat",
+      "Man koncentrerar sig bättre",
+      "Man kan bli mer irriterad och få svårare att koncentrera sig",
+      "Man behöver aldrig vila"
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "kan få svårare att koncentrera sig, bli mer irriterad",
+     "explanation_zh": "会更难集中注意力、更易烦躁。",
+     "explanation_en": "Concentration worsens and irritability increases.",
+     "explanation_sv": "Koncentrationen blir sämre och man blir mer irriterad."
+    },
+    {
+     "id": "las-d-long-10-q3",
+     "type": "multiple_choice",
+     "question_sv": "Vad betyder ”sliter på hälsan” i texten?",
+     "question_zh": "sliter på hälsan 是什么意思？",
+     "options_sv": [
+      "Gör hälsan synlig för andra",
+      "Kräver ett läkarbesök direkt",
+      "Förbättrar hälsan snabbt",
+      "Skadar eller belastar hälsan över tid"
+     ],
+     "answer_index": 3,
+     "evidence_quote_sv": "men långvarig stress utan vila sliter på hälsan",
+     "explanation_zh": "指长期损害健康。",
+     "explanation_en": "It harms or strains health over time.",
+     "explanation_sv": "Det skadar hälsan över tid."
+    },
+    {
+     "id": "las-d-long-10-q4",
+     "type": "multiple_choice",
+     "question_sv": "Vilken är textens huvudidé?",
+     "question_zh": "本文主旨是什么？",
+     "options_sv": [
+      "Stress är alltid farlig",
+      "Motion, sömn och stress hänger samman och små vanor kan stödja varandra",
+      "Man måste träna hårt varje dag",
+      "Sömn är mindre viktig än arbete"
+     ],
+     "answer_index": 1,
+     "evidence_quote_sv": "mer rörelse ger bättre sömn, och bättre sömn gör det lättare att hantera stress",
+     "explanation_zh": "三者相互关联，小习惯互相支持。",
+     "explanation_en": "Movement, sleep and stress are linked and habits support each other.",
+     "explanation_sv": "Motion, sömn och stress hänger samman och vanor stödjer varandra."
+    },
+    {
+     "id": "las-d-long-10-q5",
+     "type": "multiple_choice",
+     "question_sv": "Vad vill författaren främst uppmuntra läsaren till?",
+     "question_zh": "作者主要想鼓励读者做什么？",
+     "options_sv": [
+      "Att sluta använda mobilen helt",
+      "Att göra stora löften direkt",
+      "Att bygga små, hållbara vanor i vardagen",
+      "Att undvika att prata om stress"
+     ],
+     "answer_index": 2,
+     "evidence_quote_sv": "Små förändringar är ofta lättare att behålla än stora löften",
+     "explanation_zh": "鼓励建立小而可持续的日常习惯。",
+     "explanation_en": "Build small, sustainable daily habits.",
+     "explanation_sv": "Bygg små, hållbara vanor i vardagen."
+    }
+   ],
+   "sfi_level": "D",
+   "cefr": "B1+",
+   "word_count": 288
   }
  ],
  "writing": [
