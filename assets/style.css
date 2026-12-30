@@ -412,3 +412,32 @@ header .langseg .langcode{font-size:11px;font-weight:700;letter-spacing:.02em;li
   #pwabtn,#apkbtn{padding:5px 10px;font-size:12px;min-height:30px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55);font-weight:600}
   .androidicon{width:14px;height:14px}
 }
+
+/* Interface-language dropdown + install buttons in one row (Xi 2026-12-30):
+   three flag pills become one 🌐 选择界面语言 ▼ dropdown (options keep
+   flag + full name, so Windows flag-emoji fallback is covered by text);
+   the two install buttons sit on the same row as the dropdown. */
+.headcontrols{display:flex;align-items:center;gap:8px;margin-left:auto;flex:none}
+header .installrow{margin:0;flex-wrap:nowrap}
+.langdrop{position:relative;flex:none}
+#langtoggle{display:inline-flex;align-items:center;gap:5px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.75);border-radius:999px;padding:5px 11px;min-height:30px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+#langtogglecur{font-weight:600;opacity:.92}
+.langmenu{position:absolute;top:calc(100% + 6px);right:0;z-index:60;background:#fff;border:1px solid #d1d5db;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.28);padding:6px;min-width:168px}
+.langmenu[hidden]{display:none}
+.langmenu button{display:flex;align-items:center;gap:9px;width:100%;background:transparent;border:0;border-radius:8px;padding:9px 10px;font-size:15px;color:#14532d;cursor:pointer;text-align:left;white-space:nowrap}
+.langmenu button:hover{background:#eef6f0}
+.langmenu button.on{font-weight:800;background:#e3f2e7}
+.langmenu .flag{font-size:18px;line-height:1}
+.langmenu .langcheck{margin-left:auto;font-weight:800}
+@media(prefers-color-scheme:dark){.langmenu{background:#1f2937;border-color:#374151}.langmenu button{color:#86efac}.langmenu button:hover{background:#273449}.langmenu button.on{background:#14532d;color:#fff}}
+@media(max-width:720px){
+  .headcontrols{flex-basis:100%;margin:8px 0 0;gap:6px;flex-wrap:nowrap}
+  .langdrop{flex:none}
+  #langtoggle{padding:4px 8px;min-height:30px;font-size:12px;gap:4px}
+  header .installrow{gap:6px;margin:0;flex:1;min-width:0}
+  #pwabtn,#apkbtn{flex:1;min-width:0;justify-content:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:5px 7px;font-size:12px}
+}
+@media(max-width:400px){
+  #langtoggle{font-size:11.5px;padding:4px 7px}
+  #pwabtn,#apkbtn{font-size:11.5px;padding:5px 5px}
+}
