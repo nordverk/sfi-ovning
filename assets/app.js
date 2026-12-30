@@ -812,7 +812,7 @@ function bindPlayer(){
 }
 function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice(m.index).trim();let i=String(t).indexOf('：');if(i<0)i=String(t).indexOf(': ');return i>=0?String(t).slice(i+1).trim():t}
 
-/* Anonymous sound report (Xi 2026-12-30): tap 标记杂音 -> confirm
+/* Anonymous sound report (Xi 2026-12-30): tap 上报音频问题 -> confirm
    dialog (episode/language/level/timepoint + optional note) -> POST
    anonymously to the shared report Worker (same backend as Tolkprov).
    Shared protocol (same as Tolkprov): REPORT_ENDPOINT is the full
@@ -849,8 +849,8 @@ function syncHiss(){
   const e=hissCur();
   mark.disabled=hissBusy;mark.style.opacity=hissBusy?'.55':'';
   if(hissBusy){mark.textContent=L3('处理中…','Working…','Arbetar…','جارٍ المعالجة…');return}
-  if(!e){mark.textContent=L3('⚠ 标记杂音','⚠ Mark hiss','⚠ Markera brus','⚠ وضع علامة على الضوضاء');
-    mark.title=L3('听到杂音时点一下，确认后匿名发送报告','Tap when you hear hiss, then confirm to send an anonymous report','Tryck när du hör brus och bekräfta för att skicka en anonym rapport','انقر عند سماع ضوضاء ثم أكّد لإرسال تقرير مجهول');return}
+  if(!e){mark.textContent=L3('⚠ 上报音频问题','⚠ Report audio problem','⚠ Rapportera ljudproblem','⚠ الإبلاغ عن مشكلة في الصوت');
+    mark.title=L3('听到音频问题时点一下，确认后匿名发送报告','Tap when you hear an audio problem, then confirm to send an anonymous report','Tryck när du hör ett ljudproblem och bekräfta för att skicka en anonym rapport','انقر عند سماع مشكلة في الصوت ثم أكّد لإرسال تقرير مجهول');return}
   if(e.status==='sent'){mark.textContent=L3('已发送 ✓ 点击撤回','Sent ✓ tap to withdraw','Skickad ✓ tryck för att återkalla','تم الإرسال ✓ انقر للسحب');
     mark.title=L3('报告已匿名发送；点击撤回','Report sent anonymously; tap to withdraw','Rapporten är skickad anonymt; tryck för att återkalla','تم إرسال التقرير مجهولًا؛ انقر للسحب');return}
   mark.textContent=e.status==='failed'
@@ -931,7 +931,7 @@ function openHissDialog(){
   const parts=[epTitle(cur),LANG,level||category,fmt(t)].filter(Boolean);
   $('#hisssummary').textContent=parts.join(' · ');
   const note=$('#hissnote');note.value='';
-  note.placeholder=L3('可选备注（如：杂音很明显）','Optional note (e.g. loud hiss)','Valfri anteckning (t.ex. tydligt brus)','ملاحظة اختيارية (مثلًا: ضوضاء واضحة)');
+  note.placeholder=L3('可选备注（如：音频问题很明显）','Optional note (e.g. clear audio problem)','Valfri anteckning (t.ex. tydligt ljudproblem)','ملاحظة اختيارية (مثلًا: مشكلة صوت واضحة)');
   note.setAttribute('aria-label',note.placeholder);
   const cancel=$('#hisscancel'),confirmBtn=$('#hissconfirm');
   cancel.textContent=L3('取消','Cancel','Avbryt','إلغاء');
