@@ -376,3 +376,21 @@ header .leveltoggle b{font-size:17px}
 header .levelchange{flex:none;font-weight:700;background:#fff;color:#14532d;border-radius:999px;padding:6px 12px;font-size:14px;white-space:nowrap}
 header .leveltoggle+.levelrow{margin-top:8px}
 @media(max-width:480px){header .leveltoggle{font-size:15px;padding:10px 12px}header .leveltoggle b{font-size:16px}header .levelchange{font-size:13px;padding:6px 10px}}
+
+/* Tight desktop header + install button inline top row (Xi 2026-12-30):
+   desktop shows a single install button (APK is Android-only) on the
+   same row as title/language; mobile layout unchanged. */
+@media(min-width:721px){
+  header{padding:10px 16px 12px}
+  header>*{max-width:860px;margin-inline:auto}
+  .headrow{align-items:center}
+  header h1{font-size:19px}
+  header p{margin-top:2px}
+  header .installrow{margin:0 0 0 10px;flex:none;flex-wrap:nowrap}
+  #levelbar{margin-top:8px}
+  header .leveltoggle{padding:8px 14px;min-height:44px}
+}
+@media(max-width:720px){
+  .headrow{flex-wrap:wrap}
+  header .installrow{flex-basis:100%;margin-top:8px}
+}
