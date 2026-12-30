@@ -495,3 +495,17 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-b
 .hissstatus{font-size:12.5px;text-align:center;margin-top:6px;color:#92400e}
 .hissstatus:empty{margin-top:0}
 @media(prefers-color-scheme:dark){.controls.hissrow2 input{border-color:#374151}.hissstatus{color:#fbbf24}}
+
+/* Sound-report confirm dialog (Xi 2026-12-30) */
+.controls.hissrow{grid-template-columns:1fr;margin-top:8px}
+.controls.hissrow button{height:40px;font-size:14px}
+.hissmodal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:60;padding:16px}
+.hissmodal[hidden]{display:none}
+.hissbox{background:#fff;color:#111;border-radius:14px;padding:18px;max-width:420px;width:100%;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.hissbox h3{margin:0 0 8px;font-size:17px}
+.hissbox p{margin:0 0 12px;font-size:14px;word-break:break-word}
+.hissbox input{width:100%;box-sizing:border-box;height:40px;border:1px solid #d1d5db;border-radius:10px;padding:0 10px;font-size:14px;background:transparent;color:inherit}
+.hissbtns{display:flex;gap:10px;margin-top:14px}
+.hissbtns button{flex:1;height:42px;border-radius:10px;font-size:15px}
+#hissconfirm{font-weight:700}
+@media(prefers-color-scheme:dark){.hissbox{background:#1f2937;color:#f9fafb}.hissbox input{border-color:#374151}}
