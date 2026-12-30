@@ -368,3 +368,11 @@ header .levelrow button.on{background:#fff;border-color:#fff;color:#14532d;box-s
 .rwnextrow .rwnextdirect{background:#fff}
 @media(prefers-color-scheme:dark){.rwnextrow .rwnextdirect{background:#1f2937;color:#e5e7eb}}
 .speaksub{max-width:640px}
+
+/* Collapsed level bar (Xi 2026-12-30): one bar showing current level
+   + 更改级别, expands to the three level buttons */
+header .leveltoggle{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.8);color:#fff;border-radius:12px;padding:11px 14px;min-height:48px;font-size:16px;cursor:pointer;text-align:left}
+header .leveltoggle b{font-size:17px}
+header .levelchange{flex:none;font-weight:700;background:#fff;color:#14532d;border-radius:999px;padding:6px 12px;font-size:14px;white-space:nowrap}
+header .leveltoggle+.levelrow{margin-top:8px}
+@media(max-width:480px){header .leveltoggle{font-size:15px;padding:10px 12px}header .leveltoggle b{font-size:16px}header .levelchange{font-size:13px;padding:6px 10px}}
