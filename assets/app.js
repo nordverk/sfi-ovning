@@ -7,6 +7,12 @@ const T=(zh,en,third)=>LANG==='en'?en:(LANG==='sv'&&CFG.kind==='sfi'&&third&&!/[
 const L3=(zh,en,sv,ar)=>CFG.kind==='sfi'?U(zh,en,sv):T(zh,en,ar);
 let EPS=[],SYN=[],domain=CFG.defaultDomain||'all',group='all',query='',filter='all',cross=false,deptTag='';
 let cur=null,tl=[],audio=new Audio();audio.preload='metadata';
+/* Dictation (diktamen) uses ONE shared Audio element: previously each
+   sentence render created a new Audio(), so prev/next/select left the
+   old sentence playing and the new one overlapped it (Xi 2026-12-30).
+   stopDikt() runs on every render() (any navigation) and before play. */
+let diktAudio=null;
+function stopDikt(){if(!diktAudio)return;try{diktAudio.pause()}catch(e){}diktAudio.onerror=null;try{diktAudio.removeAttribute('src');diktAudio.load()}catch(e){}}
 let playerOpen=false,playerObserver=null,playerInView=true;
 let view='home',expandedGroup=null,shownByGroup={};const PAGE=20;
 let waitFactor=1,autoSkip=false,sentenceMode=false,subMode=2;
@@ -515,6 +521,8 @@ function syncContinue(){
   };
 }
 function render(){
+  stopDikt();
+  document.querySelectorAll('#list audio').forEach(a=>{try{a.pause()}catch(e){}});
   syncContinue();
   if(rwView!=='reading'&&examTimer){clearInterval(examTimer);examTimer=null}
   detachPlayer();
@@ -1440,8 +1448,10 @@ function renderDictInput(list,x){
   list.querySelector('#diktselect').onchange=e=>go(items.find(y=>y.id===e.target.value));
   list.querySelector('#diktprev').onclick=()=>go(items[(idx-1+items.length)%items.length]);
   list.querySelector('#diktnext').onclick=()=>go(items[(idx+1)%items.length]);
-  const au=new Audio();au.preload='auto';bindRWNext(list,'dict',x,()=>{try{au.pause()}catch(e){}});
+  if(!diktAudio){diktAudio=new Audio();diktAudio.preload='auto'}
+  const au=diktAudio;bindRWNext(list,'dict',x,stopDikt);
   const playDikt=rate=>{
+    try{au.pause();audio.pause()}catch(e){}
     const local=(CFG.dikt||'dictation/')+x.id+'.mp3';
     au.onerror=()=>{if(au.src.includes('r2.dev')){au.src=local;au.playbackRate=rate;au.play().catch(()=>{list.querySelector('#diktfb').textContent=U('音频播放失败，请检查网络。','Audio playback failed. Please check your connection.','Ljudet kunde inte spelas. Kontrollera uppkopplingen.')})}};
     au.src='https://pub-467c0daeed65426a8adfed85daf656e9.r2.dev/audio/dictation/'+x.id+'.mp3';
