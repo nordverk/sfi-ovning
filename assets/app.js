@@ -791,7 +791,8 @@ function bindPlayer(){
   $('#next').onclick=nextSentence;
   $('#skip').onclick=skipWait;
   $('#nextep').onclick=()=>{const nxt=nextEpisode();if(nxt)openEp(nxt)};
-  const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;const roBtn=$('#replayorig');if(roBtn)roBtn.onclick=()=>{const x=tl[curTurnIdx()];if(x){cancelAutoNext();audio.currentTime=x.start;audio.play().catch(()=>{})}};
+  const replayBtn=$('#replay');if(replayBtn)replayBtn.onclick=replayAnswer;
+  bindHiss();const roBtn=$('#replayorig');if(roBtn)roBtn.onclick=()=>{const x=tl[curTurnIdx()];if(x){cancelAutoNext();audio.currentTime=x.start;audio.play().catch(()=>{})}};
   document.querySelectorAll('input[name="autonext"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;autoNextMode=['next','todo'].includes(e.target.value)?e.target.value:'off';store.set('autonextmode',autoNextMode);store.set('autonext',autoNextMode!=='off');if(autoNextMode==='off')cancelAutoNext()});
   const amEl=$('#automark');if(amEl)amEl.onchange=e=>{autoMark=e.target.checked;store.set('automark',autoMark)};
   document.querySelectorAll('input[name="bgmode"]').forEach(r=>r.onchange=e=>{if(!e.target.checked)return;bgMode=e.target.value==='autostop'?'autostop':'background';bgAutoPaused=false;store.set('bgmode',bgMode);syncMediaSession()});
@@ -810,6 +811,85 @@ function bindPlayer(){
   audio.onended=onEpisodeEnded;
 }
 function shortTitle(t){const m=String(t).match(/\d/);if(m)return String(t).slice(m.index).trim();let i=String(t).indexOf('：');if(i<0)i=String(t).indexOf(': ');return i>=0?String(t).slice(i+1).trim():t}
+/* Hiss marking (Xi 2026-12-30): q5 re-encode left audible hiss on some
+   episodes. One tap records episode + timestamp into a local queue;
+   copy the queue and send it for per-episode q3 re-encode. Queue is
+   language-independent (each entry carries its lang) so marks made in
+   zh/en/ar accumulate in one list. Only tolk index has the buttons;
+   shared copies without them no-op via null guards. */
+const hissKey=()=>CFG.kind==='sfi'?'sfi:hissqueue':'tolk:hissqueue';
+const hissQueue=()=>{try{const q=JSON.parse(localStorage.getItem(hissKey())||'[]');return Array.isArray(q)?q:[]}catch(e){return[]}};
+const hissSave=q=>{try{localStorage.setItem(hissKey(),JSON.stringify(q))}catch(e){}syncHiss()};
+let hissUndoAt=null,hissFlashTimer=null;
+function renderHissList(){
+  const box=$('#hissqueuebox');if(!box)return;
+  const q=hissQueue();
+  box.textContent='';
+  if(!q.length){box.hidden=true;return}
+  q.forEach((x,i)=>{
+    const row=document.createElement('div');row.className='hissitem';
+    const label=document.createElement('span');label.className='hisstext';
+    label.textContent='['+x.lang+'] '+x.title+' @ '+fmt(x.time);
+    const del=document.createElement('button');del.type='button';del.className='hissdel';del.textContent='✕';
+    del.title=L3('取消这条标记','Remove this mark','Ta bort markeringen','إزالة هذه العلامة');
+    del.setAttribute('aria-label',del.title+': '+x.title+' @ '+fmt(x.time));
+    del.onclick=()=>{const q2=hissQueue();q2.splice(i,1);hissSave(q2)};
+    row.appendChild(label);row.appendChild(del);box.appendChild(row);
+  });
+}
+function syncHiss(){
+  const mark=$('#hissmark'),copy=$('#hisscopy'),clear=$('#hissclear'),list=$('#hisslist');if(!mark)return;
+  const n=hissQueue().length;
+  if(!mark.dataset.flash)mark.textContent=L3('⚠ 标记杂音','⚠ Mark hiss','⚠ Markera brus','⚠ وضع علامة على الضوضاء');
+  mark.title=L3('听到杂音时点一下，记下本集和时间点','Tap when you hear hiss to record this episode and time','Tryck när du hör brus för att spara avsnitt och tid','انقر عند سماع ضوضاء لتسجيل الحلقة والوقت');
+  if(list){const box=$('#hissqueuebox');list.textContent=L3('队列','Queue','Kö','القائمة')+(n?' ('+n+')':'');list.disabled=!n;list.style.opacity=n?'':'.45';list.setAttribute('aria-expanded',String(!!box&&!box.hidden))}
+  if(copy){copy.textContent=L3('复制待修队列','Copy repair queue','Kopiera kön','نسخ قائمة الإصلاح')+(n?' ('+n+')':'');copy.disabled=!n;copy.style.opacity=n?'':'.45'}
+  if(clear){clear.textContent=L3('清空','Clear','Rensa','مسح');clear.disabled=!n;clear.style.opacity=n?'':'.45'}
+  renderHissList();
+}
+function markHiss(){
+  const mark=$('#hissmark');
+  /* Just-marked flash doubles as undo: tapping again within the flash
+     window removes that single entry instead of marking anew. */
+  if(hissUndoAt){
+    const q=hissQueue().filter(x=>x.at!==hissUndoAt);
+    hissUndoAt=null;if(hissFlashTimer)clearTimeout(hissFlashTimer);
+    if(mark)delete mark.dataset.flash;
+    hissSave(q);return;
+  }
+  if(!cur)return;
+  const t=Math.max(0,audio.currentTime||0),q=hissQueue();
+  const dup=q.find(x=>x.id===cur.id&&x.lang===LANG&&Math.abs((x.time||0)-t)<10);
+  let entry=dup;
+  if(!dup){entry={id:cur.id,title:epTitle(cur),lang:LANG,time:Math.round(t*10)/10,at:new Date().toISOString(),audio:cur.audio||''};q.push(entry);hissSave(q)}
+  hissUndoAt=entry.at;
+  if(mark){mark.dataset.flash='1';
+    mark.textContent=(dup?L3('已标记过 ','Already marked ','Redan markerad ','تم وضع علامة '):L3('已标记 ✓ ','Marked ✓ ','Markerad ✓ ','تم ✓ '))+fmt(t)+L3(' · 点此取消',' · tap to undo',' · tryck för att ångra',' · انقر للتراجع');
+    if(hissFlashTimer)clearTimeout(hissFlashTimer);
+    hissFlashTimer=setTimeout(()=>{hissUndoAt=null;delete mark.dataset.flash;syncHiss()},5000)}
+}
+async function copyHissQueue(){
+  const q=hissQueue();if(!q.length)return;
+  const lines=[CFG.kind==='sfi'?L3('瑞典语练习杂音待修队列（请逐集 q3 重新编码）','Swedish practice hiss repair queue (re-encode each at q3)','Bruskö för Svenska övning (koda om varje avsnitt med q3)',''):T('口译练习杂音待修队列（请逐集 q3 重新编码）','Interpreting practice hiss repair queue (re-encode each at q3)','قائمة إصلاح ضوضاء تدريب الترجمة (إعادة ترميز q3)')];
+  q.forEach((x,i)=>{lines.push((i+1)+'. ['+x.lang+'] '+x.title+' ('+x.id+') @ '+fmt(x.time))});
+  const text=lines.join('\n');
+  let ok=false;
+  try{await navigator.clipboard.writeText(text);ok=true}catch(e){
+    try{const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();ok=document.execCommand('copy');ta.remove()}catch(e2){}}
+  const copy=$('#hisscopy');
+  if(copy){const old=copy.textContent;copy.textContent=ok?L3('已复制 ✓','Copied ✓','Kopierad ✓','تم النسخ ✓'):L3('复制失败','Copy failed','Kopiering misslyckades','فشل النسخ');
+    setTimeout(syncHiss,1600)}
+  if(!ok)prompt(L3('复制下面的待修队列：','Copy the repair queue below:','Kopiera kön nedan:','انسخ القائمة أدناه:'),text);
+}
+function bindHiss(){
+  const mark=$('#hissmark');if(!mark||mark.dataset.bound)return;mark.dataset.bound='1';
+  mark.onclick=markHiss;
+  const list=$('#hisslist');if(list)list.onclick=()=>{const box=$('#hissqueuebox');if(box){box.hidden=!box.hidden;syncHiss()}};
+  const copy=$('#hisscopy');if(copy)copy.onclick=copyHissQueue;
+  const clear=$('#hissclear');if(clear)clear.onclick=()=>{
+    if(confirm(L3('清空杂音待修队列？','Clear the hiss repair queue?','Rensa bruskön?','مسح قائمة الإصلاح؟')))hissSave([])};
+  syncHiss();
+}
 function syncDone(){$('#done').textContent=cur&&practiced.has(cur.id)?T('已完成 ✓','Done ✓ (tap to undo)','تم الإنجاز ✓'):T('标记完成','Mark done','وضع علامة إنجاز')}
 let _wl=null;async function wlOn(){try{if('wakeLock' in navigator&&!_wl){_wl=await navigator.wakeLock.request('screen');_wl.addEventListener('release',()=>{_wl=null})}}catch(e){}}
 function wlOff(){try{if(_wl)_wl.release()}catch(e){}_wl=null}

@@ -451,3 +451,15 @@ header .installrow{margin:0;flex-wrap:nowrap}
 main{padding-bottom:16px}
 body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-bottom))}
+
+/* Hiss marking row (2026-12-30, both apps) */
+.controls.hissrow{grid-template-columns:1.25fr .75fr 1.3fr .6fr}
+.controls.hissrow button{height:38px;font-size:13px}
+#hissmark{border-color:#d97706;color:#92400e}
+@media(prefers-color-scheme:dark){#hissmark{color:#fbbf24;border-color:#92400e}}
+#hissqueuebox{margin:6px 0 2px;border:1px solid #d1d5db;border-radius:10px;padding:4px 8px}
+.hissitem{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #e5e7eb;font-size:13px}
+.hissitem:last-child{border-bottom:none}
+.hisstext{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+.hissdel{flex:none;width:32px;height:32px;border-radius:8px;font-size:14px}
+@media(prefers-color-scheme:dark){#hissqueuebox{border-color:#374151}.hissitem{border-bottom-color:#374151}}
