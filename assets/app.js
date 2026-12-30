@@ -1058,9 +1058,11 @@ const rwDoneIn=(view,items)=>items.filter(x=>rwIsDone(view,x)).length;
    moves on; 「直接下一题」 moves on WITHOUT the tick — it stores an
    explicit not-done, so even an auto-tick from grading / a finished
    writing draft is undone for an item the user wants to practise
-   again later. "Next" follows the list's visual order (grouped by
-   genre/kind as rendered); on the last item both buttons return to
-   the list instead. */
+   again later. "Next" is always the next UNFINISHED item (Xi
+   2026-12-30): done items are skipped, following the list's visual
+   order (grouped by genre/kind as rendered) and wrapping to the
+   start; only when no other unfinished item remains do both
+   buttons return to the list instead. */
 function rwOrderedItems(view){
   const items=rwItems();
   if(view==='writing')
@@ -1069,9 +1071,17 @@ function rwOrderedItems(view){
     return [...new Set(items.map(x=>x.genre_sv))].flatMap(g=>items.filter(x=>x.genre_sv===g));
   return items;
 }
-function rwNextHTML(view,x){
+function rwNextTarget(view,x){
   const items=rwOrderedItems(view),idx=items.findIndex(y=>y.id===x.id);
-  const last=idx<0||idx>=items.length-1;
+  if(idx<0)return null;
+  for(let k=1;k<items.length;k++){
+    const y=items[(idx+k)%items.length];
+    if(!rwIsDone(view,y))return y;
+  }
+  return null;
+}
+function rwNextHTML(view,x){
+  const last=!rwNextTarget(view,x);
   const mark=last?U('标记完成，返回列表','Mark done, back to list','Markera klar, tillbaka till listan')
                  :U('标记完成，下一题','Mark done, next','Markera klar, nästa');
   const direct=last?U('直接返回列表','Back to list without marking','Tillbaka utan att markera')
@@ -1084,8 +1094,7 @@ function bindRWNext(list,view,x,cleanup){
     store.set('rwdone:'+x.id,b.dataset.rwnext==='mark');
     if(cleanup)cleanup();
     list.querySelectorAll('audio').forEach(a=>{try{a.pause()}catch(e){}});
-    const items=rwOrderedItems(view),idx=items.findIndex(y=>y.id===x.id);
-    const next=idx>=0?items[idx+1]:null;
+    const next=rwNextTarget(view,x);
     if(next){rwItem=next;recordRWContinue(view,next);render();scrollRWTop()}
     else{rwItem=null;render();window.scrollTo({top:0})}
   });
