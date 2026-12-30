@@ -14,6 +14,12 @@ let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
 waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
+/* ?level=c|d|sva deep link (Xi 2026-12-30): opening the URL selects
+   that level and remembers it; full names sfi-c/sfi-d/sva-g2 also
+   accepted, invalid values ignored. Changing level in the UI updates
+   the URL param (replaceState, keeps ?lang) so links are shareable. */
+const syncLevelURL=()=>{if(CFG.kind!=='sfi')return;try{const u=new URL(location.href);u.searchParams.set('level',sfiLevel==='sfi-c'?'c':sfiLevel==='sva-g2'?'sva':'d');history.replaceState(null,'',u)}catch(e){}};
+if(CFG.kind==='sfi'){const lp=(new URLSearchParams(location.search).get('level')||'').toLowerCase();const lm={c:'sfi-c','sfi-c':'sfi-c',d:'sfi-d','sfi-d':'sfi-d',sva:'sva-g2','sva-g2':'sva-g2',g2:'sva-g2','sva-grund-2':'sva-g2'};if(lm[lp]){sfiLevel=lm[lp];store.set('level',sfiLevel);syncLevelURL()}}
 let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';let bgAutoPaused=false;
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
 let RW=null,rwView=null,rwItem=null,skill='tingli',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':sfiLevel==='sva-g2'?'G2':'D';const levelName=()=>sfiLevel==='sva-g2'?'SVA grund delkurs 2':'SFI '+levelLetter();const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning'};
@@ -311,7 +317,7 @@ function renderHome(){
     h+=`<p class="homehint">${T('选一个类别开始。通用集也会置顶出现在每个类别里。也可以直接在上方搜索部门或标签。','Choose a category to start. General episodes are also pinned at the top of each category. Or search above.')}</p>`;
   }
   home.innerHTML=h;home.style.display='block';
-  home.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.level;store.set('level',sfiLevel);render()});
+  home.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.level;store.set('level',sfiLevel);syncLevelURL();render()});
   home.querySelectorAll('[data-domain]').forEach(b=>b.onclick=()=>{domain=b.dataset.domain;group='all';deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
   home.querySelectorAll('[data-rwgo]').forEach(b=>b.onclick=()=>{skill='tingli';rwView=b.dataset.rwgo;rwItem=null;view='rw';syncSkillBar();render();window.scrollTo({top:0})});
   home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{skill='kouyu';syncSkillBar();domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
@@ -981,7 +987,7 @@ function syncSkillBar(){
   document.querySelectorAll('[data-leveltoggle]').forEach(b=>b.onclick=()=>{
     window.__levelOpen=!(window.__levelOpen===true||store.get('level',null)==null);syncSkillBar()});
   document.querySelectorAll('[data-skilllevel]').forEach(b=>b.onclick=()=>{
-    sfiLevel=b.dataset.skilllevel;store.set('level',sfiLevel);window.__levelOpen=false;
+    sfiLevel=b.dataset.skilllevel;store.set('level',sfiLevel);syncLevelURL();window.__levelOpen=false;
     if(rwItem&&rwItem.sfi_level!==levelLetter())rwItem=null;
     if(['sfi-c','sfi-d','sva-g2'].includes(domain))domain=sfiLevel;
     syncSkillBar();buildToolbar();render()});
@@ -1043,7 +1049,7 @@ function renderVocab(){
 
 /* SFI reading/writing/dictation-input, filtered by selected level (C/D) */
 function rwLevelSeg(){return ''}
-function bindRWLevel(root){root.querySelectorAll('[data-rwlevel]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.rwlevel;store.set('level',sfiLevel);rwItem=null;render()})}
+function bindRWLevel(root){root.querySelectorAll('[data-rwlevel]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.rwlevel;store.set('level',sfiLevel);syncLevelURL();rwItem=null;render()})}
 /* Opening a reading/writing/dictation item must land at the top of that
    item's content, not wherever the list was scrolled to (Xi 2026-12-25).
    Double rAF: wait for the new item to lay out (and for any focus/scroll
