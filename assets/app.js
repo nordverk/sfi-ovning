@@ -65,8 +65,7 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   });
   if(CFG.kind==='sfi'&&CFG.rw){try{RW=await(await fetch(CFG.rw,{cache:'no-cache'})).json()}catch(e){RW=null}}
   buildToolbar();syncSkillBar();renderAll();
-  const last=store.get('last',null);
-  if(last&&EPS.some(e=>e.id===last)){const le=EPS.find(e=>e.id===last);$('#continue').style.display='block';$('#continue').innerHTML=T('▶ 继续练习','▶ Continue')+'<span>'+esc(epTitle(le))+'</span>';$('#continue').onclick=()=>{view='list';domain=le.domain;group='all';expandedGroup=null;buildToolbar();openEp(le,true)}}
+  syncContinue();
   $('#search').addEventListener('focus',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display='none'});$('#search').addEventListener('blur',()=>{const b=document.getElementById('vocabbtn');if(b)b.style.display=''});/*searchFocus*/$('#search').addEventListener('input',e=>{query=norm(e.target.value);$('#clear').style.display=query?'':'none';if(query){view='list';skill='kouyu';rwView=null;rwItem=null;syncSkillBar();expandedGroup=null;shownByGroup={}}render()});
   $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query&&!document.getElementById('vocabpop'))$('#clear').click()});
@@ -391,7 +390,22 @@ function dataUrl(ep){
     return (m[1]==='data-en'?'data-en/':'data/tolk/')+m[2];
   return u;
 }
+/* Continue bar resumes the last speaking episode, so on svenska-ovning
+   it shows only in the speaking （口语） tab — not above listening,
+   reading, writing or vocab (Xi 2026-12-30). Tolk has no skill tabs
+   and always shows it. Called from init and every render(), which
+   every skill-tab switch goes through. */
+function syncContinue(){
+  const b=$('#continue');if(!b)return;
+  const last=store.get('last',null);
+  const le=last?EPS.find(e=>e.id===last):null;
+  b.style.display=(le&&(CFG.kind!=='sfi'||skill==='kouyu'))?'block':'none';
+  if(!le)return;
+  b.innerHTML=L3('▶ 继续练习','▶ Continue','▶ Fortsätt','▶ متابعة')+'<span>'+esc(epTitle(le))+'</span>';
+  b.onclick=()=>{skill='kouyu';view='list';domain=le.domain;group='all';expandedGroup=null;syncSkillBar();buildToolbar();openEp(le,true)};
+}
 function render(){
+  syncContinue();
   if(rwView!=='reading'&&examTimer){clearInterval(examTimer);examTimer=null}
   detachPlayer();
   if(skill==='vocab'){renderVocab();return}
