@@ -70,7 +70,21 @@ async function init(){applyStatic();bindPlayer();syncToggles();
   $('#clear').onclick=()=>{$('#search').value='';query='';deptTag='';$('#clear').style.display='none';view='home';render();$('#search').focus()};
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&query&&!document.getElementById('vocabpop'))$('#clear').click()});
   $('#filter').onchange=e=>{filter=e.target.value;if(filter!=='all')view='list';render()};
-  const bb=$('#backbtn');if(bb)bb.onclick=()=>{if(rwItem){rwItem=null;render();window.scrollTo({top:0});return}skill=(rwView==='hora'||rwView==='dict')?'tingli':'kouyu';rwView=null;syncSkillBar();view='home';query='';deptTag='';$('#search').value='';$('#clear').style.display='none';render();window.scrollTo({top:0})};
+  const bb=$('#backbtn');if(bb)bb.onclick=()=>{
+    /* Back stays inside the current skill (Xi 2026-12-30): an open
+       reading/writing/hora/dict item returns to its own list; the
+       hora/dict list returns to the 听力 home cards; a speaking/
+       listening episode list returns to that skill's home. Reading/
+       writing/vocab lists are top-level (skill tabs above), so their
+       back button is hidden there — it must never land on 口语. */
+    if(rwItem){skill=(rwView==='hora'||rwView==='dict')?'tingli':rwView;rwItem=null;syncSkillBar();render();window.scrollTo({top:0});return}
+    if(CFG.kind==='sfi'&&rwView){
+      if(rwView==='hora'||rwView==='dict'){skill='tingli';rwView=null;view='home';syncSkillBar();render();window.scrollTo({top:0})}
+      else{skill=rwView;syncSkillBar();render();window.scrollTo({top:0})}
+      return}
+    if(CFG.kind==='sfi'&&skill==='vocab'){render();window.scrollTo({top:0});return}
+    if(CFG.kind==='sfi'&&skill!=='tingli')skill='kouyu';
+    rwView=null;syncSkillBar();view='home';query='';deptTag='';$('#search').value='';$('#clear').style.display='none';render();window.scrollTo({top:0})};
   $('#cross').onclick=()=>{cross=!cross;store.set('cross',cross);syncCross();render()};
   $('#deptbtn').onclick=()=>{const p=$('#deptpanel');p.style.display=p.style.display==='none'?'block':'none'};
   $('#topbtn').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
@@ -448,6 +462,24 @@ function syncContinue(){
   const lastEp=EPS.find(e=>e.id===store.get('last',null));
   if(lastEp&&lastEp.group!=='听写'&&CONT_LEVELS.includes(lastEp.domain)&&!m['kouyu:'+lastEp.domain]){
     m['kouyu:'+lastEp.domain]={kind:'ep',id:lastEp.id};store.set('cont',m);
+  }
+  /* Seed reading/writing/hora/dict slots from progress made before
+     per-skill continue existed (speaking already migrates 'last'
+     above): a writing draft/checklist/rubric or a graded best score
+     proves that item was opened, so Continue can resume it instead
+     of the bar being missing in 阅读/写作 (Xi 2026-12-30). */
+  if(RW&&!m[skill+':'+sfiLevel]&&['reading','writing','tingli'].includes(skill)){
+    const views=skill==='tingli'?['hora','dict']:[skill];
+    let seeded=null;
+    for(const v of views){
+      const items=rwCollection(v).filter(x=>x.sfi_level===levelLetter());
+      const progressed=items.filter(x=>store.get('rwbest:'+x.id,null)!=null
+        ||(v==='writing'&&((store.get('rwdraft:'+x.id,'')||'').trim()
+          ||(store.get('rwcheck:'+x.id,[])||[]).some(Boolean)
+          ||Object.keys(store.get('rwrubric:'+x.id,{})||{}).length)));
+      if(progressed.length)seeded={kind:'rw',view:v,id:progressed[progressed.length-1].id};
+    }
+    if(seeded){m[skill+':'+sfiLevel]=seeded;store.set('cont',m)}
   }
   const rec=m[skill+':'+sfiLevel];
   if(!rec){hide();return}
@@ -934,7 +966,7 @@ function syncSkillBar(){
 function renderVocab(){
   ensureVocabDict(()=>{if(skill==='vocab')render()});
   const home=$('#home');if(home)home.style.display='none';
-  $('#backbtn').style.display='';$('#backbtn').textContent='← 返回分类';
+  $('#backbtn').style.display='none';
   const v=vocabAll(),due=vocabDue(v);
   $('#count').textContent=`生词本 · 共 ${v.length} 个 · 待复习 ${due.length} 个（间隔 1/3/7/14/30/60 天）`;
   const list=$('#list');
@@ -998,7 +1030,9 @@ function rwItems(){if(!RW)return[];const L=levelLetter();
     :RW.dictation_samples.filter(x=>x.sfi_level===L)}
 function renderRW(){
   const home=$('#home');if(home)home.style.display='none';
-  $('#backbtn').style.display='';$('#backbtn').textContent=rwItem?'← 返回列表':'← 返回分类';
+  const bb2=$('#backbtn');
+  bb2.style.display=(rwItem||rwView==='hora'||rwView==='dict')?'':'none';
+  bb2.textContent=rwItem?'← 返回列表':'← 返回分类';
   const names={reading:'阅读',writing:'写作',dict:'听写输入',hora:'听力理解 Höra'};
   const items=rwItems(),L=levelLetter();
   const diktN=0;
