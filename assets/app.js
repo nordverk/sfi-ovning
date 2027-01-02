@@ -19,21 +19,21 @@ let waitFactor=1,autoSkip=false,sentenceMode=false,subMode=2;
 let sentencePausedAt=-1,extendTimer=null,extendUntil=0,rafId=null,lastTickTurn=-1,skipArmedFor=-1;
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(CFG.key+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(CFG.key+k,JSON.stringify(v))}catch(e){}}};
 let practiced=new Set(store.get('practiced',[]));
-waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');
+waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode=store.get('sentence',false);subMode=store.get('sub',2);cross=store.get('cross',false);let sfiLevel=store.get('level','sfi-d');if(sfiLevel==='sfi-a'||sfiLevel==='sfi-b')sfiLevel='sfi-c';
 /* ?level=c|d|sva deep link (Xi 2026-12-30): opening the URL selects
    that level and remembers it; full names sfi-c/sfi-d/sva-g2 also
    accepted, invalid values ignored. Changing level in the UI updates
    the URL param (replaceState, keeps ?lang) so links are shareable. */
-const LEVEL_URL={'sfi-c':'c','sfi-d':'d','sva-g2':'sva','sva-g3':'sva3','sva-g4':'sva4','sva-1':'sva1','sva-2':'sva2'};
+const LEVEL_URL={'sfi-a':'a','sfi-b':'b','sfi-c':'c','sfi-d':'d','sva-g1':'sva-g1','sva-g2':'sva','sva-g3':'sva3','sva-g4':'sva4','sva-1':'sva1','sva-2':'sva2','sva-3':'sva-niva3'};
 const syncLevelURL=()=>{if(CFG.kind!=='sfi')return;try{const u=new URL(location.href);u.searchParams.set('level',LEVEL_URL[sfiLevel]||'d');history.replaceState(null,'',u)}catch(e){}};
-if(CFG.kind==='sfi'){const lp=(new URLSearchParams(location.search).get('level')||'').toLowerCase();const lm={c:'sfi-c','sfi-c':'sfi-c',d:'sfi-d','sfi-d':'sfi-d',sva:'sva-g2','sva-g2':'sva-g2',g2:'sva-g2','sva-grund-2':'sva-g2',sva3:'sva-g3','sva-g3':'sva-g3',g3:'sva-g3','sva-grund-3':'sva-g3',sva4:'sva-g4','sva-g4':'sva-g4',g4:'sva-g4','sva-grund-4':'sva-g4',sva1:'sva-1','sva-1':'sva-1',sva2:'sva-2','sva-2':'sva-2'};if(lm[lp]){sfiLevel=lm[lp];store.set('level',sfiLevel);syncLevelURL()}}
+if(CFG.kind==='sfi'){const lp=(new URLSearchParams(location.search).get('level')||'').toLowerCase();const lm={a:'sfi-a','sfi-a':'sfi-a',b:'sfi-b','sfi-b':'sfi-b',c:'sfi-c','sfi-c':'sfi-c',d:'sfi-d','sfi-d':'sfi-d',g1:'sva-g1','sva-g1':'sva-g1','sva-grund-1':'sva-g1',sva:'sva-g2','sva-g2':'sva-g2',g2:'sva-g2','sva-grund-2':'sva-g2',sva3:'sva-g3','sva-g3':'sva-g3',g3:'sva-g3','sva-grund-3':'sva-g3',sva4:'sva-g4','sva-g4':'sva-g4',g4:'sva-g4','sva-grund-4':'sva-g4',sva1:'sva-1','sva-1':'sva-1',sva2:'sva-2','sva-2':'sva-2','sva-niva3':'sva-3','sva-3':'sva-3',niva3:'sva-3'};if(lm[lp]&&lm[lp]!=='sfi-a'&&lm[lp]!=='sfi-b'){sfiLevel=lm[lp];store.set('level',sfiLevel);syncLevelURL()}}
 let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';let bgAutoPaused=false;
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
-let RW=null,rwView=null,rwItem=null,skill='tingli',dictSnap=null,examTimer=null;const LEVEL_LETTER={'sfi-c':'C','sfi-d':'D','sva-g2':'G2','sva-g3':'G3','sva-g4':'G4','sva-1':'SVA1','sva-2':'SVA2'};
+let RW=null,rwView=null,rwItem=null,skill='tingli',dictSnap=null,examTimer=null;const LEVEL_LETTER={'sfi-a':'A','sfi-b':'B','sfi-c':'C','sfi-d':'D','sva-g1':'G1','sva-g2':'G2','sva-g3':'G3','sva-g4':'G4','sva-1':'SVA1','sva-2':'SVA2','sva-3':'SVA3'};
 const levelLetter=()=>LEVEL_LETTER[sfiLevel]||'D';
 const levelNameFor=l=>l&&l.startsWith('sva-g')?'SVA grund delkurs '+l.slice(-1):l.startsWith('sva-')?'SVA nivå '+l.slice(-1):'SFI '+(LEVEL_LETTER[l]||'D');
 const levelName=()=>levelNameFor(sfiLevel);
-const domainLabel=e=>LANG==='zh'?(e.domain_zh||levelNameFor(e.domain)):levelNameFor(e.domain);const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning'};
+const domainLabel=e=>LANG==='zh'?(e.domain_zh||levelNameFor(e.domain)):levelNameFor(e.domain);const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning',presentation:'正式演讲',referat:'摘要 referat'};
 const KIND_LOC={en:{informal:'Informal letter',formal:'Formal letter',insandare:'Letter to the editor',argumenterande:'Argumentative text',utredande:'Expository text',sammanfattning:'Summary',debattinlagg:'Debate article',utredande_text:'Expository text',presentation:'Presentation',referat:'Summary of a source'},sv:{informal:'Informellt brev',formal:'Formellt brev',insandare:'Insändare',argumenterande:'Argumenterande text',utredande:'Utredande text',sammanfattning:'Sammanfattning',debattinlagg:'Debattinlägg',utredande_text:'Utredande text',presentation:'Presentation',referat:'Referat'}};
 const kindLabel=k=>(KIND_LOC[LANG]&&KIND_LOC[LANG][k])||KIND_LABEL[k]||k;
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
@@ -184,10 +184,10 @@ const GROUP_ORDER=[["universal","通用开场","General opening","بداية ع�
 ["legal","警察","Police","الشرطة"],["legal","检察官","Prosecutors","الادعاء العام"],["legal","法庭","Courts","المحكمة"],
 ["legal","儿童家庭","Children & family","الأطفال والأسرة"],["legal","日常法律","Everyday law","القانون اليومي"],["sfi-c","情景问答","情景问答","情景问答"],
 ["sfi-c","跟读","跟读","跟读"],["sfi-c","复述","复述","复述"],["sfi-c","听写","听写","听写"],["sfi-d","情景问答","情景问答","情景问答"],["sfi-d","跟读","跟读","跟读"],
-["sfi-d","复述","复述","复述"],["sfi-d","听写","听写","听写"],["sva-g2","情景问答","情景问答","情景问答"],["sva-g2","跟读","跟读","跟读"],["sva-g2","复述","复述","复述"],["sva-g3","情景问答","情景问答","情景问答"],["sva-g3","跟读","跟读","跟读"],["sva-g3","复述","复述","复述"],["sva-g4","情景问答","情景问答","情景问答"],["sva-g4","跟读","跟读","跟读"],["sva-g4","复述","复述","复述"],["sva-1","情景问答","情景问答","情景问答"],["sva-1","跟读","跟读","跟读"],["sva-1","复述","复述","复述"],["sva-2","情景问答","情景问答","情景问答"],["sva-2","跟读","跟读","跟读"],["sva-2","复述","复述","复述"]];
+["sfi-d","复述","复述","复述"],["sfi-d","听写","听写","听写"],["sva-g2","情景问答","情景问答","情景问答"],["sva-g2","跟读","跟读","跟读"],["sva-g2","复述","复述","复述"],["sva-g3","情景问答","情景问答","情景问答"],["sva-g3","跟读","跟读","跟读"],["sva-g3","复述","复述","复述"],["sva-g4","情景问答","情景问答","情景问答"],["sva-g4","跟读","跟读","跟读"],["sva-g4","复述","复述","复述"],["sva-1","情景问答","情景问答","情景问答"],["sva-1","跟读","跟读","跟读"],["sva-1","复述","复述","复述"],["sva-2","情景问答","情景问答","情景问答"],["sva-2","跟读","跟读","跟读"],["sva-2","复述","复述","复述"],["sva-g1","情景问答","情景问答","情景问答"],["sva-g1","跟读","跟读","跟读"],["sva-g1","复述","复述","复述"],["sva-3","情景问答","情景问答","情景问答"],["sva-3","跟读","跟读","跟读"],["sva-3","复述","复述","复述"]];
 const GROUP_RANK=new Map(),GROUP_NAME_RANK=new Map();
 GROUP_ORDER.forEach((r,i)=>{for(let k=1;k<4;k++){GROUP_RANK.set(r[0]+'|'+r[k],i);if(!GROUP_NAME_RANK.has(r[k]))GROUP_NAME_RANK.set(r[k],i)}});
-const DOMAIN_ORDER=['universal','social','medical','migration','legal','sfi-c','sfi-d','sva-g2','sva-g3','sva-g4','sva-1','sva-2'];
+const DOMAIN_ORDER=['universal','social','medical','migration','legal','sfi-c','sfi-d','sva-g1','sva-g2','sva-g3','sva-g4','sva-1','sva-2','sva-3'];
 const domainRank=d=>{const i=DOMAIN_ORDER.indexOf(d);return i<0?DOMAIN_ORDER.length:i};
 const groupRank=e=>GROUP_RANK.get(e.domain+'|'+e.group)??9999;
 const epOrder=(a,b)=>(a.priority??999)-(b.priority??999)||(a._idx??0)-(b._idx??0);
@@ -291,6 +291,95 @@ function cardHTML(title,desc,eps,attrs){
   <span class="barwrap"><span class="barfill" style="width:${pct(d,eps.length)}%"></span></span>
   <span class="catgo">${d&&d<eps.length?T('继续练 →','Continue →'):d===eps.length&&eps.length?T('已练完 ✓ 再练 →','Done ✓ Again →'):T('开始练 →','Start →')}</span></button>`;
 }
+
+/* Placement test (5 min, 22 questions, 2 per level band) + progress
+   export/import code (localStorage sfi:* + vocab). Trilingual UI. */
+const PLACEMENT=[
+['sfi-a','Vad heter du?',['Jag heter Anna','Jag bor Anna','Jag är heter'],0],
+['sfi-a','Hur många är två plus tre?',['Fem','Sex','Fyra'],0],
+['sfi-b','I går ___ jag till skolan. (gå)',['gick','går','gå'],0],
+['sfi-b','Varför studerar du svenska?',['För att jag vill arbeta','Eftersom i går','Till skolan'],0],
+['sfi-c','Hon har bott här ___ två år.',['i','sedan i','för'],0],
+['sfi-c','Boken ___ av många elever. (läsa, passiv)',['läses','läser','läst'],0],
+['sfi-d','Om det regnar i morgon, ___ vi hemma.',['stannar','stannade','stanna'],0],
+['sfi-d','Han frågade var stationen ___.',['låg','ligger i går','ligga'],0],
+['sva-g1','Jag frågar eftersom jag ___ förstår.',['inte','förstår inte','inte förstår'],0],
+['sva-g1','___ äter vi, sedan diskuterar vi texten.',['Först','Däremot','Därför att'],0],
+['sva-g2','Trots att det var kallt ___ vi ut.',['gick','vi gick','går vi'],0],
+['sva-g2','Ju mer man övar, ___ bättre blir man.',['desto','ju','så'],0],
+['sva-g3','Texten präglas ___ en ironisk ton.',['av','med av','för'],0],
+['sva-g3','Å ena sidan finns fördelar, ___ finns risker.',['å andra sidan','till exempel','först'],0],
+['sva-g4','Hon betonade vikten ___ att lyssna på de berörda.',['av','för av','till'],0],
+['sva-g4','Åtgärderna infördes ___ minska köerna.',['för att','eftersom att','trots att'],0],
+['sva-1','Enligt rapporten har andelen ___ kraftigt.',['minskat','minska','minskade i går'],0],
+['sva-1','Det är viktigt att skilja ___ fakta och värderingar.',['mellan','från mellan','åt'],0],
+['sva-2','Beläggen är inte entydiga och bör tolkas med ___.',['försiktighet','säkerhet absolut','hastighet'],0],
+['sva-2','Motståndarna ___ att förslaget saknar stöd.',['invänder','hävdar tes','sammanfattar'],0],
+['sva-3','Berättarens opålitlighet ___ läsaren att granska texten.',['tvingar','tvinga','tvingade i går'],0],
+['sva-3','Fördelningsfrågan är ___ i klimatpolitiken.',['central','centralt','centrala'],0]];
+let placementTimer=null;
+function toolsHTML(){
+  return '<div class="catgrid" style="margin-top:14px">'
+  +`<button class="catcard" data-tool="placement"><span class="catname">${U('5 分钟分级测试','5-minute placement test','Nivåtest på 5 minuter')}</span><span class="catdesc">${U('22 题，推荐适合你的级别','22 questions, recommends your level','22 frågor, rekommenderar din nivå')}</span><span class="catgo">${U('开始测试 →','Start test →','Starta testet →')}</span></button>`
+  +`<button class="catcard" data-tool="progress"><span class="catname">${U('进度导出 / 导入','Export / import progress','Exportera / importera framsteg')}</span><span class="catdesc">${U('用一串代码在设备间迁移进度与生词','Move progress and words between devices with a code','Flytta framsteg och ord mellan enheter med en kod')}</span><span class="catgo">${U('打开 →','Open →','Öppna →')}</span></button>`
+  +'</div><div id="toolpanel"></div>';
+}
+function bindTools(home){
+  home.querySelectorAll('[data-tool]').forEach(b=>b.onclick=()=>{
+    const panel=home.querySelector('#toolpanel');if(!panel)return;
+    if(b.dataset.tool==='placement')renderPlacement(panel);else renderProgress(panel);
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+}
+function renderPlacement(panel){
+  let left=300;
+  panel.innerHTML=`<article class="rwbox"><h2>${U('分级测试','Placement test','Nivåtest')} · <span id="pltime">5:00</span></h2>
+  <p>${U('在 5 分钟内完成 22 题。不会的题可以跳过。结果只是建议，不是官方考试。','Answer 22 questions in 5 minutes. Skip what you do not know. The result is a recommendation, not an official exam.','Svara på 22 frågor på 5 minuter. Hoppa över det du inte kan. Resultatet är en rekommendation, inte ett officiellt prov.')}</p>`
+  +PLACEMENT.map((q,i)=>`<fieldset class="rwq"><legend>${i+1}. ${esc(q[1])}</legend>${q[2].map((o,j)=>`<label style="display:block;margin:6px 0"><input type="radio" name="pl${i}" value="${j}"> ${esc(o)}</label>`).join('')}</fieldset>`).join('')
+  +`<p class="btnrow"><button class="loadmore" id="plsubmit" style="width:auto">${U('交卷看推荐级别','Submit and see recommended level','Lämna in och se rekommenderad nivå')}</button></p><div id="plresult"></div></article>`;
+  clearInterval(placementTimer);
+  placementTimer=setInterval(()=>{left--;const el=panel.querySelector('#pltime');if(el)el.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');if(left<=0){clearInterval(placementTimer);submitPlacement(panel)}},1000);
+  panel.querySelector('#plsubmit').onclick=()=>{clearInterval(placementTimer);submitPlacement(panel)};
+}
+function submitPlacement(panel){
+  const bands=[...new Set(PLACEMENT.map(q=>q[0]))];let score=0;const per={};
+  PLACEMENT.forEach((q,i)=>{const sel=panel.querySelector(`input[name="pl${i}"]:checked`);const ok=sel&&Number(sel.value)===q[3];if(ok)score++;per[q[0]]=(per[q[0]]||0)+(ok?1:0)});
+  let rec='sfi-c';
+  for(const b of bands){if((per[b]||0)>=1)rec=b;if((per[b]||0)===0)break}
+  if(score>=20)rec='sva-3';
+  store.set('placement',{score,rec,date:new Date().toISOString().slice(0,10)});
+  const el=panel.querySelector('#plresult');
+  el.innerHTML=`<p><b>${U('得分','Score','Poäng')} ${score}/22 · ${U('推荐级别','Recommended level','Rekommenderad nivå')}: ${levelNameFor(rec)}</b></p>
+  <p class="btnrow"><button class="loadmore" id="plgo" style="width:auto">${U('使用这个级别','Use this level','Använd denna nivå')}</button></p>`;
+  el.querySelector('#plgo').onclick=()=>{sfiLevel=rec;store.set('level',rec);syncLevelURL();window.__levelOpen=false;syncSkillBar();buildToolbar();render();window.scrollTo({top:0})};
+}
+function progressCode(){
+  const data={};
+  for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&(k.startsWith('sfi:')||k==='vocab'||k==='vocabCache'))data[k]=localStorage.getItem(k)}
+  return 'SVENSKA1.'+btoa(unescape(encodeURIComponent(JSON.stringify(data))));
+}
+function renderProgress(panel){
+  panel.innerHTML=`<article class="rwbox"><h2>${U('进度导出 / 导入','Export / import progress','Exportera / importera framsteg')}</h2>
+  <p>${U('导出：复制下面的代码，保存好。导入：在新设备粘贴代码并点导入，将覆盖本机进度与生词。','Export: copy the code below and keep it safe. Import: paste the code on a new device; it will overwrite progress and words on this device.','Exportera: kopiera koden nedan och spara den. Importera: klistra in koden på en ny enhet; den skriver över framsteg och ord på denna enhet.')}</p>
+  <textarea id="progcode" rows="5" style="width:100%" aria-label="${U('进度代码','Progress code','Framstegskod')}"></textarea>
+  <p class="btnrow"><button class="loadmore" id="progexport" style="width:auto">${U('生成导出代码','Generate export code','Skapa exportkod')}</button>
+  <button class="loadmore" id="progcopy" style="width:auto">${U('复制代码','Copy code','Kopiera kod')}</button>
+  <button class="loadmore" id="progimport" style="width:auto">${U('导入代码','Import code','Importera kod')}</button></p>
+  <div id="progmsg" aria-live="polite"></div></article>`;
+  const ta=panel.querySelector('#progcode'),msg=panel.querySelector('#progmsg');
+  panel.querySelector('#progexport').onclick=()=>{ta.value=progressCode();msg.textContent=U('代码已生成，请复制保存。','Code generated. Copy and keep it safe.','Kod skapad. Kopiera och spara den.')};
+  panel.querySelector('#progcopy').onclick=async()=>{if(!ta.value)ta.value=progressCode();try{await navigator.clipboard.writeText(ta.value);msg.textContent=U('已复制。','Copied.','Kopierad.')}catch(e){ta.select();msg.textContent=U('请手动复制选中的代码。','Please copy the selected code manually.','Kopiera den markerade koden manuellt.')}};
+  panel.querySelector('#progimport').onclick=()=>{
+    try{
+      const raw=ta.value.trim();if(!raw.startsWith('SVENSKA1.'))throw new Error('prefix');
+      const data=JSON.parse(decodeURIComponent(escape(atob(raw.slice(9)))));
+      let n=0;for(const k of Object.keys(data)){if(k.startsWith('sfi:')||k==='vocab'||k==='vocabCache'){localStorage.setItem(k,data[k]);n++}}
+      msg.textContent=U('导入成功，正在刷新…','Import successful, reloading…','Importen lyckades, laddar om…')+' ('+n+')';
+      setTimeout(()=>location.reload(),600);
+    }catch(e){msg.textContent=U('代码无效，请检查后重试。','Invalid code. Please check and try again.','Ogiltig kod. Kontrollera och försök igen.')}
+  };
+}
+
 function renderHome(){
   const home=$('#home');if(!home)return false;
   let h='';
@@ -314,7 +403,7 @@ function renderHome(){
        听写输入 tab, so no 听写 card here (it showed 即将推出 for
        SVA grund, which has no dictation episodes). */
     const L=levelLetter();
-    h+=`<p class="homehint">${U('先选级别（SFI C / D、SVA grund delkurs 2–4），再用上方页签选听力、口语、阅读、写作；语法在「生词·语法」页签里。当前级别：','Choose your level first (SFI C/D, SVA grund delkurs 2–4), then a skill tab; grammar is under Words · Grammar. Current level: ','Välj nivå först (SFI C/D, SVA grund delkurs 2–4) och sedan en färdighet; grammatik finns under Ord · grammatik. Nuvarande nivå: ')}${levelName()}${U('，所有练习都只显示这一级。SVA grund delkurs 2–4 是 SFI D 之后、SVA nivå 1 之前的 Komvux 级别。','. All exercises show this level only. SVA grund delkurs 2–4 is the Komvux path after SFI D, before SVA nivå 1.','. Alla övningar visar bara denna nivå. SVA grund delkurs 2–4 är Komvux-vägen efter SFI D, före SVA nivå 1.')}</p>`;
+    h+=`<p class="homehint">${U('先选级别（SFI C–D、SVA grund delkurs 1–4、SVA nivå 1–3），再用上方页签选听力、口语、阅读、写作；语法在「生词·语法」页签里。当前级别：','Choose your level first (SFI C–D, SVA grund delkurs 1–4, SVA nivå 1–3), then a skill tab; grammar is under Words · Grammar. Current level: ','Välj nivå först (SFI C–D, SVA grund delkurs 1–4, SVA nivå 1–3) och sedan en färdighet; grammatik finns under Ord · grammatik. Nuvarande nivå: ')}${levelName()}${U('，所有练习都只显示这一级。不确定级别时先做下面的 5 分钟分级测试。','. All exercises show this level only. Not sure of your level? Take the 5-minute placement test below.','. Alla övningar visar bara denna nivå. Osäker på nivå? Gör nivåtestet på 5 minuter nedan.')}</p>`+toolsHTML();
   }else{
     const cards=LANG==='en'?[['universal','General','Greetings, confidentiality, first person — openings and closings for every assignment'],
       ['social','Social services','Financial assistance, children and family, elderly care, LSS, work and insurance'],
@@ -333,7 +422,7 @@ function renderHome(){
   home.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{sfiLevel=b.dataset.level;store.set('level',sfiLevel);syncLevelURL();render()});
   home.querySelectorAll('[data-domain]').forEach(b=>b.onclick=()=>{domain=b.dataset.domain;group='all';deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
   home.querySelectorAll('[data-rwgo]').forEach(b=>b.onclick=()=>{skill='tingli';rwView=b.dataset.rwgo;rwItem=null;view='rw';syncSkillBar();render();window.scrollTo({top:0})});
-  home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{skill='kouyu';syncSkillBar();domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});
+  home.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{skill='kouyu';syncSkillBar();domain=sfiLevel;group=b.dataset.mode;deptTag='';view='list';expandedGroup=null;shownByGroup={};buildToolbar();render();window.scrollTo({top:0})});bindTools(home);
   return true;
 }
 
@@ -435,7 +524,7 @@ function dataUrl(ep){
    Tolk has no skill tabs/levels and keeps the single 'last' episode.
    Called from init and every render(), which every skill/level
    switch goes through. */
-const CONT_LEVELS=['sfi-c','sfi-d','sva-g2','sva-g3','sva-g4','sva-1','sva-2'];
+const CONT_LEVELS=['sfi-c','sfi-d','sva-g1','sva-g2','sva-g3','sva-g4','sva-1','sva-2','sva-3'];
 function contMap(){const m=store.get('cont',{});return m&&typeof m==='object'&&!Array.isArray(m)?m:{}}
 function setContinue(skillKey,level,rec){
   if(CFG.kind!=='sfi'||!CONT_LEVELS.includes(level))return;
@@ -447,7 +536,7 @@ function recordEpContinue(ep){
 }
 function recordRWContinue(view,item){
   if(!item)return;
-  const level={'C':'sfi-c','D':'sfi-d','G2':'sva-g2','G3':'sva-g3','G4':'sva-g4','SVA1':'sva-1','SVA2':'sva-2'}[item.sfi_level]||'sfi-d';
+  const level={'A':'sfi-a','B':'sfi-b','C':'sfi-c','D':'sfi-d','G1':'sva-g1','G2':'sva-g2','G3':'sva-g3','G4':'sva-g4','SVA1':'sva-1','SVA2':'sva-2','SVA3':'sva-3'}[item.sfi_level]||'sfi-d';
   setContinue((view==='hora'||view==='dict')?'tingli':view,level,{kind:'rw',view,id:item.id});
 }
 function rwCollection(view){
@@ -1135,22 +1224,26 @@ function syncSkillBar(){
      expands, picking a level collapses again. */
   const levelChosen=store.get('level',null)!=null;
   const levelOpen=window.__levelOpen===true||!levelChosen;
-  const levelLabel=sfiLevel.startsWith('sva-g')?'SVA grund '+sfiLevel.slice(-1):sfiLevel.startsWith('sva-')?'SVA nivå '+sfiLevel.slice(-1):(sfiLevel==='sfi-c'?'SFI C':'SFI D');
-  /* SVA grund is one course in delkurs 2/3/4 (Xi 2027-01-02): one
-     group button, delkurs as sub-choice row under it. */
-  const isGrund=sfiLevel.startsWith('sva-g');
+  const levelLabel=sfiLevel.startsWith('sva-g')?'SVA grund '+sfiLevel.slice(-1):sfiLevel.startsWith('sva-')?'SVA nivå '+sfiLevel.slice(-1):'SFI '+sfiLevel.slice(-1).toUpperCase();
+  /* Grouped selectors: SFI A/B/C/D, SVA grund delkurs 1-4 (one group
+     button each, sub-choice row under it), SVA nivå 1/2/3 direct. */
+  const isGrund=sfiLevel.startsWith('sva-g'),isSfi=sfiLevel.startsWith('sfi-');
   const grundOpen=window.__grundOpen===true||(window.__grundOpen===undefined&&isGrund);
+  const sfiOpen=window.__sfiOpen===true||(window.__sfiOpen===undefined&&isSfi);
   const lvlBtn=(d,z)=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}" aria-pressed="${sfiLevel===d}">${z}</button>`;
   const levelHTML='<button type="button" class="leveltoggle" data-leveltoggle aria-expanded="'+levelOpen+'">'
     +'<span>'+U('当前级别：','Current level: ','Nuvarande nivå: ')+'<b>'+levelLabel+'</b></span>'
     +'<span class="levelchange">'+U('更改学习级别','Change study level','Byt studienivå')+' '+(levelOpen?'▲':'▼')+'</span></button>'
     +(levelOpen?'<div class="levelrow" role="group" aria-label="'+U('级别','Level','Nivå')+'">'
-    +lvlBtn('sfi-c','SFI C')+lvlBtn('sfi-d','SFI D')
+    +`<button data-levelgroup="sfi" class="${isSfi?'on':''}" aria-expanded="${sfiOpen}" aria-pressed="${isSfi}">SFI ${sfiOpen?'▲':'▼'}</button>`
     +`<button data-levelgroup="grund" class="${isGrund?'on':''}" aria-expanded="${grundOpen}" aria-pressed="${isGrund}">SVA grund ${grundOpen?'▲':'▼'}</button>`
-    +lvlBtn('sva-1','SVA nivå 1')+lvlBtn('sva-2','SVA nivå 2')
+    +lvlBtn('sva-1','SVA nivå 1')+lvlBtn('sva-2','SVA nivå 2')+lvlBtn('sva-3','SVA nivå 3')
     +'</div>'
+    +(sfiOpen?'<div class="levelrow grundrow" role="group" aria-label="SFI">'
+      +['sfi-c','sfi-d'].map(d=>lvlBtn(d,'SFI '+d.slice(-1).toUpperCase())).join('')
+      +'</div>':'')
     +(grundOpen?'<div class="levelrow grundrow" role="group" aria-label="SVA grund delkurs">'
-      +['sva-g2','sva-g3','sva-g4'].map(d=>lvlBtn(d,'delkurs '+d.slice(-1))).join('')
+      +['sva-g1','sva-g2','sva-g3','sva-g4'].map(d=>lvlBtn(d,'delkurs '+d.slice(-1))).join('')
       +'</div>':'')
     :'');
   const lb=$('#levelbar');
@@ -1161,17 +1254,26 @@ function syncSkillBar(){
   document.querySelectorAll('[data-leveltoggle]').forEach(b=>b.onclick=()=>{
     window.__levelOpen=!(window.__levelOpen===true||store.get('level',null)==null);syncSkillBar()});
   document.querySelectorAll('[data-levelgroup]').forEach(b=>b.onclick=()=>{
-    if(isGrund){window.__grundOpen=!grundOpen;syncSkillBar();return}
-    const last=store.get('grundLast','sva-g2');
-    sfiLevel=['sva-g2','sva-g3','sva-g4'].includes(last)?last:'sva-g2';
-    store.set('level',sfiLevel);syncLevelURL();window.__grundOpen=true;
+    const g=b.dataset.levelgroup;
+    if(g==='sfi'){
+      if(isSfi){window.__sfiOpen=!sfiOpen;syncSkillBar();return}
+      const last=store.get('sfiLast','sfi-d');
+      sfiLevel=['sfi-c','sfi-d'].includes(last)?last:'sfi-d';
+      window.__sfiOpen=true;window.__grundOpen=false;
+    }else{
+      if(isGrund){window.__grundOpen=!grundOpen;syncSkillBar();return}
+      const last=store.get('grundLast','sva-g2');
+      sfiLevel=['sva-g1','sva-g2','sva-g3','sva-g4'].includes(last)?last:'sva-g2';
+      window.__grundOpen=true;window.__sfiOpen=false;
+    }
+    store.set('level',sfiLevel);syncLevelURL();
     if(rwItem&&rwItem.sfi_level!==levelLetter())rwItem=null;
     if(CONT_LEVELS.includes(domain))domain=sfiLevel;
     syncSkillBar();buildToolbar();render()});
   document.querySelectorAll('[data-skilllevel]').forEach(b=>b.onclick=()=>{
     sfiLevel=b.dataset.skilllevel;store.set('level',sfiLevel);
-    if(sfiLevel.startsWith('sva-g'))store.set('grundLast',sfiLevel);
-    syncLevelURL();window.__levelOpen=false;window.__grundOpen=undefined;
+    if(sfiLevel.startsWith('sva-g'))store.set('grundLast',sfiLevel);if(sfiLevel.startsWith('sfi-'))store.set('sfiLast',sfiLevel);
+    syncLevelURL();window.__levelOpen=false;window.__grundOpen=undefined;window.__sfiOpen=undefined;
     if(rwItem&&rwItem.sfi_level!==levelLetter())rwItem=null;
     if(CONT_LEVELS.includes(domain))domain=sfiLevel;
     syncSkillBar();buildToolbar();render()});
@@ -1190,12 +1292,12 @@ function syncSkillBar(){
    exam-style mixed test draws only from topics at/below the current
    level. Data: RW.grammar in read-write.json. */
 let vocabSub='vocab',gramTopic=null,gramTest=null,gramTimer=null;
-const GRAM_RANK={C:0,D:1,G2:2,G3:3,G4:4,SVA1:5,SVA2:6};
+const GRAM_RANK={A:0,B:1,C:2,D:3,G1:4,G2:5,G3:6,G4:7,SVA1:8,SVA2:9,SVA3:10};
 const gramTopics=()=>(RW&&RW.grammar)||[];
 const gramEligible=()=>gramTopics().filter(t=>GRAM_RANK[t.level]<=GRAM_RANK[levelLetter()]);
 const gramTitle=t=>LANG==='en'?t.title_en:LANG==='sv'?t.title_sv:t.title_zh;
 const gramRule=t=>LANG==='en'?t.rule_en:LANG==='sv'?t.rule_sv:t.rule_zh;
-const gramStageName=l=>l==='C'?'SFI C':l==='D'?'SFI D':'SVA grund delkurs '+l.slice(1);
+const gramStageName=l=>['A','B','C','D'].includes(l)?'SFI '+l:l.startsWith('SVA')?'SVA nivå '+l.slice(3):'SVA grund delkurs '+l.slice(1);
 function gramSubRow(){
   return '<div class="skillrow subrow" role="tablist" aria-label="'+U('生词与语法','Words and grammar','Ord och grammatik')+'">'
     +[['vocab',U('生词本','Word list','Ordlista')],['grammar',U('语法','Grammar','Grammatik')]].map(([k,z])=>
@@ -1233,7 +1335,7 @@ function renderGrammar(list){
   if(gramTest){renderGramTest(list);return}
   if(gramTopic){renderGramTopic(list,gramTopic);return}
   let body='';
-  for(const stage of ['C','D','G2','G3','G4']){
+  for(const stage of ['A','B','C','D','G1','G2','G3','G4','SVA1','SVA2','SVA3']){
     const ts=topics.filter(t=>t.level===stage);
     if(!ts.length)continue;
     body+=`<h3 class="rwgroup">${gramStageName(stage)}${GRAM_RANK[stage]>GRAM_RANK[levelLetter()]?' · '+U('进阶预览','preview ahead','förhandsvisning'):''}</h3>`;
@@ -2108,7 +2210,7 @@ walk();
   let title,text;
   if(CFG.kind==='sfi'){
    u.searchParams.set('level',LEVEL_URL[sfiLevel]||'d');
-   const lv=sfiLevel.startsWith('sva-g')?'SVA grund '+sfiLevel.slice(-1):(sfiLevel==='sfi-c'?'SFI C':'SFI D');
+   const lv=levelName();
    title=L3('Svenska övning · 瑞典语练习','Swedish Practice · Svenska övning','Svenska övning');
    text=L3('我正在使用这个瑞典语练习的网站，可以练习不同级别的听说读写，非常有用，推荐给你：',
            "I'm using this Swedish practice website to practise listening, speaking, reading and writing at different levels. It's very useful, so I recommend it to you:",
