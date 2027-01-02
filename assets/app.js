@@ -1136,12 +1136,23 @@ function syncSkillBar(){
   const levelChosen=store.get('level',null)!=null;
   const levelOpen=window.__levelOpen===true||!levelChosen;
   const levelLabel=sfiLevel.startsWith('sva-g')?'SVA grund '+sfiLevel.slice(-1):sfiLevel.startsWith('sva-')?'SVA nivå '+sfiLevel.slice(-1):(sfiLevel==='sfi-c'?'SFI C':'SFI D');
+  /* SVA grund is one course in delkurs 2/3/4 (Xi 2027-01-02): one
+     group button, delkurs as sub-choice row under it. */
+  const isGrund=sfiLevel.startsWith('sva-g');
+  const grundOpen=window.__grundOpen===true||(window.__grundOpen===undefined&&isGrund);
+  const lvlBtn=(d,z)=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}" aria-pressed="${sfiLevel===d}">${z}</button>`;
   const levelHTML='<button type="button" class="leveltoggle" data-leveltoggle aria-expanded="'+levelOpen+'">'
     +'<span>'+U('当前级别：','Current level: ','Nuvarande nivå: ')+'<b>'+levelLabel+'</b></span>'
     +'<span class="levelchange">'+U('更改学习级别','Change study level','Byt studienivå')+' '+(levelOpen?'▲':'▼')+'</span></button>'
     +(levelOpen?'<div class="levelrow" role="group" aria-label="'+U('级别','Level','Nivå')+'">'
-    +[['sfi-c','SFI C'],['sfi-d','SFI D'],['sva-g2','SVA grund 2'],['sva-g3','SVA grund 3'],['sva-g4','SVA grund 4'],['sva-1','SVA nivå 1'],['sva-2','SVA nivå 2']].map(([d,z])=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}" aria-pressed="${sfiLevel===d}">${z}</button>`).join('')
-    +'</div>':'');
+    +lvlBtn('sfi-c','SFI C')+lvlBtn('sfi-d','SFI D')
+    +`<button data-levelgroup="grund" class="${isGrund?'on':''}" aria-expanded="${grundOpen}" aria-pressed="${isGrund}">SVA grund ${grundOpen?'▲':'▼'}</button>`
+    +lvlBtn('sva-1','SVA nivå 1')+lvlBtn('sva-2','SVA nivå 2')
+    +'</div>'
+    +(grundOpen?'<div class="levelrow grundrow" role="group" aria-label="SVA grund delkurs">'
+      +['sva-g2','sva-g3','sva-g4'].map(d=>lvlBtn(d,'delkurs '+d.slice(-1))).join('')
+      +'</div>':'')
+    :'');
   const lb=$('#levelbar');
   if(lb)lb.innerHTML=levelHTML;
   bar.innerHTML=(lb?'':levelHTML)+'<div class="skillrow" role="tablist" aria-label="'+U('技能','Skills','Färdigheter')+'">'
@@ -1149,8 +1160,18 @@ function syncSkillBar(){
     +'</div>';
   document.querySelectorAll('[data-leveltoggle]').forEach(b=>b.onclick=()=>{
     window.__levelOpen=!(window.__levelOpen===true||store.get('level',null)==null);syncSkillBar()});
+  document.querySelectorAll('[data-levelgroup]').forEach(b=>b.onclick=()=>{
+    if(isGrund){window.__grundOpen=!grundOpen;syncSkillBar();return}
+    const last=store.get('grundLast','sva-g2');
+    sfiLevel=['sva-g2','sva-g3','sva-g4'].includes(last)?last:'sva-g2';
+    store.set('level',sfiLevel);syncLevelURL();window.__grundOpen=true;
+    if(rwItem&&rwItem.sfi_level!==levelLetter())rwItem=null;
+    if(CONT_LEVELS.includes(domain))domain=sfiLevel;
+    syncSkillBar();buildToolbar();render()});
   document.querySelectorAll('[data-skilllevel]').forEach(b=>b.onclick=()=>{
-    sfiLevel=b.dataset.skilllevel;store.set('level',sfiLevel);syncLevelURL();window.__levelOpen=false;
+    sfiLevel=b.dataset.skilllevel;store.set('level',sfiLevel);
+    if(sfiLevel.startsWith('sva-g'))store.set('grundLast',sfiLevel);
+    syncLevelURL();window.__levelOpen=false;window.__grundOpen=undefined;
     if(rwItem&&rwItem.sfi_level!==levelLetter())rwItem=null;
     if(CONT_LEVELS.includes(domain))domain=sfiLevel;
     syncSkillBar();buildToolbar();render()});

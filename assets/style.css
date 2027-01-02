@@ -509,3 +509,9 @@ body.mini-on{padding-bottom:calc(var(--minih,0px) + 72px + env(safe-area-inset-b
 .hissbtns button{flex:1;height:42px;border-radius:10px;font-size:15px}
 #hissconfirm{font-weight:700}
 @media(prefers-color-scheme:dark){.hissbox{background:#1f2937;color:#f9fafb}.hissbox input{border-color:#374151}}
+
+/* SVA grund delkurs sub-choice row (Xi 2027-01-02) */
+header .grundrow{margin-top:-2px;padding:0 8%}
+header .grundrow button{min-height:44px;font-size:15px;border-style:dashed}
+header .grundrow button.on{border-style:solid}
+@media(max-width:480px){header .grundrow{padding:0 4%}header .grundrow button{font-size:14px;min-height:44px}}
