@@ -1,0 +1,174 @@
+{
+ "id": "sva-g4-03-dialogue",
+ "episode": 3,
+ "mode": "dialogue",
+ "title_zh": "讨论： utbildningens framtid",
+ "title_sv": "Utbildningens framtid",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-03-dialogue.mp3",
+ "duration": 210.35,
+ "turns": [
+  {
+   "prompt_sv": "Hur kommer skolan att förändras de närmaste tjugo åren?",
+   "model_sv": "Digitala verktyg och AI kommer att ge mer individanpassad undervisning, där varje elev kan öva i sin egen takt. Samtidigt blir lärarens roll som handledare och förebild ännu viktigare.",
+   "zh": "问：未来二十年学校如何变？答：数字化个性化，教师指导作用更重要。",
+   "en": "Digital, personalised learning; teachers as mentors."
+  },
+  {
+   "prompt_sv": "Är betyg bra för elevernas motivation?",
+   "model_sv": "Betyg kan motivera vissa att anstränga sig, men de kan också skapa stress och få elever att bara studera för provet. Det viktigaste är återkoppling som visar hur man kan utvecklas.",
+   "zh": "问：成绩对动力好吗？答：激励一些人但也造成压力，反馈更重要。",
+   "en": "Grades motivate some, stress others; feedback matters."
+  },
+  {
+   "prompt_sv": "Bör alla läsa vidare efter gymnasiet?",
+   "model_sv": "Nej, samhället behöver både akademiker och yrkeskunniga hantverkare, vårdpersonal och tekniker. Det avgörande är att utbildningen leder till ett arbete man trivs med.",
+   "zh": "问：所有人都应读大学吗？答：不，社会也需技工护理技术人员。",
+   "en": "Society needs academics and skilled trades alike."
+  },
+  {
+   "prompt_sv": "Hur kan vuxna fortsätta att lära sig hela livet?",
+   "model_sv": "Genom kurser på komvux och universitet, men också genom böcker, poddar och samtal med andra. Många arbetsgivare erbjuder dessutom vidareutbildning på arbetstid.",
+   "zh": "问：成人如何终身学习？答：课程、书籍播客、交流、雇主培训。",
+   "en": "Courses, books, podcasts, employer training."
+  },
+  {
+   "prompt_sv": "Vilka kunskaper blir viktigast i framtidens arbetsliv?",
+   "model_sv": "Förmågan att lära nytt, samarbeta och lösa problem blir allt viktigare, eftersom tekniken förändras snabbt. Även språk och digital kompetens efterfrågas i nästan alla yrken.",
+   "zh": "问：未来职场最重要能力？答：学习新知、合作、解决问题、语言与数字能力。",
+   "en": "Learning, collaboration, problem-solving, languages, digital skills."
+  },
+  {
+   "prompt_sv": "Är distansutbildning lika bra som utbildning på plats?",
+   "model_sv": "För vissa fungerar distans utmärkt, särskilt för den som bor långt bort eller arbetar samtidigt. Däremot saknar många gemenskapen och den direkta kontakten med lärare och kurskamrater.",
+   "zh": "问：远程教育与现场一样好吗？答：对一些人很好，但缺社区与直接接触。",
+   "en": "Distance works for some; community is missed."
+  },
+  {
+   "prompt_sv": "Hur kan skolan minska skillnaderna mellan elever?",
+   "model_sv": "Genom tidigt stöd till den som halkar efter, tillgång till böcker och datorer för alla samt lärare som förväntar sig att varje elev kan lyckas. Även gratis skolmat och läxhjälp spelar roll.",
+   "zh": "问：学校如何缩小学生差距？答：早期支持、资源平等、高期望、免费餐与作业辅导。",
+   "en": "Early support, equal resources, high expectations."
+  },
+  {
+   "prompt_sv": "Sammanfatta din syn på utbildning.",
+   "model_sv": "Sammanfattningsvis är utbildning nyckeln till både arbete och delaktighet i samhället. Den bör vara tillgänglig för alla, oavsett ålder och bakgrund.",
+   "zh": "总结：教育是工作与社会参与钥匙，应人人可及。",
+   "en": "Summary: education is key to work and participation for all."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur kommer skolan att förändras de närmaste tjugo åren?",
+   "answer_start": 12.13,
+   "answer_lang": "sv",
+   "answer_text": "Digitala verktyg och AI kommer att ge mer individanpassad undervisning, där varje elev kan öva i sin egen takt. Samtidigt blir lärarens roll som handledare och förebild ännu viktigare.",
+   "zh": "问：未来二十年学校如何变？答：数字化个性化，教师指导作用更重要。",
+   "en": "Digital, personalised learning; teachers as mentors.",
+   "end": 26.46
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 27.96,
+   "orig_lang": "sv",
+   "orig_text": "Är betyg bra för elevernas motivation?",
+   "answer_start": 38.34,
+   "answer_lang": "sv",
+   "answer_text": "Betyg kan motivera vissa att anstränga sig, men de kan också skapa stress och få elever att bara studera för provet. Det viktigaste är återkoppling som visar hur man kan utvecklas.",
+   "zh": "问：成绩对动力好吗？答：激励一些人但也造成压力，反馈更重要。",
+   "en": "Grades motivate some, stress others; feedback matters.",
+   "end": 51.4
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.9,
+   "orig_lang": "sv",
+   "orig_text": "Bör alla läsa vidare efter gymnasiet?",
+   "answer_start": 63.22,
+   "answer_lang": "sv",
+   "answer_text": "Nej, samhället behöver både akademiker och yrkeskunniga hantverkare, vårdpersonal och tekniker. Det avgörande är att utbildningen leder till ett arbete man trivs med.",
+   "zh": "问：所有人都应读大学吗？答：不，社会也需技工护理技术人员。",
+   "en": "Society needs academics and skilled trades alike.",
+   "end": 77.02
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 78.52,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vuxna fortsätta att lära sig hela livet?",
+   "answer_start": 89.94,
+   "answer_lang": "sv",
+   "answer_text": "Genom kurser på komvux och universitet, men också genom böcker, poddar och samtal med andra. Många arbetsgivare erbjuder dessutom vidareutbildning på arbetstid.",
+   "zh": "问：成人如何终身学习？答：课程、书籍播客、交流、雇主培训。",
+   "en": "Courses, books, podcasts, employer training.",
+   "end": 102.95
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 104.45,
+   "orig_lang": "sv",
+   "orig_text": "Vilka kunskaper blir viktigast i framtidens arbetsliv?",
+   "answer_start": 116.84,
+   "answer_lang": "sv",
+   "answer_text": "Förmågan att lära nytt, samarbeta och lösa problem blir allt viktigare, eftersom tekniken förändras snabbt. Även språk och digital kompetens efterfrågas i nästan alla yrken.",
+   "zh": "问：未来职场最重要能力？答：学习新知、合作、解决问题、语言与数字能力。",
+   "en": "Learning, collaboration, problem-solving, languages, digital skills.",
+   "end": 131.26
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.76,
+   "orig_lang": "sv",
+   "orig_text": "Är distansutbildning lika bra som utbildning på plats?",
+   "answer_start": 145.03,
+   "answer_lang": "sv",
+   "answer_text": "För vissa fungerar distans utmärkt, särskilt för den som bor långt bort eller arbetar samtidigt. Däremot saknar många gemenskapen och den direkta kontakten med lärare och kurskamrater.",
+   "zh": "问：远程教育与现场一样好吗？答：对一些人很好，但缺社区与直接接触。",
+   "en": "Distance works for some; community is missed.",
+   "end": 159.09
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 160.59,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan skolan minska skillnaderna mellan elever?",
+   "answer_start": 171.62,
+   "answer_lang": "sv",
+   "answer_text": "Genom tidigt stöd till den som halkar efter, tillgång till böcker och datorer för alla samt lärare som förväntar sig att varje elev kan lyckas. Även gratis skolmat och läxhjälp spelar roll.",
+   "zh": "问：学校如何缩小学生差距？答：早期支持、资源平等、高期望、免费餐与作业辅导。",
+   "en": "Early support, equal resources, high expectations.",
+   "end": 185.08
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 186.58,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta din syn på utbildning.",
+   "answer_start": 196.0,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är utbildning nyckeln till både arbete och delaktighet i samhället. Den bör vara tillgänglig för alla, oavsett ålder och bakgrund.",
+   "zh": "总结：教育是工作与社会参与钥匙，应人人可及。",
+   "en": "Summary: education is key to work and participation for all.",
+   "end": 208.48
+  }
+ ]
+}

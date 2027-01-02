@@ -1,0 +1,174 @@
+{
+ "id": "sva-g3-07-shadowing",
+ "episode": 7,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读： en stad att trivas i",
+ "title_sv": "En stad att trivas i",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-07-shadowing.mp3",
+ "duration": 165.86,
+ "turns": [
+  {
+   "prompt_sv": "Jag ska beskriva en stad där människor trivs och förklara vad som gör den bra att bo i.",
+   "model_sv": "Jag ska beskriva en stad där människor trivs och förklara vad som gör den bra att bo i.",
+   "zh": "我将描述一座宜居城市及原因。",
+   "en": "I will describe a city where people thrive and what makes it good to live in."
+  },
+  {
+   "prompt_sv": "För det första finns det parker där barn kan leka och vuxna kan promenera efter jobbet.",
+   "model_sv": "För det första finns det parker där barn kan leka och vuxna kan promenera efter jobbet.",
+   "zh": "首先有公园供孩子玩耍、大人下班散步。",
+   "en": "First, there are parks where children can play and adults walk after work."
+  },
+  {
+   "prompt_sv": "Dessutom går bussar och tåg ofta, så man behöver ingen bil i vardagen.",
+   "model_sv": "Dessutom går bussar och tåg ofta, så man behöver ingen bil i vardagen.",
+   "zh": "此外公交火车频繁，日常无需汽车。",
+   "en": "Buses and trains run often, so no car is needed."
+  },
+  {
+   "prompt_sv": "Biblioteket är en viktig mötesplats där man kan läsa, studera och träffa andra.",
+   "model_sv": "Biblioteket är en viktig mötesplats där man kan läsa, studera och träffa andra.",
+   "zh": "图书馆是阅读学习社交的重要场所。",
+   "en": "The library is an important meeting place for reading, studying and meeting others."
+  },
+  {
+   "prompt_sv": "I centrum finns små butiker och kaféer som ger gatorna liv både dag och kväll.",
+   "model_sv": "I centrum finns små butiker och kaféer som ger gatorna liv både dag och kväll.",
+   "zh": "市中心小店咖啡馆让街道昼夜有活力。",
+   "en": "Small shops and cafés give the streets life day and evening."
+  },
+  {
+   "prompt_sv": "Trots att staden växer försöker kommunen bevara de gamla husen och deras historia.",
+   "model_sv": "Trots att staden växer försöker kommunen bevara de gamla husen och deras historia.",
+   "zh": "尽管城市扩张，市政仍保护老建筑及其历史。",
+   "en": "Although the city grows, the municipality preserves old houses and their history."
+  },
+  {
+   "prompt_sv": "Människor känner sig trygga eftersom gatorna är upplysta och grannar hälsar på varandra.",
+   "model_sv": "Människor känner sig trygga eftersom gatorna är upplysta och grannar hälsar på varandra.",
+   "zh": "街道明亮邻里问候，人们感到安全。",
+   "en": "People feel safe because streets are lit and neighbours greet each other."
+  },
+  {
+   "prompt_sv": "Sammanfattningsvis är det kombinationen av natur, service och gemenskap som gör staden trivsam.",
+   "model_sv": "Sammanfattningsvis är det kombinationen av natur, service och gemenskap som gör staden trivsam.",
+   "zh": "总之自然、服务与社区的结合使城市宜居。",
+   "en": "In summary, nature, services and community make the city pleasant."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Jag ska beskriva en stad där människor trivs och förklara vad som gör den bra att bo i.",
+   "answer_start": 12.6,
+   "answer_lang": "sv",
+   "answer_text": "Jag ska beskriva en stad där människor trivs och förklara vad som gör den bra att bo i.",
+   "zh": "我将描述一座宜居城市及原因。",
+   "en": "I will describe a city where people thrive and what makes it good to live in.",
+   "end": 18.77
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 20.27,
+   "orig_lang": "sv",
+   "orig_text": "För det första finns det parker där barn kan leka och vuxna kan promenera efter jobbet.",
+   "answer_start": 32.42,
+   "answer_lang": "sv",
+   "answer_text": "För det första finns det parker där barn kan leka och vuxna kan promenera efter jobbet.",
+   "zh": "首先有公园供孩子玩耍、大人下班散步。",
+   "en": "First, there are parks where children can play and adults walk after work.",
+   "end": 38.46
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 39.96,
+   "orig_lang": "sv",
+   "orig_text": "Dessutom går bussar och tåg ofta, så man behöver ingen bil i vardagen.",
+   "answer_start": 51.81,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom går bussar och tåg ofta, så man behöver ingen bil i vardagen.",
+   "zh": "此外公交火车频繁，日常无需汽车。",
+   "en": "Buses and trains run often, so no car is needed.",
+   "end": 57.79
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.29,
+   "orig_lang": "sv",
+   "orig_text": "Biblioteket är en viktig mötesplats där man kan läsa, studera och träffa andra.",
+   "answer_start": 72.29,
+   "answer_lang": "sv",
+   "answer_text": "Biblioteket är en viktig mötesplats där man kan läsa, studera och träffa andra.",
+   "zh": "图书馆是阅读学习社交的重要场所。",
+   "en": "The library is an important meeting place for reading, studying and meeting others.",
+   "end": 78.94
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 80.44,
+   "orig_lang": "sv",
+   "orig_text": "I centrum finns små butiker och kaféer som ger gatorna liv både dag och kväll.",
+   "answer_start": 92.33,
+   "answer_lang": "sv",
+   "answer_text": "I centrum finns små butiker och kaféer som ger gatorna liv både dag och kväll.",
+   "zh": "市中心小店咖啡馆让街道昼夜有活力。",
+   "en": "Small shops and cafés give the streets life day and evening.",
+   "end": 98.24
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.74,
+   "orig_lang": "sv",
+   "orig_text": "Trots att staden växer försöker kommunen bevara de gamla husen och deras historia.",
+   "answer_start": 112.49,
+   "answer_lang": "sv",
+   "answer_text": "Trots att staden växer försöker kommunen bevara de gamla husen och deras historia.",
+   "zh": "尽管城市扩张，市政仍保护老建筑及其历史。",
+   "en": "Although the city grows, the municipality preserves old houses and their history.",
+   "end": 118.87
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 120.37,
+   "orig_lang": "sv",
+   "orig_text": "Människor känner sig trygga eftersom gatorna är upplysta och grannar hälsar på varandra.",
+   "answer_start": 133.07,
+   "answer_lang": "sv",
+   "answer_text": "Människor känner sig trygga eftersom gatorna är upplysta och grannar hälsar på varandra.",
+   "zh": "街道明亮邻里问候，人们感到安全。",
+   "en": "People feel safe because streets are lit and neighbours greet each other.",
+   "end": 139.43
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.93,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfattningsvis är det kombinationen av natur, service och gemenskap som gör staden trivsam.",
+   "answer_start": 156.21,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är det kombinationen av natur, service och gemenskap som gör staden trivsam.",
+   "zh": "总之自然、服务与社区的结合使城市宜居。",
+   "en": "In summary, nature, services and community make the city pleasant.",
+   "end": 163.98
+  }
+ ]
+}

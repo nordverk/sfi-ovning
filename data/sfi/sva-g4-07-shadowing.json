@@ -1,0 +1,174 @@
+{
+ "id": "sva-g4-07-shadowing",
+ "episode": 7,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读： att referera en källa",
+ "title_sv": "Att referera en källa",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-07-shadowing.mp3",
+ "duration": 179.23,
+ "turns": [
+  {
+   "prompt_sv": "I mitt referat ska jag sammanfatta en artikel om ungas läsning och diskutera dess slutsatser.",
+   "model_sv": "I mitt referat ska jag sammanfatta en artikel om ungas läsning och diskutera dess slutsatser.",
+   "zh": "我的摘要将概括一篇青年阅读文章并讨论结论。",
+   "en": "I will summarise an article on young people's reading and discuss its conclusions."
+  },
+  {
+   "prompt_sv": "Enligt författaren har den dagliga läsningen bland ungdomar minskat kraftigt under det senaste decenniet.",
+   "model_sv": "Enligt författaren har den dagliga läsningen bland ungdomar minskat kraftigt under det senaste decenniet.",
+   "zh": "据作者，青年日常阅读十年间大幅减少。",
+   "en": "According to the author, daily reading among young people has fallen sharply."
+  },
+  {
+   "prompt_sv": "Undersökningen visar att mobilen har tagit över mycket av den tid som tidigare ägnades åt böcker.",
+   "model_sv": "Undersökningen visar att mobilen har tagit över mycket av den tid som tidigare ägnades åt böcker.",
+   "zh": "调查显示手机占用了原读书时间。",
+   "en": "The study shows phones took over book time."
+  },
+  {
+   "prompt_sv": "Författaren påpekar dock att unga fortfarande läser mycket, men i andra former, till exempel på nätet.",
+   "model_sv": "Författaren påpekar dock att unga fortfarande läser mycket, men i andra former, till exempel på nätet.",
+   "zh": "作者指出青年仍读很多，只是形式不同如网络。",
+   "en": "Young people still read a lot, in other forms such as online."
+  },
+  {
+   "prompt_sv": "En svaghet i undersökningen är att den bara omfattar elever i stora städer.",
+   "model_sv": "En svaghet i undersökningen är att den bara omfattar elever i stora städer.",
+   "zh": "调查弱点是只涵盖大城市学生。",
+   "en": "A weakness is that only big-city pupils were included."
+  },
+  {
+   "prompt_sv": "Trots detta är resultaten värdefulla, eftersom de bygger på ett stort antal intervjuer.",
+   "model_sv": "Trots detta är resultaten värdefulla, eftersom de bygger på ett stort antal intervjuer.",
+   "zh": "尽管如此结果有价值，因基于大量访谈。",
+   "en": "Results are valuable, based on many interviews."
+  },
+  {
+   "prompt_sv": "Slutsatsen är att skolan och biblioteken tillsammans måste väcka läslusten på nya sätt.",
+   "model_sv": "Slutsatsen är att skolan och biblioteken tillsammans måste väcka läslusten på nya sätt.",
+   "zh": "结论是学校图书馆须共同以新方式激发阅读兴趣。",
+   "en": "Schools and libraries must spark reading interest in new ways."
+  },
+  {
+   "prompt_sv": "Sammanfattningsvis ger artikeln en nyanserad bild av ungas läsning i den digitala tiden.",
+   "model_sv": "Sammanfattningsvis ger artikeln en nyanserad bild av ungas läsning i den digitala tiden.",
+   "zh": "总之文章呈现数字时代青年阅读的细致图景。",
+   "en": "The article gives a nuanced picture of youth reading."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I mitt referat ska jag sammanfatta en artikel om ungas läsning och diskutera dess slutsatser.",
+   "answer_start": 13.91,
+   "answer_lang": "sv",
+   "answer_text": "I mitt referat ska jag sammanfatta en artikel om ungas läsning och diskutera dess slutsatser.",
+   "zh": "我的摘要将概括一篇青年阅读文章并讨论结论。",
+   "en": "I will summarise an article on young people's reading and discuss its conclusions.",
+   "end": 20.7
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 22.2,
+   "orig_lang": "sv",
+   "orig_text": "Enligt författaren har den dagliga läsningen bland ungdomar minskat kraftigt under det senaste decenniet.",
+   "answer_start": 36.32,
+   "answer_lang": "sv",
+   "answer_text": "Enligt författaren har den dagliga läsningen bland ungdomar minskat kraftigt under det senaste decenniet.",
+   "zh": "据作者，青年日常阅读十年间大幅减少。",
+   "en": "According to the author, daily reading among young people has fallen sharply.",
+   "end": 43.56
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.06,
+   "orig_lang": "sv",
+   "orig_text": "Undersökningen visar att mobilen har tagit över mycket av den tid som tidigare ägnades åt böcker.",
+   "answer_start": 59.38,
+   "answer_lang": "sv",
+   "answer_text": "Undersökningen visar att mobilen har tagit över mycket av den tid som tidigare ägnades åt böcker.",
+   "zh": "调查显示手机占用了原读书时间。",
+   "en": "The study shows phones took over book time.",
+   "end": 66.36
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 67.86,
+   "orig_lang": "sv",
+   "orig_text": "Författaren påpekar dock att unga fortfarande läser mycket, men i andra former, till exempel på nätet.",
+   "answer_start": 83.39,
+   "answer_lang": "sv",
+   "answer_text": "Författaren påpekar dock att unga fortfarande läser mycket, men i andra former, till exempel på nätet.",
+   "zh": "作者指出青年仍读很多，只是形式不同如网络。",
+   "en": "Young people still read a lot, in other forms such as online.",
+   "end": 91.19
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.69,
+   "orig_lang": "sv",
+   "orig_text": "En svaghet i undersökningen är att den bara omfattar elever i stora städer.",
+   "answer_start": 104.83,
+   "answer_lang": "sv",
+   "answer_text": "En svaghet i undersökningen är att den bara omfattar elever i stora städer.",
+   "zh": "调查弱点是只涵盖大城市学生。",
+   "en": "A weakness is that only big-city pupils were included.",
+   "end": 111.03
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 112.53,
+   "orig_lang": "sv",
+   "orig_text": "Trots detta är resultaten värdefulla, eftersom de bygger på ett stort antal intervjuer.",
+   "answer_start": 125.98,
+   "answer_lang": "sv",
+   "answer_text": "Trots detta är resultaten värdefulla, eftersom de bygger på ett stort antal intervjuer.",
+   "zh": "尽管如此结果有价值，因基于大量访谈。",
+   "en": "Results are valuable, based on many interviews.",
+   "end": 132.9
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 134.4,
+   "orig_lang": "sv",
+   "orig_text": "Slutsatsen är att skolan och biblioteken tillsammans måste väcka läslusten på nya sätt.",
+   "answer_start": 148.41,
+   "answer_lang": "sv",
+   "answer_text": "Slutsatsen är att skolan och biblioteken tillsammans måste väcka läslusten på nya sätt.",
+   "zh": "结论是学校图书馆须共同以新方式激发阅读兴趣。",
+   "en": "Schools and libraries must spark reading interest in new ways.",
+   "end": 155.25
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 156.75,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfattningsvis ger artikeln en nyanserad bild av ungas läsning i den digitala tiden.",
+   "answer_start": 170.36,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis ger artikeln en nyanserad bild av ungas läsning i den digitala tiden.",
+   "zh": "总之文章呈现数字时代青年阅读的细致图景。",
+   "en": "The article gives a nuanced picture of youth reading.",
+   "end": 177.34
+  }
+ ]
+}

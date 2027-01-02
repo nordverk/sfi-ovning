@@ -1,0 +1,174 @@
+{
+ "id": "sva-g3-01-dialogue",
+ "episode": 1,
+ "mode": "dialogue",
+ "title_zh": "讨论：手机与学校",
+ "title_sv": "Mobiltelefoner i skolan",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-01-dialogue.mp3",
+ "duration": 223.42,
+ "turns": [
+  {
+   "prompt_sv": "Bör mobiltelefoner vara förbjudna under lektionerna? Varför eller varför inte?",
+   "model_sv": "Jag tycker att telefonerna bör samlas in under lektionerna, eftersom de stör koncentrationen. Däremot bör eleverna få använda dem på rasterna, så att de kan nå sina föräldrar.",
+   "zh": "问：课堂上应禁用手机吗？答：上课应收起以免分心，课间可用。",
+   "en": "Should phones be banned in lessons? They should be collected during lessons but allowed at breaks."
+  },
+  {
+   "prompt_sv": "Vilka fördelar kan mobilen ha i undervisningen?",
+   "model_sv": "Mobilen kan vara ett bra verktyg när eleverna ska söka information eller översätta ord. Problemet är att samma telefon också erbjuder spel och sociala medier, vilket gör det svårt att fokusera.",
+   "zh": "问：手机对教学有什么好处？答：可查资料、翻译，但也带来游戏和社交媒体干扰。",
+   "en": "What benefits can phones have in teaching? Searching and translating, but also games and social media."
+  },
+  {
+   "prompt_sv": "Hur påverkar sociala medier ungdomars hälsa, tror du?",
+   "model_sv": "Å ena sidan kan sociala medier ge gemenskap och stöd, särskilt för den som känner sig ensam. Å andra sidan kan jämförelser med andra skapa stress och dålig självkänsla.",
+   "zh": "问：社交媒体如何影响青少年健康？答：既能给归属感，比较也会造成压力。",
+   "en": "How do social media affect young people's health? Community, but also comparison and stress."
+  },
+  {
+   "prompt_sv": "Vem bör bestämma reglerna för mobiler i skolan: staten, kommunen eller varje skola?",
+   "model_sv": "Jag anser att varje skola bör bestämma själv, eftersom förutsättningarna skiljer sig åt. Samtidigt behövs tydliga riktlinjer så att reglerna blir rättvisa för alla elever.",
+   "zh": "问：谁应决定学校手机规则？答：各校自定，但需明确公平的指导原则。",
+   "en": "Who should decide phone rules? Each school, with clear fair guidelines."
+  },
+  {
+   "prompt_sv": "Vad kan föräldrar göra för att minska skärmtiden hemma?",
+   "model_sv": "Föräldrar kan till exempel bestämma gemensamma tider utan skärmar, särskilt vid middagen och före läggdags. Dessutom är det viktigt att de själva är goda förebilder.",
+   "zh": "问：家长如何减少家中屏幕时间？答：约定无屏时段并以身作则。",
+   "en": "How can parents reduce screen time? Screen-free times and being role models."
+  },
+  {
+   "prompt_sv": "Tror du att skärmtiden kommer att öka eller minska i framtiden?",
+   "model_sv": "Jag tror att den kommer att öka, eftersom allt fler tjänster flyttar till nätet. Därför blir det ännu viktigare att lära sig använda tekniken på ett medvetet sätt.",
+   "zh": "问：未来屏幕时间会增减？答：会增加，更需学会自觉使用技术。",
+   "en": "Will screen time increase? Yes, so conscious use matters more."
+  },
+  {
+   "prompt_sv": "Hur kan man använda mobilen för att lära sig svenska?",
+   "model_sv": "Man kan lyssna på poddar, titta på nyheter med text och öva ord med appar varje dag. Dessutom kan man spela in sig själv och jämföra uttalet med originalet.",
+   "zh": "问：如何用手机学瑞典语？答：听播客、看带字幕新闻、用应用练词、录音对比发音。",
+   "en": "Using a phone to learn Swedish: podcasts, subtitled news, apps, recording yourself."
+  },
+  {
+   "prompt_sv": "Sammanfatta din åsikt om mobiler i skolan.",
+   "model_sv": "Sammanfattningsvis är mobilen både ett verktyg och en distraktion. Därför behövs tydliga regler som hjälper eleverna att koncentrera sig utan att tekniken förbjuds helt.",
+   "zh": "总结：手机既是工具也是干扰，需要明确规则而非全面禁止。",
+   "en": "Summary: a tool and a distraction; clear rules, not a total ban."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Bör mobiltelefoner vara förbjudna under lektionerna? Varför eller varför inte?",
+   "answer_start": 19.0,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att telefonerna bör samlas in under lektionerna, eftersom de stör koncentrationen. Däremot bör eleverna få använda dem på rasterna, så att de kan nå sina föräldrar.",
+   "zh": "问：课堂上应禁用手机吗？答：上课应收起以免分心，课间可用。",
+   "en": "Should phones be banned in lessons? They should be collected during lessons but allowed at breaks.",
+   "end": 31.89
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 33.39,
+   "orig_lang": "sv",
+   "orig_text": "Vilka fördelar kan mobilen ha i undervisningen?",
+   "answer_start": 44.81,
+   "answer_lang": "sv",
+   "answer_text": "Mobilen kan vara ett bra verktyg när eleverna ska söka information eller översätta ord. Problemet är att samma telefon också erbjuder spel och sociala medier, vilket gör det svårt att fokusera.",
+   "zh": "问：手机对教学有什么好处？答：可查资料、翻译，但也带来游戏和社交媒体干扰。",
+   "en": "What benefits can phones have in teaching? Searching and translating, but also games and social media.",
+   "end": 59.02
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 60.52,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar sociala medier ungdomars hälsa, tror du?",
+   "answer_start": 73.1,
+   "answer_lang": "sv",
+   "answer_text": "Å ena sidan kan sociala medier ge gemenskap och stöd, särskilt för den som känner sig ensam. Å andra sidan kan jämförelser med andra skapa stress och dålig självkänsla.",
+   "zh": "问：社交媒体如何影响青少年健康？答：既能给归属感，比较也会造成压力。",
+   "en": "How do social media affect young people's health? Community, but also comparison and stress.",
+   "end": 86.35
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 87.85,
+   "orig_lang": "sv",
+   "orig_text": "Vem bör bestämma reglerna för mobiler i skolan: staten, kommunen eller varje skola?",
+   "answer_start": 105.69,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att varje skola bör bestämma själv, eftersom förutsättningarna skiljer sig åt. Samtidigt behövs tydliga riktlinjer så att reglerna blir rättvisa för alla elever.",
+   "zh": "问：谁应决定学校手机规则？答：各校自定，但需明确公平的指导原则。",
+   "en": "Who should decide phone rules? Each school, with clear fair guidelines.",
+   "end": 118.38
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.88,
+   "orig_lang": "sv",
+   "orig_text": "Vad kan föräldrar göra för att minska skärmtiden hemma?",
+   "answer_start": 131.11,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrar kan till exempel bestämma gemensamma tider utan skärmar, särskilt vid middagen och före läggdags. Dessutom är det viktigt att de själva är goda förebilder.",
+   "zh": "问：家长如何减少家中屏幕时间？答：约定无屏时段并以身作则。",
+   "en": "How can parents reduce screen time? Screen-free times and being role models.",
+   "end": 144.21
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 145.71,
+   "orig_lang": "sv",
+   "orig_text": "Tror du att skärmtiden kommer att öka eller minska i framtiden?",
+   "answer_start": 159.27,
+   "answer_lang": "sv",
+   "answer_text": "Jag tror att den kommer att öka, eftersom allt fler tjänster flyttar till nätet. Därför blir det ännu viktigare att lära sig använda tekniken på ett medvetet sätt.",
+   "zh": "问：未来屏幕时间会增减？答：会增加，更需学会自觉使用技术。",
+   "en": "Will screen time increase? Yes, so conscious use matters more.",
+   "end": 171.3
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 172.8,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan man använda mobilen för att lära sig svenska?",
+   "answer_start": 183.76,
+   "answer_lang": "sv",
+   "answer_text": "Man kan lyssna på poddar, titta på nyheter med text och öva ord med appar varje dag. Dessutom kan man spela in sig själv och jämföra uttalet med originalet.",
+   "zh": "问：如何用手机学瑞典语？答：听播客、看带字幕新闻、用应用练词、录音对比发音。",
+   "en": "Using a phone to learn Swedish: podcasts, subtitled news, apps, recording yourself.",
+   "end": 195.93
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 197.43,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta din åsikt om mobiler i skolan.",
+   "answer_start": 208.66,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är mobilen både ett verktyg och en distraktion. Därför behövs tydliga regler som hjälper eleverna att koncentrera sig utan att tekniken förbjuds helt.",
+   "zh": "总结：手机既是工具也是干扰，需要明确规则而非全面禁止。",
+   "en": "Summary: a tool and a distraction; clear rules, not a total ban.",
+   "end": 221.54
+  }
+ ]
+}

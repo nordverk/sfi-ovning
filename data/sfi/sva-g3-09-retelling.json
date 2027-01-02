@@ -1,0 +1,134 @@
+{
+ "id": "sva-g3-09-retelling",
+ "episode": 9,
+ "mode": "retelling",
+ "title_zh": "新闻复述： nya cykelvägar",
+ "title_sv": "Nya cykelvägar i kommunen",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-09-retelling.mp3",
+ "duration": 277.27,
+ "turns": [
+  {
+   "prompt_sv": "Kommunen har beslutat att bygga tio kilometer nya cykelvägar under de kommande två åren. Satsningen ska göra det säkrare för barn att cykla till skolan.",
+   "model_sv": "Kommunen bygger tio kilometer cykelvägar på två år för att barn ska kunna cykla säkrare till skolan.",
+   "zh": "市政两年内建十公里自行车道，保障儿童骑行安全。",
+   "en": "The municipality will build ten kilometres of cycle paths in two years for safer school cycling."
+  },
+  {
+   "prompt_sv": "Enligt en undersökning cyklar allt fler invånare till jobbet, särskilt sedan elcyklarna blev vanligare. Däremot klagar många på att vägarna är dåligt upplysta på vintern.",
+   "model_sv": "Allt fler cyklar till jobbet, särskilt med elcykel, men många klagar på dålig belysning vintertid.",
+   "zh": "越来越多的人骑车上班，尤其电动自行车，但抱怨冬季照明差。",
+   "en": "More people cycle to work, especially e-bikes, but lighting in winter is poor."
+  },
+  {
+   "prompt_sv": "Projektet kostar fyrtio miljoner kronor och finansieras delvis av staten. Vissa politiker menar att pengarna hellre borde gå till äldreomsorgen.",
+   "model_sv": "Projektet kostar fyrtio miljoner, delvis från staten, men vissa politiker vill hellre satsa på äldreomsorgen.",
+   "zh": "项目耗资四千万，部分国家出资，有政客主张投养老。",
+   "en": "The project costs forty million, partly state-funded; some prefer elderly care."
+  },
+  {
+   "prompt_sv": "Kommunalrådet svarar att cykelvägarna på sikt sparar pengar genom bättre hälsa och mindre trafik. Arbetet börjar i vår och ska vara klart nästa höst.",
+   "model_sv": "Kommunalrådet menar att vägarna sparar pengar genom bättre hälsa; arbetet pågår från i vår till nästa höst.",
+   "zh": "市政委员称车道通过健康省钱，工程今春至明秋。",
+   "en": "The councillor says health savings justify it; work runs spring to next autumn."
+  },
+  {
+   "prompt_sv": "Föräldrar i området välkomnar beslutet men efterlyser också säkrare övergångsställen vid skolorna. Kommunen lovar att se över trafiksäkerheten runt alla skolor under året.",
+   "model_sv": "Föräldrar välkomnar beslutet men vill också ha säkrare övergångsställen vid skolorna, vilket kommunen ska se över.",
+   "zh": "家长欢迎决定，也要求学校附近更安全的斑马线。",
+   "en": "Parents welcome it but want safer crossings near schools."
+  },
+  {
+   "prompt_sv": "Om satsningen lyckas hoppas kommunen att fler ska välja cykeln även för kortare resor till affären och fritidsaktiviteter. Målet är att bilresorna i centrum ska minska med en femtedel.",
+   "model_sv": "Målet är att fler cyklar även korta sträckor och att bilresorna i centrum minskar med en femtedel.",
+   "zh": "目标是更多人短途骑行，市中心汽车出行减少五分之一。",
+   "en": "Goal: more short cycle trips, car trips down by a fifth."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Kommunen har beslutat att bygga tio kilometer nya cykelvägar under de kommande två åren. Satsningen ska göra det säkrare för barn att cykla till skolan.",
+   "answer_start": 36.4,
+   "answer_lang": "sv",
+   "answer_text": "Kommunen bygger tio kilometer cykelvägar på två år för att barn ska kunna cykla säkrare till skolan.",
+   "zh": "市政两年内建十公里自行车道，保障儿童骑行安全。",
+   "en": "The municipality will build ten kilometres of cycle paths in two years for safer school cycling.",
+   "end": 43.64
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.14,
+   "orig_lang": "sv",
+   "orig_text": "Enligt en undersökning cyklar allt fler invånare till jobbet, särskilt sedan elcyklarna blev vanligare. Däremot klagar många på att vägarna är dåligt upplysta på vintern.",
+   "answer_start": 82.4,
+   "answer_lang": "sv",
+   "answer_text": "Allt fler cyklar till jobbet, särskilt med elcykel, men många klagar på dålig belysning vintertid.",
+   "zh": "越来越多的人骑车上班，尤其电动自行车，但抱怨冬季照明差。",
+   "en": "More people cycle to work, especially e-bikes, but lighting in winter is poor.",
+   "end": 90.01
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.51,
+   "orig_lang": "sv",
+   "orig_text": "Projektet kostar fyrtio miljoner kronor och finansieras delvis av staten. Vissa politiker menar att pengarna hellre borde gå till äldreomsorgen.",
+   "answer_start": 127.4,
+   "answer_lang": "sv",
+   "answer_text": "Projektet kostar fyrtio miljoner, delvis från staten, men vissa politiker vill hellre satsa på äldreomsorgen.",
+   "zh": "项目耗资四千万，部分国家出资，有政客主张投养老。",
+   "en": "The project costs forty million, partly state-funded; some prefer elderly care.",
+   "end": 135.64
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 137.14,
+   "orig_lang": "sv",
+   "orig_text": "Kommunalrådet svarar att cykelvägarna på sikt sparar pengar genom bättre hälsa och mindre trafik. Arbetet börjar i vår och ska vara klart nästa höst.",
+   "answer_start": 173.2,
+   "answer_lang": "sv",
+   "answer_text": "Kommunalrådet menar att vägarna sparar pengar genom bättre hälsa; arbetet pågår från i vår till nästa höst.",
+   "zh": "市政委员称车道通过健康省钱，工程今春至明秋。",
+   "en": "The councillor says health savings justify it; work runs spring to next autumn.",
+   "end": 181.36
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 182.86,
+   "orig_lang": "sv",
+   "orig_text": "Föräldrar i området välkomnar beslutet men efterlyser också säkrare övergångsställen vid skolorna. Kommunen lovar att se över trafiksäkerheten runt alla skolor under året.",
+   "answer_start": 220.67,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrar välkomnar beslutet men vill också ha säkrare övergångsställen vid skolorna, vilket kommunen ska se över.",
+   "zh": "家长欢迎决定，也要求学校附近更安全的斑马线。",
+   "en": "Parents welcome it but want safer crossings near schools.",
+   "end": 229.02
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 230.52,
+   "orig_lang": "sv",
+   "orig_text": "Om satsningen lyckas hoppas kommunen att fler ska välja cykeln även för kortare resor till affären och fritidsaktiviteter. Målet är att bilresorna i centrum ska minska med en femtedel.",
+   "answer_start": 268.45,
+   "answer_lang": "sv",
+   "answer_text": "Målet är att fler cyklar även korta sträckor och att bilresorna i centrum minskar med en femtedel.",
+   "zh": "目标是更多人短途骑行，市中心汽车出行减少五分之一。",
+   "en": "Goal: more short cycle trips, car trips down by a fifth.",
+   "end": 275.48
+  }
+ ]
+}

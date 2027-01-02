@@ -1,0 +1,174 @@
+{
+ "id": "sva-g3-03-dialogue",
+ "episode": 3,
+ "mode": "dialogue",
+ "title_zh": "讨论： miljö i vardagen",
+ "title_sv": "Miljö i vardagen",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-03-dialogue.mp3",
+ "duration": 201.78,
+ "turns": [
+  {
+   "prompt_sv": "Vad kan en enskild person göra för miljön?",
+   "model_sv": "Man kan till exempel sortera sopor, äta mindre kött och välja cykel eller buss i stället för bil. Små förändringar blir stora när många gör dem tillsammans.",
+   "zh": "问：个人能为环境做什么？答：垃圾分类、少吃肉、骑车乘公交。",
+   "en": "What can individuals do? Sort waste, eat less meat, cycle or take the bus."
+  },
+  {
+   "prompt_sv": "Är det rättvist att flyg ska kosta mer för klimatets skull?",
+   "model_sv": "Jag tycker att det är rimligt, eftersom flyget släpper ut mycket koldioxid. Samtidigt måste det finnas bra alternativ, till exempel billigare tåg, annars drabbas bara de med låg inkomst.",
+   "zh": "问：为气候提高机票价公平吗？答：合理，但需有便宜火车等替代。",
+   "en": "Higher flight prices? Reasonable, but alternatives are needed."
+  },
+  {
+   "prompt_sv": "Hur kan vi minska matsvinnet hemma?",
+   "model_sv": "Man kan planera inköpen, använda rester i nya rätter och frysa in mat som blir över. Dessutom bör man lukta och smaka innan man slänger något vars datum har passerat.",
+   "zh": "问：如何减少家庭食物浪费？答：计划采购、利用剩菜、冷冻、闻味再扔。",
+   "en": "Reducing food waste: plan, use leftovers, freeze, smell before throwing."
+  },
+  {
+   "prompt_sv": "Bör kommunen förbjuda bilar i centrum?",
+   "model_sv": "Ett förbud kan ge renare luft och tryggare gator. Däremot kan butiker förlora kunder om det blir svårt att ta sig dit, så förändringen bör införas stegvis.",
+   "zh": "问：市中心应禁车吗？答：空气更净街道更安全，但商家可能失客，应逐步推行。",
+   "en": "Ban cars in the centre? Cleaner air, but introduce gradually."
+  },
+  {
+   "prompt_sv": "Vad tycker du om second hand och att laga saker i stället för att köpa nytt?",
+   "model_sv": "Det är både ekonomiskt och miljövänligt att köpa begagnat och reparera. Dessutom får sakerna en historia, vilket många uppskattar.",
+   "zh": "问：二手和修理代替买新如何？答：省钱环保，物品还有故事。",
+   "en": "Second hand and repairing: economical, green, with history."
+  },
+  {
+   "prompt_sv": "Hur påverkar klimatet Sverige, tror du?",
+   "model_sv": "Vi kan få varmare somrar, mer regn och mildare vintrar. Det påverkar jordbruket, skogen och risken för översvämningar i vissa områden.",
+   "zh": "问：气候如何影响瑞典？答：夏更热、雨更多、冬更暖，影响农业森林和洪水风险。",
+   "en": "Climate in Sweden: hotter summers, more rain, milder winters."
+  },
+  {
+   "prompt_sv": "Vem har störst ansvar för miljön: individer, företag eller politiker?",
+   "model_sv": "Alla har ansvar, men politiker och företag kan förändra mest eftersom de bestämmer regler och produktion. Individer kan påverka genom sina val och genom att rösta.",
+   "zh": "问：谁对环境责任最大？答：都有责任，政客企业能改变最多，个人靠选择和投票。",
+   "en": "Who is most responsible? Politicians and companies, individuals vote and choose."
+  },
+  {
+   "prompt_sv": "Sammanfatta din syn på miljöfrågan.",
+   "model_sv": "Sammanfattningsvis krävs både politiska beslut och vardagliga val. Ingen kan göra allt, men alla kan göra något.",
+   "zh": "总结：需政治决策与日常选择结合，人人可贡献。",
+   "en": "Summary: political decisions plus everyday choices."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad kan en enskild person göra för miljön?",
+   "answer_start": 10.64,
+   "answer_lang": "sv",
+   "answer_text": "Man kan till exempel sortera sopor, äta mindre kött och välja cykel eller buss i stället för bil. Små förändringar blir stora när många gör dem tillsammans.",
+   "zh": "问：个人能为环境做什么？答：垃圾分类、少吃肉、骑车乘公交。",
+   "en": "What can individuals do? Sort waste, eat less meat, cycle or take the bus.",
+   "end": 22.76
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.26,
+   "orig_lang": "sv",
+   "orig_text": "Är det rättvist att flyg ska kosta mer för klimatets skull?",
+   "answer_start": 36.65,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker att det är rimligt, eftersom flyget släpper ut mycket koldioxid. Samtidigt måste det finnas bra alternativ, till exempel billigare tåg, annars drabbas bara de med låg inkomst.",
+   "zh": "问：为气候提高机票价公平吗？答：合理，但需有便宜火车等替代。",
+   "en": "Higher flight prices? Reasonable, but alternatives are needed.",
+   "end": 50.19
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 51.69,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan vi minska matsvinnet hemma?",
+   "answer_start": 60.52,
+   "answer_lang": "sv",
+   "answer_text": "Man kan planera inköpen, använda rester i nya rätter och frysa in mat som blir över. Dessutom bör man lukta och smaka innan man slänger något vars datum har passerat.",
+   "zh": "问：如何减少家庭食物浪费？答：计划采购、利用剩菜、冷冻、闻味再扔。",
+   "en": "Reducing food waste: plan, use leftovers, freeze, smell before throwing.",
+   "end": 73.38
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 74.88,
+   "orig_lang": "sv",
+   "orig_text": "Bör kommunen förbjuda bilar i centrum?",
+   "answer_start": 85.01,
+   "answer_lang": "sv",
+   "answer_text": "Ett förbud kan ge renare luft och tryggare gator. Däremot kan butiker förlora kunder om det blir svårt att ta sig dit, så förändringen bör införas stegvis.",
+   "zh": "问：市中心应禁车吗？答：空气更净街道更安全，但商家可能失客，应逐步推行。",
+   "en": "Ban cars in the centre? Cleaner air, but introduce gradually.",
+   "end": 97.13
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 98.63,
+   "orig_lang": "sv",
+   "orig_text": "Vad tycker du om second hand och att laga saker i stället för att köpa nytt?",
+   "answer_start": 112.44,
+   "answer_lang": "sv",
+   "answer_text": "Det är både ekonomiskt och miljövänligt att köpa begagnat och reparera. Dessutom får sakerna en historia, vilket många uppskattar.",
+   "zh": "问：二手和修理代替买新如何？答：省钱环保，物品还有故事。",
+   "en": "Second hand and repairing: economical, green, with history.",
+   "end": 123.51
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 125.01,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar klimatet Sverige, tror du?",
+   "answer_start": 135.85,
+   "answer_lang": "sv",
+   "answer_text": "Vi kan få varmare somrar, mer regn och mildare vintrar. Det påverkar jordbruket, skogen och risken för översvämningar i vissa områden.",
+   "zh": "问：气候如何影响瑞典？答：夏更热、雨更多、冬更暖，影响农业森林和洪水风险。",
+   "en": "Climate in Sweden: hotter summers, more rain, milder winters.",
+   "end": 147.68
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 149.18,
+   "orig_lang": "sv",
+   "orig_text": "Vem har störst ansvar för miljön: individer, företag eller politiker?",
+   "answer_start": 165.46,
+   "answer_lang": "sv",
+   "answer_text": "Alla har ansvar, men politiker och företag kan förändra mest eftersom de bestämmer regler och produktion. Individer kan påverka genom sina val och genom att rösta.",
+   "zh": "问：谁对环境责任最大？答：都有责任，政客企业能改变最多，个人靠选择和投票。",
+   "en": "Who is most responsible? Politicians and companies, individuals vote and choose.",
+   "end": 177.96
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 179.46,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta din syn på miljöfrågan.",
+   "answer_start": 189.65,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis krävs både politiska beslut och vardagliga val. Ingen kan göra allt, men alla kan göra något.",
+   "zh": "总结：需政治决策与日常选择结合，人人可贡献。",
+   "en": "Summary: political decisions plus everyday choices.",
+   "end": 199.9
+  }
+ ]
+}

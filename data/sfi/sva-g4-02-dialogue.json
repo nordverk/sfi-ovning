@@ -1,0 +1,174 @@
+{
+ "id": "sva-g4-02-dialogue",
+ "episode": 2,
+ "mode": "dialogue",
+ "title_zh": "讨论： demokrati och medier",
+ "title_sv": "Demokrati och medier",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-02-dialogue.mp3",
+ "duration": 215.47,
+ "turns": [
+  {
+   "prompt_sv": "Varför är fria medier viktiga för demokratin?",
+   "model_sv": "Fria medier granskar makthavare och ger medborgarna information att grunda sina val på. Utan oberoende journalistik kan korruption och maktmissbruk växa i det fördolda.",
+   "zh": "问：自由媒体为何对民主重要？答：监督权力、提供信息、防腐败。",
+   "en": "Free media scrutinise power and inform voters."
+  },
+  {
+   "prompt_sv": "Hur påverkar sociala medier den politiska debatten?",
+   "model_sv": "Å ena sidan kan fler röster komma till tals utan att gå via traditionella medier. Å andra sidan belönar algoritmerna känslosamma och förenklade budskap, vilket kan fördjupa motsättningar.",
+   "zh": "问：社交媒体如何影响政治辩论？答：更多声音，但算法奖励情绪化简化信息。",
+   "en": "More voices, but algorithms reward emotional simplification."
+  },
+  {
+   "prompt_sv": "Vad innebär det att vara källkritisk som medborgare?",
+   "model_sv": "Det innebär att man kontrollerar vem som står bakom ett påstående, jämför flera källor och funderar över syftet innan man delar vidare. Särskilt innehåll som väcker starka känslor bör granskas extra noga.",
+   "zh": "问：公民信息甄别意味着什么？答：查来源、比对多源、想目的，情绪内容更需审查。",
+   "en": "Check source, compare, consider purpose."
+  },
+  {
+   "prompt_sv": "Bör staten stödja lokala tidningar ekonomiskt?",
+   "model_sv": "Jag tycker det, eftersom lokal journalistik granskar kommunpolitiken som annars ingen bevakar. Stödet måste dock utformas så att tidningarnas oberoende inte hotas.",
+   "zh": "问：国家应资助地方报纸吗？答：应，因其监督地方政治，但须保独立。",
+   "en": "Support local papers, protecting independence."
+  },
+  {
+   "prompt_sv": "Hur kan unga engageras i demokratin?",
+   "model_sv": "Genom att få diskutera samhällsfrågor i skolan och se att deras åsikter tas på allvar. Ungdomsråd och möjlighet att påverka lokala beslut kan också väcka intresse.",
+   "zh": "问：如何让年轻人参与民主？答：学校讨论、青年议会、影响地方决策。",
+   "en": "School discussion, youth councils, local influence."
+  },
+  {
+   "prompt_sv": "Är det ett problem att många bara läser nyheter som bekräftar deras åsikter?",
+   "model_sv": "Ja, det kan skapa bubblor där människor aldrig möter motargument. Då blir det svårare att förstå varandra och att fatta gemensamma beslut.",
+   "zh": "问：只读符合自己观点的新闻是问题吗？答：是，形成信息茧房，难理解彼此。",
+   "en": "Filter bubbles hinder understanding and joint decisions."
+  },
+  {
+   "prompt_sv": "Vilken roll spelar yttrandefriheten i ett demokratiskt samhälle?",
+   "model_sv": "Yttrandefriheten gör det möjligt att kritisera makten och pröva nya idéer. Samtidigt har den gränser, till exempel mot hets och förtal, för att skydda andra människors rättigheter.",
+   "zh": "问：言论自由在民主社会的作用？答：批评权力、试验新思想，但有煽动诽谤等界限。",
+   "en": "Free speech enables criticism, with limits against incitement and defamation."
+  },
+  {
+   "prompt_sv": "Sammanfatta vad som krävs för en stark demokrati.",
+   "model_sv": "Sammanfattningsvis krävs fria medier, engagerade medborgare och institutioner som går att granska. Demokratin måste underhållas varje dag, inte bara på valdagen.",
+   "zh": "总结：强民主需自由媒体、参与公民和可监督机构，日常维护。",
+   "en": "Summary: free media, engaged citizens, accountable institutions."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Varför är fria medier viktiga för demokratin?",
+   "answer_start": 11.29,
+   "answer_lang": "sv",
+   "answer_text": "Fria medier granskar makthavare och ger medborgarna information att grunda sina val på. Utan oberoende journalistik kan korruption och maktmissbruk växa i det fördolda.",
+   "zh": "问：自由媒体为何对民主重要？答：监督权力、提供信息、防腐败。",
+   "en": "Free media scrutinise power and inform voters.",
+   "end": 24.2
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.7,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar sociala medier den politiska debatten?",
+   "answer_start": 38.16,
+   "answer_lang": "sv",
+   "answer_text": "Å ena sidan kan fler röster komma till tals utan att gå via traditionella medier. Å andra sidan belönar algoritmerna känslosamma och förenklade budskap, vilket kan fördjupa motsättningar.",
+   "zh": "问：社交媒体如何影响政治辩论？答：更多声音，但算法奖励情绪化简化信息。",
+   "en": "More voices, but algorithms reward emotional simplification.",
+   "end": 52.58
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 54.08,
+   "orig_lang": "sv",
+   "orig_text": "Vad innebär det att vara källkritisk som medborgare?",
+   "answer_start": 65.44,
+   "answer_lang": "sv",
+   "answer_text": "Det innebär att man kontrollerar vem som står bakom ett påstående, jämför flera källor och funderar över syftet innan man delar vidare. Särskilt innehåll som väcker starka känslor bör granskas extra noga.",
+   "zh": "问：公民信息甄别意味着什么？答：查来源、比对多源、想目的，情绪内容更需审查。",
+   "en": "Check source, compare, consider purpose.",
+   "end": 80.15
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 81.65,
+   "orig_lang": "sv",
+   "orig_text": "Bör staten stödja lokala tidningar ekonomiskt?",
+   "answer_start": 93.46,
+   "answer_lang": "sv",
+   "answer_text": "Jag tycker det, eftersom lokal journalistik granskar kommunpolitiken som annars ingen bevakar. Stödet måste dock utformas så att tidningarnas oberoende inte hotas.",
+   "zh": "问：国家应资助地方报纸吗？答：应，因其监督地方政治，但须保独立。",
+   "en": "Support local papers, protecting independence.",
+   "end": 106.37
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.87,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan unga engageras i demokratin?",
+   "answer_start": 118.45,
+   "answer_lang": "sv",
+   "answer_text": "Genom att få diskutera samhällsfrågor i skolan och se att deras åsikter tas på allvar. Ungdomsråd och möjlighet att påverka lokala beslut kan också väcka intresse.",
+   "zh": "问：如何让年轻人参与民主？答：学校讨论、青年议会、影响地方决策。",
+   "en": "School discussion, youth councils, local influence.",
+   "end": 130.93
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 132.43,
+   "orig_lang": "sv",
+   "orig_text": "Är det ett problem att många bara läser nyheter som bekräftar deras åsikter?",
+   "answer_start": 147.28,
+   "answer_lang": "sv",
+   "answer_text": "Ja, det kan skapa bubblor där människor aldrig möter motargument. Då blir det svårare att förstå varandra och att fatta gemensamma beslut.",
+   "zh": "问：只读符合自己观点的新闻是问题吗？答：是，形成信息茧房，难理解彼此。",
+   "en": "Filter bubbles hinder understanding and joint decisions.",
+   "end": 157.84
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 159.34,
+   "orig_lang": "sv",
+   "orig_text": "Vilken roll spelar yttrandefriheten i ett demokratiskt samhälle?",
+   "answer_start": 173.1,
+   "answer_lang": "sv",
+   "answer_text": "Yttrandefriheten gör det möjligt att kritisera makten och pröva nya idéer. Samtidigt har den gränser, till exempel mot hets och förtal, för att skydda andra människors rättigheter.",
+   "zh": "问：言论自由在民主社会的作用？答：批评权力、试验新思想，但有煽动诽谤等界限。",
+   "en": "Free speech enables criticism, with limits against incitement and defamation.",
+   "end": 186.49
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 187.99,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta vad som krävs för en stark demokrati.",
+   "answer_start": 199.8,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis krävs fria medier, engagerade medborgare och institutioner som går att granska. Demokratin måste underhållas varje dag, inte bara på valdagen.",
+   "zh": "总结：强民主需自由媒体、参与公民和可监督机构，日常维护。",
+   "en": "Summary: free media, engaged citizens, accountable institutions.",
+   "end": 213.6
+  }
+ ]
+}

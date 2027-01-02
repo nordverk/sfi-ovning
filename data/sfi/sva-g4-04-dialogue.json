@@ -1,0 +1,174 @@
+{
+ "id": "sva-g4-04-dialogue",
+ "episode": 4,
+ "mode": "dialogue",
+ "title_zh": "讨论： jämlikhet i samhället",
+ "title_sv": "Jämlikhet i samhället",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-04-dialogue.mp3",
+ "duration": 208.0,
+ "turns": [
+  {
+   "prompt_sv": "Vad betyder jämlikhet för dig?",
+   "model_sv": "För mig betyder jämlikhet att alla har samma möjligheter oavsett kön, bakgrund eller funktionsförmåga. Det handlar inte om att alla ska bli likadana, utan om att ingen ska hållas tillbaka av fördomar.",
+   "zh": "问：平等对你意味着什么？答：机会均等，不受性别背景功能限制。",
+   "en": "Equal opportunities regardless of background."
+  },
+  {
+   "prompt_sv": "Varför tjänar kvinnor fortfarande mindre än män i många yrken?",
+   "model_sv": "Orsakerna är flera: kvinnor arbetar oftare deltid, väljer yrken med lägre lön och tar större ansvar för hem och barn. Dessutom värderas traditionellt kvinnliga yrken fortfarande lägre.",
+   "zh": "问：女性为何仍收入较低？答：兼职多、职业选择、家务责任、传统女性职业估值低。",
+   "en": "Part-time work, occupational choices, care burden, undervalued sectors."
+  },
+  {
+   "prompt_sv": "Hur kan arbetsgivare motverka diskriminering?",
+   "model_sv": "Genom tydliga rekryteringsprocesser där kompetensen avgör, och genom att regelbundet undersöka löneskillnader. Dessutom bör chefer utbildas i att upptäcka sina egna fördomar.",
+   "zh": "问：雇主如何防歧视？答：透明招聘、查工资差距、培训管理者。",
+   "en": "Transparent recruitment, pay audits, manager training."
+  },
+  {
+   "prompt_sv": "Är det rättvist att alla betalar samma skattesats?",
+   "model_sv": "Det beror på vad man menar med rättvisa. En proportionell skatt är enkel, men den som tjänar mycket har större möjlighet att bidra, vilket talar för progressiv beskattning.",
+   "zh": "问：所有人同一税率公平吗？答：取决于公平定义，累进税有其道理。",
+   "en": "Fairness definitions differ; progressive tax has arguments."
+  },
+  {
+   "prompt_sv": "Hur påverkar bostadssegregationen barnens framtid?",
+   "model_sv": "Barn som växer upp i områden med hög arbetslöshet möter ofta sämre skolor och färre förebilder med högre utbildning. Det kan begränsa deras möjligheter trots att förmågan är densamma.",
+   "zh": "问：居住隔离如何影响儿童未来？答：学校较差、榜样少，机会受限。",
+   "en": "Segregation limits schools, role models and opportunities."
+  },
+  {
+   "prompt_sv": "Vad kan skolan göra för jämställdheten?",
+   "model_sv": "Skolan kan uppmuntra alla elever att pröva olika ämnen och yrken, oavsett kön, och arbeta aktivt mot kränkningar. Läromedel bör också visa människor i varierade roller.",
+   "zh": "问：学校能为性别平等做什么？答：鼓励尝试各学科职业、反欺凌、教材多元角色。",
+   "en": "Encourage all subjects, counter harassment, varied role models."
+  },
+  {
+   "prompt_sv": "Tror du att samhället blir mer jämlikt i framtiden?",
+   "model_sv": "Utvecklingen går åt rätt håll på vissa områden, till exempel utbildning, men bakslag förekommer. Jämlikhet kräver ständigt arbete och kan aldrig tas för given.",
+   "zh": "问：未来社会更平等吗？答：教育等领域进步，但有倒退，需持续努力。",
+   "en": "Progress with setbacks; equality needs constant work."
+  },
+  {
+   "prompt_sv": "Sammanfatta varför jämlikhet är viktig.",
+   "model_sv": "Sammanfattningsvis gör jämlikhet att samhället tar vara på allas förmågor. Det är både en fråga om rättvisa och om att bygga ett starkare samhälle för alla.",
+   "zh": "总结：平等发挥所有人能力，关乎公正与社会强盛。",
+   "en": "Summary: equality uses everyone's abilities; justice and strength."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad betyder jämlikhet för dig?",
+   "answer_start": 8.63,
+   "answer_lang": "sv",
+   "answer_text": "För mig betyder jämlikhet att alla har samma möjligheter oavsett kön, bakgrund eller funktionsförmåga. Det handlar inte om att alla ska bli likadana, utan om att ingen ska hållas tillbaka av fördomar.",
+   "zh": "问：平等对你意味着什么？答：机会均等，不受性别背景功能限制。",
+   "en": "Equal opportunities regardless of background.",
+   "end": 23.49
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 24.99,
+   "orig_lang": "sv",
+   "orig_text": "Varför tjänar kvinnor fortfarande mindre än män i många yrken?",
+   "answer_start": 38.22,
+   "answer_lang": "sv",
+   "answer_text": "Orsakerna är flera: kvinnor arbetar oftare deltid, väljer yrken med lägre lön och tar större ansvar för hem och barn. Dessutom värderas traditionellt kvinnliga yrken fortfarande lägre.",
+   "zh": "问：女性为何仍收入较低？答：兼职多、职业选择、家务责任、传统女性职业估值低。",
+   "en": "Part-time work, occupational choices, care burden, undervalued sectors.",
+   "end": 52.55
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 54.05,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan arbetsgivare motverka diskriminering?",
+   "answer_start": 65.6,
+   "answer_lang": "sv",
+   "answer_text": "Genom tydliga rekryteringsprocesser där kompetensen avgör, och genom att regelbundet undersöka löneskillnader. Dessutom bör chefer utbildas i att upptäcka sina egna fördomar.",
+   "zh": "问：雇主如何防歧视？答：透明招聘、查工资差距、培训管理者。",
+   "en": "Transparent recruitment, pay audits, manager training.",
+   "end": 79.45
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 80.95,
+   "orig_lang": "sv",
+   "orig_text": "Är det rättvist att alla betalar samma skattesats?",
+   "answer_start": 92.43,
+   "answer_lang": "sv",
+   "answer_text": "Det beror på vad man menar med rättvisa. En proportionell skatt är enkel, men den som tjänar mycket har större möjlighet att bidra, vilket talar för progressiv beskattning.",
+   "zh": "问：所有人同一税率公平吗？答：取决于公平定义，累进税有其道理。",
+   "en": "Fairness definitions differ; progressive tax has arguments.",
+   "end": 104.89
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 106.39,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar bostadssegregationen barnens framtid?",
+   "answer_start": 118.78,
+   "answer_lang": "sv",
+   "answer_text": "Barn som växer upp i områden med hög arbetslöshet möter ofta sämre skolor och färre förebilder med högre utbildning. Det kan begränsa deras möjligheter trots att förmågan är densamma.",
+   "zh": "问：居住隔离如何影响儿童未来？答：学校较差、榜样少，机会受限。",
+   "en": "Segregation limits schools, role models and opportunities.",
+   "end": 132.08
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 133.58,
+   "orig_lang": "sv",
+   "orig_text": "Vad kan skolan göra för jämställdheten?",
+   "answer_start": 143.31,
+   "answer_lang": "sv",
+   "answer_text": "Skolan kan uppmuntra alla elever att pröva olika ämnen och yrken, oavsett kön, och arbeta aktivt mot kränkningar. Läromedel bör också visa människor i varierade roller.",
+   "zh": "问：学校能为性别平等做什么？答：鼓励尝试各学科职业、反欺凌、教材多元角色。",
+   "en": "Encourage all subjects, counter harassment, varied role models.",
+   "end": 156.78
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 158.28,
+   "orig_lang": "sv",
+   "orig_text": "Tror du att samhället blir mer jämlikt i framtiden?",
+   "answer_start": 169.76,
+   "answer_lang": "sv",
+   "answer_text": "Utvecklingen går åt rätt håll på vissa områden, till exempel utbildning, men bakslag förekommer. Jämlikhet kräver ständigt arbete och kan aldrig tas för given.",
+   "zh": "问：未来社会更平等吗？答：教育等领域进步，但有倒退，需持续努力。",
+   "en": "Progress with setbacks; equality needs constant work.",
+   "end": 182.6
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 184.1,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta varför jämlikhet är viktig.",
+   "answer_start": 194.68,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis gör jämlikhet att samhället tar vara på allas förmågor. Det är både en fråga om rättvisa och om att bygga ett starkare samhälle för alla.",
+   "zh": "总结：平等发挥所有人能力，关乎公正与社会强盛。",
+   "en": "Summary: equality uses everyone's abilities; justice and strength.",
+   "end": 206.1
+  }
+ ]
+}

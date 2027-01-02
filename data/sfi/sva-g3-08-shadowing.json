@@ -1,0 +1,174 @@
+{
+ "id": "sva-g3-08-shadowing",
+ "episode": 8,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读： teknikens möjligheter",
+ "title_sv": "Teknikens möjligheter",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-08-shadowing.mp3",
+ "duration": 164.67,
+ "turns": [
+  {
+   "prompt_sv": "I dag ska jag tala om hur tekniken förändrar vår vardag, både på gott och ont.",
+   "model_sv": "I dag ska jag tala om hur tekniken förändrar vår vardag, både på gott och ont.",
+   "zh": "今天谈技术如何改变日常，有好有坏。",
+   "en": "Today I will talk about how technology changes everyday life, for better and worse."
+  },
+  {
+   "prompt_sv": "Med hjälp av mobilen kan vi betala räkningar, boka tider och hålla kontakt med familjen.",
+   "model_sv": "Med hjälp av mobilen kan vi betala räkningar, boka tider och hålla kontakt med familjen.",
+   "zh": "用手机可付账、预约、与家人联系。",
+   "en": "With a phone we can pay bills, book appointments and keep in touch with family."
+  },
+  {
+   "prompt_sv": "Samtidigt riskerar vi att bli beroende av skärmar och att sova för lite.",
+   "model_sv": "Samtidigt riskerar vi att bli beroende av skärmar och att sova för lite.",
+   "zh": "同时我们可能依赖屏幕、睡眠不足。",
+   "en": "At the same time we risk screen dependence and too little sleep."
+  },
+  {
+   "prompt_sv": "Inom vården hjälper tekniken läkare att ställa diagnoser snabbare och säkrare.",
+   "model_sv": "Inom vården hjälper tekniken läkare att ställa diagnoser snabbare och säkrare.",
+   "zh": "医疗中技术帮助医生更快更准诊断。",
+   "en": "In healthcare, technology helps doctors diagnose faster and more safely."
+  },
+  {
+   "prompt_sv": "I skolan kan elever öva språk med appar och få direkt återkoppling på sina svar.",
+   "model_sv": "I skolan kan elever öva språk med appar och få direkt återkoppling på sina svar.",
+   "zh": "学校里学生可用应用练语言并即时反馈。",
+   "en": "At school, pupils can practise languages with apps and get instant feedback."
+  },
+  {
+   "prompt_sv": "Trots fördelarna måste vi skydda vår integritet och tänka på vilka uppgifter vi delar.",
+   "model_sv": "Trots fördelarna måste vi skydda vår integritet och tänka på vilka uppgifter vi delar.",
+   "zh": "尽管有好处，须保护隐私、慎重分享信息。",
+   "en": "Despite the benefits, we must protect privacy and think about what we share."
+  },
+  {
+   "prompt_sv": "Framtidens teknik kommer troligen att förändra både arbetet och utbildningen ännu mer.",
+   "model_sv": "Framtidens teknik kommer troligen att förändra både arbetet och utbildningen ännu mer.",
+   "zh": "未来技术可能进一步改变工作和教育。",
+   "en": "Future technology will probably change work and education even more."
+  },
+  {
+   "prompt_sv": "Sammanfattningsvis är tekniken ett verktyg, och det är vi människor som bestämmer hur det ska användas.",
+   "model_sv": "Sammanfattningsvis är tekniken ett verktyg, och det är vi människor som bestämmer hur det ska användas.",
+   "zh": "总之技术是工具，由人决定如何使用。",
+   "en": "In summary, technology is a tool, and we decide how to use it."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska jag tala om hur tekniken förändrar vår vardag, både på gott och ont.",
+   "answer_start": 12.3,
+   "answer_lang": "sv",
+   "answer_text": "I dag ska jag tala om hur tekniken förändrar vår vardag, både på gott och ont.",
+   "zh": "今天谈技术如何改变日常，有好有坏。",
+   "en": "Today I will talk about how technology changes everyday life, for better and worse.",
+   "end": 18.37
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.87,
+   "orig_lang": "sv",
+   "orig_text": "Med hjälp av mobilen kan vi betala räkningar, boka tider och hålla kontakt med familjen.",
+   "answer_start": 33.08,
+   "answer_lang": "sv",
+   "answer_text": "Med hjälp av mobilen kan vi betala räkningar, boka tider och hålla kontakt med familjen.",
+   "zh": "用手机可付账、预约、与家人联系。",
+   "en": "With a phone we can pay bills, book appointments and keep in touch with family.",
+   "end": 39.58
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.08,
+   "orig_lang": "sv",
+   "orig_text": "Samtidigt riskerar vi att bli beroende av skärmar och att sova för lite.",
+   "answer_start": 52.42,
+   "answer_lang": "sv",
+   "answer_text": "Samtidigt riskerar vi att bli beroende av skärmar och att sova för lite.",
+   "zh": "同时我们可能依赖屏幕、睡眠不足。",
+   "en": "At the same time we risk screen dependence and too little sleep.",
+   "end": 57.85
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 59.35,
+   "orig_lang": "sv",
+   "orig_text": "Inom vården hjälper tekniken läkare att ställa diagnoser snabbare och säkrare.",
+   "answer_start": 71.59,
+   "answer_lang": "sv",
+   "answer_text": "Inom vården hjälper tekniken läkare att ställa diagnoser snabbare och säkrare.",
+   "zh": "医疗中技术帮助医生更快更准诊断。",
+   "en": "In healthcare, technology helps doctors diagnose faster and more safely.",
+   "end": 77.79
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 79.29,
+   "orig_lang": "sv",
+   "orig_text": "I skolan kan elever öva språk med appar och få direkt återkoppling på sina svar.",
+   "answer_start": 91.38,
+   "answer_lang": "sv",
+   "answer_text": "I skolan kan elever öva språk med appar och få direkt återkoppling på sina svar.",
+   "zh": "学校里学生可用应用练语言并即时反馈。",
+   "en": "At school, pupils can practise languages with apps and get instant feedback.",
+   "end": 97.69
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.19,
+   "orig_lang": "sv",
+   "orig_text": "Trots fördelarna måste vi skydda vår integritet och tänka på vilka uppgifter vi delar.",
+   "answer_start": 111.74,
+   "answer_lang": "sv",
+   "answer_text": "Trots fördelarna måste vi skydda vår integritet och tänka på vilka uppgifter vi delar.",
+   "zh": "尽管有好处，须保护隐私、慎重分享信息。",
+   "en": "Despite the benefits, we must protect privacy and think about what we share.",
+   "end": 117.94
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 119.44,
+   "orig_lang": "sv",
+   "orig_text": "Framtidens teknik kommer troligen att förändra både arbetet och utbildningen ännu mer.",
+   "answer_start": 132.89,
+   "answer_lang": "sv",
+   "answer_text": "Framtidens teknik kommer troligen att förändra både arbetet och utbildningen ännu mer.",
+   "zh": "未来技术可能进一步改变工作和教育。",
+   "en": "Future technology will probably change work and education even more.",
+   "end": 139.81
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 141.31,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfattningsvis är tekniken ett verktyg, och det är vi människor som bestämmer hur det ska användas.",
+   "answer_start": 155.72,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är tekniken ett verktyg, och det är vi människor som bestämmer hur det ska användas.",
+   "zh": "总之技术是工具，由人决定如何使用。",
+   "en": "In summary, technology is a tool, and we decide how to use it.",
+   "end": 162.8
+  }
+ ]
+}

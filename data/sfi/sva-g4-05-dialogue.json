@@ -1,0 +1,174 @@
+{
+ "id": "sva-g4-05-dialogue",
+ "episode": 5,
+ "mode": "dialogue",
+ "title_zh": "讨论： globalisering",
+ "title_sv": "Globaliseringens möjligheter och problem",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-05-dialogue.mp3",
+ "duration": 205.9,
+ "turns": [
+  {
+   "prompt_sv": "Vilka fördelar har globaliseringen fört med sig?",
+   "model_sv": "Varor har blivit billigare, människor kan resa och studera utomlands, och idéer sprids snabbare än någonsin. För många länder har handeln också lyft miljoner ur fattigdom.",
+   "zh": "问：全球化带来什么好处？答：商品便宜、旅行留学、思想传播、减贫。",
+   "en": "Cheaper goods, travel, ideas, poverty reduction."
+  },
+  {
+   "prompt_sv": "Vilka problem skapar den globala handeln?",
+   "model_sv": "Produktion flyttar till länder med låga löner och svaga miljökrav, vilket kan leda till dåliga arbetsvillkor och stora utsläpp från transporter. Dessutom blir länder sårbara när leveranskedjor bryts.",
+   "zh": "问：全球贸易造成什么问题？答：低工资弱环保、运输排放、供应链脆弱。",
+   "en": "Low wages, weak environmental rules, emissions, fragile supply chains."
+  },
+  {
+   "prompt_sv": "Hur påverkar invandring ett samhälle?",
+   "model_sv": "Invandring kan tillföra arbetskraft, nya idéer och kulturell mångfald. Samtidigt ställer den krav på bostäder, utbildning och integration, vilket kräver planering och resurser.",
+   "zh": "问：移民如何影响社会？答：带来劳动力思想多样性，也需住房教育融入资源。",
+   "en": "Labour, ideas, diversity; housing and integration demands."
+  },
+  {
+   "prompt_sv": "Bör länder producera mer av sin egen mat?",
+   "model_sv": "En viss självförsörjning ger trygghet vid kriser, men total självförsörjning skulle göra maten dyrare och utbudet mindre. Balans mellan inhemsk produktion och handel är troligen bäst.",
+   "zh": "问：国家应多自产食物吗？答：适度自给保安全，完全自给贵且少，平衡最佳。",
+   "en": "Balance domestic production and trade."
+  },
+  {
+   "prompt_sv": "Hur kan man resa mer hållbart?",
+   "model_sv": "Man kan välja tåg i stället för flyg på kortare sträckor, resa mer sällan men stanna längre och undvika engångsprodukter. Även att resa i närområdet kan ge stora upplevelser.",
+   "zh": "问：如何更可持续旅行？答：短途火车、少而久、避一次性、近郊游。",
+   "en": "Trains, fewer longer trips, local travel."
+  },
+  {
+   "prompt_sv": "Vad händer med små språk i en globaliserad värld?",
+   "model_sv": "Engelskan tar allt större plats, vilket kan tränga undan små språk. Samtidigt kan internet hjälpa minoritetsspråk att nå nya talare och bevara texter och traditioner.",
+   "zh": "问：全球化中小语言命运？答：英语挤压，但网络助少数语言传播保存。",
+   "en": "English dominates; internet can help minority languages."
+  },
+  {
+   "prompt_sv": "Vem tjänar mest på globaliseringen?",
+   "model_sv": "Stora företag och konsumenter i rika länder har tjänat mycket, medan arbetare i låglöneländer ofta har fått mindre del av vinsterna. Därför diskuteras rättvis handel allt mer.",
+   "zh": "问：谁从全球化获益最多？答：大企业和富国消费者，低工资国家工人较少。",
+   "en": "Large companies and rich consumers; fair trade debated."
+  },
+  {
+   "prompt_sv": "Sammanfatta din syn på globaliseringen.",
+   "model_sv": "Sammanfattningsvis har globaliseringen skapat både välstånd och nya problem. Utmaningen är att behålla fördelarna samtidigt som villkoren blir rättvisare och mer hållbara.",
+   "zh": "总结：全球化创造繁荣与问题，挑战是保留好处、更公平可持续。",
+   "en": "Summary: prosperity and problems; fairer, greener terms needed."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vilka fördelar har globaliseringen fört med sig?",
+   "answer_start": 11.42,
+   "answer_lang": "sv",
+   "answer_text": "Varor har blivit billigare, människor kan resa och studera utomlands, och idéer sprids snabbare än någonsin. För många länder har handeln också lyft miljoner ur fattigdom.",
+   "zh": "问：全球化带来什么好处？答：商品便宜、旅行留学、思想传播、减贫。",
+   "en": "Cheaper goods, travel, ideas, poverty reduction.",
+   "end": 25.05
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 26.55,
+   "orig_lang": "sv",
+   "orig_text": "Vilka problem skapar den globala handeln?",
+   "answer_start": 36.61,
+   "answer_lang": "sv",
+   "answer_text": "Produktion flyttar till länder med låga löner och svaga miljökrav, vilket kan leda till dåliga arbetsvillkor och stora utsläpp från transporter. Dessutom blir länder sårbara när leveranskedjor bryts.",
+   "zh": "问：全球贸易造成什么问题？答：低工资弱环保、运输排放、供应链脆弱。",
+   "en": "Low wages, weak environmental rules, emissions, fragile supply chains.",
+   "end": 51.42
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 52.92,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar invandring ett samhälle?",
+   "answer_start": 62.78,
+   "answer_lang": "sv",
+   "answer_text": "Invandring kan tillföra arbetskraft, nya idéer och kulturell mångfald. Samtidigt ställer den krav på bostäder, utbildning och integration, vilket kräver planering och resurser.",
+   "zh": "问：移民如何影响社会？答：带来劳动力思想多样性，也需住房教育融入资源。",
+   "en": "Labour, ideas, diversity; housing and integration demands.",
+   "end": 77.26
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 78.76,
+   "orig_lang": "sv",
+   "orig_text": "Bör länder producera mer av sin egen mat?",
+   "answer_start": 90.11,
+   "answer_lang": "sv",
+   "answer_text": "En viss självförsörjning ger trygghet vid kriser, men total självförsörjning skulle göra maten dyrare och utbudet mindre. Balans mellan inhemsk produktion och handel är troligen bäst.",
+   "zh": "问：国家应多自产食物吗？答：适度自给保安全，完全自给贵且少，平衡最佳。",
+   "en": "Balance domestic production and trade.",
+   "end": 104.2
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 105.7,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan man resa mer hållbart?",
+   "answer_start": 114.14,
+   "answer_lang": "sv",
+   "answer_text": "Man kan välja tåg i stället för flyg på kortare sträckor, resa mer sällan men stanna längre och undvika engångsprodukter. Även att resa i närområdet kan ge stora upplevelser.",
+   "zh": "问：如何更可持续旅行？答：短途火车、少而久、避一次性、近郊游。",
+   "en": "Trains, fewer longer trips, local travel.",
+   "end": 127.72
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 129.22,
+   "orig_lang": "sv",
+   "orig_text": "Vad händer med små språk i en globaliserad värld?",
+   "answer_start": 140.97,
+   "answer_lang": "sv",
+   "answer_text": "Engelskan tar allt större plats, vilket kan tränga undan små språk. Samtidigt kan internet hjälpa minoritetsspråk att nå nya talare och bevara texter och traditioner.",
+   "zh": "问：全球化中小语言命运？答：英语挤压，但网络助少数语言传播保存。",
+   "en": "English dominates; internet can help minority languages.",
+   "end": 153.9
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 155.4,
+   "orig_lang": "sv",
+   "orig_text": "Vem tjänar mest på globaliseringen?",
+   "answer_start": 165.07,
+   "answer_lang": "sv",
+   "answer_text": "Stora företag och konsumenter i rika länder har tjänat mycket, medan arbetare i låglöneländer ofta har fått mindre del av vinsterna. Därför diskuteras rättvis handel allt mer.",
+   "zh": "问：谁从全球化获益最多？答：大企业和富国消费者，低工资国家工人较少。",
+   "en": "Large companies and rich consumers; fair trade debated.",
+   "end": 178.9
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 180.4,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta din syn på globaliseringen.",
+   "answer_start": 190.85,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis har globaliseringen skapat både välstånd och nya problem. Utmaningen är att behålla fördelarna samtidigt som villkoren blir rättvisare och mer hållbara.",
+   "zh": "总结：全球化创造繁荣与问题，挑战是保留好处、更公平可持续。",
+   "en": "Summary: prosperity and problems; fairer, greener terms needed.",
+   "end": 204.02
+  }
+ ]
+}

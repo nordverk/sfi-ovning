@@ -1,0 +1,174 @@
+{
+ "id": "sva-g4-06-shadowing",
+ "episode": 6,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读： argumentera för din åsikt",
+ "title_sv": "Argumentera för din åsikt",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-06-shadowing.mp3",
+ "duration": 170.98,
+ "turns": [
+  {
+   "prompt_sv": "I dag ska jag argumentera för att alla elever bör lära sig ett andra främmande språk i skolan.",
+   "model_sv": "I dag ska jag argumentera för att alla elever bör lära sig ett andra främmande språk i skolan.",
+   "zh": "今天我论证所有学生应学第二外语。",
+   "en": "Today I will argue that all pupils should learn a second foreign language."
+  },
+  {
+   "prompt_sv": "För det första öppnar språkkunskaper dörrar till studier och arbete i andra länder.",
+   "model_sv": "För det första öppnar språkkunskaper dörrar till studier och arbete i andra länder.",
+   "zh": "首先语言打开出国学习工作之门。",
+   "en": "First, language skills open doors to study and work abroad."
+  },
+  {
+   "prompt_sv": "Dessutom visar forskning att den som kan flera språk har lättare att lära sig ytterligare språk.",
+   "model_sv": "Dessutom visar forskning att den som kan flera språk har lättare att lära sig ytterligare språk.",
+   "zh": "此外研究表明多语者更易学新语言。",
+   "en": "Research shows multilinguals learn further languages more easily."
+  },
+  {
+   "prompt_sv": "Motståndarna menar att engelska räcker, men den som bara kan engelska missar mycket av världens kultur.",
+   "model_sv": "Motståndarna menar att engelska räcker, men den som bara kan engelska missar mycket av världens kultur.",
+   "zh": "反对者说英语足够，但只会英语错过许多世界文化。",
+   "en": "Opponents say English is enough, but much culture is missed."
+  },
+  {
+   "prompt_sv": "När man talar någons modersmål visar man respekt och skapar förtroende på ett helt annat sätt.",
+   "model_sv": "När man talar någons modersmål visar man respekt och skapar förtroende på ett helt annat sätt.",
+   "zh": "说对方母语显示尊重、建立信任。",
+   "en": "Speaking someone's mother tongue shows respect and builds trust."
+  },
+  {
+   "prompt_sv": "Trots att det kräver tid och ansträngning är belöningen stor, både personligt och yrkesmässigt.",
+   "model_sv": "Trots att det kräver tid och ansträngning är belöningen stor, både personligt och yrkesmässigt.",
+   "zh": "尽管需时间努力，个人职业回报都大。",
+   "en": "Despite time and effort, rewards are great personally and professionally."
+  },
+  {
+   "prompt_sv": "Därför bör skolan erbjuda fler språk och uppmuntra eleverna att välja dem.",
+   "model_sv": "Därför bör skolan erbjuda fler språk och uppmuntra eleverna att välja dem.",
+   "zh": "因此学校应提供更多语言并鼓励选择。",
+   "en": "Schools should offer more languages and encourage choosing them."
+  },
+  {
+   "prompt_sv": "Sammanfattningsvis är språk inte bara ett skolämne, utan en nyckel till världen.",
+   "model_sv": "Sammanfattningsvis är språk inte bara ett skolämne, utan en nyckel till världen.",
+   "zh": "总之语言不只是学科，而是通往世界的钥匙。",
+   "en": "Languages are a key to the world."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska jag argumentera för att alla elever bör lära sig ett andra främmande språk i skolan.",
+   "answer_start": 13.36,
+   "answer_lang": "sv",
+   "answer_text": "I dag ska jag argumentera för att alla elever bör lära sig ett andra främmande språk i skolan.",
+   "zh": "今天我论证所有学生应学第二外语。",
+   "en": "Today I will argue that all pupils should learn a second foreign language.",
+   "end": 19.86
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.36,
+   "orig_lang": "sv",
+   "orig_text": "För det första öppnar språkkunskaper dörrar till studier och arbete i andra länder.",
+   "answer_start": 33.96,
+   "answer_lang": "sv",
+   "answer_text": "För det första öppnar språkkunskaper dörrar till studier och arbete i andra länder.",
+   "zh": "首先语言打开出国学习工作之门。",
+   "en": "First, language skills open doors to study and work abroad.",
+   "end": 40.23
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 41.73,
+   "orig_lang": "sv",
+   "orig_text": "Dessutom visar forskning att den som kan flera språk har lättare att lära sig ytterligare språk.",
+   "answer_start": 55.18,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom visar forskning att den som kan flera språk har lättare att lära sig ytterligare språk.",
+   "zh": "此外研究表明多语者更易学新语言。",
+   "en": "Research shows multilinguals learn further languages more easily.",
+   "end": 61.64
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 63.14,
+   "orig_lang": "sv",
+   "orig_text": "Motståndarna menar att engelska räcker, men den som bara kan engelska missar mycket av världens kultur.",
+   "answer_start": 77.71,
+   "answer_lang": "sv",
+   "answer_text": "Motståndarna menar att engelska räcker, men den som bara kan engelska missar mycket av världens kultur.",
+   "zh": "反对者说英语足够，但只会英语错过许多世界文化。",
+   "en": "Opponents say English is enough, but much culture is missed.",
+   "end": 84.83
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 86.33,
+   "orig_lang": "sv",
+   "orig_text": "När man talar någons modersmål visar man respekt och skapar förtroende på ett helt annat sätt.",
+   "answer_start": 100.04,
+   "answer_lang": "sv",
+   "answer_text": "När man talar någons modersmål visar man respekt och skapar förtroende på ett helt annat sätt.",
+   "zh": "说对方母语显示尊重、建立信任。",
+   "en": "Speaking someone's mother tongue shows respect and builds trust.",
+   "end": 106.67
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.17,
+   "orig_lang": "sv",
+   "orig_text": "Trots att det kräver tid och ansträngning är belöningen stor, både personligt och yrkesmässigt.",
+   "answer_start": 122.23,
+   "answer_lang": "sv",
+   "answer_text": "Trots att det kräver tid och ansträngning är belöningen stor, både personligt och yrkesmässigt.",
+   "zh": "尽管需时间努力，个人职业回报都大。",
+   "en": "Despite time and effort, rewards are great personally and professionally.",
+   "end": 129.67
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 131.17,
+   "orig_lang": "sv",
+   "orig_text": "Därför bör skolan erbjuda fler språk och uppmuntra eleverna att välja dem.",
+   "answer_start": 142.96,
+   "answer_lang": "sv",
+   "answer_text": "Därför bör skolan erbjuda fler språk och uppmuntra eleverna att välja dem.",
+   "zh": "因此学校应提供更多语言并鼓励选择。",
+   "en": "Schools should offer more languages and encourage choosing them.",
+   "end": 148.63
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 150.13,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfattningsvis är språk inte bara ett skolämne, utan en nyckel till världen.",
+   "answer_start": 162.68,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är språk inte bara ett skolämne, utan en nyckel till världen.",
+   "zh": "总之语言不只是学科，而是通往世界的钥匙。",
+   "en": "Languages are a key to the world.",
+   "end": 169.11
+  }
+ ]
+}

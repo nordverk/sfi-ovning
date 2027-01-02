@@ -1,0 +1,174 @@
+{
+ "id": "sva-g3-04-dialogue",
+ "episode": 4,
+ "mode": "dialogue",
+ "title_zh": "讨论： hälsa och livsstil",
+ "title_sv": "Hälsa och livsstil",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-04-dialogue.mp3",
+ "duration": 185.79,
+ "turns": [
+  {
+   "prompt_sv": "Vad betyder det att leva hälsosamt för dig?",
+   "model_sv": "För mig handlar det om balans: att äta varierat, röra på sig regelbundet och sova tillräckligt. Det behöver inte vara perfekt för att göra nytta.",
+   "zh": "问：健康生活对你意味着什么？答：均衡饮食、规律运动、充足睡眠，不必完美。",
+   "en": "Healthy living: balance, varied food, exercise, sleep."
+  },
+  {
+   "prompt_sv": "Hur mycket bör man träna varje vecka?",
+   "model_sv": "Forskning visar att ungefär en halvtimme rörelse om dagen ger stora hälsoeffekter. Det kan vara en promenad, cykling eller träning på gym, beroende på vad man tycker om.",
+   "zh": "问：每周应锻炼多少？答：每天约半小时活动效果显著。",
+   "en": "How much exercise? About thirty minutes a day."
+  },
+  {
+   "prompt_sv": "Varför sover många människor för lite i dag?",
+   "model_sv": "Skärmar, stress och oregelbundna arbetstider gör det svårt att varva ner. Dessutom underskattar många hur viktig sömnen är för minne och humör.",
+   "zh": "问：为何许多人睡眠不足？答：屏幕、压力、不规律工时，且低估睡眠重要性。",
+   "en": "Why too little sleep? Screens, stress, irregular hours."
+  },
+  {
+   "prompt_sv": "Bör sockerhaltiga drycker beskattas extra?",
+   "model_sv": "En skatt kan minska konsumtionen och ge pengar till vården. Samtidigt kan den drabba låginkomsttagare hårdare, så frågan är inte enkel.",
+   "zh": "问：含糖饮料应额外征税吗？答：可减少消费，但对低收入者负担更重。",
+   "en": "Tax sugary drinks? Less consumption, but hits low incomes."
+  },
+  {
+   "prompt_sv": "Hur kan man minska stress i vardagen?",
+   "model_sv": "Man kan planera sin tid, säga nej ibland och se till att få pauser under dagen. Att prata med någon man litar på hjälper också när tankarna snurrar.",
+   "zh": "问：如何减少日常压力？答：规划时间、学会拒绝、休息、倾诉。",
+   "en": "Reducing stress: plan, say no, breaks, talk to someone."
+  },
+  {
+   "prompt_sv": "Är det viktigt att äta frukost?",
+   "model_sv": "För många ger frukosten energi att börja dagen, men behoven skiljer sig åt. Det viktigaste är att den totala kosten under dagen är näringsrik.",
+   "zh": "问：吃早餐重要吗？答：对许多人提供能量，但因人而异，全天营养最重要。",
+   "en": "Breakfast: helpful for many, total diet matters most."
+  },
+  {
+   "prompt_sv": "Hur påverkar ensamhet hälsan?",
+   "model_sv": "Långvarig ensamhet kan öka risken för depression och hjärtproblem. Därför är mötesplatser som bibliotek och föreningar viktiga för folkhälsan.",
+   "zh": "问：孤独如何影响健康？答：增加抑郁和心脏问题风险，聚会场所重要。",
+   "en": "Loneliness raises risks; meeting places matter."
+  },
+  {
+   "prompt_sv": "Sammanfatta dina råd för ett hälsosammare liv.",
+   "model_sv": "Sammanfattningsvis: rör på dig varje dag, ät varierat, sov tillräckligt och umgås med andra. Små steg som håller i längden är bättre än stora förändringar som snabbt glöms bort.",
+   "zh": "总结：每日活动、均衡饮食、充足睡眠、社交，小步持久。",
+   "en": "Summary: move daily, eat varied, sleep, socialise."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Vad betyder det att leva hälsosamt för dig?",
+   "answer_start": 9.86,
+   "answer_lang": "sv",
+   "answer_text": "För mig handlar det om balans: att äta varierat, röra på sig regelbundet och sova tillräckligt. Det behöver inte vara perfekt för att göra nytta.",
+   "zh": "问：健康生活对你意味着什么？答：均衡饮食、规律运动、充足睡眠，不必完美。",
+   "en": "Healthy living: balance, varied food, exercise, sleep.",
+   "end": 20.98
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 22.48,
+   "orig_lang": "sv",
+   "orig_text": "Hur mycket bör man träna varje vecka?",
+   "answer_start": 31.82,
+   "answer_lang": "sv",
+   "answer_text": "Forskning visar att ungefär en halvtimme rörelse om dagen ger stora hälsoeffekter. Det kan vara en promenad, cykling eller träning på gym, beroende på vad man tycker om.",
+   "zh": "问：每周应锻炼多少？答：每天约半小时活动效果显著。",
+   "en": "How much exercise? About thirty minutes a day.",
+   "end": 44.26
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.76,
+   "orig_lang": "sv",
+   "orig_text": "Varför sover många människor för lite i dag?",
+   "answer_start": 56.01,
+   "answer_lang": "sv",
+   "answer_text": "Skärmar, stress och oregelbundna arbetstider gör det svårt att varva ner. Dessutom underskattar många hur viktig sömnen är för minne och humör.",
+   "zh": "问：为何许多人睡眠不足？答：屏幕、压力、不规律工时，且低估睡眠重要性。",
+   "en": "Why too little sleep? Screens, stress, irregular hours.",
+   "end": 67.94
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 69.44,
+   "orig_lang": "sv",
+   "orig_text": "Bör sockerhaltiga drycker beskattas extra?",
+   "answer_start": 79.89,
+   "answer_lang": "sv",
+   "answer_text": "En skatt kan minska konsumtionen och ge pengar till vården. Samtidigt kan den drabba låginkomsttagare hårdare, så frågan är inte enkel.",
+   "zh": "问：含糖饮料应额外征税吗？答：可减少消费，但对低收入者负担更重。",
+   "en": "Tax sugary drinks? Less consumption, but hits low incomes.",
+   "end": 90.85
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 92.35,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan man minska stress i vardagen?",
+   "answer_start": 101.63,
+   "answer_lang": "sv",
+   "answer_text": "Man kan planera sin tid, säga nej ibland och se till att få pauser under dagen. Att prata med någon man litar på hjälper också när tankarna snurrar.",
+   "zh": "问：如何减少日常压力？答：规划时间、学会拒绝、休息、倾诉。",
+   "en": "Reducing stress: plan, say no, breaks, talk to someone.",
+   "end": 112.77
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 114.27,
+   "orig_lang": "sv",
+   "orig_text": "Är det viktigt att äta frukost?",
+   "answer_start": 122.71,
+   "answer_lang": "sv",
+   "answer_text": "För många ger frukosten energi att börja dagen, men behoven skiljer sig åt. Det viktigaste är att den totala kosten under dagen är näringsrik.",
+   "zh": "问：吃早餐重要吗？答：对许多人提供能量，但因人而异，全天营养最重要。",
+   "en": "Breakfast: helpful for many, total diet matters most.",
+   "end": 134.3
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 135.8,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar ensamhet hälsan?",
+   "answer_start": 145.54,
+   "answer_lang": "sv",
+   "answer_text": "Långvarig ensamhet kan öka risken för depression och hjärtproblem. Därför är mötesplatser som bibliotek och föreningar viktiga för folkhälsan.",
+   "zh": "问：孤独如何影响健康？答：增加抑郁和心脏问题风险，聚会场所重要。",
+   "en": "Loneliness raises risks; meeting places matter.",
+   "end": 157.27
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 158.77,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta dina råd för ett hälsosammare liv.",
+   "answer_start": 169.42,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis: rör på dig varje dag, ät varierat, sov tillräckligt och umgås med andra. Små steg som håller i längden är bättre än stora förändringar som snabbt glöms bort.",
+   "zh": "总结：每日活动、均衡饮食、充足睡眠、社交，小步持久。",
+   "en": "Summary: move daily, eat varied, sleep, socialise.",
+   "end": 183.91
+  }
+ ]
+}

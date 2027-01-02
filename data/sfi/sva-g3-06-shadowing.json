@@ -1,0 +1,174 @@
+{
+ "id": "sva-g3-06-shadowing",
+ "episode": 6,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读：我的学习计划",
+ "title_sv": "Min studieplan",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-06-shadowing.mp3",
+ "duration": 178.46,
+ "turns": [
+  {
+   "prompt_sv": "I dag ska jag berätta om min studieplan och förklara hur jag arbetar för att nå mina mål.",
+   "model_sv": "I dag ska jag berätta om min studieplan och förklara hur jag arbetar för att nå mina mål.",
+   "zh": "今天我介绍学习计划及如何努力达成目标。",
+   "en": "Today I will present my study plan and how I work towards my goals."
+  },
+  {
+   "prompt_sv": "För det första läser jag svenska varje morgon, eftersom regelbundenhet är viktigare än långa pass.",
+   "model_sv": "För det första läser jag svenska varje morgon, eftersom regelbundenhet är viktigare än långa pass.",
+   "zh": "首先我每天早上学瑞典语，规律比长时间更重要。",
+   "en": "First, I study Swedish every morning, because regularity matters more than long sessions."
+  },
+  {
+   "prompt_sv": "Dessutom lyssnar jag på nyheter på svenska för att vänja mig vid olika röster och dialekter.",
+   "model_sv": "Dessutom lyssnar jag på nyheter på svenska för att vänja mig vid olika röster och dialekter.",
+   "zh": "此外我听瑞典语新闻，适应不同声音和方言。",
+   "en": "I also listen to Swedish news to get used to different voices and dialects."
+  },
+  {
+   "prompt_sv": "När jag stöter på nya ord skriver jag ner dem i en anteckningsbok med egna exempelmeningar.",
+   "model_sv": "När jag stöter på nya ord skriver jag ner dem i en anteckningsbok med egna exempelmeningar.",
+   "zh": "遇到生词时我记在笔记本上并造例句。",
+   "en": "When I meet new words I write them down with my own example sentences."
+  },
+  {
+   "prompt_sv": "Varje vecka träffar jag en språkkompis, och då vågar jag prata även om jag gör misstag.",
+   "model_sv": "Varje vecka träffar jag en språkkompis, och då vågar jag prata även om jag gör misstag.",
+   "zh": "每周我见语言伙伴，敢于开口即使犯错。",
+   "en": "Every week I meet a language partner and dare to speak even if I make mistakes."
+  },
+  {
+   "prompt_sv": "Trots att grammatiken ibland är svår ger jag inte upp, eftersom framstegen syns tydligt efter några månader.",
+   "model_sv": "Trots att grammatiken ibland är svår ger jag inte upp, eftersom framstegen syns tydligt efter några månader.",
+   "zh": "尽管语法有时难，我不放弃，因为几个月后进步明显。",
+   "en": "Although grammar is sometimes hard, I do not give up, because progress shows after a few months."
+  },
+  {
+   "prompt_sv": "Mitt mål är att klara delkurs tre och sedan fortsätta till delkurs fyra nästa termin.",
+   "model_sv": "Mitt mål är att klara delkurs tre och sedan fortsätta till delkurs fyra nästa termin.",
+   "zh": "我的目标是通过 delkurs 3，下学期继续 delkurs 4。",
+   "en": "My goal is to pass delkurs 3 and continue to delkurs 4 next term."
+  },
+  {
+   "prompt_sv": "Sammanfattningsvis tror jag att tålamod, regelbundenhet och mod att prata är nyckeln till att lära sig ett nytt språk.",
+   "model_sv": "Sammanfattningsvis tror jag att tålamod, regelbundenhet och mod att prata är nyckeln till att lära sig ett nytt språk.",
+   "zh": "总之耐心、规律和敢说的是学新语言的关键。",
+   "en": "In summary, patience, regularity and courage to speak are the key to learning a language."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska jag berätta om min studieplan och förklara hur jag arbetar för att nå mina mål.",
+   "answer_start": 12.45,
+   "answer_lang": "sv",
+   "answer_text": "I dag ska jag berätta om min studieplan och förklara hur jag arbetar för att nå mina mål.",
+   "zh": "今天我介绍学习计划及如何努力达成目标。",
+   "en": "Today I will present my study plan and how I work towards my goals.",
+   "end": 18.43
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 19.93,
+   "orig_lang": "sv",
+   "orig_text": "För det första läser jag svenska varje morgon, eftersom regelbundenhet är viktigare än långa pass.",
+   "answer_start": 33.94,
+   "answer_lang": "sv",
+   "answer_text": "För det första läser jag svenska varje morgon, eftersom regelbundenhet är viktigare än långa pass.",
+   "zh": "首先我每天早上学瑞典语，规律比长时间更重要。",
+   "en": "First, I study Swedish every morning, because regularity matters more than long sessions.",
+   "end": 41.23
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 42.73,
+   "orig_lang": "sv",
+   "orig_text": "Dessutom lyssnar jag på nyheter på svenska för att vänja mig vid olika röster och dialekter.",
+   "answer_start": 56.39,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom lyssnar jag på nyheter på svenska för att vänja mig vid olika röster och dialekter.",
+   "zh": "此外我听瑞典语新闻，适应不同声音和方言。",
+   "en": "I also listen to Swedish news to get used to different voices and dialects.",
+   "end": 62.9
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 64.4,
+   "orig_lang": "sv",
+   "orig_text": "När jag stöter på nya ord skriver jag ner dem i en anteckningsbok med egna exempelmeningar.",
+   "answer_start": 77.65,
+   "answer_lang": "sv",
+   "answer_text": "När jag stöter på nya ord skriver jag ner dem i en anteckningsbok med egna exempelmeningar.",
+   "zh": "遇到生词时我记在笔记本上并造例句。",
+   "en": "When I meet new words I write them down with my own example sentences.",
+   "end": 84.37
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.87,
+   "orig_lang": "sv",
+   "orig_text": "Varje vecka träffar jag en språkkompis, och då vågar jag prata även om jag gör misstag.",
+   "answer_start": 99.03,
+   "answer_lang": "sv",
+   "answer_text": "Varje vecka träffar jag en språkkompis, och då vågar jag prata även om jag gör misstag.",
+   "zh": "每周我见语言伙伴，敢于开口即使犯错。",
+   "en": "Every week I meet a language partner and dare to speak even if I make mistakes.",
+   "end": 105.51
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 107.01,
+   "orig_lang": "sv",
+   "orig_text": "Trots att grammatiken ibland är svår ger jag inte upp, eftersom framstegen syns tydligt efter några månader.",
+   "answer_start": 122.13,
+   "answer_lang": "sv",
+   "answer_text": "Trots att grammatiken ibland är svår ger jag inte upp, eftersom framstegen syns tydligt efter några månader.",
+   "zh": "尽管语法有时难，我不放弃，因为几个月后进步明显。",
+   "en": "Although grammar is sometimes hard, I do not give up, because progress shows after a few months.",
+   "end": 130.15
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 131.65,
+   "orig_lang": "sv",
+   "orig_text": "Mitt mål är att klara delkurs tre och sedan fortsätta till delkurs fyra nästa termin.",
+   "answer_start": 144.3,
+   "answer_lang": "sv",
+   "answer_text": "Mitt mål är att klara delkurs tre och sedan fortsätta till delkurs fyra nästa termin.",
+   "zh": "我的目标是通过 delkurs 3，下学期继续 delkurs 4。",
+   "en": "My goal is to pass delkurs 3 and continue to delkurs 4 next term.",
+   "end": 150.73
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 152.23,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfattningsvis tror jag att tålamod, regelbundenhet och mod att prata är nyckeln till att lära sig ett nytt språk.",
+   "answer_start": 168.61,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis tror jag att tålamod, regelbundenhet och mod att prata är nyckeln till att lära sig ett nytt språk.",
+   "zh": "总之耐心、规律和敢说的是学新语言的关键。",
+   "en": "In summary, patience, regularity and courage to speak are the key to learning a language.",
+   "end": 176.58
+  }
+ ]
+}

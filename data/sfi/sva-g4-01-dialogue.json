@@ -1,0 +1,174 @@
+{
+ "id": "sva-g4-01-dialogue",
+ "episode": 1,
+ "mode": "dialogue",
+ "title_zh": "讨论： artificiell intelligens",
+ "title_sv": "Artificiell intelligens i samhället",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-01-dialogue.mp3",
+ "duration": 219.56,
+ "turns": [
+  {
+   "prompt_sv": "Hur förändrar artificiell intelligens arbetslivet, tror du?",
+   "model_sv": "AI tar över rutinuppgifter inom administration och kundservice, vilket frigör tid för mer kvalificerat arbete. Samtidigt riskerar vissa yrken att försvinna, och då krävs omskolning för dem som drabbas.",
+   "zh": "问：AI 如何改变职场？答：接管常规任务释放时间，但一些职业消失需再培训。",
+   "en": "AI takes routine tasks; some jobs disappear and retraining is needed."
+  },
+  {
+   "prompt_sv": "Bör elever få använda AI-verktyg i skolan?",
+   "model_sv": "Jag anser att de bör få det, men under tydliga regler. Verktygen kan förklara svåra begrepp på olika sätt, men om eleverna låter AI skriva hela uppgiften lär de sig ingenting.",
+   "zh": "问：学生可用 AI 工具吗？答：可以但须有明确规则，不能代写全部作业。",
+   "en": "AI in school: allowed with clear rules, not to write everything."
+  },
+  {
+   "prompt_sv": "Vilka risker ser du med AI i nyhetsflödet?",
+   "model_sv": "Det blir allt svårare att skilja äkta bilder och texter från fabricerade. Därför blir källkritik viktigare än någonsin, och medierna måste redovisa hur de kontrollerar sitt material.",
+   "zh": "问：AI 在新闻流中有何风险？答：真假难辨，信息甄别更重要。",
+   "en": "AI in news: hard to tell real from fabricated; source criticism matters."
+  },
+  {
+   "prompt_sv": "Kan AI vara kreativ på samma sätt som människor?",
+   "model_sv": "AI kan kombinera mönster på oväntade sätt och skapa texter och bilder som imponerar. Däremot saknar den egna erfarenheter och känslor, vilket jag menar är en förutsättning för verklig kreativitet.",
+   "zh": "问：AI 能像人一样有创造力吗？答：能组合模式，但缺乏经历情感。",
+   "en": "AI combines patterns but lacks experience and feelings."
+  },
+  {
+   "prompt_sv": "Vem bör ansvara för beslut som fattas av AI-system?",
+   "model_sv": "Ansvaret måste alltid ligga hos människor och organisationer, aldrig hos tekniken själv. Om ett system till exempel nekar någon ett lån ska det gå att få beslutet förklarat och överklagat.",
+   "zh": "问：谁应对 AI 决策负责？答：人和组织，决策须可解释可申诉。",
+   "en": "Responsibility lies with people; decisions must be explainable and appealable."
+  },
+  {
+   "prompt_sv": "Hur kan AI hjälpa till inom vården?",
+   "model_sv": "AI kan analysera röntgenbilder och upptäcka mönster som människor missar, vilket kan leda till tidigare diagnoser. Samtidigt måste patienternas integritet skyddas när känsliga uppgifter hanteras.",
+   "zh": "问：AI 如何帮助医疗？答：分析影像早诊断，但须保护隐私。",
+   "en": "AI in healthcare: image analysis, earlier diagnosis, privacy."
+  },
+  {
+   "prompt_sv": "Tror du att AI kommer att göra samhället mer eller mindre jämlikt?",
+   "model_sv": "Det beror på hur tekniken fördelas. Om alla får tillgång till bra verktyg och utbildning kan klyftorna minska; annars riskerar de som redan har resurser att dra ifrån ytterligare.",
+   "zh": "问：AI 使社会更平等还是更不平等？答：取决于分配与教育机会。",
+   "en": "Equality depends on access and education."
+  },
+  {
+   "prompt_sv": "Sammanfatta din syn på AI.",
+   "model_sv": "Sammanfattningsvis är AI ett kraftfullt verktyg med stora möjligheter och tydliga risker. Avgörande är att samhället sätter regler och att människor behåller ansvaret för besluten.",
+   "zh": "总结：AI 是强大工具，机会与风险并存，社会须立规则、人担责。",
+   "en": "Summary: powerful tool; rules and human responsibility are decisive."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur förändrar artificiell intelligens arbetslivet, tror du?",
+   "answer_start": 14.01,
+   "answer_lang": "sv",
+   "answer_text": "AI tar över rutinuppgifter inom administration och kundservice, vilket frigör tid för mer kvalificerat arbete. Samtidigt riskerar vissa yrken att försvinna, och då krävs omskolning för dem som drabbas.",
+   "zh": "问：AI 如何改变职场？答：接管常规任务释放时间，但一些职业消失需再培训。",
+   "en": "AI takes routine tasks; some jobs disappear and retraining is needed.",
+   "end": 29.32
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 30.82,
+   "orig_lang": "sv",
+   "orig_text": "Bör elever få använda AI-verktyg i skolan?",
+   "answer_start": 42.37,
+   "answer_lang": "sv",
+   "answer_text": "Jag anser att de bör få det, men under tydliga regler. Verktygen kan förklara svåra begrepp på olika sätt, men om eleverna låter AI skriva hela uppgiften lär de sig ingenting.",
+   "zh": "问：学生可用 AI 工具吗？答：可以但须有明确规则，不能代写全部作业。",
+   "en": "AI in school: allowed with clear rules, not to write everything.",
+   "end": 55.55
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 57.05,
+   "orig_lang": "sv",
+   "orig_text": "Vilka risker ser du med AI i nyhetsflödet?",
+   "answer_start": 68.28,
+   "answer_lang": "sv",
+   "answer_text": "Det blir allt svårare att skilja äkta bilder och texter från fabricerade. Därför blir källkritik viktigare än någonsin, och medierna måste redovisa hur de kontrollerar sitt material.",
+   "zh": "问：AI 在新闻流中有何风险？答：真假难辨，信息甄别更重要。",
+   "en": "AI in news: hard to tell real from fabricated; source criticism matters.",
+   "end": 81.72
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 83.22,
+   "orig_lang": "sv",
+   "orig_text": "Kan AI vara kreativ på samma sätt som människor?",
+   "answer_start": 94.96,
+   "answer_lang": "sv",
+   "answer_text": "AI kan kombinera mönster på oväntade sätt och skapa texter och bilder som imponerar. Däremot saknar den egna erfarenheter och känslor, vilket jag menar är en förutsättning för verklig kreativitet.",
+   "zh": "问：AI 能像人一样有创造力吗？答：能组合模式，但缺乏经历情感。",
+   "en": "AI combines patterns but lacks experience and feelings.",
+   "end": 110.15
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 111.65,
+   "orig_lang": "sv",
+   "orig_text": "Vem bör ansvara för beslut som fattas av AI-system?",
+   "answer_start": 124.76,
+   "answer_lang": "sv",
+   "answer_text": "Ansvaret måste alltid ligga hos människor och organisationer, aldrig hos tekniken själv. Om ett system till exempel nekar någon ett lån ska det gå att få beslutet förklarat och överklagat.",
+   "zh": "问：谁应对 AI 决策负责？答：人和组织，决策须可解释可申诉。",
+   "en": "Responsibility lies with people; decisions must be explainable and appealable.",
+   "end": 139.04
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 140.54,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan AI hjälpa till inom vården?",
+   "answer_start": 150.27,
+   "answer_lang": "sv",
+   "answer_text": "AI kan analysera röntgenbilder och upptäcka mönster som människor missar, vilket kan leda till tidigare diagnoser. Samtidigt måste patienternas integritet skyddas när känsliga uppgifter hanteras.",
+   "zh": "问：AI 如何帮助医疗？答：分析影像早诊断，但须保护隐私。",
+   "en": "AI in healthcare: image analysis, earlier diagnosis, privacy.",
+   "end": 165.15
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 166.65,
+   "orig_lang": "sv",
+   "orig_text": "Tror du att AI kommer att göra samhället mer eller mindre jämlikt?",
+   "answer_start": 180.4,
+   "answer_lang": "sv",
+   "answer_text": "Det beror på hur tekniken fördelas. Om alla får tillgång till bra verktyg och utbildning kan klyftorna minska; annars riskerar de som redan har resurser att dra ifrån ytterligare.",
+   "zh": "问：AI 使社会更平等还是更不平等？答：取决于分配与教育机会。",
+   "en": "Equality depends on access and education.",
+   "end": 193.32
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 194.82,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta din syn på AI.",
+   "answer_start": 203.9,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis är AI ett kraftfullt verktyg med stora möjligheter och tydliga risker. Avgörande är att samhället sätter regler och att människor behåller ansvaret för besluten.",
+   "zh": "总结：AI 是强大工具，机会与风险并存，社会须立规则、人担责。",
+   "en": "Summary: powerful tool; rules and human responsibility are decisive.",
+   "end": 217.68
+  }
+ ]
+}

@@ -24,11 +24,18 @@ waitFactor=store.get('wait',1);autoSkip=store.get('autoskip',false);sentenceMode
    that level and remembers it; full names sfi-c/sfi-d/sva-g2 also
    accepted, invalid values ignored. Changing level in the UI updates
    the URL param (replaceState, keeps ?lang) so links are shareable. */
-const syncLevelURL=()=>{if(CFG.kind!=='sfi')return;try{const u=new URL(location.href);u.searchParams.set('level',sfiLevel==='sfi-c'?'c':sfiLevel==='sva-g2'?'sva':'d');history.replaceState(null,'',u)}catch(e){}};
-if(CFG.kind==='sfi'){const lp=(new URLSearchParams(location.search).get('level')||'').toLowerCase();const lm={c:'sfi-c','sfi-c':'sfi-c',d:'sfi-d','sfi-d':'sfi-d',sva:'sva-g2','sva-g2':'sva-g2',g2:'sva-g2','sva-grund-2':'sva-g2'};if(lm[lp]){sfiLevel=lm[lp];store.set('level',sfiLevel);syncLevelURL()}}
+const LEVEL_URL={'sfi-c':'c','sfi-d':'d','sva-g2':'sva','sva-g3':'sva3','sva-g4':'sva4','sva-1':'sva1','sva-2':'sva2'};
+const syncLevelURL=()=>{if(CFG.kind!=='sfi')return;try{const u=new URL(location.href);u.searchParams.set('level',LEVEL_URL[sfiLevel]||'d');history.replaceState(null,'',u)}catch(e){}};
+if(CFG.kind==='sfi'){const lp=(new URLSearchParams(location.search).get('level')||'').toLowerCase();const lm={c:'sfi-c','sfi-c':'sfi-c',d:'sfi-d','sfi-d':'sfi-d',sva:'sva-g2','sva-g2':'sva-g2',g2:'sva-g2','sva-grund-2':'sva-g2',sva3:'sva-g3','sva-g3':'sva-g3',g3:'sva-g3','sva-grund-3':'sva-g3',sva4:'sva-g4','sva-g4':'sva-g4',g4:'sva-g4','sva-grund-4':'sva-g4',sva1:'sva-1','sva-1':'sva-1',sva2:'sva-2','sva-2':'sva-2'};if(lm[lp]){sfiLevel=lm[lp];store.set('level',sfiLevel);syncLevelURL()}}
 let autoNextMode=store.get('autonextmode',null);if(!['off','next','todo'].includes(autoNextMode))autoNextMode=store.get('autonext',false)===true?'next':'off';let autoMark=store.get('automark',false)===true,bgMode=store.get('bgmode','background');if(bgMode!=='autostop')bgMode='background';let bgAutoPaused=false;
 let autoNextTimer=null,autoNextGen=0,chimeAudio=null;
-let RW=null,rwView=null,rwItem=null,skill='tingli',dictSnap=null,examTimer=null;const levelLetter=()=>sfiLevel==='sfi-c'?'C':sfiLevel==='sva-g2'?'G2':'D';const levelName=()=>sfiLevel==='sva-g2'?'SVA grund delkurs 2':'SFI '+levelLetter();const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning'};
+let RW=null,rwView=null,rwItem=null,skill='tingli',dictSnap=null,examTimer=null;const LEVEL_LETTER={'sfi-c':'C','sfi-d':'D','sva-g2':'G2','sva-g3':'G3','sva-g4':'G4','sva-1':'SVA1','sva-2':'SVA2'};
+const levelLetter=()=>LEVEL_LETTER[sfiLevel]||'D';
+const levelNameFor=l=>l&&l.startsWith('sva-g')?'SVA grund delkurs '+l.slice(-1):l.startsWith('sva-')?'SVA nivå '+l.slice(-1):'SFI '+(LEVEL_LETTER[l]||'D');
+const levelName=()=>levelNameFor(sfiLevel);
+const domainLabel=e=>LANG==='zh'?(e.domain_zh||levelNameFor(e.domain)):levelNameFor(e.domain);const KIND_LABEL={informal:'非正式信',formal:'正式信',insandare:'读者来信 insändare',argumenterande:'议论文',utredande:'说明文 utredande',sammanfattning:'摘要 sammanfattning'};
+const KIND_LOC={en:{informal:'Informal letter',formal:'Formal letter',insandare:'Letter to the editor',argumenterande:'Argumentative text',utredande:'Expository text',sammanfattning:'Summary',debattinlagg:'Debate article',utredande_text:'Expository text',presentation:'Presentation',referat:'Summary of a source'},sv:{informal:'Informellt brev',formal:'Formellt brev',insandare:'Insändare',argumenterande:'Argumenterande text',utredande:'Utredande text',sammanfattning:'Sammanfattning',debattinlagg:'Debattinlägg',utredande_text:'Utredande text',presentation:'Presentation',referat:'Referat'}};
+const kindLabel=k=>(KIND_LOC[LANG]&&KIND_LOC[LANG][k])||KIND_LABEL[k]||k;
 const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/å|ä/g,'a').replace(/ö/g,'o').trim();
@@ -177,10 +184,10 @@ const GROUP_ORDER=[["universal","通用开场","General opening","بداية ع�
 ["legal","警察","Police","الشرطة"],["legal","检察官","Prosecutors","الادعاء العام"],["legal","法庭","Courts","المحكمة"],
 ["legal","儿童家庭","Children & family","الأطفال والأسرة"],["legal","日常法律","Everyday law","القانون اليومي"],["sfi-c","情景问答","情景问答","情景问答"],
 ["sfi-c","跟读","跟读","跟读"],["sfi-c","复述","复述","复述"],["sfi-c","听写","听写","听写"],["sfi-d","情景问答","情景问答","情景问答"],["sfi-d","跟读","跟读","跟读"],
-["sfi-d","复述","复述","复述"],["sfi-d","听写","听写","听写"]];
+["sfi-d","复述","复述","复述"],["sfi-d","听写","听写","听写"],["sva-g2","情景问答","情景问答","情景问答"],["sva-g2","跟读","跟读","跟读"],["sva-g2","复述","复述","复述"],["sva-g3","情景问答","情景问答","情景问答"],["sva-g3","跟读","跟读","跟读"],["sva-g3","复述","复述","复述"],["sva-g4","情景问答","情景问答","情景问答"],["sva-g4","跟读","跟读","跟读"],["sva-g4","复述","复述","复述"],["sva-1","情景问答","情景问答","情景问答"],["sva-1","跟读","跟读","跟读"],["sva-1","复述","复述","复述"],["sva-2","情景问答","情景问答","情景问答"],["sva-2","跟读","跟读","跟读"],["sva-2","复述","复述","复述"]];
 const GROUP_RANK=new Map(),GROUP_NAME_RANK=new Map();
 GROUP_ORDER.forEach((r,i)=>{for(let k=1;k<4;k++){GROUP_RANK.set(r[0]+'|'+r[k],i);if(!GROUP_NAME_RANK.has(r[k]))GROUP_NAME_RANK.set(r[k],i)}});
-const DOMAIN_ORDER=['universal','social','medical','migration','legal','sfi-c','sfi-d'];
+const DOMAIN_ORDER=['universal','social','medical','migration','legal','sfi-c','sfi-d','sva-g2','sva-g3','sva-g4','sva-1','sva-2'];
 const domainRank=d=>{const i=DOMAIN_ORDER.indexOf(d);return i<0?DOMAIN_ORDER.length:i};
 const groupRank=e=>GROUP_RANK.get(e.domain+'|'+e.group)??9999;
 const epOrder=(a,b)=>(a.priority??999)-(b.priority??999)||(a._idx??0)-(b._idx??0);
@@ -269,7 +276,7 @@ function epHTML(e){return `<div class="ep ${cur&&cur.id===e.id&&playerOpen?'play
     <input type="checkbox" data-id="${e.id}" ${practiced.has(e.id)?'checked':''} title="${T('标记完成','Mark done')}" aria-label="${T('标记完成','Mark done')}">
     <div class="t" data-open="${e.id}" role="button" tabindex="0">
     <div class="title">${esc(epTitle(e))} ${e.mode==='dictation'?'<span class="badge">'+T('听写 · 等待更长（约4倍，写完点下一句）','Dictation · longer wait (~4x)')+'</span>':''}</div>
-    <div class="meta">${esc(e.domain_zh)} · ${esc(groupLoc(e.group))} · ${fmt(e.duration)}${CFG.kind==='sfi'&&LANG!=='zh'?'':(e.title_sv?' · '+esc(e.title_sv):'')}</div>
+    <div class="meta">${esc(domainLabel(e))} · ${esc(groupLoc(e.group))} · ${fmt(e.duration)}${CFG.kind==='sfi'&&LANG!=='zh'?'':(e.title_sv?' · '+esc(e.title_sv):'')}</div>
     ${CFG.kind==='sfi'&&LANG!=='zh'?'':`<div>${displayTags(e).slice(0,6).map(([t,l])=>`<span class="tag" data-tag="${esc(t)}">${esc(l)}</span>`).join('')}</div>`}</div>
     <button class="epplay" data-play="${e.id}" aria-label="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')} ${esc(epTitle(e))}" title="${cur&&cur.id===e.id&&playerOpen?T('收起','Collapse','طيّ'):T('播放','Play','تشغيل')}">${cur&&cur.id===e.id&&playerOpen?'✕':'▶'}</button>
     ${cur&&cur.id===e.id&&playerOpen?'<div class="inlineplayer" id="inlineplayer"></div>':''}</div>`}
@@ -295,7 +302,7 @@ function renderHome(){
       const horaN=horaItems.length,dictN=dictItems.length;
       const diktEps=EPS.filter(e=>e.domain===sfiLevel&&e.group==='听写').length;
       h+='<h2 class="skillhead">听力</h2><div class="catgrid">'
-        +`<button class="catcard" data-rwgo="hora"><span class="catname">听力理解</span><span class="catdesc">整段听录音，再答题（考试型 Höra）</span><span class="catmeta">${horaN} 篇 · 每篇 ${levelLetter()==='C'?4:levelLetter()==='D'?5:6} 题 · 已完成 ${rwDoneIn('hora',horaItems)}/${horaN}</span><span class="catgo">开始练 →</span></button>`
+        +`<button class="catcard" data-rwgo="hora"><span class="catname">听力理解</span><span class="catdesc">整段听录音，再答题（考试型 Höra）</span><span class="catmeta">${horaN} 篇 · 每篇 ${horaItems[0]?horaItems[0].questions.length:0} 题 · 已完成 ${rwDoneIn('hora',horaItems)}/${horaN}</span><span class="catgo">开始练 →</span></button>`
         +`<button class="catcard" data-rwgo="dict"><span class="catname">听写输入</span><span class="catdesc">听句子，把听到的打出来</span><span class="catmeta">${dictN} 句 · 已完成 ${rwDoneIn('dict',dictItems)}/${dictN}</span><span class="catgo">开始练 →</span></button>`
         +'</div>';
     }else{
@@ -307,7 +314,7 @@ function renderHome(){
        听写输入 tab, so no 听写 card here (it showed 即将推出 for
        SVA grund, which has no dictation episodes). */
     const L=levelLetter();
-    h+=`<p class="homehint">先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听力、口语、阅读、写作。当前级别：${levelName()}，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。</p>`;
+    h+=`<p class="homehint">${U('先选级别（SFI C / D、SVA grund delkurs 2–4），再用上方页签选听力、口语、阅读、写作；语法在「生词·语法」页签里。当前级别：','Choose your level first (SFI C/D, SVA grund delkurs 2–4), then a skill tab; grammar is under Words · Grammar. Current level: ','Välj nivå först (SFI C/D, SVA grund delkurs 2–4) och sedan en färdighet; grammatik finns under Ord · grammatik. Nuvarande nivå: ')}${levelName()}${U('，所有练习都只显示这一级。SVA grund delkurs 2–4 是 SFI D 之后、SVA nivå 1 之前的 Komvux 级别。','. All exercises show this level only. SVA grund delkurs 2–4 is the Komvux path after SFI D, before SVA nivå 1.','. Alla övningar visar bara denna nivå. SVA grund delkurs 2–4 är Komvux-vägen efter SFI D, före SVA nivå 1.')}</p>`;
   }else{
     const cards=LANG==='en'?[['universal','General','Greetings, confidentiality, first person — openings and closings for every assignment'],
       ['social','Social services','Financial assistance, children and family, elderly care, LSS, work and insurance'],
@@ -378,7 +385,7 @@ function attachPlayer(){
   updateMini();
 }
 function groupLabelFor(e){
-  return (domain==='all'||cross||query)?`${e.domain_zh} · ${groupLoc(e.group)}`:groupLoc(e.group);
+  return (domain==='all'||cross||query)?`${domainLabel(e)} · ${groupLoc(e.group)}`:groupLoc(e.group);
 }
 function ensureExpanded(ep){
   const list=visible();
@@ -428,7 +435,7 @@ function dataUrl(ep){
    Tolk has no skill tabs/levels and keeps the single 'last' episode.
    Called from init and every render(), which every skill/level
    switch goes through. */
-const CONT_LEVELS=['sfi-c','sfi-d','sva-g2'];
+const CONT_LEVELS=['sfi-c','sfi-d','sva-g2','sva-g3','sva-g4','sva-1','sva-2'];
 function contMap(){const m=store.get('cont',{});return m&&typeof m==='object'&&!Array.isArray(m)?m:{}}
 function setContinue(skillKey,level,rec){
   if(CFG.kind!=='sfi'||!CONT_LEVELS.includes(level))return;
@@ -440,7 +447,7 @@ function recordEpContinue(ep){
 }
 function recordRWContinue(view,item){
   if(!item)return;
-  const level=item.sfi_level==='C'?'sfi-c':item.sfi_level==='G2'?'sva-g2':'sfi-d';
+  const level={'C':'sfi-c','D':'sfi-d','G2':'sva-g2','G3':'sva-g3','G4':'sva-g4','SVA1':'sva-1','SVA2':'sva-2'}[item.sfi_level]||'sfi-d';
   setContinue((view==='hora'||view==='dict')?'tingli':view,level,{kind:'rw',view,id:item.id});
 }
 function rwCollection(view){
@@ -1103,7 +1110,7 @@ function subtitle(x,phase,left){
 
 /* Level buttons in the green header nav; skill tabs sticky in the
    toolbar below (Xi 2026-12-30). */
-const SKILLS=[['tingli','听力'],['kouyu','口语'],['reading','阅读'],['writing','写作'],['vocab','生词本']];
+const SKILLS=[['tingli','听力'],['kouyu','口语'],['reading','阅读'],['writing','写作'],['vocab','生词·语法']];
 const vocabAll=()=>JSON.parse(localStorage.getItem('vocab')||'[]');
 const vocabSave=v=>{localStorage.setItem('vocab',JSON.stringify(v));updVocabBtn();syncSkillBar()};
 const SRS_DAYS=[1,3,7,14,30,60];
@@ -1128,12 +1135,12 @@ function syncSkillBar(){
      expands, picking a level collapses again. */
   const levelChosen=store.get('level',null)!=null;
   const levelOpen=window.__levelOpen===true||!levelChosen;
-  const levelLabel=sfiLevel==='sva-g2'?'SVA grund 2':(sfiLevel==='sfi-c'?'SFI C':'SFI D');
+  const levelLabel=sfiLevel.startsWith('sva-g')?'SVA grund '+sfiLevel.slice(-1):sfiLevel.startsWith('sva-')?'SVA nivå '+sfiLevel.slice(-1):(sfiLevel==='sfi-c'?'SFI C':'SFI D');
   const levelHTML='<button type="button" class="leveltoggle" data-leveltoggle aria-expanded="'+levelOpen+'">'
     +'<span>'+U('当前级别：','Current level: ','Nuvarande nivå: ')+'<b>'+levelLabel+'</b></span>'
     +'<span class="levelchange">'+U('更改学习级别','Change study level','Byt studienivå')+' '+(levelOpen?'▲':'▼')+'</span></button>'
     +(levelOpen?'<div class="levelrow" role="group" aria-label="'+U('级别','Level','Nivå')+'">'
-    +[['sfi-c','SFI C'],['sfi-d','SFI D'],['sva-g2','SVA grund 2']].map(([d,z])=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}" aria-pressed="${sfiLevel===d}">${z}</button>`).join('')
+    +[['sfi-c','SFI C'],['sfi-d','SFI D'],['sva-g2','SVA grund 2'],['sva-g3','SVA grund 3'],['sva-g4','SVA grund 4'],['sva-1','SVA nivå 1'],['sva-2','SVA nivå 2']].map(([d,z])=>`<button data-skilllevel="${d}" class="${sfiLevel===d?'on':''}" aria-pressed="${sfiLevel===d}">${z}</button>`).join('')
     +'</div>':'');
   const lb=$('#levelbar');
   if(lb)lb.innerHTML=levelHTML;
@@ -1145,7 +1152,7 @@ function syncSkillBar(){
   document.querySelectorAll('[data-skilllevel]').forEach(b=>b.onclick=()=>{
     sfiLevel=b.dataset.skilllevel;store.set('level',sfiLevel);syncLevelURL();window.__levelOpen=false;
     if(rwItem&&rwItem.sfi_level!==levelLetter())rwItem=null;
-    if(['sfi-c','sfi-d','sva-g2'].includes(domain))domain=sfiLevel;
+    if(CONT_LEVELS.includes(domain))domain=sfiLevel;
     syncSkillBar();buildToolbar();render()});
   bar.querySelectorAll('[data-skill]').forEach(b=>b.onclick=()=>{
     skill=b.dataset.skill;query='';deptTag='';const si=$('#search');if(si)si.value='';
@@ -1155,15 +1162,195 @@ function syncSkillBar(){
     else{rwView=skill;rwItem=null;view='rw'}
     syncSkillBar();render();window.scrollTo({top:0})});
 }
+/* Grammar (语法 Grammatik) lives in the 5th tab beside the word list,
+   keeping the five skill tabs. Topics are staged C -> D -> SVA grund
+   2/3/4 (sats-/meningsbyggnad, tempus, textbindning/sambandsord,
+   ordbildning per GRNSVAC/GRNSVAD); every topic is openable, the
+   exam-style mixed test draws only from topics at/below the current
+   level. Data: RW.grammar in read-write.json. */
+let vocabSub='vocab',gramTopic=null,gramTest=null,gramTimer=null;
+const GRAM_RANK={C:0,D:1,G2:2,G3:3,G4:4,SVA1:5,SVA2:6};
+const gramTopics=()=>(RW&&RW.grammar)||[];
+const gramEligible=()=>gramTopics().filter(t=>GRAM_RANK[t.level]<=GRAM_RANK[levelLetter()]);
+const gramTitle=t=>LANG==='en'?t.title_en:LANG==='sv'?t.title_sv:t.title_zh;
+const gramRule=t=>LANG==='en'?t.rule_en:LANG==='sv'?t.rule_sv:t.rule_zh;
+const gramStageName=l=>l==='C'?'SFI C':l==='D'?'SFI D':'SVA grund delkurs '+l.slice(1);
+function gramSubRow(){
+  return '<div class="skillrow subrow" role="tablist" aria-label="'+U('生词与语法','Words and grammar','Ord och grammatik')+'">'
+    +[['vocab',U('生词本','Word list','Ordlista')],['grammar',U('语法','Grammar','Grammatik')]].map(([k,z])=>
+      `<button role="tab" data-vsub="${k}" class="${vocabSub===k?'on':''}">${z}</button>`).join('')+'</div>';
+}
+function bindGramSub(list){
+  list.querySelectorAll('[data-vsub]').forEach(b=>b.onclick=()=>{
+    vocabSub=b.dataset.vsub;gramTopic=null;gramTest=null;
+    if(gramTimer){clearInterval(gramTimer);gramTimer=null}
+    render();window.scrollTo({top:0})});
+}
+function gramReportBtn(qid){
+  const done=store.get('gramreported:'+qid,false);
+  return `<button data-gramreport="${esc(qid)}" ${done?'disabled':''} style="min-height:32px;border:1px solid #ccc;background:transparent;border-radius:8px;cursor:pointer;font-size:13px">${done?U('已上报 ✓','Reported ✓','Rapporterad ✓'):U('⚠ 上报此题','⚠ Report question','⚠ Rapportera frågan')}</button>`;
+}
+function bindGramReports(list){
+  list.querySelectorAll('[data-gramreport]').forEach(b=>b.onclick=async()=>{
+    const qid=b.dataset.gramreport;
+    if(!confirm(U('匿名上报这道语法题可能有问题？','Report this grammar question anonymously?','Rapportera den här grammatikfrågan anonymt?')))return;
+    b.disabled=true;b.textContent=U('发送中…','Sending…','Skickar…');
+    try{
+      const r=await fetch(REPORT_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({app:'svenska-ovning',website:'',reports:[{type:'grammar-question',itemId:qid,title:qid,language:LANG,level:levelLetter(),category:'grammar'}]})});
+      if(!r.ok)throw new Error(r.status);
+      store.set('gramreported:'+qid,true);b.textContent=U('已上报 ✓','Reported ✓','Rapporterad ✓');
+    }catch(e){b.disabled=false;b.textContent=U('⚠ 上报失败，再试一次','⚠ Report failed, try again','⚠ Rapporten misslyckades, försök igen')}
+  });
+}
+function renderGrammar(list){
+  const topics=gramTopics(),elig=gramEligible();
+  const totalQ=elig.reduce((a,t)=>a+t.exercises.length,0);
+  $('#count').textContent=U('语法','Grammar','Grammatik')+' · '+levelName()+' · '
+    +U('本级及以下','up to this level','upp till denna nivå')+' '+elig.length+' '
+    +U('个主题','topics','ämnen')+' · '+totalQ+' '+U('题','questions','frågor');
+  if(gramTest){renderGramTest(list);return}
+  if(gramTopic){renderGramTopic(list,gramTopic);return}
+  let body='';
+  for(const stage of ['C','D','G2','G3','G4']){
+    const ts=topics.filter(t=>t.level===stage);
+    if(!ts.length)continue;
+    body+=`<h3 class="rwgroup">${gramStageName(stage)}${GRAM_RANK[stage]>GRAM_RANK[levelLetter()]?' · '+U('进阶预览','preview ahead','förhandsvisning'):''}</h3>`;
+    body+=ts.map(t=>{
+      const best=store.get('gram:'+t.id,null);
+      return `<div class="ep"><div class="t" data-gramopen="${t.id}" role="button" tabindex="0">
+        <div class="title">${esc(gramTitle(t))}</div>
+        <div class="meta">${esc(t.title_sv)} · ${t.exercises.length} ${U('题','questions','frågor')}${best!=null?' · '+U('最佳','Best','Bäst')+' '+best+'/'+t.exercises.length:''}</div></div></div>`;
+    }).join('');
+  }
+  const testBest=store.get('gramtest:'+levelLetter(),null);
+  list.innerHTML=gramSubRow()+`<article class="rwbox"><h2>${U('语法','Grammar','Grammatik')} · ${levelName()}</h2>
+  <p class="homehint">${U('先看规则和例句，再做题；点选项立即判分。综合测验从本级及以下主题抽 20 题，限时 15 分钟，交卷后看错题。原创练习，按 SFI 与 GRNSVA 大纲对齐，非官方考试。','Read the rule and examples, then answer; tapping an option grades it at once. The mixed test draws 20 questions from topics up to your level, 15 minutes, with wrong-answer review after submitting. Original practice aligned with the SFI and GRNSVA syllabuses, not an official exam.','Läs regeln och exemplen och svara sedan; tryck på ett alternativ för direkt rättning. Testet drar 20 frågor från ämnen upp till din nivå, 15 minuter, med genomgång av fel efter inlämning. Originalmaterial som följer SFI- och GRNSVA-kursplanerna, inte ett officiellt prov.')}</p>
+  <p class="btnrow"><button class="loadmore" id="gramtestbtn" style="width:auto">▶ ${U('语法综合测验（20 题 · 15 分钟）','Grammar test (20 questions · 15 min)','Grammatiktest (20 frågor · 15 min)')}${testBest!=null?' · '+U('最佳','Best','Bäst')+' '+testBest+'/20':''}</button></p>
+  ${body}</article>`;
+  bindGramSub(list);
+  list.querySelector('#gramtestbtn').onclick=()=>{startGramTest();render();window.scrollTo({top:0})};
+  list.querySelectorAll('[data-gramopen]').forEach(el=>{
+    el.onclick=()=>{gramTopic=topics.find(t=>t.id===el.dataset.gramopen);render();window.scrollTo({top:0})};
+    el.onkeydown=e=>{if(e.key==='Enter')el.onclick()};
+  });
+}
+function renderGramTopic(list,t){
+  const answered={};
+  list.innerHTML=gramSubRow()+`<article class="rwbox">
+  <p class="btnrow"><button class="loadmore" id="gramback" style="width:auto">← ${U('返回语法列表','Back to grammar list','Tillbaka till grammatiklistan')}</button></p>
+  <h2>${esc(gramTitle(t))}</h2><p class="meta">${esc(t.title_sv)} · ${gramStageName(t.level)}</p>
+  <h3>${U('规则','Rule','Regel')}</h3><p>${esc(gramRule(t))}</p>
+  <h3>${U('例句','Examples','Exempel')}</h3><ul>${t.examples.map(e=>`<li>${wrapW(esc(e))}</li>`).join('')}</ul>
+  <h3>${U('练习','Practice','Övning')}</h3>
+  ${t.exercises.map((q,i)=>`<fieldset class="rwq"><legend>${i+1}. ${wrapW(esc(q.q))}</legend>
+    ${q.options.map((o,j)=>`<label class="rwopt"><input type="radio" name="gq${i}" value="${j}"> ${wrapW(esc(o))}</label>`).join('')}
+    <div class="rwfb" id="gfb${i}"></div><p>${gramReportBtn(t.id+'-q'+(i+1))}</p></fieldset>`).join('')}
+  <p id="gramscore" class="skillhead"></p>
+  <p class="btnrow"><button class="loadmore" id="gramagain" style="width:auto">${U('再练一次','Practise again','Öva igen')}</button>
+  <button class="loadmore" id="gramnext" style="width:auto">${U('下一个主题','Next topic','Nästa ämne')} ▶</button></p></article>`;
+  bindGramSub(list);bindGramReports(list);
+  list.querySelector('#gramback').onclick=()=>{gramTopic=null;render();window.scrollTo({top:0})};
+  list.querySelector('#gramagain').onclick=()=>{render();window.scrollTo({top:0})};
+  list.querySelector('#gramnext').onclick=()=>{
+    const ts=gramTopics(),i=ts.findIndex(x=>x.id===t.id);
+    gramTopic=ts[(i+1)%ts.length];render();window.scrollTo({top:0})};
+  t.exercises.forEach((q,i)=>{
+    list.querySelectorAll(`input[name=gq${i}]`).forEach(r=>r.onchange=()=>{
+      const ok=+r.value===q.answer;answered[i]=ok;
+      const fb=list.querySelector('#gfb'+i);
+      fb.className='rwfb '+(ok?'ok':'bad');
+      fb.innerHTML=(ok?'✓ '+U('对','Correct','Rätt'):'✗ '+U('不对','Wrong','Fel')+' · '+U('正确答案','Correct answer','Rätt svar')+': <b>'+esc(q.options[q.answer])+'</b>')
+        +(q.note?'<br>'+esc(LANG==='en'?q.note_en||q.note:LANG==='sv'?q.note_sv||q.note:q.note):'');
+      if(Object.keys(answered).length===t.exercises.length){
+        const score=Object.values(answered).filter(Boolean).length;
+        list.querySelector('#gramscore').textContent=U('得分','Score','Poäng')+' '+score+'/'+t.exercises.length;
+        const prev=store.get('gram:'+t.id,0);if(score>prev)store.set('gram:'+t.id,score);
+      }
+    });
+  });
+}
+function startGramTest(){
+  const pool=[];
+  for(const t of gramEligible())t.exercises.forEach((q,i)=>pool.push({topic:t,q,qid:t.id+'-q'+(i+1)}));
+  // round-robin by topic so the 20 questions cover the system, shuffled within
+  const byTopic={};pool.forEach(x=>{(byTopic[x.topic.id]=byTopic[x.topic.id]||[]).push(x)});
+  Object.values(byTopic).forEach(a=>a.sort(()=>Math.random()-0.5));
+  const keys=Object.keys(byTopic).sort(()=>Math.random()-0.5),picked=[];
+  while(picked.length<20&&keys.some(k=>byTopic[k].length))
+    for(const k of keys){if(byTopic[k].length&&picked.length<20)picked.push(byTopic[k].pop())}
+  gramTest={qs:picked.sort(()=>Math.random()-0.5),left:15*60,graded:false};
+}
+function renderGramTest(list){
+  const gt=gramTest;
+  list.innerHTML=gramSubRow()+`<article class="rwbox">
+  <p class="btnrow"><button class="loadmore" id="gramtestback" style="width:auto">← ${U('退出测验','Exit test','Avsluta testet')}</button>
+  <span id="gramtimer" class="rwtimer">⏱ ${fmt(gt.left)}</span></p>
+  <h2>${U('语法综合测验','Grammar test','Grammatiktest')} · ${levelName()}</h2>
+  <p class="homehint">${U('20 题，限时 15 分钟。交卷后显示得分和错题解析。','20 questions in 15 minutes. Score and wrong-answer review appear after submitting.','20 frågor på 15 minuter. Poäng och genomgång av fel visas efter inlämning.')}</p>
+  ${gt.qs.map((x,i)=>`<fieldset class="rwq"><legend>${i+1}. ${wrapW(esc(x.q.q))} <small class="meta">(${esc(gramTitle(x.topic))})</small></legend>
+    ${x.q.options.map((o,j)=>`<label class="rwopt"><input type="radio" name="gtq${i}" value="${j}"> ${wrapW(esc(o))}</label>`).join('')}
+    <div class="rwfb" id="gtfb${i}"></div><p>${gramReportBtn(x.qid)}</p></fieldset>`).join('')}
+  <p id="gramtestunans" class="rwfb bad"></p>
+  <button class="loadmore" id="gramtestgrade">${U('交卷判分','Submit & grade','Lämna in och rätta')}</button>
+  <p id="gramtestscore" class="skillhead"></p>
+  <p class="btnrow"><button class="loadmore" id="gramtestagain" style="width:auto;display:none">${U('再测一次','Test again','Testa igen')}</button></p></article>`;
+  bindGramSub(list);bindGramReports(list);
+  list.querySelector('#gramtestback').onclick=()=>{
+    if(gramTimer){clearInterval(gramTimer);gramTimer=null}
+    gramTest=null;render();window.scrollTo({top:0})};
+  const timerEl=list.querySelector('#gramtimer');
+  if(gramTimer)clearInterval(gramTimer);
+  gramTimer=setInterval(()=>{
+    if(!gramTest||gt.graded){clearInterval(gramTimer);gramTimer=null;return}
+    gt.left--;timerEl.textContent='⏱ '+fmt(Math.max(0,gt.left));
+    if(gt.left<=0){clearInterval(gramTimer);gramTimer=null;grade(true)}
+  },1000);
+  let confirmGrade=false;
+  const grade=force=>{
+    if(gt.graded)return;
+    const un=gt.qs.map((x,i)=>i).filter(i=>!list.querySelector(`input[name=gtq${i}]:checked`));
+    if(un.length&&!confirmGrade&&!force){
+      confirmGrade=true;
+      list.querySelector('#gramtestunans').textContent='⚠ '+U('还有','Still','Fortfarande')+' '+un.length+' '
+        +U('题没答：第','unanswered:','obesvarade:')+' '+un.map(i=>i+1).join(', ')+'. '
+        +U('补答后交卷，或再点一次确认交卷。','Answer them, or submit again to confirm.','Svara på dem eller lämna in igen för att bekräfta.');
+      list.querySelector('#gramtestgrade').textContent=U('确认交卷（有未答题）','Submit anyway (unanswered)','Lämna in ändå');
+      return;
+    }
+    gt.graded=true;
+    if(gramTimer){clearInterval(gramTimer);gramTimer=null}
+    let score=0;
+    gt.qs.forEach((x,i)=>{
+      const sel=list.querySelector(`input[name=gtq${i}]:checked`);
+      const ok=!!sel&&+sel.value===x.q.answer;if(ok)score++;
+      const fb=list.querySelector('#gtfb'+i);
+      fb.className='rwfb '+(ok?'ok':'bad');
+      fb.innerHTML=(ok?'✓ '+U('对','Correct','Rätt'):'✗ '+U('不对','Wrong','Fel')+' · '+U('正确答案','Correct answer','Rätt svar')+': <b>'+esc(x.q.options[x.q.answer])+'</b>')
+        +'<br>'+esc(gramRule(x.topic));
+      list.querySelectorAll(`input[name=gtq${i}]`).forEach(r=>r.disabled=true);
+    });
+    list.querySelector('#gramtestscore').textContent=U('得分','Score','Poäng')+' '+score+'/'+gt.qs.length;
+    const prev=store.get('gramtest:'+levelLetter(),0);
+    if(score>prev)store.set('gramtest:'+levelLetter(),score);
+    list.querySelector('#gramtestgrade').disabled=true;
+    list.querySelector('#gramtestagain').style.display='';
+    list.querySelector('#gramtestscore').scrollIntoView({behavior:'smooth',block:'center'});
+  };
+  list.querySelector('#gramtestgrade').onclick=()=>grade(false);
+  list.querySelector('#gramtestagain').onclick=()=>{startGramTest();render();window.scrollTo({top:0})};
+}
+
 function renderVocab(){
   ensureVocabDict(()=>{if(skill==='vocab')render()});
   const home=$('#home');if(home)home.style.display='none';
   $('#backbtn').style.display='none';
+  if(vocabSub==='grammar'){renderGrammar($('#list'));return}
   const v=vocabAll(),due=vocabDue(v);
   $('#count').textContent=`生词本 · 共 ${v.length} 个 · 待复习 ${due.length} 个（间隔 1/3/7/14/30/60 天）`;
   const list=$('#list');
   const card=due[0];
-  list.innerHTML=`<article class="rwbox"><h2>生词本 · 闪卡复习</h2>
+  list.innerHTML=gramSubRow()+`<article class="rwbox"><h2>生词本 · 闪卡复习</h2>
   ${card?`<div class="flashcard" id="flashcard" role="button" tabindex="0" title="点翻面">
       <div class="fcword">${esc(card.w)}${card.f?` <span class="meta">(${esc(card.f)})</span>`:''}</div><div class="fcmean" id="fcmean" style="display:none">${esc(card.m||'（无释义）')}${vocabEntryForms(card)?`<div class="meta">变形：${esc(vocabEntryForms(card))}</div>`:''}</div>
       <div class="meta" id="fchint">点卡片看释义 · 第 ${Math.min((card.stage||0)+1,6)}/6 阶段</div></div>
@@ -1201,6 +1388,7 @@ function renderVocab(){
     all[i].m=list.querySelector(`[data-vedit="${i}"]`).value.trim();vocabSave(all);render()});
   list.querySelectorAll('[data-vdel]').forEach(b=>b.onclick=()=>{
     const all=vocabAll();all.splice(+b.dataset.vdel,1);vocabSave(all);render()});
+  bindGramSub(list);
 }
 
 /* SFI reading/writing/dictation-input, filtered by selected level (C/D) */
@@ -1289,10 +1477,10 @@ function renderRW(){
   const bb2=$('#backbtn');
   bb2.style.display=(rwItem||rwView==='hora'||rwView==='dict')?'':'none';
   bb2.textContent=rwItem?'← 返回列表':'← 返回分类';
-  const names={reading:'阅读',writing:'写作',dict:'听写输入',hora:'听力理解 Höra'};
+  const names={reading:U('阅读','Reading','Läsa'),writing:U('写作','Writing','Skriva'),dict:U('听写输入','Dictation','Diktamen'),hora:U('听力理解 Höra','Listening comprehension','Hörförståelse')};
   const items=rwItems(),L=levelLetter();
   const diktN=0;
-  $('#count').textContent=`${levelName()} · ${names[rwView]} · 共 ${items.length} ${rwView==='reading'||rwView==='hora'?'篇':rwView==='writing'?'题':'句'} · ${U('已完成','Done','Klara')} ${rwDoneIn(rwView,items)}/${items.length}${diktN?' + '+diktN+' 集听写':''}`;
+  $('#count').textContent=`${levelName()} · ${names[rwView]} · ${U('共','Total','Totalt')} ${items.length} ${rwView==='reading'||rwView==='hora'?U('篇','texts','texter'):rwView==='writing'?U('题','tasks','uppgifter'):U('句','sentences','meningar')} · ${U('已完成','Done','Klara')} ${rwDoneIn(rwView,items)}/${items.length}`;
   const list=$('#list');
   if(!RW){list.innerHTML='<p>阅读/写作数据加载失败，请刷新。</p>';return}
   if(!rwItem){
@@ -1300,14 +1488,14 @@ function renderRW(){
       const title=rwView==='dict'?('听写句 '+(items.indexOf(x)+1)):(LANG==='zh'?esc(x.title_zh)+' · ':'')+esc(x.title_sv);
       const meta=rwView==='hora'?`${esc(x.genre_sv)} · 听力 ${fmt(x.duration)} · ${x.questions.length} 题`
         :rwView==='reading'?`${esc(x.genre_sv)} · 约 ${x.estimated_minutes} 分钟 · ${x.questions.length} 题`
-        :rwView==='writing'?`${KIND_LABEL[x.kind]||x.kind} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟`
+        :rwView==='writing'?`${kindLabel(x.kind)} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟`
         :'听音频，把句子打出来';
       const best=store.get('rwbest:'+x.id,null);
       const bestTxt=best!=null?(rwView==='dict'?' · 最佳 '+best+'%':' · 最佳 '+best+' 分'):'';
       return `<div class="ep"><input type="checkbox" data-rwdone="${x.id}" ${rwIsDone(rwView,x)?'checked':''} title="${U('标记完成','Mark done','Markera klar')}" aria-label="${U('标记完成','Mark done','Markera klar')}"><div class="t" data-rwopen="${x.id}" role="button" tabindex="0"><div class="title">${title}</div><div class="meta">${levelName()} · ${meta}${bestTxt}</div></div></div>`};
     let body='';
     if(rwView==='writing'){
-      for(const kind of [...new Set(items.map(x=>x.kind))]){const label=KIND_LABEL[kind]||kind;
+      for(const kind of [...new Set(items.map(x=>x.kind))]){const label=kindLabel(kind);
         const g=items.filter(x=>x.kind===kind);
         if(g.length)body+=`<h3 class="rwgroup">${label} (${U('已完成','Done','Klara')} ${rwDoneIn(rwView,g)}/${g.length})</h3>`+g.map(row).join('');
       }
@@ -1322,7 +1510,7 @@ function renderRW(){
       body=`<h3 class="rwgroup">听写输入 · 打句子 (${U('已完成','Done','Klara')} ${rwDoneIn(rwView,items)}/${items.length})</h3>`+items.map(row).join('');
     }
     const subrow=(rwView==='hora'||rwView==='dict')?`<div class="skillrow subrow" role="tablist" aria-label="听力子项">${[['hora','听力理解'],['dict','听写输入']].map(([k,z])=>{const its=rwCollection(k).filter(x=>x.sfi_level===L),d=rwDoneIn(k,its);return `<button role="tab" data-subrw="${k}" class="${rwView===k?'on':''}" aria-label="${z} ${U('已完成','Done','Klara')} ${d}/${its.length}">${z} · ${d}/${its.length}</button>`}).join('')}</div>`:'';
-    list.innerHTML=rwLevelSeg()+subrow+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel==='sva-g2'?'<p class="homehint">'+U('原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。','Original practice aligned with the GRNSVA2 syllabus, not an official exam (SVA grund has no national tests).','Originalmaterial som följer GRNSVA2, inte ett officiellt prov (SVA grund har inga nationella prov).')+'</p>':'')+body;
+    list.innerHTML=rwLevelSeg()+subrow+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel.startsWith('sva-g')?'<p class="homehint">'+U('原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。','Original practice aligned with the GRNSVA2 syllabus, not an official exam (SVA grund has no national tests).','Originalmaterial som följer GRNSVA2, inte ett officiellt prov (SVA grund har inga nationella prov).')+'</p>':'')+body;
     bindRWLevel(list);
     list.querySelectorAll('[data-subrw]').forEach(b=>b.onclick=()=>{rwView=b.dataset.subrw;rwItem=null;render();window.scrollTo({top:0})});
     list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);recordRWContinue(rwView,rwItem);render();scrollRWTop()});
@@ -1374,7 +1562,7 @@ function renderReading(list,x){
   list.querySelectorAll('[data-gloss]').forEach(b=>b.onclick=()=>{
     const g={sv:b.dataset.sv,zh:b.dataset.zh};
     const v=vocabAll();const ix=v.findIndex(y=>y.w.toLowerCase()===g.sv.toLowerCase());
-    if(ix>=0){v.splice(ix,1);b.textContent=g.sv+' = '+g.zh+' ＋'}else{v.push({w:g.sv,m:g.zh,t:Date.now(),stage:0,due:Date.now()});b.textContent=g.sv+' = '+g.zh+' ✓ 已加入（点取消）'}
+    const gl=LANG==='zh'?g.sv+' = '+g.zh:g.sv;if(ix>=0){v.splice(ix,1);b.textContent=gl+' ＋'}else{v.push({w:g.sv,m:g.zh,t:Date.now(),stage:0,due:Date.now()});b.textContent=gl+' ✓ '+U('已加入（点取消）','Saved (tap to remove)','Sparat (tryck för att ta bort)')}
     vocabSave(v);
   });
   const answered=i=>{const q=x.questions[i];
@@ -1476,7 +1664,7 @@ function renderHora(list,x){
   list.querySelectorAll('[data-hgloss]').forEach(b=>b.onclick=()=>{
     const g={sv:b.dataset.sv,zh:b.dataset.zh};
     const v=vocabAll();const ix=v.findIndex(y=>y.w.toLowerCase()===g.sv.toLowerCase());
-    if(ix>=0){v.splice(ix,1);b.textContent=g.sv+' = '+g.zh+' ＋'}else{v.push({w:g.sv,m:g.zh,t:Date.now(),stage:0,due:Date.now()});b.textContent=g.sv+' = '+g.zh+' ✓ 已加入（点取消）'}
+    const gl=LANG==='zh'?g.sv+' = '+g.zh:g.sv;if(ix>=0){v.splice(ix,1);b.textContent=gl+' ＋'}else{v.push({w:g.sv,m:g.zh,t:Date.now(),stage:0,due:Date.now()});b.textContent=gl+' ✓ '+U('已加入（点取消）','Saved (tap to remove)','Sparat (tryck för att ta bort)')}
     vocabSave(v);
   });
   const answered=i=>{const q=x.questions[i];
@@ -1520,7 +1708,7 @@ function renderHora(list,x){
 function renderWriting(list,x){
   const draft=store.get('rwdraft:'+x.id,'');
   const rubricSrc=(LANG==='en'?RW.writing_rubric_en:LANG==='sv'?RW.writing_rubric_sv:RW.writing_rubric_zh)||RW.writing_rubric_zh;const rubricDims=rubricSrc?Object.entries(rubricSrc).filter(([k])=>k!=='sjalvbedomning').slice(0,4):[];
-  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${LANG==='zh'?esc(x.title_zh)+' · ':''}${levelName()} · ${KIND_LABEL[x.kind]||x.kind} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟</p>
+  list.innerHTML=rwLevelSeg()+`<article class="rwbox"><h2>${esc(x.title_sv)}</h2><p class="meta">${LANG==='zh'?esc(x.title_zh)+' · ':''}${levelName()} · ${kindLabel(x.kind)} · ${x.word_target.min}–${x.word_target.max} 词 · 约 ${x.time_minutes} 分钟</p>
   <p>${LANG==='zh'?esc(x.instruction_zh):LANG==='sv'?'Skriv enligt uppgiften nedan.':'Write according to the task below.'}</p><div class="rwtext">${wrapW(esc(x.prompt_sv))}</div>
   <ol>${x.bullet_points_sv.map((b,i)=>`<li>${wrapW(esc(b))}${LANG==='zh'?'<br><small>'+esc(x.bullet_points_zh[i]||'')+'</small>':''}</li>`).join('')}</ol>
   <p>${x.useful_phrases_sv.map((ph,i)=>`<button class="tag" data-phrase="${i}" title="点插入到作文" style="cursor:pointer;border:1px solid #c7d2fe;min-height:32px">${esc(ph)} ⤵</button>`).join(' ')}</p>
@@ -1855,8 +2043,8 @@ document.documentElement.lang=LANG==='sv'?'sv':'en';document.body.classList.add(
 const EN={'瑞典语练习':'Swedish Practice','先选级别 C / D / SVA grund 2，再选听说读写':'Choose level C / D / SVA grund 2, then listening, speaking, reading or writing','添加到主屏':'Add to home screen','安卓APP下载':'Android app','关闭':'Close','下载安装包':'Download app','搜索主题/模式，如 超市、看病、跟读、听写':'Search topic/mode','清除搜索':'Clear search','✕ 清除':'✕ Clear','全部':'All','未练':'Not done','已练':'Done','跨类别':'Cross-category','类别':'Category','继续练习':'Continue','返回分类':'Back','返回列表':'Back to list','加载中…':'Loading…','练习材料为原创模拟内容，仅供学习；SVA grund 按 GRNSVA2 大纲对齐、非官方考试。':'Original practice material for learning only; SVA grund follows the GRNSVA2 syllabus, not an official exam.','字幕':'Subtitles','双语':'Both','原文':'Original','关':'Off','播放速度':'Playback speed','速度':'Speed','上一句':'Previous','下一句':'Next','播放':'Play','暂停':'Pause','跳过等待':'Skip wait','自动跳过等待':'Auto-skip wait','等待':'Wait','逐句模式':'Sentence mode','重播原文':'Replay original','播参考':'Play reference','重播参考':'Replay reference','标记完成':'Mark done','已完成':'Done','下一集':'Next episode','上一集':'Prev episode','设置':'Settings','收起设置':'Collapse settings','播完自动标记完成':'Mark done when finished','每集播完后':'When each episode ends','不自动跳转':'Do not advance','自动跳转下一集未完成':'Go to next unfinished','自动跳转下一集':'Go to next episode','切到后台时自动暂停（回来自动继续）':'Pause in background (resume on return)','后台和锁屏时继续播放':'Keep playing in background','切到后台时':'When switching away','听力理解':'Listening comprehension','听写输入':'Dictation','听力':'Listening','口语':'Speaking','阅读':'Reading','写作':'Writing','生词本':'Word list','情景问答':'Dialogue Q&A','跟读':'Shadowing','复述':'Retelling','听写集':'Dictation set','听写':'Dictation','开始练':'Start','继续练':'Continue','已练完':'Finished','再练':'Again','集':'episodes','篇':'texts','题':'questions','句':'sentences','共':'Total','总进度':'Progress','筛选结果':'Results','本范围已练':'done here','总已练':'total done','加载更多（已显示':'Load more (showing','先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听力、口语、阅读、写作。当前级别：':'Choose level first, then a skill tab. Current level: ','，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。':'. All exercises show this level only. SVA grund delkurs 2 is the Komvux level after SFI D, before SVA 1.','整段听录音，再答题（考试型 Höra）':'Listen to the whole recording, then answer (exam-style Höra)','听句子，把听到的打出来':'Listen and type what you hear','听问题，自己回答，再听参考说法':'Hear a question, answer, then hear a model','听一句，跟读一句，练发音语调':'Listen and repeat each sentence','听一段，用自己的话复述':'Listen and retell in your own words','每篇':'per text','最佳':'Best','分':'pts','考试模式':'Exam mode','退出考试模式':'Exit exam mode','交卷判分':'Submit & grade','确认交卷（有未答题）':'Submit anyway (unanswered)','得分':'Score','原文稿':'Transcript','原文依据':'Evidence','可接受答案':'Accepted answers','我答对了（自评改判）':'I was right (self-mark)','对':'Correct','不对':'Wrong','先看题目，再听音频，然后答题。练习模式可不限遍重听；交卷后显示原文稿和生词。原创练习，非官方考试题。':'Read the questions, listen, then answer. Practice mode: unlimited plays. Transcript and words appear after grading. Original practice, not an official exam.','限听 2 遍，不能拖进度，隐藏中文题意':'max 2 plays, no seeking','已听':'Played','遍':'times','再听一遍':'Play again','继续播放':'Resume','用瑞典语短语回答':'Answer in Swedish','看范文对照':'Show model answer','自查清单':'Self-check list','手动添加':'Add manually','瑞典语词':'Swedish word','意思':'Meaning','添加':'Add','全部生词':'All words','待复习':'due','闪卡复习':'Flashcards','点卡片看释义':'Tap card for meaning','忘记了':'Forgot','记住了':'Remembered','保存':'Save','删除':'Delete','加入生词本':'Add to word list','已加入生词本':'Saved','查询中…':'Looking up…','点加入/取消生词本':'Add/remove word','听音频，把句子打出来':'Listen and type the sentence','打句子':'type sentences','听句子写下来，等待更长':'longer waits','原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。':'Original practice aligned with GRNSVA2, not an official exam.','约':'about','分钟':'min','词':'words','目标':'target','还差':'need','范文锁定：写满':'Model locked: write','词解锁':'words to unlock','非正式信':'Informal letter','正式信':'Formal letter','读者来信':'Letter to editor','议论文':'Argumentative','说明文':'Expository','摘要':'Summary','回原位':'Back','请说 / 请写':'Speak / write','还剩':'left','秒':'s','参考说法':'Model','参考':'Reference','加载字幕…':'Loading subtitles…','目录加载失败，请刷新。':'Failed to load catalogue. Please refresh.','阅读/写作数据加载失败，请刷新。':'Failed to load data. Please refresh.','即将推出':'Coming soon','听力口语':'Listening & speaking'};
 const SV={'瑞典语练习':'Svenska övning','先选级别 C / D / SVA grund 2，再选听说读写':'Välj nivå C / D / SVA grund 2, sedan hör, tala, läs eller skriv','添加到主屏':'Lägg till på hemskärmen','安卓APP下载':'Android-app','关闭':'Stäng','下载安装包':'Ladda ner appen','搜索主题/模式，如 超市、看病、跟读、听写':'Sök ämne/läge','清除搜索':'Rensa sök','✕ 清除':'✕ Rensa','全部':'Alla','未练':'Inte gjorda','已练':'Gjorda','跨类别':'Alla kategorier','类别':'Kategori','继续练习':'Fortsätt','返回分类':'Tillbaka','返回列表':'Tillbaka till listan','加载中…':'Laddar…','练习材料为原创模拟内容，仅供学习；SVA grund 按 GRNSVA2 大纲对齐、非官方考试。':'Originalmaterial för övning; SVA grund följer GRNSVA2, inte ett officiellt prov.','字幕':'Text','双语':'Båda','原文':'Original','关':'Av','播放速度':'Uppspelningshastighet','速度':'Hastighet','上一句':'Föregående','下一句':'Nästa','播放':'Spela','暂停':'Paus','跳过等待':'Hoppa över väntan','自动跳过等待':'Hoppa automatiskt','等待':'Väntan','逐句模式':'Mening för mening','重播原文':'Spela originalet igen','播参考':'Spela förslaget','重播参考':'Spela förslaget igen','标记完成':'Markera klar','已完成':'Klar','下一集':'Nästa avsnitt','上一集':'Föregående avsnitt','设置':'Inställningar','收起设置':'Dölj inställningar','播完自动标记完成':'Markera klar när den slutar','每集播完后':'Efter varje avsnitt','不自动跳转':'Gå inte vidare automatiskt','自动跳转下一集未完成':'Gå till nästa ogjorda','自动跳转下一集':'Gå till nästa avsnitt','切到后台时自动暂停（回来自动继续）':'Pausa i bakgrunden (fortsätt när du kommer tillbaka)','后台和锁屏时继续播放':'Fortsätt spela i bakgrunden','切到后台时':'När du byter app','听力理解':'Hörförståelse','听写输入':'Diktamen','听力':'Höra','口语':'Tala','阅读':'Läsa','写作':'Skriva','生词本':'Ordlista','情景问答':'Dialogfrågor','跟读':'Eftersägning','复述':'Återberätta','听写集':'Diktamensavsnitt','听写':'Diktamen','开始练':'Börja','继续练':'Fortsätt','已练完':'Klart','再练':'Igen','集':'avsnitt','篇':'texter','题':'frågor','句':'meningar','共':'Totalt','总进度':'Framsteg','筛选结果':'Resultat','本范围已练':'gjorda här','总已练':'totalt gjorda','加载更多（已显示':'Visa fler (visar','整段听录音，再答题（考试型 Höra）':'Lyssna på hela inspelningen och svara (Höra)','听句子，把听到的打出来':'Lyssna och skriv det du hör','听问题，自己回答，再听参考说法':'Hör frågan, svara, hör ett förslag','听一句，跟读一句，练发音语调':'Lyssna och säg efter varje mening','听一段，用自己的话复述':'Lyssna och återberätta med egna ord','每篇':'per text','最佳':'Bäst','分':'p','考试模式':'Provläge','退出考试模式':'Avsluta provläge','交卷判分':'Lämna in och rätta','确认交卷（有未答题）':'Lämna in ändå','得分':'Poäng','原文稿':'Utskrift','原文依据':'Belägg','可接受答案':'Godkända svar','我答对了（自评改判）':'Jag hade rätt','对':'Rätt','不对':'Fel','限听 2 遍，不能拖进度，隐藏中文题意':'max 2 gånger, ingen spolning','已听':'Lyssnat','遍':'gånger','再听一遍':'Lyssna igen','继续播放':'Fortsätt spela','用瑞典语短语回答':'Svara på svenska','看范文对照':'Visa exempelsvar','自查清单':'Checklista','手动添加':'Lägg till manuellt','瑞典语词':'Svenskt ord','意思':'Betydelse','添加':'Lägg till','全部生词':'Alla ord','待复习':'att repetera','闪卡复习':'Flashcards','点卡片看释义':'Tryck för betydelse','忘记了':'Glömde','记住了':'Kom ihåg','保存':'Spara','删除':'Ta bort','加入生词本':'Lägg till i ordlistan','已加入生词本':'Sparat','查询中…':'Söker…','点加入/取消生词本':'Lägg till/ta bort ord','听音频，把句子打出来':'Lyssna och skriv meningen','打句子':'skriv meningar','听句子写下来，等待更长':'längre väntan','约':'ca','分钟':'min','词':'ord','目标':'mål','还差':'behöver','非正式信':'Informellt brev','正式信':'Formellt brev','读者来信':'Insändare','议论文':'Argumenterande','说明文':'Utredande','摘要':'Sammanfattning','回原位':'Tillbaka','请说 / 请写':'Tala / skriv','还剩':'kvar','秒':'s','参考说法':'Förslag','参考':'Förslag','加载字幕…':'Laddar text…','即将推出':'Kommer snart'};
 
-Object.assign(EN,{'选择界面语言':'Language','界面语言':'Language','听力 · 口语 · 阅读 · 写作 · 生词本':'Listening · Speaking · Reading · Writing · Word list','当前级别：':'Current level: ','更改学习级别':'Change study level','最后更新：':'Last updated: ','模式':'Mode','计时':'timed','隐藏生词提示':'word hints hidden','退出考试模式':'Exit exam mode','还有':'','题没答：第':'unanswered: ','补答后交卷，或再点一次确认交卷。':'Answer them, or submit again to confirm.','确认交卷（有未答题）':'Submit anyway','原文依据（已在原文中高亮）':'Evidence (highlighted)','原文依据（已在原文稿中高亮）':'Evidence (highlighted in transcript)','原文依据':'Evidence','可接受答案':'Accepted answers','我答对了（自评改判）':'I was right (self-mark)','自评':'self-marked','得分':'Score','听力':'Listening','已听满 2 遍':'2 plays used','考试模式已听满 2 遍':'Exam mode: 2 plays used','已听':'Played','遍':'plays','暂停':'Pause','继续播放':'Resume','再听一遍':'Play again','播放':'Play','评分标准自评（4 项，每项 1–3 分）':'Self-assessment rubric (4 items, 1–3 pts each)','分':'pts','已评':'Rated','项':'items','自评总分':'Total','低于 8 分，建议对照范文重写一段':'below 8 — rewrite a paragraph using the model','已勾':'checked','收起范文':'Hide model','看范文对照':'Show model answer','范文锁定：写满':'Model locked: write','词解锁（还差':'words to unlock (','词）':' more)','词（目标':'words (target ','在这里写…（自动保存）':'Write here… (auto-saved)','点插入到作文':'Insert into text','还没有生词。点字幕、阅读或写作里的瑞典语词添加，或在下面手动添加。':'No words yet. Tap a Swedish word in subtitles, reading or writing, or add one below.','暂无':'None yet','今天没有待复习的词 🎉':'No words due today 🎉','生词本 · 闪卡复习':'Word list · Flashcards','共':'Total','个 · 待复习':'words · due','间隔 1/3/7/14/30/60 天':'intervals 1/3/7/14/30/60 days','待复习':'due','下次':'next','变形：':'Forms: ','（无释义）':'(no meaning)','点卡片看释义':'Tap card for meaning','第':'Stage','阶段':'','记住了就点「记住了」，下次间隔更长':'Tap Remembered for a longer interval','忘记了':'Forgot','记住了':'Remembered','释义':'Meaning','听写句':'Dictation','听写输入 · 第':'Dictation · ','句':'','点播放听句子，把听到的瑞典语打出来，再检查。':'Play the sentence, type what you hear, then check.','本句最佳':'Best','选句':'Sentence','选择听写句':'Choose dictation sentence','慢速重播':'Slow replay','个':'','内容':'Content','结构':'Structure','语言':'Language','词汇':'Vocabulary'});
-Object.assign(SV,{'选择界面语言':'Språk','界面语言':'Språk','听力 · 口语 · 阅读 · 写作 · 生词本':'Höra · Tala · Läsa · Skriva · Ordlista','当前级别：':'Nuvarande nivå: ','更改学习级别':'Byt studienivå','原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。':'Originalmaterial som följer GRNSVA2, inte ett officiellt prov (SVA grund har inga nationella prov).','先看题目，再听音频，然后答题。练习模式可不限遍重听；交卷后显示原文稿和生词。原创练习，非官方考试题。':'Läs frågorna, lyssna och svara sedan. I övningsläge kan du lyssna hur många gånger som helst; utskrift och ord visas efter rättning. Originalmaterial, inte ett officiellt prov.','先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听力、口语、阅读、写作。当前级别：':'Välj nivå först och sedan en färdighet. Nuvarande nivå: ','，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。':'. Alla övningar visar bara denna nivå. SVA grund delkurs 2 är Komvux-nivån efter SFI D, före SVA 1.','最后更新：':'Senast uppdaterad: ','模式':'Läge','计时':'tid','隐藏生词提示':'ordtips dolda','还有':'','题没答：第':'obesvarade: ','补答后交卷，或再点一次确认交卷。':'Svara på dem eller lämna in igen för att bekräfta.','确认交卷（有未答题）':'Lämna in ändå','原文依据（已在原文中高亮）':'Belägg (markerat)','原文依据（已在原文稿中高亮）':'Belägg (markerat i utskriften)','原文依据':'Belägg','可接受答案':'Godkända svar','我答对了（自评改判）':'Jag hade rätt','自评':'självbedömt','得分':'Poäng','已听满 2 遍':'2 gånger använda','考试模式已听满 2 遍':'Provläge: 2 gånger använda','已听':'Lyssnat','遍':'gånger','暂停':'Paus','继续播放':'Fortsätt','再听一遍':'Lyssna igen','播放':'Spela','评分标准自评（4 项，每项 1–3 分）':'Självbedömning (4 punkter, 1–3 p)','分':'p','已评':'Bedömt','项':'punkter','自评总分':'Totalt','低于 8 分，建议对照范文重写一段':'under 8 — skriv om ett stycke med exemplet','已勾':'ikryssade','收起范文':'Dölj exempel','看范文对照':'Visa exempelsvar','范文锁定：写满':'Exempel låst: skriv','词解锁（还差':'ord för att låsa upp (','词）':' kvar)','词（目标':'ord (mål ','在这里写…（自动保存）':'Skriv här… (sparas automatiskt)','点插入到作文':'Sätt in i texten','还没有生词。点字幕、阅读或写作里的瑞典语词添加，或在下面手动添加。':'Inga ord än. Tryck på ett svenskt ord i text, läsning eller skrivning, eller lägg till nedan.','暂无':'Inga än','今天没有待复习的词 🎉':'Inga ord att repetera i dag 🎉','生词本 · 闪卡复习':'Ordlista · Flashcards','共':'Totalt','个 · 待复习':'ord · att repetera','间隔 1/3/7/14/30/60 天':'intervall 1/3/7/14/30/60 dagar','待复习':'att repetera','下次':'nästa','变形：':'Former: ','（无释义）':'(ingen betydelse)','点卡片看释义':'Tryck för betydelse','第':'Steg','阶段':'','记住了就点「记住了」，下次间隔更长':'Tryck på Kom ihåg för längre intervall','忘记了':'Glömde','记住了':'Kom ihåg','释义':'Betydelse','听写句':'Diktamen','听写输入 · 第':'Diktamen · ','句':'','点播放听句子，把听到的瑞典语打出来，再检查。':'Spela meningen, skriv det du hör och kontrollera.','本句最佳':'Bäst','选句':'Mening','选择听写句':'Välj diktamensmening','慢速重播':'Långsam repris','个':'','内容':'Innehåll','结构':'Struktur','语言':'Språk','词汇':'Ordförråd'});
+Object.assign(EN,{'选择界面语言':'Language','界面语言':'Language','听力 · 口语 · 阅读 · 写作 · 生词本':'Listening · Speaking · Reading · Writing · Word list','当前级别：':'Current level: ','更改学习级别':'Change study level','最后更新：':'Last updated: ','模式':'Mode','计时':'timed','隐藏生词提示':'word hints hidden','退出考试模式':'Exit exam mode','还有':'','题没答：第':'unanswered: ','补答后交卷，或再点一次确认交卷。':'Answer them, or submit again to confirm.','确认交卷（有未答题）':'Submit anyway','原文依据（已在原文中高亮）':'Evidence (highlighted)','原文依据（已在原文稿中高亮）':'Evidence (highlighted in transcript)','原文依据':'Evidence','可接受答案':'Accepted answers','我答对了（自评改判）':'I was right (self-mark)','自评':'self-marked','得分':'Score','听力':'Listening','已听满 2 遍':'2 plays used','考试模式已听满 2 遍':'Exam mode: 2 plays used','已听':'Played','遍':'plays','暂停':'Pause','继续播放':'Resume','再听一遍':'Play again','播放':'Play','评分标准自评（4 项，每项 1–3 分）':'Self-assessment rubric (4 items, 1–3 pts each)','分':'pts','已评':'Rated','项':'items','自评总分':'Total','低于 8 分，建议对照范文重写一段':'below 8 — rewrite a paragraph using the model','已勾':'checked','收起范文':'Hide model','看范文对照':'Show model answer','范文锁定：写满':'Model locked: write','词解锁（还差':'words to unlock (','词）':' more)','词（目标':'words (target ','在这里写…（自动保存）':'Write here… (auto-saved)','点插入到作文':'Insert into text','还没有生词。点字幕、阅读或写作里的瑞典语词添加，或在下面手动添加。':'No words yet. Tap a Swedish word in subtitles, reading or writing, or add one below.','暂无':'None yet','今天没有待复习的词 🎉':'No words due today 🎉','生词本 · 闪卡复习':'Word list · Flashcards','共':'Total','个 · 待复习':'words · due','间隔 1/3/7/14/30/60 天':'intervals 1/3/7/14/30/60 days','待复习':'due','下次':'next','变形：':'Forms: ','（无释义）':'(no meaning)','点卡片看释义':'Tap card for meaning','第':'Stage','阶段':'','记住了就点「记住了」，下次间隔更长':'Tap Remembered for a longer interval','忘记了':'Forgot','记住了':'Remembered','释义':'Meaning','听写句':'Dictation','听写输入 · 第':'Dictation · ','句':'','点播放听句子，把听到的瑞典语打出来，再检查。':'Play the sentence, type what you hear, then check.','本句最佳':'Best','选句':'Sentence','选择听写句':'Choose dictation sentence','慢速重播':'Slow replay','个':'','内容':'Content','结构':'Structure','语言':'Language','词汇':'Vocabulary','生词·语法':'Words · Grammar','生词本':'Word list','语法':'Grammar','语法综合测验':'Grammar test','开始测验':'Start test','交卷':'Submit','下一题':'Next question','上一题':'Previous question','正确答案':'Correct answer','规则':'Rule','例句':'Examples','练习':'Practice','已掌握':'Mastered','待复习':'due'});
+Object.assign(SV,{'选择界面语言':'Språk','界面语言':'Språk','听力 · 口语 · 阅读 · 写作 · 生词本':'Höra · Tala · Läsa · Skriva · Ordlista','当前级别：':'Nuvarande nivå: ','更改学习级别':'Byt studienivå','原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。':'Originalmaterial som följer GRNSVA2, inte ett officiellt prov (SVA grund har inga nationella prov).','先看题目，再听音频，然后答题。练习模式可不限遍重听；交卷后显示原文稿和生词。原创练习，非官方考试题。':'Läs frågorna, lyssna och svara sedan. I övningsläge kan du lyssna hur många gånger som helst; utskrift och ord visas efter rättning. Originalmaterial, inte ett officiellt prov.','先选级别（SFI C / D / SVA grund delkurs 2），再用上方页签选听力、口语、阅读、写作。当前级别：':'Välj nivå först och sedan en färdighet. Nuvarande nivå: ','，所有练习都只显示这一级。SVA grund delkurs 2 是 SFI D 之后、SVA 1 之前的 Komvux 级别。':'. Alla övningar visar bara denna nivå. SVA grund delkurs 2 är Komvux-nivån efter SFI D, före SVA 1.','最后更新：':'Senast uppdaterad: ','模式':'Läge','计时':'tid','隐藏生词提示':'ordtips dolda','还有':'','题没答：第':'obesvarade: ','补答后交卷，或再点一次确认交卷。':'Svara på dem eller lämna in igen för att bekräfta.','确认交卷（有未答题）':'Lämna in ändå','原文依据（已在原文中高亮）':'Belägg (markerat)','原文依据（已在原文稿中高亮）':'Belägg (markerat i utskriften)','原文依据':'Belägg','可接受答案':'Godkända svar','我答对了（自评改判）':'Jag hade rätt','自评':'självbedömt','得分':'Poäng','已听满 2 遍':'2 gånger använda','考试模式已听满 2 遍':'Provläge: 2 gånger använda','已听':'Lyssnat','遍':'gånger','暂停':'Paus','继续播放':'Fortsätt','再听一遍':'Lyssna igen','播放':'Spela','评分标准自评（4 项，每项 1–3 分）':'Självbedömning (4 punkter, 1–3 p)','分':'p','已评':'Bedömt','项':'punkter','自评总分':'Totalt','低于 8 分，建议对照范文重写一段':'under 8 — skriv om ett stycke med exemplet','已勾':'ikryssade','收起范文':'Dölj exempel','看范文对照':'Visa exempelsvar','范文锁定：写满':'Exempel låst: skriv','词解锁（还差':'ord för att låsa upp (','词）':' kvar)','词（目标':'ord (mål ','在这里写…（自动保存）':'Skriv här… (sparas automatiskt)','点插入到作文':'Sätt in i texten','还没有生词。点字幕、阅读或写作里的瑞典语词添加，或在下面手动添加。':'Inga ord än. Tryck på ett svenskt ord i text, läsning eller skrivning, eller lägg till nedan.','暂无':'Inga än','今天没有待复习的词 🎉':'Inga ord att repetera i dag 🎉','生词本 · 闪卡复习':'Ordlista · Flashcards','共':'Totalt','个 · 待复习':'ord · att repetera','间隔 1/3/7/14/30/60 天':'intervall 1/3/7/14/30/60 dagar','待复习':'att repetera','下次':'nästa','变形：':'Former: ','（无释义）':'(ingen betydelse)','点卡片看释义':'Tryck för betydelse','第':'Steg','阶段':'','记住了就点「记住了」，下次间隔更长':'Tryck på Kom ihåg för längre intervall','忘记了':'Glömde','记住了':'Kom ihåg','释义':'Betydelse','听写句':'Diktamen','听写输入 · 第':'Diktamen · ','句':'','点播放听句子，把听到的瑞典语打出来，再检查。':'Spela meningen, skriv det du hör och kontrollera.','本句最佳':'Bäst','选句':'Mening','选择听写句':'Välj diktamensmening','慢速重播':'Långsam repris','个':'','内容':'Innehåll','结构':'Struktur','语言':'Språk','词汇':'Ordförråd','生词·语法':'Ord · grammatik','生词本':'Ordlista','语法':'Grammatik','语法综合测验':'Grammatiktest','开始测验':'Starta testet','交卷':'Lämna in','下一题':'Nästa fråga','上一题':'Föregående fråga','正确答案':'Rätt svar','规则':'Regel','例句':'Exempel','练习':'Övning','已掌握':'Kan','待复习':'att repetera'});
 const MAP=LANG==='sv'?SV:EN,keys=Object.keys(MAP).sort((a,b)=>b.length-a.length);
 const tr=t=>{let o=t;for(const k of keys)if(o.includes(k))o=o.split(k).join(MAP[k]);return o};
 let busy=false;const walk=()=>{if(busy)return;busy=true;
@@ -1898,8 +2086,8 @@ walk();
   u.searchParams.set('lang',LANG);
   let title,text;
   if(CFG.kind==='sfi'){
-   u.searchParams.set('level',sfiLevel==='sfi-c'?'c':sfiLevel==='sva-g2'?'sva':'d');
-   const lv=sfiLevel==='sva-g2'?'SVA grund 2':(sfiLevel==='sfi-c'?'SFI C':'SFI D');
+   u.searchParams.set('level',LEVEL_URL[sfiLevel]||'d');
+   const lv=sfiLevel.startsWith('sva-g')?'SVA grund '+sfiLevel.slice(-1):(sfiLevel==='sfi-c'?'SFI C':'SFI D');
    title=L3('Svenska övning · 瑞典语练习','Swedish Practice · Svenska övning','Svenska övning');
    text=L3('我正在使用这个瑞典语练习的网站，可以练习不同级别的听说读写，非常有用，推荐给你：',
            "I'm using this Swedish practice website to practise listening, speaking, reading and writing at different levels. It's very useful, so I recommend it to you:",

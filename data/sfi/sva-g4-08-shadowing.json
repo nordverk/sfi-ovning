@@ -1,0 +1,174 @@
+{
+ "id": "sva-g4-08-shadowing",
+ "episode": 8,
+ "mode": "shadowing",
+ "title_zh": "演讲跟读： en utredande presentation",
+ "title_sv": "En utredande presentation",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-08-shadowing.mp3",
+ "duration": 173.46,
+ "turns": [
+  {
+   "prompt_sv": "I dag ska jag utreda varför allt fler människor väljer att arbeta hemifrån och vilka följder det får.",
+   "model_sv": "I dag ska jag utreda varför allt fler människor väljer att arbeta hemifrån och vilka följder det får.",
+   "zh": "今天我探讨为何越来越多人在家工作及其影响。",
+   "en": "I will examine why more people work from home and its consequences."
+  },
+  {
+   "prompt_sv": "En viktig orsak är tekniken, som gör det möjligt att delta i möten varifrån som helst.",
+   "model_sv": "En viktig orsak är tekniken, som gör det möjligt att delta i möten varifrån som helst.",
+   "zh": "重要原因是技术使随地参会成为可能。",
+   "en": "Technology enables meetings from anywhere."
+  },
+  {
+   "prompt_sv": "Dessutom sparar många tid och pengar när de slipper pendla till arbetsplatsen.",
+   "model_sv": "Dessutom sparar många tid och pengar när de slipper pendla till arbetsplatsen.",
+   "zh": "此外省去通勤节省时间金钱。",
+   "en": "Saving commuting time and money."
+  },
+  {
+   "prompt_sv": "Å andra sidan kan ensamheten öka när man sällan träffar sina kollegor ansikte mot ansikte.",
+   "model_sv": "Å andra sidan kan ensamheten öka när man sällan träffar sina kollegor ansikte mot ansikte.",
+   "zh": "另一方面少见同事可能增加孤独。",
+   "en": "Loneliness may increase without face-to-face contact."
+  },
+  {
+   "prompt_sv": "Företagen påverkas också, eftersom de behöver mindre kontorsyta men mer digital säkerhet.",
+   "model_sv": "Företagen påverkas också, eftersom de behöver mindre kontorsyta men mer digital säkerhet.",
+   "zh": "企业也受影响，需更少办公空间更多数字安全。",
+   "en": "Companies need less office space, more digital security."
+  },
+  {
+   "prompt_sv": "På sikt kan bostadsmarknaden förändras när människor kan bo längre från storstäderna.",
+   "model_sv": "På sikt kan bostadsmarknaden förändras när människor kan bo längre från storstäderna.",
+   "zh": "长远看住房市场可能改变，人们可住远离大城市。",
+   "en": "Housing markets may change as people live farther from cities."
+  },
+  {
+   "prompt_sv": "Trots fördelarna passar distansarbete inte alla yrken, till exempel inom vård och handel.",
+   "model_sv": "Trots fördelarna passar distansarbete inte alla yrken, till exempel inom vård och handel.",
+   "zh": "尽管有好处，远程不适合护理零售等职业。",
+   "en": "Remote work does not suit care or retail."
+  },
+  {
+   "prompt_sv": "Sammanfattningsvis förändrar hemarbetet både arbetslivet och samhället i grunden.",
+   "model_sv": "Sammanfattningsvis förändrar hemarbetet både arbetslivet och samhället i grunden.",
+   "zh": "总之在家工作根本改变职场与社会。",
+   "en": "Working from home fundamentally changes work and society."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "I dag ska jag utreda varför allt fler människor väljer att arbeta hemifrån och vilka följder det får.",
+   "answer_start": 13.56,
+   "answer_lang": "sv",
+   "answer_text": "I dag ska jag utreda varför allt fler människor väljer att arbeta hemifrån och vilka följder det får.",
+   "zh": "今天我探讨为何越来越多人在家工作及其影响。",
+   "en": "I will examine why more people work from home and its consequences.",
+   "end": 20.42
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 21.92,
+   "orig_lang": "sv",
+   "orig_text": "En viktig orsak är tekniken, som gör det möjligt att delta i möten varifrån som helst.",
+   "answer_start": 35.73,
+   "answer_lang": "sv",
+   "answer_text": "En viktig orsak är tekniken, som gör det möjligt att delta i möten varifrån som helst.",
+   "zh": "重要原因是技术使随地参会成为可能。",
+   "en": "Technology enables meetings from anywhere.",
+   "end": 42.43
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 43.93,
+   "orig_lang": "sv",
+   "orig_text": "Dessutom sparar många tid och pengar när de slipper pendla till arbetsplatsen.",
+   "answer_start": 55.47,
+   "answer_lang": "sv",
+   "answer_text": "Dessutom sparar många tid och pengar när de slipper pendla till arbetsplatsen.",
+   "zh": "此外省去通勤节省时间金钱。",
+   "en": "Saving commuting time and money.",
+   "end": 61.45
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 62.95,
+   "orig_lang": "sv",
+   "orig_text": "Å andra sidan kan ensamheten öka när man sällan träffar sina kollegor ansikte mot ansikte.",
+   "answer_start": 76.61,
+   "answer_lang": "sv",
+   "answer_text": "Å andra sidan kan ensamheten öka när man sällan träffar sina kollegor ansikte mot ansikte.",
+   "zh": "另一方面少见同事可能增加孤独。",
+   "en": "Loneliness may increase without face-to-face contact.",
+   "end": 83.52
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 85.02,
+   "orig_lang": "sv",
+   "orig_text": "Företagen påverkas också, eftersom de behöver mindre kontorsyta men mer digital säkerhet.",
+   "answer_start": 99.48,
+   "answer_lang": "sv",
+   "answer_text": "Företagen påverkas också, eftersom de behöver mindre kontorsyta men mer digital säkerhet.",
+   "zh": "企业也受影响，需更少办公空间更多数字安全。",
+   "en": "Companies need less office space, more digital security.",
+   "end": 106.78
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 108.28,
+   "orig_lang": "sv",
+   "orig_text": "På sikt kan bostadsmarknaden förändras när människor kan bo längre från storstäderna.",
+   "answer_start": 120.83,
+   "answer_lang": "sv",
+   "answer_text": "På sikt kan bostadsmarknaden förändras när människor kan bo längre från storstäderna.",
+   "zh": "长远看住房市场可能改变，人们可住远离大城市。",
+   "en": "Housing markets may change as people live farther from cities.",
+   "end": 127.17
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 128.67,
+   "orig_lang": "sv",
+   "orig_text": "Trots fördelarna passar distansarbete inte alla yrken, till exempel inom vård och handel.",
+   "answer_start": 142.98,
+   "answer_lang": "sv",
+   "answer_text": "Trots fördelarna passar distansarbete inte alla yrken, till exempel inom vård och handel.",
+   "zh": "尽管有好处，远程不适合护理零售等职业。",
+   "en": "Remote work does not suit care or retail.",
+   "end": 150.04
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 151.54,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfattningsvis förändrar hemarbetet både arbetslivet och samhället i grunden.",
+   "answer_start": 164.84,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis förändrar hemarbetet både arbetslivet och samhället i grunden.",
+   "zh": "总之在家工作根本改变职场与社会。",
+   "en": "Working from home fundamentally changes work and society.",
+   "end": 171.59
+  }
+ ]
+}

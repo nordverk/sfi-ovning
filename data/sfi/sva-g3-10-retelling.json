@@ -1,0 +1,134 @@
+{
+ "id": "sva-g3-10-retelling",
+ "episode": 10,
+ "mode": "retelling",
+ "title_zh": "新闻复述： språkkafé på biblioteket",
+ "title_sv": "Språkkafé på biblioteket",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-10-retelling.mp3",
+ "duration": 270.55,
+ "turns": [
+  {
+   "prompt_sv": "Varje torsdagskväll samlas ett trettiotal personer på stadsbiblioteket för att öva svenska tillsammans. Deltagarna kommer från många olika länder och har olika yrken.",
+   "model_sv": "Varje torsdag övar ett trettiotal personer från många länder svenska på biblioteket.",
+   "zh": "每周四约三十名来自多国的人在图书馆练瑞典语。",
+   "en": "Every Thursday about thirty people from many countries practise Swedish at the library."
+  },
+  {
+   "prompt_sv": "Idén kom från en bibliotekarie som märkte att många besökare ville prata men saknade någon att öva med. Nu leder frivilliga samtalen vid små bord.",
+   "model_sv": "En bibliotekarie startade språkkaféet eftersom besökare saknade någon att öva med; frivilliga leder samtalen.",
+   "zh": "图书管理员发起语言咖啡馆，志愿者带领小组对话。",
+   "en": "A librarian started it; volunteers lead small-table conversations."
+  },
+  {
+   "prompt_sv": "Deltagarna berättar att de vågar prata mer efter några veckor och att de också har fått nya vänner. Flera har dessutom fått hjälp att förstå brev från myndigheter.",
+   "model_sv": "Deltagarna vågar prata mer, har fått vänner och hjälp med myndighetsbrev.",
+   "zh": "参与者更敢说、交到朋友、得到官方信件帮助。",
+   "en": "Participants dare to speak more, made friends and got help with official letters."
+  },
+  {
+   "prompt_sv": "Biblioteket hoppas kunna utöka verksamheten till två kvällar i veckan. För det behövs fler frivilliga, särskilt personer som talar svenska som modersmål.",
+   "model_sv": "Biblioteket vill utöka till två kvällar men behöver fler frivilliga, särskilt modersmålstalare.",
+   "zh": "图书馆希望扩至每周两晚，需更多志愿者尤其母语者。",
+   "en": "The library wants two evenings but needs more volunteers, especially native speakers."
+  },
+  {
+   "prompt_sv": "En deltagare berättar att hon först var nervös för att prata, men att stämningen var så vänlig att hon snart vågade berätta om sitt hemland. Nu hjälper hon själv nya deltagare att komma igång.",
+   "model_sv": "En deltagare var först nervös men vågade snart prata och hjälper nu själv nya deltagare.",
+   "zh": "一名参与者起初紧张，后来敢说，现在帮助新人。",
+   "en": "A participant overcame nerves and now helps newcomers."
+  },
+  {
+   "prompt_sv": "Språkkaféet är gratis och kräver ingen anmälan. Biblioteket bjuder på kaffe och te, och den som vill kan låna böcker på lätt svenska att ta med hem.",
+   "model_sv": "Språkkaféet är gratis utan anmälan, med kaffe och böcker på lätt svenska att låna.",
+   "zh": "语言咖啡免费免报名，有咖啡和简易瑞典语书可借。",
+   "en": "Free, no registration, coffee and easy-Swedish books."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Varje torsdagskväll samlas ett trettiotal personer på stadsbiblioteket för att öva svenska tillsammans. Deltagarna kommer från många olika länder och har olika yrken.",
+   "answer_start": 36.73,
+   "answer_lang": "sv",
+   "answer_text": "Varje torsdag övar ett trettiotal personer från många länder svenska på biblioteket.",
+   "zh": "每周四约三十名来自多国的人在图书馆练瑞典语。",
+   "en": "Every Thursday about thirty people from many countries practise Swedish at the library.",
+   "end": 43.02
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 44.52,
+   "orig_lang": "sv",
+   "orig_text": "Idén kom från en bibliotekarie som märkte att många besökare ville prata men saknade någon att öva med. Nu leder frivilliga samtalen vid små bord.",
+   "answer_start": 80.46,
+   "answer_lang": "sv",
+   "answer_text": "En bibliotekarie startade språkkaféet eftersom besökare saknade någon att öva med; frivilliga leder samtalen.",
+   "zh": "图书管理员发起语言咖啡馆，志愿者带领小组对话。",
+   "en": "A librarian started it; volunteers lead small-table conversations.",
+   "end": 88.91
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.41,
+   "orig_lang": "sv",
+   "orig_text": "Deltagarna berättar att de vågar prata mer efter några veckor och att de också har fått nya vänner. Flera har dessutom fått hjälp att förstå brev från myndigheter.",
+   "answer_start": 126.4,
+   "answer_lang": "sv",
+   "answer_text": "Deltagarna vågar prata mer, har fått vänner och hjälp med myndighetsbrev.",
+   "zh": "参与者更敢说、交到朋友、得到官方信件帮助。",
+   "en": "Participants dare to speak more, made friends and got help with official letters.",
+   "end": 132.64
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 134.14,
+   "orig_lang": "sv",
+   "orig_text": "Biblioteket hoppas kunna utöka verksamheten till två kvällar i veckan. För det behövs fler frivilliga, särskilt personer som talar svenska som modersmål.",
+   "answer_start": 170.48,
+   "answer_lang": "sv",
+   "answer_text": "Biblioteket vill utöka till två kvällar men behöver fler frivilliga, särskilt modersmålstalare.",
+   "zh": "图书馆希望扩至每周两晚，需更多志愿者尤其母语者。",
+   "en": "The library wants two evenings but needs more volunteers, especially native speakers.",
+   "end": 178.12
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 179.62,
+   "orig_lang": "sv",
+   "orig_text": "En deltagare berättar att hon först var nervös för att prata, men att stämningen var så vänlig att hon snart vågade berätta om sitt hemland. Nu hjälper hon själv nya deltagare att komma igång.",
+   "answer_start": 217.36,
+   "answer_lang": "sv",
+   "answer_text": "En deltagare var först nervös men vågade snart prata och hjälper nu själv nya deltagare.",
+   "zh": "一名参与者起初紧张，后来敢说，现在帮助新人。",
+   "en": "A participant overcame nerves and now helps newcomers.",
+   "end": 224.39
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 225.89,
+   "orig_lang": "sv",
+   "orig_text": "Språkkaféet är gratis och kräver ingen anmälan. Biblioteket bjuder på kaffe och te, och den som vill kan låna böcker på lätt svenska att ta med hem.",
+   "answer_start": 261.76,
+   "answer_lang": "sv",
+   "answer_text": "Språkkaféet är gratis utan anmälan, med kaffe och böcker på lätt svenska att låna.",
+   "zh": "语言咖啡免费免报名，有咖啡和简易瑞典语书可借。",
+   "en": "Free, no registration, coffee and easy-Swedish books.",
+   "end": 268.76
+  }
+ ]
+}

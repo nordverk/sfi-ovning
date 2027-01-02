@@ -1,0 +1,174 @@
+{
+ "id": "sva-g3-02-dialogue",
+ "episode": 2,
+ "mode": "dialogue",
+ "title_zh": "讨论：工作与 fritid",
+ "title_sv": "Arbete och fritid",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-02-dialogue.mp3",
+ "duration": 201.16,
+ "turns": [
+  {
+   "prompt_sv": "Hur viktigt är det att ha fritid, tycker du?",
+   "model_sv": "Fritiden är mycket viktig, eftersom kroppen och hjärnan behöver återhämtning. Den som aldrig vilar riskerar att bli sjuk och att prestera sämre på jobbet.",
+   "zh": "问：休闲有多重要？答：身心需恢复，不休息会生病且效率下降。",
+   "en": "How important is free time? Recovery prevents illness and poor performance."
+  },
+  {
+   "prompt_sv": "Bör arbetsveckan kortas till fyra dagar?",
+   "model_sv": "Det finns argument både för och emot. Kortare vecka kan ge mer energi, men samtidigt måste arbetet utföras, vilket kan skapa stress under de dagar man arbetar.",
+   "zh": "问：应缩短为四天工作周吗？答：利弊都有，工作量可能压缩造成压力。",
+   "en": "Four-day week? More energy, but work may be compressed."
+  },
+  {
+   "prompt_sv": "Hur har distansarbete förändrat arbetslivet?",
+   "model_sv": "Många sparar tid när de slipper pendla, och det blir lättare att kombinera jobb med familjeliv. Däremot kan det bli svårare att skilja på arbete och fritid när hemmet också är kontor.",
+   "zh": "问：远程工作如何改变职场？答：省通勤、兼顾家庭，但工作生活界限模糊。",
+   "en": "Remote work: saves commuting, blurs work and home."
+  },
+  {
+   "prompt_sv": "Vad gör du för att koppla av efter en lång arbetsdag?",
+   "model_sv": "Jag brukar promenera i skogen eller laga mat tillsammans med familjen. Det viktigaste är att göra något helt annat än på jobbet, så att tankarna får vila.",
+   "zh": "问：长日工作后如何放松？答：散步或做饭，做与工作完全不同的事。",
+   "en": "Relaxing after work: walk or cook, something different."
+  },
+  {
+   "prompt_sv": "Är det bra att arbeta övertid för att tjäna mer pengar?",
+   "model_sv": "Ibland kan övertid vara nödvändigt, till exempel om man sparar till något viktigt. Men om det blir en vana kan hälsan och relationerna ta skada, och då är pengarna inte värda det.",
+   "zh": "问：加班赚钱好吗？答：偶尔可以，成习惯会损害健康和关系。",
+   "en": "Overtime: sometimes necessary, harmful as a habit."
+  },
+  {
+   "prompt_sv": "Hur kan arbetsgivare hjälpa anställda att må bra?",
+   "model_sv": "Arbetsgivare kan erbjuda flexibla tider, friskvård och en rimlig arbetsbelastning. Dessutom bör chefer lyssna på personalen och ta signaler om stress på allvar.",
+   "zh": "问：雇主如何帮助员工健康？答：弹性时间、健康福利、合理工作量、倾听。",
+   "en": "Employers: flexible hours, wellness, reasonable workload, listening."
+  },
+  {
+   "prompt_sv": "Tror du att människor kommer att arbeta mindre i framtiden?",
+   "model_sv": "Om tekniken tar över fler uppgifter kan arbetstiden minska. Samtidigt skapas nya yrken, så jag tror att arbetet förändras snarare än försvinner.",
+   "zh": "问：未来人会工作更少吗？答：技术接管任务，但新职业产生，工作是转变而非消失。",
+   "en": "Will we work less? Work will change rather than disappear."
+  },
+  {
+   "prompt_sv": "Sammanfatta vad som ger balans i livet.",
+   "model_sv": "Sammanfattningsvis handlar balans om att varva arbete med vila, rörelse och tid med andra människor. Den som mår bra orkar också göra ett bra jobb.",
+   "zh": "总结：平衡在于工作与休息、运动、社交交替。",
+   "en": "Summary: balance work with rest, movement and people."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Hur viktigt är det att ha fritid, tycker du?",
+   "answer_start": 10.06,
+   "answer_lang": "sv",
+   "answer_text": "Fritiden är mycket viktig, eftersom kroppen och hjärnan behöver återhämtning. Den som aldrig vilar riskerar att bli sjuk och att prestera sämre på jobbet.",
+   "zh": "问：休闲有多重要？答：身心需恢复，不休息会生病且效率下降。",
+   "en": "How important is free time? Recovery prevents illness and poor performance.",
+   "end": 22.2
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 23.7,
+   "orig_lang": "sv",
+   "orig_text": "Bör arbetsveckan kortas till fyra dagar?",
+   "answer_start": 34.73,
+   "answer_lang": "sv",
+   "answer_text": "Det finns argument både för och emot. Kortare vecka kan ge mer energi, men samtidigt måste arbetet utföras, vilket kan skapa stress under de dagar man arbetar.",
+   "zh": "问：应缩短为四天工作周吗？答：利弊都有，工作量可能压缩造成压力。",
+   "en": "Four-day week? More energy, but work may be compressed.",
+   "end": 47.86
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 49.36,
+   "orig_lang": "sv",
+   "orig_text": "Hur har distansarbete förändrat arbetslivet?",
+   "answer_start": 61.11,
+   "answer_lang": "sv",
+   "answer_text": "Många sparar tid när de slipper pendla, och det blir lättare att kombinera jobb med familjeliv. Däremot kan det bli svårare att skilja på arbete och fritid när hemmet också är kontor.",
+   "zh": "问：远程工作如何改变职场？答：省通勤、兼顾家庭，但工作生活界限模糊。",
+   "en": "Remote work: saves commuting, blurs work and home.",
+   "end": 74.23
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 75.73,
+   "orig_lang": "sv",
+   "orig_text": "Vad gör du för att koppla av efter en lång arbetsdag?",
+   "answer_start": 86.83,
+   "answer_lang": "sv",
+   "answer_text": "Jag brukar promenera i skogen eller laga mat tillsammans med familjen. Det viktigaste är att göra något helt annat än på jobbet, så att tankarna får vila.",
+   "zh": "问：长日工作后如何放松？答：散步或做饭，做与工作完全不同的事。",
+   "en": "Relaxing after work: walk or cook, something different.",
+   "end": 98.11
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 99.61,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att arbeta övertid för att tjäna mer pengar?",
+   "answer_start": 111.03,
+   "answer_lang": "sv",
+   "answer_text": "Ibland kan övertid vara nödvändigt, till exempel om man sparar till något viktigt. Men om det blir en vana kan hälsan och relationerna ta skada, och då är pengarna inte värda det.",
+   "zh": "问：加班赚钱好吗？答：偶尔可以，成习惯会损害健康和关系。",
+   "en": "Overtime: sometimes necessary, harmful as a habit.",
+   "end": 123.99
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 125.49,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan arbetsgivare hjälpa anställda att må bra?",
+   "answer_start": 136.72,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivare kan erbjuda flexibla tider, friskvård och en rimlig arbetsbelastning. Dessutom bör chefer lyssna på personalen och ta signaler om stress på allvar.",
+   "zh": "问：雇主如何帮助员工健康？答：弹性时间、健康福利、合理工作量、倾听。",
+   "en": "Employers: flexible hours, wellness, reasonable workload, listening.",
+   "end": 149.84
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 151.34,
+   "orig_lang": "sv",
+   "orig_text": "Tror du att människor kommer att arbeta mindre i framtiden?",
+   "answer_start": 163.67,
+   "answer_lang": "sv",
+   "answer_text": "Om tekniken tar över fler uppgifter kan arbetstiden minska. Samtidigt skapas nya yrken, så jag tror att arbetet förändras snarare än försvinner.",
+   "zh": "问：未来人会工作更少吗？答：技术接管任务，但新职业产生，工作是转变而非消失。",
+   "en": "Will we work less? Work will change rather than disappear.",
+   "end": 175.46
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 176.96,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta vad som ger balans i livet.",
+   "answer_start": 187.4,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis handlar balans om att varva arbete med vila, rörelse och tid med andra människor. Den som mår bra orkar också göra ett bra jobb.",
+   "zh": "总结：平衡在于工作与休息、运动、社交交替。",
+   "en": "Summary: balance work with rest, movement and people.",
+   "end": 199.28
+  }
+ ]
+}

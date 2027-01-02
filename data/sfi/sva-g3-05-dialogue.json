@@ -1,0 +1,174 @@
+{
+ "id": "sva-g3-05-dialogue",
+ "episode": 5,
+ "mode": "dialogue",
+ "title_zh": "讨论： bostäder och staden",
+ "title_sv": "Bostäder och staden",
+ "level": "SVA grund delkurs 3 (GRNSVAC)",
+ "audio": "podcast/sva-g3/sva-g3-05-dialogue.mp3",
+ "duration": 192.25,
+ "turns": [
+  {
+   "prompt_sv": "Varför är det svårt att hitta bostad i stora städer?",
+   "model_sv": "Efterfrågan är större än utbudet, eftersom många flyttar till städerna för jobb och studier. Dessutom tar det lång tid att planera och bygga nya hus.",
+   "zh": "问：大城市为何难找住房？答：需求大于供给，规划建设耗时。",
+   "en": "Housing shortage: demand exceeds supply, building takes time."
+  },
+  {
+   "prompt_sv": "Bör man hyra eller köpa sin bostad?",
+   "model_sv": "Att hyra ger frihet att flytta och mindre ansvar för reparationer. Att köpa kan vara en investering, men det kräver lån och innebär en risk om priserna sjunker.",
+   "zh": "问：租房还是买房？答：租房自由省心，买房是投资但需贷款有风险。",
+   "en": "Rent or buy? Freedom versus investment and risk."
+  },
+  {
+   "prompt_sv": "Hur kan en stad bli tryggare?",
+   "model_sv": "Bra belysning, människor som rör sig ute på kvällarna och välskötta parker ökar tryggheten. Dessutom hjälper det om grannar känner varandra.",
+   "zh": "问：城市如何更安全？答：照明、晚间人流、维护良好的公园、邻里相识。",
+   "en": "Safer city: lighting, people out, parks, neighbours."
+  },
+  {
+   "prompt_sv": "Vad är fördelarna med att bo på landet?",
+   "model_sv": "På landet är det lugnare, naturen är nära och bostäderna är ofta billigare. Nackdelen kan vara långa avstånd till jobb, vård och kultur.",
+   "zh": "问：住乡村有什么好处？答：安静近自然房价低，但距工作医疗文化远。",
+   "en": "Countryside: calm, nature, cheaper, but long distances."
+  },
+  {
+   "prompt_sv": "Hur bör nya bostadsområden planeras?",
+   "model_sv": "De bör ha skolor, butiker, grönområden och bra kollektivtrafik från början. Om allt finns nära minskar behovet av bil i vardagen.",
+   "zh": "问：新住宅区应如何规划？答：学校商店绿地公交齐全，减少用车。",
+   "en": "Planning areas: schools, shops, green space, transit."
+  },
+  {
+   "prompt_sv": "Är det bra att unga bor hemma länge hos föräldrarna?",
+   "model_sv": "Det kan spara pengar och ge trygghet, men det kan också fördröja självständigheten. Mycket beror på familjens situation och på bostadsmarknaden.",
+   "zh": "问：年轻人久住父母家好吗？答：省钱安心，但可能延迟独立。",
+   "en": "Living with parents: saves money, delays independence."
+  },
+  {
+   "prompt_sv": "Hur påverkar hyreshöjningar människor med låg inkomst?",
+   "model_sv": "När hyran stiger måste de kanske flytta längre bort eller dra ner på annat, till exempel mat och fritid. Därför är frågan viktig för jämlikheten i staden.",
+   "zh": "问：租金上涨如何影响低收入者？答：可能搬远或削减其他开支，关乎平等。",
+   "en": "Rent rises hit low incomes and equality."
+  },
+  {
+   "prompt_sv": "Sammanfatta vad som gör en stad bra att bo i.",
+   "model_sv": "Sammanfattningsvis behöver en bra stad bostäder för alla, trygga gator, grönområden och fungerande transporter. Då kan människor både bo, arbeta och trivas där.",
+   "zh": "总结：好城市需人人有房、安全街道、绿地和便利交通。",
+   "en": "Summary: housing for all, safety, green space, transport."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "Varför är det svårt att hitta bostad i stora städer?",
+   "answer_start": 11.68,
+   "answer_lang": "sv",
+   "answer_text": "Efterfrågan är större än utbudet, eftersom många flyttar till städerna för jobb och studier. Dessutom tar det lång tid att planera och bygga nya hus.",
+   "zh": "问：大城市为何难找住房？答：需求大于供给，规划建设耗时。",
+   "en": "Housing shortage: demand exceeds supply, building takes time.",
+   "end": 23.51
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 25.01,
+   "orig_lang": "sv",
+   "orig_text": "Bör man hyra eller köpa sin bostad?",
+   "answer_start": 34.68,
+   "answer_lang": "sv",
+   "answer_text": "Att hyra ger frihet att flytta och mindre ansvar för reparationer. Att köpa kan vara en investering, men det kräver lån och innebär en risk om priserna sjunker.",
+   "zh": "问：租房还是买房？答：租房自由省心，买房是投资但需贷款有风险。",
+   "en": "Rent or buy? Freedom versus investment and risk.",
+   "end": 46.92
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 48.42,
+   "orig_lang": "sv",
+   "orig_text": "Hur kan en stad bli tryggare?",
+   "answer_start": 56.67,
+   "answer_lang": "sv",
+   "answer_text": "Bra belysning, människor som rör sig ute på kvällarna och välskötta parker ökar tryggheten. Dessutom hjälper det om grannar känner varandra.",
+   "zh": "问：城市如何更安全？答：照明、晚间人流、维护良好的公园、邻里相识。",
+   "en": "Safer city: lighting, people out, parks, neighbours.",
+   "end": 68.02
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 69.52,
+   "orig_lang": "sv",
+   "orig_text": "Vad är fördelarna med att bo på landet?",
+   "answer_start": 78.61,
+   "answer_lang": "sv",
+   "answer_text": "På landet är det lugnare, naturen är nära och bostäderna är ofta billigare. Nackdelen kan vara långa avstånd till jobb, vård och kultur.",
+   "zh": "问：住乡村有什么好处？答：安静近自然房价低，但距工作医疗文化远。",
+   "en": "Countryside: calm, nature, cheaper, but long distances.",
+   "end": 90.32
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 91.82,
+   "orig_lang": "sv",
+   "orig_text": "Hur bör nya bostadsområden planeras?",
+   "answer_start": 102.33,
+   "answer_lang": "sv",
+   "answer_text": "De bör ha skolor, butiker, grönområden och bra kollektivtrafik från början. Om allt finns nära minskar behovet av bil i vardagen.",
+   "zh": "问：新住宅区应如何规划？答：学校商店绿地公交齐全，减少用车。",
+   "en": "Planning areas: schools, shops, green space, transit.",
+   "end": 114.14
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 115.64,
+   "orig_lang": "sv",
+   "orig_text": "Är det bra att unga bor hemma länge hos föräldrarna?",
+   "answer_start": 126.41,
+   "answer_lang": "sv",
+   "answer_text": "Det kan spara pengar och ge trygghet, men det kan också fördröja självständigheten. Mycket beror på familjens situation och på bostadsmarknaden.",
+   "zh": "问：年轻人久住父母家好吗？答：省钱安心，但可能延迟独立。",
+   "en": "Living with parents: saves money, delays independence.",
+   "end": 137.45
+  },
+  {
+   "turn": 7,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 138.95,
+   "orig_lang": "sv",
+   "orig_text": "Hur påverkar hyreshöjningar människor med låg inkomst?",
+   "answer_start": 151.73,
+   "answer_lang": "sv",
+   "answer_text": "När hyran stiger måste de kanske flytta längre bort eller dra ner på annat, till exempel mat och fritid. Därför är frågan viktig för jämlikheten i staden.",
+   "zh": "问：租金上涨如何影响低收入者？答：可能搬远或削减其他开支，关乎平等。",
+   "en": "Rent rises hit low incomes and equality.",
+   "end": 163.83
+  },
+  {
+   "turn": 8,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 165.33,
+   "orig_lang": "sv",
+   "orig_text": "Sammanfatta vad som gör en stad bra att bo i.",
+   "answer_start": 176.55,
+   "answer_lang": "sv",
+   "answer_text": "Sammanfattningsvis behöver en bra stad bostäder för alla, trygga gator, grönområden och fungerande transporter. Då kan människor både bo, arbeta och trivas där.",
+   "zh": "总结：好城市需人人有房、安全街道、绿地和便利交通。",
+   "en": "Summary: housing for all, safety, green space, transport.",
+   "end": 190.38
+  }
+ ]
+}

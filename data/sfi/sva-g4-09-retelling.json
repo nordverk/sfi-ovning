@@ -1,0 +1,134 @@
+{
+ "id": "sva-g4-09-retelling",
+ "episode": 9,
+ "mode": "retelling",
+ "title_zh": "新闻复述： ungas läsning minskar",
+ "title_sv": "Ungas läsning minskar",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-09-retelling.mp3",
+ "duration": 280.85,
+ "turns": [
+  {
+   "prompt_sv": "En ny undersökning visar att andelen ungdomar som läser böcker varje dag har halverats på tio år. I stället tillbringar de allt mer tid med mobilen och sociala medier.",
+   "model_sv": "Andelen unga som läser dagligen har halverats på tio år, medan mobilen tar allt mer tid.",
+   "zh": "每日阅读青年比例十年减半，手机占用更多时间。",
+   "en": "Daily reading among youth halved in ten years; phones take more time."
+  },
+  {
+   "prompt_sv": "Forskare varnar för att läsförståelsen kan försämras om den långa, sammanhängande läsningen försvinner. Samtidigt påpekar andra att unga läser stora mängder text på nätet, fast i kortare former.",
+   "model_sv": "Forskare varnar för sämre läsförståelse, men andra påpekar att unga läser mycket kort text på nätet.",
+   "zh": "研究者警告阅读理解下降，另有人指出青年读大量网络短文。",
+   "en": "Warnings about comprehension; others note much short online reading."
+  },
+  {
+   "prompt_sv": "Bibliotek runt om i landet försöker locka unga med bokcirklar, författarbesök och läsutmaningar i sociala medier. På flera orter har utlåningen av ungdomsböcker ökat efter satsningarna.",
+   "model_sv": "Bibliotek lockar unga med bokcirklar och utmaningar, och utlåningen har ökat på flera orter.",
+   "zh": "图书馆以读书会等吸引青年，多地借阅增加。",
+   "en": "Libraries use book clubs and challenges; lending rose in places."
+  },
+  {
+   "prompt_sv": "Regeringen har avsatt pengar till läsfrämjande insatser i skolan. Målet är att varje elev ska möta skönlitteratur varje vecka, oavsett hemförhållanden.",
+   "model_sv": "Regeringen satsar på läsning i skolan så att varje elev möter skönlitteratur varje vecka.",
+   "zh": "政府投入学校阅读推广，每生每周接触文学。",
+   "en": "Government funds school reading so every pupil meets literature weekly."
+  },
+  {
+   "prompt_sv": "Lärare vittnar om att eleverna har svårare att koncentrera sig på längre texter än tidigare. Samtidigt menar vissa att ljudböcker och digitala texter också är läsning och bör räknas in i statistiken.",
+   "model_sv": "Lärare ser sämre koncentration på långa texter, medan andra menar att ljudböcker också är läsning.",
+   "zh": "教师称长文专注下降，有人认为有声书也算阅读。",
+   "en": "Teachers see weaker concentration; audiobooks also count, others say."
+  },
+  {
+   "prompt_sv": "Föräldrar uppmanas att läsa högt för barnen och att själva vara förebilder genom att lägga undan mobilen vid middagsbordet. Små vanor i vardagen kan på sikt göra stor skillnad.",
+   "model_sv": "Föräldrar uppmanas läsa högt och lägga undan mobilen vid middagen; små vanor gör stor skillnad.",
+   "zh": "家长应朗读、餐桌放下手机，小习惯大改变。",
+   "en": "Parents should read aloud and put phones away at dinner."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "En ny undersökning visar att andelen ungdomar som läser böcker varje dag har halverats på tio år. I stället tillbringar de allt mer tid med mobilen och sociala medier.",
+   "answer_start": 37.02,
+   "answer_lang": "sv",
+   "answer_text": "Andelen unga som läser dagligen har halverats på tio år, medan mobilen tar allt mer tid.",
+   "zh": "每日阅读青年比例十年减半，手机占用更多时间。",
+   "en": "Daily reading among youth halved in ten years; phones take more time.",
+   "end": 44.48
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 45.98,
+   "orig_lang": "sv",
+   "orig_text": "Forskare varnar för att läsförståelsen kan försämras om den långa, sammanhängande läsningen försvinner. Samtidigt påpekar andra att unga läser stora mängder text på nätet, fast i kortare former.",
+   "answer_start": 84.56,
+   "answer_lang": "sv",
+   "answer_text": "Forskare varnar för sämre läsförståelse, men andra påpekar att unga läser mycket kort text på nätet.",
+   "zh": "研究者警告阅读理解下降，另有人指出青年读大量网络短文。",
+   "en": "Warnings about comprehension; others note much short online reading.",
+   "end": 92.53
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 94.03,
+   "orig_lang": "sv",
+   "orig_text": "Bibliotek runt om i landet försöker locka unga med bokcirklar, författarbesök och läsutmaningar i sociala medier. På flera orter har utlåningen av ungdomsböcker ökat efter satsningarna.",
+   "answer_start": 132.59,
+   "answer_lang": "sv",
+   "answer_text": "Bibliotek lockar unga med bokcirklar och utmaningar, och utlåningen har ökat på flera orter.",
+   "zh": "图书馆以读书会等吸引青年，多地借阅增加。",
+   "en": "Libraries use book clubs and challenges; lending rose in places.",
+   "end": 140.34
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 141.84,
+   "orig_lang": "sv",
+   "orig_text": "Regeringen har avsatt pengar till läsfrämjande insatser i skolan. Målet är att varje elev ska möta skönlitteratur varje vecka, oavsett hemförhållanden.",
+   "answer_start": 178.43,
+   "answer_lang": "sv",
+   "answer_text": "Regeringen satsar på läsning i skolan så att varje elev möter skönlitteratur varje vecka.",
+   "zh": "政府投入学校阅读推广，每生每周接触文学。",
+   "en": "Government funds school reading so every pupil meets literature weekly.",
+   "end": 185.05
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 186.55,
+   "orig_lang": "sv",
+   "orig_text": "Lärare vittnar om att eleverna har svårare att koncentrera sig på längre texter än tidigare. Samtidigt menar vissa att ljudböcker och digitala texter också är läsning och bör räknas in i statistiken.",
+   "answer_start": 225.35,
+   "answer_lang": "sv",
+   "answer_text": "Lärare ser sämre koncentration på långa texter, medan andra menar att ljudböcker också är läsning.",
+   "zh": "教师称长文专注下降，有人认为有声书也算阅读。",
+   "en": "Teachers see weaker concentration; audiobooks also count, others say.",
+   "end": 232.72
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 234.22,
+   "orig_lang": "sv",
+   "orig_text": "Föräldrar uppmanas att läsa högt för barnen och att själva vara förebilder genom att lägga undan mobilen vid middagsbordet. Små vanor i vardagen kan på sikt göra stor skillnad.",
+   "answer_start": 271.4,
+   "answer_lang": "sv",
+   "answer_text": "Föräldrar uppmanas läsa högt och lägga undan mobilen vid middagen; små vanor gör stor skillnad.",
+   "zh": "家长应朗读、餐桌放下手机，小习惯大改变。",
+   "en": "Parents should read aloud and put phones away at dinner.",
+   "end": 279.06
+  }
+ ]
+}

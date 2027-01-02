@@ -1,0 +1,134 @@
+{
+ "id": "sva-g4-10-retelling",
+ "episode": 10,
+ "mode": "retelling",
+ "title_zh": "新闻复述： ny rapport om arbetsmiljö",
+ "title_sv": "Ny rapport om arbetsmiljö",
+ "level": "SVA grund delkurs 4 (GRNSVAD)",
+ "audio": "podcast/sva-g4/sva-g4-10-retelling.mp3",
+ "duration": 276.23,
+ "turns": [
+  {
+   "prompt_sv": "En ny rapport visar att stress är den vanligaste orsaken till sjukskrivning i Sverige. Särskilt inom vård, skola och omsorg känner sig många anställda otillräckliga.",
+   "model_sv": "Stress är vanligaste sjukskrivningsorsaken, särskilt inom vård, skola och omsorg.",
+   "zh": "压力是病假最常见原因，尤其医疗学校护理。",
+   "en": "Stress is the top cause of sick leave, especially in care and schools."
+  },
+  {
+   "prompt_sv": "Rapporten bygger på intervjuer med fyratusen anställda och visar att hög arbetsbelastning kombinerad med liten möjlighet att påverka sin situation är särskilt skadlig.",
+   "model_sv": "Intervjuer med fyratusen anställda visar att hög belastning utan inflytande är särskilt skadlig.",
+   "zh": "四千员工访谈显示高负荷无影响力最有害。",
+   "en": "Four thousand interviews: high workload without influence is most harmful."
+  },
+  {
+   "prompt_sv": "Arbetsgivare uppmanas att regelbundet undersöka arbetsmiljön och att utbilda chefer i att upptäcka tidiga tecken på ohälsa. Fackförbunden kräver dessutom fler anställda i de mest pressade verksamheterna.",
+   "model_sv": "Arbetsgivare ska undersöka arbetsmiljön och utbilda chefer; facken kräver fler anställda.",
+   "zh": "雇主应调查环境培训管理者，工会要求增人。",
+   "en": "Employers should survey and train managers; unions demand more staff."
+  },
+  {
+   "prompt_sv": "Trots problemen trivs de flesta med sina arbetsuppgifter och kollegor. Det är tempot och bristen på återhämtning som gör att många till slut blir sjuka.",
+   "model_sv": "De flesta trivs med uppgifter och kollegor, men tempot och bristen på vila gör många sjuka.",
+   "zh": "多数人喜欢工作同事，但节奏与缺休息致病。",
+   "en": "Most like tasks and colleagues; pace and lack of recovery cause illness."
+  },
+  {
+   "prompt_sv": "Rapporten visar också stora skillnader mellan arbetsplatser. Där chefer lyssnar på personalen och arbetsbelastningen är rimlig är sjukskrivningarna betydligt lägre, även inom samma yrke.",
+   "model_sv": "Arbetsplatser där chefer lyssnar och belastningen är rimlig har betydligt lägre sjukskrivning.",
+   "zh": "管理者倾听、负荷合理的职场病假明显更低。",
+   "en": "Listening managers and reasonable workload mean less sick leave."
+  },
+  {
+   "prompt_sv": "Regeringen har aviserat en utredning om hur arbetsmiljölagen kan skärpas. Fackförbunden välkomnar beskedet men kräver snabbare åtgärder, eftersom personalen inte kan vänta flera år på förändring.",
+   "model_sv": "Regeringen utreder skärpt arbetsmiljölag, men facken kräver snabbare åtgärder.",
+   "zh": "政府调查加强工作环境法，工会要求更快行动。",
+   "en": "Government reviews stricter law; unions want faster action."
+  }
+ ],
+ "timeline": [
+  {
+   "turn": 1,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 0.0,
+   "orig_lang": "sv",
+   "orig_text": "En ny rapport visar att stress är den vanligaste orsaken till sjukskrivning i Sverige. Särskilt inom vård, skola och omsorg känner sig många anställda otillräckliga.",
+   "answer_start": 37.19,
+   "answer_lang": "sv",
+   "answer_text": "Stress är vanligaste sjukskrivningsorsaken, särskilt inom vård, skola och omsorg.",
+   "zh": "压力是病假最常见原因，尤其医疗学校护理。",
+   "en": "Stress is the top cause of sick leave, especially in care and schools.",
+   "end": 44.82
+  },
+  {
+   "turn": 2,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 46.32,
+   "orig_lang": "sv",
+   "orig_text": "Rapporten bygger på intervjuer med fyratusen anställda och visar att hög arbetsbelastning kombinerad med liten möjlighet att påverka sin situation är särskilt skadlig.",
+   "answer_start": 81.16,
+   "answer_lang": "sv",
+   "answer_text": "Intervjuer med fyratusen anställda visar att hög belastning utan inflytande är särskilt skadlig.",
+   "zh": "四千员工访谈显示高负荷无影响力最有害。",
+   "en": "Four thousand interviews: high workload without influence is most harmful.",
+   "end": 88.67
+  },
+  {
+   "turn": 3,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 90.17,
+   "orig_lang": "sv",
+   "orig_text": "Arbetsgivare uppmanas att regelbundet undersöka arbetsmiljön och att utbilda chefer i att upptäcka tidiga tecken på ohälsa. Fackförbunden kräver dessutom fler anställda i de mest pressade verksamheterna.",
+   "answer_start": 128.99,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsgivare ska undersöka arbetsmiljön och utbilda chefer; facken kräver fler anställda.",
+   "zh": "雇主应调查环境培训管理者，工会要求增人。",
+   "en": "Employers should survey and train managers; unions demand more staff.",
+   "end": 136.58
+  },
+  {
+   "turn": 4,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 138.08,
+   "orig_lang": "sv",
+   "orig_text": "Trots problemen trivs de flesta med sina arbetsuppgifter och kollegor. Det är tempot och bristen på återhämtning som gör att många till slut blir sjuka.",
+   "answer_start": 173.32,
+   "answer_lang": "sv",
+   "answer_text": "De flesta trivs med uppgifter och kollegor, men tempot och bristen på vila gör många sjuka.",
+   "zh": "多数人喜欢工作同事，但节奏与缺休息致病。",
+   "en": "Most like tasks and colleagues; pace and lack of recovery cause illness.",
+   "end": 180.35
+  },
+  {
+   "turn": 5,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 181.85,
+   "orig_lang": "sv",
+   "orig_text": "Rapporten visar också stora skillnader mellan arbetsplatser. Där chefer lyssnar på personalen och arbetsbelastningen är rimlig är sjukskrivningarna betydligt lägre, även inom samma yrke.",
+   "answer_start": 219.98,
+   "answer_lang": "sv",
+   "answer_text": "Arbetsplatser där chefer lyssnar och belastningen är rimlig har betydligt lägre sjukskrivning.",
+   "zh": "管理者倾听、负荷合理的职场病假明显更低。",
+   "en": "Listening managers and reasonable workload mean less sick leave.",
+   "end": 227.08
+  },
+  {
+   "turn": 6,
+   "speaker": "prompt",
+   "direction": "sv->sv",
+   "start": 228.58,
+   "orig_lang": "sv",
+   "orig_text": "Regeringen har aviserat en utredning om hur arbetsmiljölagen kan skärpas. Fackförbunden välkomnar beskedet men kräver snabbare åtgärder, eftersom personalen inte kan vänta flera år på förändring.",
+   "answer_start": 267.57,
+   "answer_lang": "sv",
+   "answer_text": "Regeringen utreder skärpt arbetsmiljölag, men facken kräver snabbare åtgärder.",
+   "zh": "政府调查加强工作环境法，工会要求更快行动。",
+   "en": "Government reviews stricter law; unions want faster action.",
+   "end": 274.43
+  }
+ ]
+}
