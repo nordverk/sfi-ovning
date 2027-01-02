@@ -347,7 +347,7 @@ function submitPlacement(panel){
   let rec='sfi-c';
   for(const b of bands){if((per[b]||0)>=1)rec=b;if((per[b]||0)===0)break}
   if(score>=20)rec='sva-3';
-  store.set('placement',{score,rec,date:new Date().toISOString().slice(0,10)});
+  store.set('placement',{score,rec,date:new Date().toISOString().slice(0,10)});if(!panel.dataset.nvStats){panel.dataset.nvStats='1';if(typeof nvStats!=='undefined'){nvStats.complete('placement');if(22-score>0)nvStats.error('placement',22-score)}}
   const el=panel.querySelector('#plresult');
   el.innerHTML=`<p><b>${U('得分','Score','Poäng')} ${score}/22 · ${U('推荐级别','Recommended level','Rekommenderad nivå')}: ${levelNameFor(rec)}</b></p>
   <p class="btnrow"><button class="loadmore" id="plgo" style="width:auto">${U('使用这个级别','Use this level','Använd denna nivå')}</button></p>`;
@@ -636,6 +636,7 @@ function render(){
   if(home)home.style.display='none';
   if(back)back.style.display='';
   const list=visible();
+  if(query&&!list.length){const _q=query;clearTimeout(window._nvMissT);window._nvMissT=setTimeout(()=>{if(query===_q&&typeof nvStats!=='undefined')nvStats.searchMiss(_q)},900)}
   let hint='';
   if((query||deptTag)&&!cross&&domain!=='all'){
     const terms=queryTerms();
@@ -706,7 +707,7 @@ function render(){
   });
   document.querySelectorAll('.tag[data-tag]').forEach(el=>el.onclick=ev=>{ev.stopPropagation();const si=$('#search');if(si)si.value=el.dataset.tag;query=norm(el.dataset.tag);view='list';expandedGroup=null;shownByGroup={};const cl=$('#clear');if(cl)cl.style.display='';render()});
   document.querySelectorAll('input[type=checkbox][data-id]').forEach(c=>c.onchange=()=>{
-    c.checked?practiced.add(c.dataset.id):practiced.delete(c.dataset.id);
+    c.checked?practiced.add(c.dataset.id):practiced.delete(c.dataset.id);if(c.checked&&typeof nvStats!=='undefined')nvStats.complete('episode-marked');
     store.set('practiced',[...practiced]);buildToolbar();render();
     if(cur&&cur.id===c.dataset.id)syncDone();
   });
@@ -720,7 +721,7 @@ async function openEp(ep,resume){
   if(!ep)return;
   // dropdown behaviour: clicking the open episode again collapses it
   if(playerOpen&&cur&&cur.id===ep.id&&!resume){closePlayer();render();return}
-  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);recordEpContinue(ep);sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();tl=[];syncSentenceBounds();
+  cancelAutoNext();cur=ep;playerOpen=true;store.set('last',ep.id);recordEpContinue(ep);if(typeof nvStats!=='undefined')nvStats.startTask('episode:'+(ep.domain||sfiLevel));sentencePausedAt=-1;lastTickTurn=-1;skipArmedFor=-1;clearExtend();tl=[];syncSentenceBounds();
   if(view!=='list'||!ensureExpanded(ep)){
     query='';deptTag='';filter='all';group='all';view='list';domain=ep.domain;
     const si=$('#search');if(si)si.value='';
@@ -805,7 +806,7 @@ function playChime(done){
   }catch(e){fail()}
 }
 function onEpisodeEnded(){
-  if(!cur)return;syncSkipBtn(null);syncSentenceBounds();
+  if(!cur)return;if(typeof nvStats!=='undefined')nvStats.complete('episode:'+(cur.domain||sfiLevel));syncSkipBtn(null);syncSentenceBounds();
   if(autoMark){practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()}
   if(autoNextMode==='off'||!playerOpen)return;
   const nxt=autoNextMode==='todo'?nextUnfinishedEpisode():nextEpisode(),endedId=cur.id,gen=autoNextGen; // nxt null: chime, then stop (no wrap)
@@ -896,7 +897,7 @@ function bindPlayer(){
   if(_psEl&&!_psEl.dataset.toggleBound){_psEl.dataset.toggleBound='1';_psEl.addEventListener('toggle',syncSettings);document.addEventListener('click',e=>{if(_psEl.open&&!_psEl.contains(e.target)){_psEl.open=false;syncSettings()}})}
   syncSettings();
   const updEl=$('#updated');if(updEl&&CFG.updated)updEl.textContent='最后更新：'+CFG.updated;
-  $('#done').onclick=()=>{if(!cur)return;practiced.has(cur.id)?practiced.delete(cur.id):practiced.add(cur.id);store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
+  $('#done').onclick=()=>{if(!cur)return;const _was=practiced.has(cur.id);_was?practiced.delete(cur.id):practiced.add(cur.id);if(!_was&&typeof nvStats!=='undefined')nvStats.complete('episode-marked');store.set('practiced',[...practiced]);syncDone();buildToolbar();render()};
   document.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{subMode=+b.dataset.sub;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)});const _sb=$('#subbtn');if(_sb)_sb.onclick=()=>{subMode=(subMode+1)%3;store.set('sub',subMode);syncToggles();fitSubHeight();tick(true)};
   $('#autoskip').onclick=()=>{autoSkip=!autoSkip;if(!(cur&&cur.mode==='dictation')){store.set('autoskip',autoSkip);store.set('sentence',sentenceMode)}syncToggles()};
   $('#sentence').onclick=()=>{sentenceMode=!sentenceMode;if(!(cur&&cur.mode==='dictation')){store.set('sentence',sentenceMode);store.set('autoskip',autoSkip)}syncToggles()};
@@ -1359,7 +1360,7 @@ function renderGrammar(list){
   });
 }
 function renderGramTopic(list,t){
-  const answered={};
+  const answered={};let _nvGramDone=false;if(typeof nvStats!=='undefined')nvStats.startTask('grammar:'+(t.id||sfiLevel));
   list.innerHTML=gramSubRow()+`<article class="rwbox">
   <p class="btnrow"><button class="loadmore" id="gramback" style="width:auto">← ${U('返回语法列表','Back to grammar list','Tillbaka till grammatiklistan')}</button></p>
   <h2>${esc(gramTitle(t))}</h2><p class="meta">${esc(t.title_sv)} · ${gramStageName(t.level)}</p>
@@ -1380,7 +1381,7 @@ function renderGramTopic(list,t){
     gramTopic=ts[(i+1)%ts.length];render();window.scrollTo({top:0})};
   t.exercises.forEach((q,i)=>{
     list.querySelectorAll(`input[name=gq${i}]`).forEach(r=>r.onchange=()=>{
-      const ok=+r.value===q.answer;answered[i]=ok;
+      const ok=+r.value===q.answer;if(!(i in answered)&&!ok&&typeof nvStats!=='undefined')nvStats.error('grammar:'+(t.id||sfiLevel));answered[i]=ok;
       const fb=list.querySelector('#gfb'+i);
       fb.className='rwfb '+(ok?'ok':'bad');
       fb.innerHTML=(ok?'✓ '+U('对','Correct','Rätt'):'✗ '+U('不对','Wrong','Fel')+' · '+U('正确答案','Correct answer','Rätt svar')+': <b>'+esc(q.options[q.answer])+'</b>')
@@ -1388,7 +1389,7 @@ function renderGramTopic(list,t){
       if(Object.keys(answered).length===t.exercises.length){
         const score=Object.values(answered).filter(Boolean).length;
         list.querySelector('#gramscore').textContent=U('得分','Score','Poäng')+' '+score+'/'+t.exercises.length;
-        const prev=store.get('gram:'+t.id,0);if(score>prev)store.set('gram:'+t.id,score);
+        const prev=store.get('gram:'+t.id,0);if(score>prev)store.set('gram:'+t.id,score);if(!_nvGramDone){_nvGramDone=true;if(typeof nvStats!=='undefined')nvStats.complete('grammar:'+(t.id||sfiLevel))}
       }
     });
   });
@@ -1402,7 +1403,7 @@ function startGramTest(){
   const keys=Object.keys(byTopic).sort(()=>Math.random()-0.5),picked=[];
   while(picked.length<20&&keys.some(k=>byTopic[k].length))
     for(const k of keys){if(byTopic[k].length&&picked.length<20)picked.push(byTopic[k].pop())}
-  gramTest={qs:picked.sort(()=>Math.random()-0.5),left:15*60,graded:false};
+  gramTest={qs:picked.sort(()=>Math.random()-0.5),left:15*60,graded:false};if(typeof nvStats!=='undefined')nvStats.startTask('grammar-test:'+sfiLevel);
 }
 function renderGramTest(list){
   const gt=gramTest;
@@ -1453,6 +1454,7 @@ function renderGramTest(list){
         +'<br>'+esc(gramRule(x.topic));
       list.querySelectorAll(`input[name=gtq${i}]`).forEach(r=>r.disabled=true);
     });
+    if(typeof nvStats!=='undefined'){nvStats.complete('grammar-test:'+sfiLevel);if(gt.qs.length-score>0)nvStats.error('grammar-test:'+sfiLevel,gt.qs.length-score)}
     list.querySelector('#gramtestscore').textContent=U('得分','Score','Poäng')+' '+score+'/'+gt.qs.length;
     const prev=store.get('gramtest:'+levelLetter(),0);
     if(score>prev)store.set('gramtest:'+levelLetter(),score);
@@ -1587,7 +1589,7 @@ function rwNextHTML(view,x){
 }
 function bindRWNext(list,view,x,cleanup){
   list.querySelectorAll('[data-rwnext]').forEach(b=>b.onclick=()=>{
-    store.set('rwdone:'+x.id,b.dataset.rwnext==='mark');
+    store.set('rwdone:'+x.id,b.dataset.rwnext==='mark');if(b.dataset.rwnext==='mark'&&typeof nvStats!=='undefined')nvStats.complete(view+':'+sfiLevel);
     if(cleanup)cleanup();
     list.querySelectorAll('audio').forEach(a=>{try{a.pause()}catch(e){}});
     const next=rwNextTarget(view,x);
@@ -1636,8 +1638,8 @@ function renderRW(){
     list.innerHTML=rwLevelSeg()+subrow+`<h2 class="skillhead">${levelName()} ${names[rwView]}</h2>`+(sfiLevel.startsWith('sva-g')?'<p class="homehint">'+U('原创练习，按 GRNSVA2 大纲对齐，非官方考试（SVA grund 无 nationella prov）。','Original practice aligned with the GRNSVA2 syllabus, not an official exam (SVA grund has no national tests).','Originalmaterial som följer GRNSVA2, inte ett officiellt prov (SVA grund har inga nationella prov).')+'</p>':'')+body;
     bindRWLevel(list);
     list.querySelectorAll('[data-subrw]').forEach(b=>b.onclick=()=>{rwView=b.dataset.subrw;rwItem=null;render();window.scrollTo({top:0})});
-    list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);recordRWContinue(rwView,rwItem);render();scrollRWTop()});
-    list.querySelectorAll('input[type=checkbox][data-rwdone]').forEach(c=>{c.onclick=ev=>ev.stopPropagation();c.onchange=()=>{store.set('rwdone:'+c.dataset.rwdone,c.checked);render()}});
+    list.querySelectorAll('[data-rwopen]').forEach(el=>el.onclick=()=>{rwItem=items.find(x=>x.id===el.dataset.rwopen);recordRWContinue(rwView,rwItem);if(typeof nvStats!=='undefined')nvStats.startTask(rwView+':'+sfiLevel);render();scrollRWTop()});
+    list.querySelectorAll('input[type=checkbox][data-rwdone]').forEach(c=>{c.onclick=ev=>ev.stopPropagation();c.onchange=()=>{store.set('rwdone:'+c.dataset.rwdone,c.checked);if(c.checked&&typeof nvStats!=='undefined')nvStats.complete(rwView+':'+sfiLevel);render()}});
     list.querySelectorAll('[data-diktep]').forEach(el=>el.onclick=()=>{
       const ep=EPS.find(x=>x.id===el.dataset.diktep);if(!ep)return;
       skill='tingli';rwView=null;rwItem=null;syncSkillBar();openEp(ep)});
@@ -1705,6 +1707,7 @@ function renderReading(list,x){
       const v=norm(list.querySelector('#q'+i).value).replace(/[.!?]+$/,'');
       return (q.accepted_answers_sv||[]).some(a=>norm(a).replace(/[.!?]+$/,'')===v);
     });
+    if(!grade._nv){grade._nv=1;if(typeof nvStats!=='undefined'){nvStats.complete('reading:'+sfiLevel);const _w=results.filter(r=>!r).length;if(_w)nvStats.error('reading:'+sfiLevel,_w)}}
     const show=()=>{
       const score=results.filter(Boolean).length;
       list.querySelector('#rwscore').textContent=`得分 ${score}/${x.questions.length}`;
@@ -1800,6 +1803,7 @@ function renderHora(list,x){
       const v=norm(list.querySelector('#hq'+i).value).replace(/[.!?]+$/,'');
       return (q.accepted_answers_sv||[]).some(a=>norm(a).replace(/[.!?]+$/,'')===v);
     });
+    if(!grade._nv){grade._nv=1;if(typeof nvStats!=='undefined'){nvStats.complete('hora:'+sfiLevel);const _w=results.filter(r=>!r).length;if(_w)nvStats.error('hora:'+sfiLevel,_w)}}
     const show=()=>{const score=results.filter(Boolean).length;
       list.querySelector('#horascore').textContent=`得分 ${score}/${x.questions.length}`;
       const prev=store.get('rwbest:'+x.id,0);if(score>prev)store.set('rwbest:'+x.id,score);rwMarkDone(x.id)};
@@ -1920,7 +1924,7 @@ function renderDictInput(list,x){
   };
   list.querySelector('#diktplay').onclick=()=>playDikt(1);
   list.querySelector('#diktslow').onclick=()=>playDikt(0.75);
-  let hintOn=false,ansOn=false;
+  let hintOn=false,ansOn=false,_nvDiktChecked=false;
   const hintBtn=list.querySelector('#dikthintbtn');
   if(hintBtn)hintBtn.onclick=e=>{hintOn=!hintOn;
     list.querySelector('#dikthint').style.display=hintOn?'':'none';
@@ -1943,7 +1947,7 @@ function renderDictInput(list,x){
     while(i<m){parts.push(`<span class="dbad">${esc(target[i])}</span>`);i++}
     while(j<n){parts.push(`<span class="dbad" style="text-decoration:line-through">${esc(got[j])}</span>`);j++}
     const pctv=m?Math.round(ok/m*100):0;
-    const prev=store.get('rwbest:'+x.id,0);if(pctv>prev)store.set('rwbest:'+x.id,pctv);rwMarkDone(x.id);
+    const prev=store.get('rwbest:'+x.id,0);if(pctv>prev)store.set('rwbest:'+x.id,pctv);rwMarkDone(x.id);if(!_nvDiktChecked){_nvDiktChecked=true;if(typeof nvStats!=='undefined'){nvStats.complete('dict:'+sfiLevel);if(m-ok>0)nvStats.error('dict:'+sfiLevel,m-ok)}}
     const fb=pctv===100?U('全对！','Perfect!','Allt rätt!'):pctv>=80?U('很好，接近了。','Very good, almost there.','Mycket bra, nästan där.'):pctv>=50?U('不错，再听一遍改改红色的词。','Good effort. Listen again and fix the red words.','Bra försök. Lyssna igen och rätta de röda orden.'):U('再听几遍，慢慢来。','Listen a few more times, take it slowly.','Lyssna några gånger till, ta det lugnt.');
     list.querySelector('#diktfb').innerHTML=`<p>${parts.join(' ')}</p><p>${U('正确','Correct','Rätt')} ${ok}/${m} ${U('词','words','ord')} · ${pctv}% · ${U('最佳','Best','Bästa')} ${Math.max(prev,pctv)}%</p><p>${fb}</p>`;
   };
